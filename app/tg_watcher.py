@@ -1,7 +1,8 @@
-"""مانیتور لحظه‌ای کانال‌های تلگرامی با Telethon (یوزربات)."""
+"""مانیتور لحظه‌ای کانال‌های تلگرامی با Telethon."""
 from __future__ import annotations
 
 import logging
+from pathlib import Path
 
 from .config import Config, load_channels
 from .pipeline import NewsPipeline
@@ -12,11 +13,13 @@ log = logging.getLogger(__name__)
 async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | None = None) -> None:
     """تا وقتی قطع نشود، پیام‌های جدید کانال‌ها را به خط لوله می‌سپارد.
 
-    نیاز به API_ID / API_HASH (my.telegram.org) و فایل سشن ساخته‌شده با
-    scripts/tg_login.py دارد.
+    احراز هویت: اگر فایل سشن کاربری موجود باشد از آن استفاده می‌شود؛
+    در غیر این صورت ورود با توکن ربات (بدون نیاز به کد تأیید — مناسب
+    GitHub Actions). در حالت توکن ربات باید ربات در کانال‌ها ادمین باشد.
     """
     try:
         from telethon import TelegramClient, events
+        from telethon.sessions import StringSession
     except ImportError:
         log.error("telethon نصب نشده؛ مانیتور کانال‌ها غیرفعال است (pip install telethon)")
         return
@@ -26,9 +29,37 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
         log.warning("کانالی برای مانیتور تعریف نشده (config/channels.json)")
         return
 
-    client = TelegramClient(cfg.tg_session, cfg.api_id, cfg.api_hash)
-    await client.start()
-    log.info("telegram watcher started: %d channels -> %s", len(channels), channels)
+    session_file = Path(cfg.tg_session + ".session")
+    if session_file.exists():
+        client = TelegramClient(cfg.tg_session, cfg.api_id, cfg.api_hash)
+        await client.start()
+        log.info("telegram watcher: user session loaded (%s)", session_file.name)
+    else:
+        client = TelegramClient(StringSession(), cfg.api_id, cfg.api_hash)
+        await client.start(bot_token=cfg.bot_token)
+        log.info("telegram watcher: bot session via bot_token")
+
+    # فقط کانال‌هایی که عضوشان هستیم رویداد می‌دهند
+    available: list[str] = []
+    missing: list[str] = []
+    for ch in channels:
+        try:
+            entity = await client.get_entity(ch)
+            if getattr(entity, "left", False):
+                missing.append(ch)
+            else:
+                available.append(ch)
+        except Exception:
+            missing.append(ch)
+    if missing:
+        log.warning("کانال‌های در دسترس نیستند — ربات را ادمین کنید: %s",
+                    ", ".join(missing))
+    if not available:
+        log.warning("هیچ کانالی در دسترس نیست؛ مانیتور کانال‌ها غیرفعال می‌ماند")
+        await client.disconnect()
+        return
+
+    log.info("telegram watcher started: %d channels -> %s", len(available), available)
 
     @client.on(events.NewMessage(chats=channels))
     async def handler(event):  # noqa: ANN001, ANN202
