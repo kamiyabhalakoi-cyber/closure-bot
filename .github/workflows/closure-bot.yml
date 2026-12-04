@@ -1,5 +1,5 @@
 # اجرای دوره‌ای ربات روی GitHub Actions — کاملاً رایگان، بدون سرور
-# هر ۵ دقیقه یک «نشست ربات» ~۴ دقیقه‌ای: پاسخ به دستورات + پایش خبرگزاری‌ها + اعلان
+# هر ۵ دقیقه یک «نشست ربات» ~۵ دقیقه‌ای (تقریباً پیوسته): پاسخ به دستورات + پایش خبرگزاری‌ها + اعلان
 name: closure-bot
 
 on:
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -36,7 +36,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Bot session
-        run: timeout --signal=TERM --kill-after=15 230s python -m app.main || true
+        run: timeout --signal=TERM --kill-after=15 290s python -m app.main || true
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           API_ID: ${{ secrets.API_ID }}
