@@ -10,10 +10,12 @@ from aiogram import F, Router
 from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.types import (
     BotCommand,
+    BufferedInputFile,
     CallbackQuery,
     InlineKeyboardButton,
     InlineKeyboardMarkup,
     Message,
+    WebAppInfo,
 )
 
 from .broadcaster import broadcast_raw
@@ -22,6 +24,14 @@ from .provinces import PROVINCE_NAMES, province_label
 
 log = logging.getLogger(__name__)
 TEHRAN = ZoneInfo("Asia/Tehran")
+
+# نشانی مینی‌اپ نقشهٔ تعطیلی (از مخزن با jsDelivr سرو می‌شود)
+MINIAPP_URL = "https://cdn.jsdelivr.net/gh/kamiyabhalakoi-cyber/closure-bot@main/docs/miniapp.html"
+
+# آیکون سفارشی دکمه‌ها (قابلیت Bot API 9.4) — برای فعال‌سازی نیاز به
+# پرمیوم تلگرام یا یوزرنیم Fragment مالک ربات است؛ کلیدها را اینجا بگذارید:
+#   BUTTON_ICONS = {"latest": "5368324170871183274"}
+BUTTON_ICONS: dict[str, str] = {}
 
 router = Router(name="user")
 admin_router = Router(name="admin")
@@ -76,6 +86,9 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 <code>/latest</code> — 📰 آخرین اخبار ثبت‌شده
 <code>/stop</code> — 🔕 توقف اعلان‌ها
 
+<b>🔹 نقشهٔ زندهٔ تعطیلی</b>
+از دکمهٔ «🗺️ نقشهٔ تعطیلی ایران» در منوی اصلی، وضعیت لحظه‌ای استان‌ها را روی نقشه ببین.
+
 <b>🔹 منابع خبر</b>
 خبرگزاری‌ها (ایسنا، باشگاه خبرنگاران، مهر، ایرنا، …) + کانال‌های تلگرامی معتبر
 
@@ -93,6 +106,8 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all", style="success")],
     [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest", style="primary")],
+    [InlineKeyboardButton(text="🗺️ نقشهٔ تعطیلی ایران",
+                          web_app=WebAppInfo(url=MINIAPP_URL))],
     [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open"),
      InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
     [InlineKeyboardButton(text="🔕 توقف اعلان‌ها", callback_data="stop", style="danger")],
@@ -137,7 +152,24 @@ def _fmt_row_time(ts: str) -> str:
 async def cmd_start(message: Message, db, pipeline, admin_ids):
     await db.upsert_user(message.from_user.id, "all")
     name = message.from_user.first_name or "دوست عزیز"
-    await message.answer(welcome_text(name), reply_markup=MAIN_KB)
+    await message.answer("🛑")  # اموجی متحرک خوش‌آمد
+    text = welcome_text(name)
+    card = None
+    try:
+        from .cardgen import make_welcome_card
+
+        card = make_welcome_card(message.from_user.first_name or "")
+    except Exception as e:  # noqa: BLE001
+        log.warning("welcome card failed: %s", e)
+    if card:
+        try:
+            await message.answer_photo(
+                BufferedInputFile(card, filename="welcome.png"),
+                caption=text, reply_markup=MAIN_KB)
+            return
+        except Exception as e:  # noqa: BLE001
+            log.warning("welcome photo failed: %s", e)
+    await message.answer(text, reply_markup=MAIN_KB)
 
 
 @router.callback_query(F.data == "sub_all")

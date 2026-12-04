@@ -1,0 +1,259 @@
+{
+ "updated": "2026-12-04T21:47:45.065716+03:30",
+ "provinces": [
+  {
+   "key": "tehran",
+   "name": "تهران",
+   "x": 5,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "alborz",
+   "name": "البرز",
+   "x": 4,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "east_azarbaijan",
+   "name": "آذربایجان شرقی",
+   "x": 2,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "west_azarbaijan",
+   "name": "آذربایجان غربی",
+   "x": 1,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "ardabil",
+   "name": "اردبیل",
+   "x": 3,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "isfahan",
+   "name": "اصفهان",
+   "x": 5,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "ilam",
+   "name": "ایلام",
+   "x": 1,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "bushehr",
+   "name": "بوشهر",
+   "x": 3,
+   "y": 4,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "chaharmahal",
+   "name": "چهارمحال و بختیاری",
+   "x": 3,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "khorasan_razavi",
+   "name": "خراسان رضوی",
+   "x": 7,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "khorasan_south",
+   "name": "خراسان جنوبی",
+   "x": 7,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "khorasan_north",
+   "name": "خراسان شمالی",
+   "x": 7,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "khuzestan",
+   "name": "خوزستان",
+   "x": 2,
+   "y": 4,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "zanjan",
+   "name": "زنجان",
+   "x": 2,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "semnan",
+   "name": "سمنان",
+   "x": 6,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "sistan",
+   "name": "سیستان و بلوچستان",
+   "x": 7,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "qazvin",
+   "name": "قزوین",
+   "x": 3,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "qom",
+   "name": "قم",
+   "x": 4,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "kurdistan",
+   "name": "کردستان",
+   "x": 1,
+   "y": 1,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "kerman",
+   "name": "کرمان",
+   "x": 6,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "kermanshah",
+   "name": "کرمانشاه",
+   "x": 1,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "kohgiluyeh",
+   "name": "کهگیلویه و بویراحمد",
+   "x": 4,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "golestan",
+   "name": "گلستان",
+   "x": 6,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "gilan",
+   "name": "گیلان",
+   "x": 4,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "lorestan",
+   "name": "لرستان",
+   "x": 2,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "mazandaran",
+   "name": "مازندران",
+   "x": 5,
+   "y": 0,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "markazi",
+   "name": "مرکزی",
+   "x": 3,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "hormozgan",
+   "name": "هرمزگان",
+   "x": 5,
+   "y": 4,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "hamedan",
+   "name": "همدان",
+   "x": 2,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "yazd",
+   "name": "یزد",
+   "x": 6,
+   "y": 2,
+   "status": "none",
+   "count": 0
+  },
+  {
+   "key": "fars",
+   "name": "فارس",
+   "x": 5,
+   "y": 3,
+   "status": "none",
+   "count": 0
+  }
+ ],
+ "news": [],
+ "stats": {
+  "closed": 0,
+  "warning": 0,
+  "total_news": 0
+ }
+}

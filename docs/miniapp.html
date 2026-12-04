@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>نقشهٔ تعطیلی ایران 🛑</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root {
+    --bg: #0d1b2a; --card: #1b263b; --card2: #22304a;
+    --text: #ffffff; --muted: #9fb0c8;
+    --red: #e63946; --green: #2a9d8f; --amber: #e9a820; --blue: #298acf;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: Vazirmatn, Tahoma, system-ui, sans-serif;
+    background: var(--bg); color: var(--text);
+    padding: 14px 14px 40px; min-height: 100vh;
+    background-image: radial-gradient(1000px 400px at 90% -10%, rgba(230,57,70,.14), transparent),
+                      radial-gradient(800px 400px at 10% 110%, rgba(41,138,207,.12), transparent);
+  }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  h1 { font-size: 20px; font-weight: 900; }
+  .updated { font-size: 11px; color: var(--muted); }
+  .stats { display: flex; gap: 8px; margin: 12px 0; }
+  .stat {
+    flex: 1; background: var(--card); border-radius: 14px; padding: 10px 12px;
+    text-align: center; border: 1px solid rgba(255,255,255,.07);
+  }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { font-size: 11px; color: var(--muted); }
+  .stat.red b { color: var(--red); } .stat.amber b { color: var(--amber); }
+  .stat.blue b { color: var(--blue); }
+
+  .map-wrap {
+    position: relative; width: 100%; aspect-ratio: 8 / 5.2;
+    background: var(--card); border-radius: 18px; margin: 6px 0 14px;
+    border: 1px solid rgba(255,255,255,.07); overflow: hidden;
+  }
+  .tile {
+    position: absolute; width: 11.6%; height: 17.5%;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 12px; font-size: 10.5px; font-weight: 700; text-align: center;
+    cursor: pointer; transition: transform .12s, filter .12s;
+    border: 1.5px solid rgba(255,255,255,.10); padding: 2px;
+    background: rgba(255,255,255,.055); color: var(--text);
+  }
+  .tile:active { transform: scale(.93); }
+  .tile.closed { background: linear-gradient(160deg, #e63946, #b22234); border-color: #ff8b93; box-shadow: 0 4px 14px rgba(230,57,70,.45); }
+  .tile.warning { background: linear-gradient(160deg, #e9a820, #c07f10); border-color: #ffd97a; color: #221a00; box-shadow: 0 4px 14px rgba(233,168,32,.35); }
+  .tile.selected { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+  .legend { display: flex; gap: 14px; font-size: 11px; color: var(--muted); margin-bottom: 12px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 5px; vertical-align: -1px; }
+
+  h2 { font-size: 15px; margin: 4px 0 10px; display: flex; justify-content: space-between; align-items: center; }
+  .chip {
+    display: inline-block; font-size: 10.5px; font-weight: 700;
+    padding: 3px 10px; border-radius: 999px; margin-left: 6px;
+  }
+  .chip.red { background: rgba(230,57,70,.2); color: #ff9aa2; }
+  .chip.green { background: rgba(42,157,143,.22); color: #7fe0d3; }
+  .chip.amber { background: rgba(233,168,32,.2); color: #ffd97a; }
+  .news {
+    background: var(--card); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px;
+    border: 1px solid rgba(255,255,255,.07); cursor: pointer;
+  }
+  .news:active { filter: brightness(1.15); }
+  .news .t { font-size: 13.5px; font-weight: 800; line-height: 1.9; }
+  .news .m { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .empty, .loading { text-align: center; color: var(--muted); padding: 30px 0; font-size: 13px; }
+  footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 18px; }
+  footer a { color: var(--blue); text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🗺️ نقشهٔ تعطیلی ایران</h1>
+    <div class="updated" id="updated">در حال دریافت داده‌ها…</div>
+  </div>
+  <div class="chip red" style="font-size:12px">🛑 اخبار تعطیلی</div>
+</header>
+
+<div class="stats">
+  <div class="stat red"><b id="s-closed">–</b><span>استان تعطیل</span></div>
+  <div class="stat amber"><b id="s-warning">–</b><span>هشدار/خبر</span></div>
+  <div class="stat blue"><b id="s-news">–</b><span>خبر ثبت‌شده</span></div>
+</div>
+
+<div class="map-wrap" id="map"></div>
+
+<div class="legend">
+  <div><span class="dot" style="background:#e63946"></span>تعطیل</div>
+  <div><span class="dot" style="background:#e9a820"></span>هشدار / خبر اخیر</div>
+  <div><span class="dot" style="background:rgba(255,255,255,.18)"></span>عادی</div>
+</div>
+
+<h2>📰 آخرین اخبار <span class="updated" id="filter-label"></span></h2>
+<div id="list" class="loading">⏳ در حال بارگذاری…</div>
+
+<footer>
+  اعلان لحظه‌ای تعطیلی مدارس و دانشگاه‌ها ·
+  <a href="https://t.me/Akhbareetatil_bot">@Akhbareetatil_bot</a>
+</footer>
+
+<script>
+const tg = window.Telegram ? window.Telegram.WebApp : null;
+if (tg) { tg.ready(); tg.expand(); }
+
+const DATA_URL = 'https://raw.githubusercontent.com/kamiyabhalakoi-cyber/closure-bot/main/docs/data.json';
+let DATA = null, selectedProv = null;
+
+const CHIP = { closure: ['red', '🔴 تعطیلی'], open: ['green', '✅ دایر/بازگشایی'] };
+
+function fmtTime(ts) {
+  if (!ts) return '';
+  try {
+    const d = new Date(ts);
+    return d.toLocaleString('fa-IR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  } catch (e) { return ts; }
+}
+
+function render() {
+  document.getElementById('updated').textContent =
+    'به‌روزرسانی: ' + new Date(DATA.updated).toLocaleString('fa-IR', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric' });
+  document.getElementById('s-closed').textContent = DATA.stats.closed;
+  document.getElementById('s-warning').textContent = DATA.stats.warning;
+  document.getElementById('s-news').textContent = DATA.stats.total_news;
+
+  const map = document.getElementById('map');
+  map.innerHTML = '';
+  for (const p of DATA.provinces) {
+    const t = document.createElement('div');
+    t.className = 'tile ' + p.status + (selectedProv === p.key ? ' selected' : '');
+    t.style.left = (p.x * 12.5 + 0.6) + '%';
+    t.style.top = (p.y * 20 + 1.2) + '%';
+    t.textContent = p.name;
+    t.onclick = () => {
+      selectedProv = (selectedProv === p.key) ? null : p.key;
+      render();
+    };
+    map.appendChild(t);
+  }
+
+  const list = document.getElementById('list');
+  let items = DATA.news || [];
+  if (selectedProv) {
+    items = items.filter(n => (n.province_keys || []).includes(selectedProv));
+    const p = DATA.provinces.find(x => x.key === selectedProv);
+    document.getElementById('filter-label').textContent = 'فیلتر: ' + (p ? p.name : '');
+  } else {
+    document.getElementById('filter-label').textContent = '(برای فیلتر، استان را بزن)';
+  }
+
+  if (!items.length) {
+    list.className = 'empty';
+    list.textContent = selectedProv ? 'برای این استان خبری ثبت نشده است.' : 'هنوز خبری ثبت نشده است. 🔔';
+    return;
+  }
+  list.className = '';
+  list.innerHTML = '';
+  for (const n of items.slice(0, 20)) {
+    const [cls, label] = CHIP[n.kind] || CHIP.closure;
+    const div = document.createElement('div');
+    div.className = 'news';
+    div.innerHTML =
+      `<div><span class="chip ${cls}">${label}</span></div>` +
+      `<div class="t">${n.title || n.text}</div>` +
+      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>` +
+      `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>`;
+    if (n.url) div.onclick = () => { if (tg) tg.openLink(n.url); else window.open(n.url); };
+    list.appendChild(div);
+  }
+}
+
+fetch(DATA_URL + '?t=' + Date.now())
+  .then(r => r.json())
+  .then(d => { DATA = d; render(); })
+  .catch(() => {
+    document.getElementById('list').className = 'empty';
+    document.getElementById('list').textContent = 'خطا در دریافت داده‌ها — دوباره تلاش کن.';
+  });
+</script>
+</body>
+</html>

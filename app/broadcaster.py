@@ -1,9 +1,10 @@
-"""ارسال اخبار به کاربرانِ مشترک، با فیلتر استان و مدیریت محدودیت نرخ تلگرام."""
+"""ارسال اخبار به کاربرانِ مشترک — با کارت تصویری، چیپ وضعیت، زمان نسبی و فیلتر استان."""
 from __future__ import annotations
 
 import asyncio
 import html
 import logging
+import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -13,6 +14,7 @@ from aiogram.exceptions import (
     TelegramForbiddenError,
     TelegramRetryAfter,
 )
+from aiogram.types import BufferedInputFile
 
 from .db import Database
 from .extractor import NewsItem
@@ -22,6 +24,11 @@ log = logging.getLogger(__name__)
 
 TEHRAN = ZoneInfo("Asia/Tehran")
 MAX_LEN = 4000
+_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+
+
+def to_fa_digits(s: str) -> str:
+    return s.translate(_DIGITS)
 
 
 def _fmt_time() -> str:
@@ -30,29 +37,121 @@ def _fmt_time() -> str:
 
         now = datetime.now(TEHRAN)
         jd = jdatetime.datetime.fromgregorian(datetime=now)
-        return f"{jd.strftime('%Y/%m/%d - %H:%M')}"
-    except Exception:
-        return datetime.now(TEHRAN).strftime("%Y/%m/%d - %H:%M")
+        return to_fa_digits(f"{jd.strftime('%Y/%m/%d - %H:%M')}")
+    except Exception:  # noqa: BLE001
+        return to_fa_digits(datetime.now(TEHRAN).strftime("%Y/%m/%d - %H:%M"))
 
 
-def format_news(item: NewsItem) -> str:
-    """قالب پیام خبر برای ارسال به کاربران."""
+def rel_time_fa(ts: str) -> str:
+    """زمان نسبی فارسی: «۵ دقیقه پیش» / «۲ ساعت پیش» / «دیروز»."""
+    try:
+        dt = datetime.fromisoformat(ts).astimezone(TEHRAN)
+    except Exception:  # noqa: BLE001
+        return ""
+    delta = datetime.now(TEHRAN) - dt
+    mins = int(delta.total_seconds() // 60)
+    if mins < 1:
+        return "همین حالا"
+    if mins < 60:
+        return f"{to_fa_digits(str(mins))} دقیقه پیش"
+    hours = mins // 60
+    if hours < 24:
+        return f"{to_fa_digits(str(hours))} ساعت پیش"
+    days = hours // 24
+    if days == 1:
+        return "دیروز"
+    return f"{to_fa_digits(str(days))} روز پیش"
+
+
+def news_chip(item: NewsItem) -> tuple[str, str, str]:
+    """(ایموجی، برچسب، رنگ) وضعیت خبر."""
+    t = item.text or ""
+    if "فوری" in t:
+        return ("🔴", "فوری", "red")
+    if "تکذیب" in t:
+        return ("✅", "تکذیب‌شده", "green")
+    if "هشدار" in t or "خطر" in t:
+        return ("🟠", "هشدار", "amber")
+    if item.kind == "open":
+        return ("🟢", "دایر / بازگشایی", "green")
+    return ("🔴", "اعلام تعطیلی", "red")
+
+
+def _title_of(item: NewsItem) -> str:
+    if item.title:
+        return item.title
+    first = re.split(r"[.\n؛!]", item.text.strip(), maxsplit=1)[0]
+    return first[:110] or "خبر جدید"
+
+
+def format_news(item: NewsItem, ts: str = "") -> str:
+    """قالب HTML غنی پیام خبر: چیپ + تیتر + نقل‌قول + متادیتا."""
+    chip_emoji, chip_label, _c = news_chip(item)
     body = html.escape(item.text.strip())
     if len(body) > MAX_LEN:
         body = body[:MAX_LEN] + " …"
+    title = html.escape(_title_of(item))
 
-    parts = [f"<b>{item.label}</b>"]
-    if item.title and item.title not in item.text:
-        parts.append(f"<b>{html.escape(item.title)}</b>")
-    parts.append(body)
+    rel = rel_time_fa(ts) if ts else ""
     meta = [f"📍 <b>استان:</b> {html.escape(province_label(item.provinces))}"]
+    clock = f"🕐 <b>ساعت:</b> {_fmt_time()}"
+    if rel:
+        clock += f" — {rel}"
+    meta.append(clock)
     if item.source:
         meta.append(f"🗞 <b>منبع:</b> {html.escape(item.source)}")
-    meta.append(f"🕐 <b>ساعت:</b> {_fmt_time()}")
     if item.url:
         meta.append(f'🔗 <a href="{html.escape(item.url, quote=True)}">متن کامل خبر</a>')
-    parts.append("━━━━━━━━━━━━━━\n" + "\n".join(meta) + "\n\n🤖 @Akhbareetatil_bot")
-    return "\n\n".join(parts)
+
+    quote = f"<blockquote expandable>{body}</blockquote>"
+    return (
+        f"{chip_emoji} <b>{chip_label}</b>\n\n"
+        f"<b>{title}</b>\n\n"
+        f"{quote}\n\n"
+        f"━━━━━━━━━━━━━━\n" + "\n".join(meta) + "\n" +
+        f"━━━━━━━━━━━━━━\n🤖 @Akhbareetatil_bot"
+    )
+
+
+def format_news_caption(item: NewsItem, ts: str = "") -> str:
+    """کپشن فشرده (≤۱۰۲۴) برای زیر کارت تصویری."""
+    chip_emoji, chip_label, _c = news_chip(item)
+    title = html.escape(_title_of(item))
+    rel = rel_time_fa(ts) if ts else ""
+    clock = f"🕐 {_fmt_time()}" + (f" — {rel}" if rel else "")
+    lines = [
+        f"{chip_emoji} <b>{chip_label}</b>",
+        f"<b>{title}</b>",
+        "",
+        f"📍 {html.escape(province_label(item.provinces))} | {clock}",
+    ]
+    if item.source:
+        lines.append(f"🗞 {html.escape(item.source)}")
+    if item.url:
+        lines.append(f'🔗 <a href="{html.escape(item.url, quote=True)}">متن کامل خبر</a>')
+    lines += ["", "🤖 @Akhbareetatil_bot"]
+    out = "\n".join(lines)
+    return out[:1020] + "…" if len(out) > 1024 else out
+
+
+def make_news_card(item: NewsItem, ts: str = "") -> bytes | None:
+    """کارت تصویری خبر؛ در صورت خطا None تا پیام متنی جایگزین شود."""
+    try:
+        from . import cardgen
+
+        chip_emoji, chip_label, color = news_chip(item)
+        return cardgen.make_card(
+            title=_title_of(item),
+            province=province_label(item.provinces) or "سراسر ایران",
+            source=(item.source or "")[:40],
+            time_str=to_fa_digits(datetime.now(TEHRAN).strftime("%H:%M")),
+            chip_text=chip_label,
+            chip_color={"red": "red", "green": "green", "amber": "amber"}.get(color, "red"),
+            body=item.text.strip(),
+        )
+    except Exception as e:  # noqa: BLE001
+        log.warning("card generation failed: %s", e)
+        return None
 
 
 def _user_matches(user_provinces: str, item: NewsItem) -> bool:
@@ -66,9 +165,11 @@ def _user_matches(user_provinces: str, item: NewsItem) -> bool:
 
 
 async def deliver(bot: Bot, db: Database, item: NewsItem, news_id: int,
-                  only_user: int | None = None) -> int:
-    """خبر را برای مشترکان واجد شرایط می‌فرستد؛ تعداد ارسال موفق را برمی‌گرداند."""
-    text = format_news(item)
+                  only_user: int | None = None, ts: str = "") -> int:
+    """خبر را برای مشترکان واجد شرایط می‌فرستد (کارت تصویری برای تعطیلی)؛ تعداد ارسال موفق."""
+    text = format_news(item, ts)
+    caption = format_news_caption(item, ts)
+    card = make_news_card(item, ts) if item.kind == "closure" else None
     users = await db.get_active_users()
     sent = 0
     for u in users:
@@ -77,7 +178,12 @@ async def deliver(bot: Bot, db: Database, item: NewsItem, news_id: int,
             continue
         if not _user_matches(u["provinces"], item):
             continue
-        ok = await _send_safe(bot, uid, text)
+        if card:
+            ok = await _send_photo_safe(bot, uid, card, caption)
+            if not ok:
+                ok = await _send_safe(bot, uid, text, has_url=bool(item.url))
+        else:
+            ok = await _send_safe(bot, uid, text, has_url=bool(item.url))
         if ok:
             sent += 1
             await db.mark_sent(uid, news_id)
@@ -97,21 +203,41 @@ async def _user_exists(bot: Bot, user_id: int) -> bool:
         return False
 
 
-async def _send_safe(bot: Bot, user_id: int, text: str) -> bool:
+async def _send_safe(bot: Bot, user_id: int, text: str, has_url: bool = False) -> bool:
+    preview = {"prefer_large_media": True} if has_url else {"is_disabled": True}
     for attempt in range(3):
         try:
             await bot.send_message(user_id, text, parse_mode="HTML",
-                                   link_preview_options={"is_disabled": True})
+                                   link_preview_options=preview)
             return True
         except TelegramRetryAfter as e:
             log.warning("flood wait %ss for %s", e.value, user_id)
             await asyncio.sleep(e.value + 1)
         except (TelegramForbiddenError, TelegramBadRequest) as e:
-            # کاربر ربات را بلاک کرده یا چت حذف شده
             log.info("deactivating user %s (%s)", user_id, e)
             return False
         except Exception as e:  # noqa: BLE001
             log.error("send to %s failed: %s", user_id, e)
+            await asyncio.sleep(1)
+    return False
+
+
+async def _send_photo_safe(bot: Bot, user_id: int, png: bytes, caption: str) -> bool:
+    for attempt in range(3):
+        try:
+            await bot.send_photo(
+                user_id,
+                BufferedInputFile(png, filename="news.png"),
+                caption=caption, parse_mode="HTML")
+            return True
+        except TelegramRetryAfter as e:
+            log.warning("flood wait %ss for %s", e.value, user_id)
+            await asyncio.sleep(e.value + 1)
+        except (TelegramForbiddenError, TelegramBadRequest) as e:
+            log.info("photo send failed for %s (%s)", user_id, e)
+            return False
+        except Exception as e:  # noqa: BLE001
+            log.error("photo send to %s failed: %s", user_id, e)
             await asyncio.sleep(1)
     return False
 

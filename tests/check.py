@@ -64,6 +64,28 @@ def main() -> int:
          and "غیرحضوری" in posts[0]["text"], "parse_tme_preview: متن و لینک"),
         (strip_tags("سلام<br>دنیا &amp; تست") == "سلام\nدنیا & تست", "strip_tags"),
     ]
+
+    # --- کارت تصویری + قالب غنی + زمان نسبی ---
+    from datetime import datetime as _dt
+    from zoneinfo import ZoneInfo as _ZI
+
+    from app import cardgen
+    from app.broadcaster import format_news, news_chip, rel_time_fa
+
+    sample = extract("خبر فوری: مدارس استان تهران فردا به علت بارش برف تعطیل شد.",
+                     source="تست", title="تعطیلی مدارس تهران")
+    fn_text = format_news(sample) if sample else ""
+    png = cardgen.make_card(title="تعطیلی مدارس تهران", province="تهران",
+                            chip_text="فوری", chip_color="red")
+    extra += [
+        (bool(sample) and sample.kind == "closure", "extract: نمونهٔ کارت"),
+        ("فوری" in news_chip(sample)[1] if sample else False, "news_chip: تشخیص فوری"),
+        ("<blockquote expandable>" in fn_text and "📍" in fn_text
+         and "@Akhbareetatil_bot" in fn_text, "format_news: چیپ/نقل‌قول/فوتر"),
+        ("پیش" in rel_time_fa(_dt(2020, 1, 1, tzinfo=_ZI("Asia/Tehran")).isoformat()),
+         "rel_time_fa: زمان نسبی"),
+        (png[:8] == b"\x89PNG\r\n\x1a\n" and len(png) > 10000, "cardgen: خروجی PNG"),
+    ]
     for got, name in extra:
         status = "✅" if got else "❌"
         if got:
