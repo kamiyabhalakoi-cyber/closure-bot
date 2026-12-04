@@ -12,7 +12,8 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from app.extractor import detect_category  # noqa: E402
+from app.extractor import classify_reliability, detect_category  # noqa: E402
+from app.geo import PROVINCE_CENTERS  # noqa: E402
 from app.provinces import PROVINCE_NAMES, detect_cities  # noqa: E402
 
 TEHRAN = ZoneInfo("Asia/Tehran")
@@ -52,6 +53,22 @@ def main() -> None:
     prov_count: dict[str, int] = {k: 0 for k in PROVINCE_NAMES}
     daily: dict[str, int] = {}
 
+    # آرای کاربران (در صورت وجود جدول)
+    votes: dict[int, tuple[int, int]] = {}
+    try:
+        con = sqlite3.connect(db_path)
+        con.row_factory = sqlite3.Row
+        for v in con.execute("SELECT news_id, vote, COUNT(*) AS n FROM votes GROUP BY news_id, vote"):
+            ok, no = votes.get(v["news_id"], (0, 0))
+            if v["vote"] == "ok":
+                ok += v["n"]
+            else:
+                no += v["n"]
+            votes[v["news_id"]] = (ok, no)
+        con.close()
+    except Exception:  # noqa: BLE001
+        pass
+
     news_out = []
     for r in rows:
         text = r["text"] or ""
@@ -79,6 +96,9 @@ def main() -> None:
             "source": r["source"] or "",
             "kind": r["kind"] or "closure",
             "category": cat,
+            "reliability": classify_reliability(text),
+            "votes_ok": votes.get(r["id"], (0, 0))[0],
+            "votes_no": votes.get(r["id"], (0, 0))[1],
             "cities": [c for c, _p in detect_cities(text)][:4],
             "provinces": [PROVINCE_NAMES.get(k, k) for k in keys],
             "province_keys": keys,
@@ -105,7 +125,8 @@ def main() -> None:
     payload = {
         "updated": datetime.now(TEHRAN).isoformat(),
         "provinces": provinces_out,
-        "news": news_out[:30],
+        "centers": {k: list(v) for k, v in PROVINCE_CENTERS.items()},
+        "news": news_out[:50],
         "chart": chart,
         "top": top,
         "stats": {

@@ -103,6 +103,7 @@ class NewsItem:
     provinces: list[str] = field(default_factory=list)
     cities: list[str] = field(default_factory=list)
     category: str = "other"        # madrasa | daneshgah | edari | other
+    reliability: str = "unverified"  # confirmed | rumor | denied | unverified
     score: int = 0
     hash: str = ""
 
@@ -122,6 +123,19 @@ def detect_category(text: str) -> str:
     if _re.search(r"ادارات|اداره|کارکنان دولت|دولتی|استانداری|فرمانداری|بانک", text):
         return "edari"
     return "other"
+
+
+def classify_reliability(text: str) -> str:
+    """اعتبار خبر: تأیید رسمی / شایعه / تکذیب‌شده / تأییدنشده."""
+    import re as _re
+
+    if _re.search(r"تکذیب|تکذیب شد|شایعه است|صحت ندارد|کذب", text):
+        return "denied"
+    if _re.search(r"شایعه|احتمال|احتمالاً|احتمالا|در حال بررسی|غیررسمی|رسانه‌های", text):
+        return "rumor"
+    if _re.search(r"تأیید|تایید|رسمی|استانداری|آموزش‌وپرورش اعلام|ستاد مدیریت بحران|طی اطلاعیه|به گزارش رسمی|مصوبه", text):
+        return "confirmed"
+    return "unverified"
 
 
 def extract(text: str, source: str = "", url: str = "", title: str = "") -> NewsItem | None:
@@ -161,6 +175,7 @@ def extract(text: str, source: str = "", url: str = "", title: str = "") -> News
         provinces=provinces,
         cities=[c for c, _p in _detect_cities(mtext)],
         category=detect_category(mtext),
+        reliability=classify_reliability(mtext),
         score=score,
         hash=text_hash(f"{title}\n{text}"),
     )

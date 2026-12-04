@@ -18,7 +18,7 @@ from aiogram.types import (
     WebAppInfo,
 )
 
-from .broadcaster import broadcast_raw
+from .broadcaster import broadcast_raw, to_fa_digits
 from .pipeline import NewsPipeline
 from .provinces import PROVINCE_NAMES, province_label
 
@@ -59,6 +59,8 @@ COMMANDS = [
     BotCommand(command="mycity", description="انتخاب شهر من (فیلتر شهری)"),
     BotCommand(command="latest", description="آخرین اخبار تعطیلی"),
     BotCommand(command="tomorrow", description="وضعیت فردا/امروز"),
+    BotCommand(command="search", description="جست‌وجو در اخبار"),
+    BotCommand(command="invite", description="دعوت دوستان + لینک اختصاصی"),
     BotCommand(command="stop", description="لغو اشتراک اعلان‌ها"),
     BotCommand(command="help", description="راهنما"),
 ]
@@ -88,7 +90,12 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 <code>/mycity نام شهر</code> — 🏙️ اعلان فقط برای شهر خودت (مثلاً: <code>/mycity نیشابور</code>)
 <code>/latest</code> — 📰 آخرین اخبار ثبت‌شده
 <code>/tomorrow</code> — 🔮 وضعیت فردا/امروز بر اساس فیلتر شما
+<code>/search متن</code> — 🔍 جست‌وجو در آرشیو اخبار
+<code>/invite</code> — 🎁 لینک دعوت دوستان + رتبه‌بندی
 <code>/stop</code> — 🔕 توقف اعلان‌ها
+
+<b>🔹 نکته</b>
+📍 می‌توانی لوکیشن خودت را بفرستی تا استانت <b>خودکار</b> شناسایی و تنظیم شود!
 
 <b>🔹 نقشهٔ زندهٔ تعطیلی</b>
 از دکمهٔ «🗺️ نقشهٔ تعطیلی ایران» در منوی اصلی، وضعیت لحظه‌ای استان‌ها را روی نقشه ببین.
@@ -154,8 +161,19 @@ def _fmt_row_time(ts: str) -> str:
 # ===================== کاربران =====================
 
 @router.message(CommandStart())
-async def cmd_start(message: Message, db, pipeline, admin_ids):
+async def cmd_start(message: Message, db, pipeline, admin_ids, command: CommandObject = None):
     await db.upsert_user(message.from_user.id, "all")
+    # لینک دعوت دوستان: /start ref_<user_id>
+    args = ((command.args if command else "") or "").strip()
+    if args.startswith("ref_"):
+        inviter = args[4:].strip()
+        if inviter.isdigit() and int(inviter) != message.from_user.id:
+            try:
+                cur = int((await db.get_setting(f"invites:{inviter}")) or "0")
+                await db.set_setting(f"invites:{inviter}", str(cur + 1))
+                await db.set_setting(f"invitedby:{message.from_user.id}", inviter)
+            except Exception:  # noqa: BLE001
+                pass
     name = message.from_user.first_name or "دوست عزیز"
     await message.answer("🛑")  # اموجی متحرک خوش‌آمد
     text = welcome_text(name)
@@ -389,6 +407,76 @@ async def cb_stop(callback: CallbackQuery, db):
     except Exception:
         await callback.message.answer("🔕 اعلان‌ها متوقف شد.\nبرای فعال‌سازی دوباره: /start")
     await callback.answer("🔕 اعلان‌ها متوقف شد", show_alert=True)
+
+
+@router.callback_query(F.data.startswith("vote:"))
+async def cb_vote(callback: CallbackQuery, db):
+    try:
+        _tag, v, nid = callback.data.split(":")
+        await db.record_vote(int(nid), callback.from_user.id, v)
+        ok, no = await db.vote_counts(int(nid))
+        await callback.answer(f"✅ رأی ثبت شد ({to_fa_digits(str(ok + no))} رأی)")
+    except Exception:  # noqa: BLE001
+        await callback.answer()
+
+
+@router.message(F.location)
+async def msg_location(message: Message, db):
+    from .geo import detect_province_by_location
+
+    loc = message.location
+    key = detect_province_by_location(loc.latitude, loc.longitude)
+    if not key:
+        await message.answer("⚠️ مکان شما شناسایی نشد. دوباره تلاش کن یا /myregion بزن.")
+        return
+    await db.set_user_provinces(message.from_user.id, key)
+    await message.answer(
+        f"📍 <b>استان شما شناسایی شد:</b> {html.escape(PROVINCE_NAMES[key])}\n\n"
+        "✅ فیلتر اعلان‌ها روی همین استان تنظیم شد.\n"
+        "برای تغییر: /myregion | شهر: /mycity",
+        reply_markup=MAIN_KB)
+
+
+@router.message(Command("search"))
+async def cmd_search(message: Message, command: CommandObject, db):
+    q = (command.args or "").strip()
+    if not q:
+        await message.answer("🔍 استفاده: <code>/search تعطیلی تهران</code>")
+        return
+    rows = await db.search_news(q, 8)
+    if not rows:
+        await message.answer(f"🔍 نتیجه‌ای برای «{html.escape(q)}» پیدا نشد.")
+        return
+    parts = [f"🔍 <b>نتایج جست‌وجو برای</b> «{html.escape(q)}»:\n"]
+    for r in rows:
+        emoji = "🔴" if r["kind"] == "closure" else "✅"
+        title = html.escape((r["title"] or r["text"] or "")[:90])
+        parts.append(f"{emoji} {title}… — {_fmt_row_time(r['ts'])}")
+    await message.answer("\n".join(parts))
+
+
+@router.message(Command("invite"))
+async def cmd_invite(message: Message, db):
+    uid = message.from_user.id
+    count = int((await db.get_setting(f"invites:{uid}")) or "0")
+    link = f"https://t.me/Akhbareetatil_bot?start=ref_{uid}"
+    lines = [
+        "🎁 <b>دعوت دوستان</b>",
+        "",
+        "لینک اختصاصی تو:",
+        f"<code>{link}</code>",
+        "",
+        f"👥 دعوت‌شده‌های تو: <b>{to_fa_digits(str(count))}</b> نفر",
+        "",
+        "هرکس با این لینک عضو شود، به حساب تو ثبت می‌شود — بفرستش به گروه‌ها! 🚀",
+    ]
+    top = await db.settings_like("invites:", 5)
+    top = [r for r in top if (r["value"] or "0").isdigit() and int(r["value"]) > 0]
+    if top:
+        lines += ["", "🏆 <b>دعوت‌کننده‌های برتر:</b>"]
+        for i, r in enumerate(top, 1):
+            lines.append(f"  {to_fa_digits(str(i))}. {to_fa_digits(r['value'])} دعوت")
+    await message.answer("\n".join(lines))
 
 
 # ===================== ادمین =====================

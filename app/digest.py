@@ -18,6 +18,7 @@ from .provinces import detect_cities
 log = logging.getLogger(__name__)
 TEHRAN = ZoneInfo("Asia/Tehran")
 DIGEST_HOUR = int(os.environ.get("DIGEST_HOUR", "20") or 20)
+MORNING_HOUR = int(os.environ.get("MORNING_HOUR", "7") or 7)
 
 CATEGORY_LABEL = {
     "madrasa": "📚 مدارس",
@@ -122,11 +123,40 @@ async def maybe_send_daily_digest(bot: Bot, db: Database) -> int:
     return sent
 
 
+async def maybe_send_morning(bot: Bot, db: Database) -> int:
+    """یادآوری صبحگاهی — هر روز صبح فقط یک‌بار."""
+    now = datetime.now(TEHRAN)
+    if now.hour < MORNING_HOUR or now.hour >= 12:
+        return 0
+    key = f"morning:{now.date().isoformat()}"
+    if await db.get_setting(key) == "1":
+        return 0
+    await db.set_setting(key, "1")
+    rows = await db.recent_news(50)
+    users = await db.get_active_users()
+    sent = 0
+    for u in users:
+        prov = set(p for p in (u["provinces"] or "").split(",") if p)
+        city_raw = await db.get_setting(f"cities:{u['user_id']}") or ""
+        cities = set(c.strip() for c in city_raw.split(",") if c.strip())
+        text = "☀️ <b>صبح بخیر!</b>\nوضعیت امروز شما:\n\n" + build_status(rows, prov, cities)
+        try:
+            await bot.send_message(u["user_id"], text, parse_mode="HTML",
+                                   reply_markup=STATUS_KB)
+            sent += 1
+        except Exception as e:  # noqa: BLE001
+            log.info("morning to %s failed: %s", u["user_id"], e)
+        await asyncio.sleep(0.05)
+    log.info("morning digest sent to %d users", sent)
+    return sent
+
+
 async def digest_loop(bot: Bot, db: Database) -> None:
-    """حلقهٔ نظارت بر ارسال خلاصهٔ شامگاهی (در نشست ربات)."""
+    """حلقهٔ نظارت بر ارسال خلاصهٔ شامگاهی و یادآوری صبحگاهی."""
     while True:
         try:
             await maybe_send_daily_digest(bot, db)
+            await maybe_send_morning(bot, db)
         except Exception as e:  # noqa: BLE001
             log.error("digest check failed: %s", e)
         await asyncio.sleep(60)

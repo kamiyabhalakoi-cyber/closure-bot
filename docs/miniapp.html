@@ -92,6 +92,8 @@
   .news .t { font-size: 13.5px; font-weight: 800; line-height: 1.9; }
   .news .m { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; }
   .empty, .loading { text-align: center; color: var(--muted); padding: 30px 0; font-size: 13px; }
+  .day-head { font-size: 11.5px; font-weight: 800; color: var(--muted); margin: 12px 2px 8px; }
+  .votes { font-size: 10.5px; color: var(--muted); margin-top: 4px; }
   footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 18px; }
   footer a { color: var(--blue); text-decoration: none; }
 </style>
@@ -116,6 +118,7 @@
   <button class="layer" data-layer="madrasa">📚 مدارس</button>
   <button class="layer" data-layer="daneshgah">🎓 دانشگاه‌ها</button>
   <button class="layer" data-layer="edari">🏛 اداره‌ها</button>
+  <button class="layer" id="loc-btn">📍 مکان من</button>
 </div>
 
 <div class="map-wrap" id="map"></div>
@@ -214,17 +217,36 @@ function render() {
   }
   list.className = '';
   list.innerHTML = '';
-  for (const n of items.slice(0, 20)) {
+  const REL = { rumor: '<span class="chip amber">🟡 شایعه</span>',
+                confirmed: '<span class="chip red">✔ تأیید رسمی</span>',
+                denied: '<span class="chip green">✖ تکذیب شد</span>' };
+  let lastDay = null;
+  for (const n of items.slice(0, 30)) {
+    // سرصفحهٔ روز (تایم‌لاین)
+    const day = (n.ts || '').slice(0, 10);
+    if (day && day !== lastDay) {
+      lastDay = day;
+      const head = document.createElement('div');
+      head.className = 'day-head';
+      try {
+        head.textContent = '🗓 ' + new Date(n.ts).toLocaleDateString('fa-IR',
+          { weekday: 'long', day: 'numeric', month: 'long' });
+      } catch (e) { head.textContent = day; }
+      list.appendChild(head);
+    }
     const [cls, label] = CHIP[n.kind] || CHIP.closure;
     const div = document.createElement('div');
     div.className = 'news';
     const catTag = n.category && n.category !== 'other' ? `<span class="chip amber">${CAT[n.category] || ''}</span>` : '';
+    const relTag = (n.reliability && n.reliability !== 'unverified') ? (REL[n.reliability] || '') : '';
     const cityTag = (n.cities || []).length ? `<span>🏙️ ${(n.cities || []).join('، ')}</span>` : '';
+    const votes = (n.votes_ok || n.votes_no)
+      ? `<div class="votes">✅ ${n.votes_ok || 0} رأی درست · ❌ ${n.votes_no || 0} رأی نادرست</div>` : '';
     div.innerHTML =
-      `<div><span class="chip ${cls}">${label}</span>${catTag}</div>` +
+      `<div><span class="chip ${cls}">${label}</span>${catTag}${relTag}</div>` +
       `<div class="t">${n.title || n.text}</div>` +
       `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>${cityTag}` +
-      `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>`;
+      `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>${votes}`;
     if (n.url) div.onclick = () => { if (tg) tg.openLink(n.url); else window.open(n.url); };
     list.appendChild(div);
   }
@@ -239,9 +261,36 @@ async function loadData() {
 document.getElementById('layers').addEventListener('click', (e) => {
   const btn = e.target.closest('.layer');
   if (!btn) return;
+  if (btn.id === 'loc-btn') return; // جدا مدیریت می‌شود
   layer = btn.dataset.layer;
   document.querySelectorAll('.layer').forEach(b => b.classList.toggle('active', b === btn));
   render();
+});
+
+// تشخیص خودکار استان با مکان‌یابی
+document.getElementById('loc-btn').addEventListener('click', () => {
+  if (!navigator.geolocation) { alert('مکان‌یابی در دسترس نیست'); return; }
+  const btn = document.getElementById('loc-btn');
+  btn.textContent = '⏳ در حال شناسایی…';
+  navigator.geolocation.getCurrentPosition((pos) => {
+    const { latitude: lat, longitude: lon } = pos.coords;
+    let best = null, bestD = 1e9;
+    for (const [k, [clat, clon]] of Object.entries(DATA.centers || {})) {
+      const d = (clat - lat) ** 2 + (clon - lon) ** 2;
+      if (d < bestD) { bestD = d; best = k; }
+    }
+    btn.textContent = '📍 مکان من';
+    if (best) {
+      selectedProv = best;
+      render();
+      const p = DATA.provinces.find(x => x.key === best);
+      if (tg) tg.HapticFeedback && tg.HapticFeedback.notificationOccurred('success');
+      alert('📍 استان شما: ' + (p ? p.name : best) + '\n(برای لغو فیلتر، دوباره روی استان بزن)');
+    }
+  }, () => {
+    btn.textContent = '📍 مکان من';
+    alert('دسترسی به مکان داده نشد.');
+  }, { timeout: 10000 });
 });
 
 // رفرش زنده هر ۶۰ ثانیه

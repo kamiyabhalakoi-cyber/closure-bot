@@ -33,6 +33,33 @@ class NewsPipeline:
         if item is None:
             return None
         if not force and self.deduper.is_duplicate(item):
+            # ادغام منبع + ارتقای اعتبار (شایعه → تأیید رسمی)
+            import difflib
+
+            from .extractor import classify_reliability
+
+            recent = await self.db.recent_news(40)
+            target = None
+            for r in recent:
+                if r["hash"] == item.hash:
+                    target = r
+                    break
+            if target is None:
+                for r in recent:
+                    ratio = difflib.SequenceMatcher(
+                        None, (r["text"] or "")[:200], item.text[:200]).ratio()
+                    if ratio >= 0.55:
+                        target = r
+                        break
+            if target is not None:
+                await self.db.merge_source(target["id"], item.source)
+                old_rel = classify_reliability(target["text"] or "")
+                if old_rel in ("unverified", "rumor") and item.reliability == "confirmed":
+                    merged = " · ".join(p for p in (target["source"], item.source) if p)
+                    item.source = merged
+                    log.info("reliability upgrade -> redeliver: %s", item.text[:60])
+                    await deliver(self.bot, self.db, item, target["id"],
+                                  channel=self.channel or None)
             log.debug("duplicate skipped: %s", item.text[:60])
             return None
         news_id = await self.db.save_news(item)

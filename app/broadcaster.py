@@ -14,7 +14,7 @@ from aiogram.exceptions import (
     TelegramForbiddenError,
     TelegramRetryAfter,
 )
-from aiogram.types import BufferedInputFile
+from aiogram.types import BufferedInputFile, InlineKeyboardButton, InlineKeyboardMarkup
 
 from .db import Database
 from .extractor import NewsItem, detect_category
@@ -71,17 +71,22 @@ def rel_time_fa(ts: str) -> str:
 
 
 def news_chip(item: NewsItem) -> tuple[str, str, str]:
-    """(ایموجی، برچسب، رنگ) وضعیت خبر."""
+    """(ایموجی، برچسب، رنگ) وضعیت خبر — برچسب اعتبار (شایعه/تکذیب) مقدم است."""
+    rel = getattr(item, "reliability", "unverified")
+    if rel == "denied":
+        return ("✅", "تکذیب شد", "green")
+    if rel == "rumor":
+        return ("🟡", "شایعه / احتمال", "amber")
     t = item.text or ""
     if "فوری" in t:
         return ("🔴", "فوری", "red")
-    if "تکذیب" in t:
-        return ("✅", "تکذیب‌شده", "green")
-    if "هشدار" in t or "خطر" in t:
-        return ("🟠", "هشدار", "amber")
     if item.kind == "open":
-        return ("🟢", "دایر / بازگشایی", "green")
-    return ("🔴", "اعلام تعطیلی", "red")
+        base = ("🟢", "دایر / بازگشایی", "green")
+    else:
+        base = ("🔴", "اعلام تعطیلی", "red")
+    if rel == "confirmed":
+        return (base[0], base[1] + " · تأیید رسمی", base[2])
+    return base
 
 
 def _title_of(item: NewsItem) -> str:
@@ -187,6 +192,10 @@ async def deliver(bot: Bot, db: Database, item: NewsItem, news_id: int,
     text = format_news(item, ts)
     caption = format_news_caption(item, ts)
     card = make_news_card(item, ts) if item.kind == "closure" else None
+    vote_kb = InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="✅ خبر درست بود", callback_data=f"vote:ok:{news_id}")],
+        [InlineKeyboardButton(text="❌ خبر درست نبود", callback_data=f"vote:no:{news_id}")],
+    ])
 
     # ارسال به کانال رسمی اخبار (در صورت تنظیم)
     if channel and only_user is None:
@@ -210,11 +219,13 @@ async def deliver(bot: Bot, db: Database, item: NewsItem, news_id: int,
         if not _user_matches(u["provinces"], user_cities, item):
             continue
         if card:
-            ok = await _send_photo_safe(bot, uid, card, caption)
+            ok = await _send_photo_safe(bot, uid, card, caption, reply_markup=vote_kb)
             if not ok:
-                ok = await _send_safe(bot, uid, text, has_url=bool(item.url))
+                ok = await _send_safe(bot, uid, text, has_url=bool(item.url),
+                                      reply_markup=vote_kb)
         else:
-            ok = await _send_safe(bot, uid, text, has_url=bool(item.url))
+            ok = await _send_safe(bot, uid, text, has_url=bool(item.url),
+                                  reply_markup=vote_kb)
         if ok:
             sent += 1
             await db.mark_sent(uid, news_id)
@@ -234,12 +245,14 @@ async def _user_exists(bot: Bot, user_id: int) -> bool:
         return False
 
 
-async def _send_safe(bot: Bot, user_id: int, text: str, has_url: bool = False) -> bool:
+async def _send_safe(bot: Bot, user_id: int, text: str, has_url: bool = False,
+                     reply_markup=None) -> bool:
     preview = {"prefer_large_media": True} if has_url else {"is_disabled": True}
     for attempt in range(3):
         try:
             await bot.send_message(user_id, text, parse_mode="HTML",
-                                   link_preview_options=preview)
+                                   link_preview_options=preview,
+                                   reply_markup=reply_markup)
             return True
         except TelegramRetryAfter as e:
             log.warning("flood wait %ss for %s", e.value, user_id)
@@ -253,13 +266,15 @@ async def _send_safe(bot: Bot, user_id: int, text: str, has_url: bool = False) -
     return False
 
 
-async def _send_photo_safe(bot: Bot, user_id: int, png: bytes, caption: str) -> bool:
+async def _send_photo_safe(bot: Bot, user_id: int, png: bytes, caption: str,
+                           reply_markup=None) -> bool:
     for attempt in range(3):
         try:
             await bot.send_photo(
                 user_id,
                 BufferedInputFile(png, filename="news.png"),
-                caption=caption, parse_mode="HTML")
+                caption=caption, parse_mode="HTML",
+                reply_markup=reply_markup)
             return True
         except TelegramRetryAfter as e:
             log.warning("flood wait %ss for %s", e.value, user_id)

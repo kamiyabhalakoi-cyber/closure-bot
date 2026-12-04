@@ -42,6 +42,13 @@ CREATE TABLE IF NOT EXISTS settings (
     key   TEXT PRIMARY KEY,
     value TEXT
 );
+CREATE TABLE IF NOT EXISTS votes (
+    news_id INTEGER NOT NULL,
+    user_id INTEGER NOT NULL,
+    vote    TEXT NOT NULL,
+    ts      TEXT NOT NULL,
+    PRIMARY KEY (news_id, user_id)
+);
 """
 
 
@@ -143,6 +150,48 @@ class Database:
         await self.db.execute(
             "INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)", (key, value))
         await self.db.commit()
+
+    async def settings_like(self, prefix: str, limit: int = 5) -> list:
+        cur = await self.db.execute(
+            "SELECT key, value FROM settings WHERE key LIKE ? "
+            "ORDER BY CAST(value AS INTEGER) DESC LIMIT ?",
+            (f"{prefix}%", limit))
+        return await cur.fetchall()
+
+    async def record_vote(self, news_id: int, user_id: int, vote: str) -> None:
+        await self.db.execute(
+            "INSERT OR REPLACE INTO votes (news_id, user_id, vote, ts) VALUES (?, ?, ?, ?)",
+            (news_id, user_id, vote, datetime.now().isoformat()))
+        await self.db.commit()
+
+    async def vote_counts(self, news_id: int) -> tuple[int, int]:
+        cur = await self.db.execute(
+            "SELECT vote, COUNT(*) AS n FROM votes WHERE news_id=? GROUP BY vote", (news_id,))
+        rows = await cur.fetchall()
+        ok = sum(r["n"] for r in rows if r["vote"] == "ok")
+        no = sum(r["n"] for r in rows if r["vote"] == "no")
+        return ok, no
+
+    async def search_news(self, query: str, limit: int = 8) -> list:
+        cur = await self.db.execute(
+            "SELECT * FROM news WHERE text LIKE ? OR title LIKE ? ORDER BY id DESC LIMIT ?",
+            (f"%{query}%", f"%{query}%", limit))
+        return await cur.fetchall()
+
+    async def merge_source(self, news_id: int, source: str) -> None:
+        """منبع جدید را به ردیف خبر موجود اضافه می‌کند (ادغام منابع)."""
+        if not source:
+            return
+        cur = await self.db.execute("SELECT source FROM news WHERE id=?", (news_id,))
+        row = await cur.fetchone()
+        if row is None:
+            return
+        parts = [s.strip() for s in (row["source"] or "").split("·")]
+        if source.strip() not in parts:
+            parts.append(source.strip())
+            await self.db.execute(
+                "UPDATE news SET source=? WHERE id=?", (" · ".join(p for p in parts if p), news_id))
+            await self.db.commit()
 
     async def mark_sent(self, user_id: int, news_id: int) -> None:
         await self.db.execute(

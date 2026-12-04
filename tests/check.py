@@ -89,7 +89,8 @@ def main() -> int:
 
     # --- شهر + دسته‌بندی + وضعیت ---
     from app.digest import build_status
-    from app.extractor import detect_category
+    from app.extractor import classify_reliability, detect_category
+    from app.geo import detect_province_by_location
     from app.provinces import CITY_TO_PROVINCE, detect_cities
 
     fake_rows = [
@@ -104,6 +105,14 @@ def main() -> int:
          "detect_cities: تشخیص شهر"),
         (CITY_TO_PROVINCE.get("کرج") == "alborz", "CITY_TO_PROVINCE: نقشهٔ شهر"),
         ("تعطیلی مدارس تهران" in st and "🔴" in st, "build_status: وضعیت فردا"),
+        (classify_reliability("شایعه تعطیلی مدارس تهران در فضای مجازی") == "rumor",
+         "reliability: شایعه"),
+        (classify_reliability("تکذیب شایعه تعطیلی مدارس فارس") == "denied",
+         "reliability: تکذیب"),
+        (classify_reliability("استانداری تهران تعطیلی مدارس را تأیید کرد") == "confirmed",
+         "reliability: تأیید رسمی"),
+        (detect_province_by_location(35.69, 51.39) == "tehran", "geo: تشخیص تهران"),
+        (detect_province_by_location(36.30, 59.60) == "khorasan_razavi", "geo: مشهد"),
     ]
     for got, name in extra:
         status = "✅" if got else "❌"
