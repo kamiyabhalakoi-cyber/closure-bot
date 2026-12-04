@@ -11,7 +11,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
-from . import tg_watcher, web_watcher
+from . import tg_watcher, tme_watcher, web_watcher
 from .bot import COMMANDS, setup_handlers
 from .config import Config
 from .db import Database
@@ -97,6 +97,9 @@ async def main() -> None:
             name="bot"),
         asyncio.create_task(supervise(
             "web", lambda: web_watcher.run(pipeline, cfg)), name="web"),
+        asyncio.create_task(supervise(
+            "tme", lambda: tme_watcher.run(pipeline, cfg, extra_channels)),
+            name="tme"),
     ]
     if cfg.api_id and cfg.api_hash:
         tasks.append(asyncio.create_task(supervise(

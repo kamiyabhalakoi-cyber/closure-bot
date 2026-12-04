@@ -31,6 +31,16 @@ SAMPLES = [
 ]
 
 
+TME_FIXTURE = (
+    '<div class="tgme_widget_message_wrap"><div class="tgme_widget_message_text js-message_text">'
+    'مدارس استان یزد شنبه غیرحضوری شد<br>جزئیات بیشتر</div>'
+    '<a class="tgme_widget_message_date" href="https://t.me/tatili_madars/1234"></a></div>'
+    '<div class="tgme_widget_message_wrap"><div class="tgme_widget_message_text">'
+    'قیمت دلار امروز ثابت ماند</div></div>'
+    '<div class="tgme_widget_message_wrap"><div class="tgme_widget_message_text"></div></div>'
+)
+
+
 def main() -> int:
     ok = 0
     for text, expected in SAMPLES:
@@ -45,8 +55,24 @@ def main() -> int:
             detail = f" -> {item.kind} | {province_label(item.provinces)}"
         print(f"{status} ({'خبر' if got else 'خبر نیست'}، مورد انتظار: {'خبر' if expected else 'خبر نیست'}) "
               f"{text[:60]}…{detail}")
-    print(f"\n{ok}/{len(SAMPLES)} تست موفق")
-    return 0 if ok == len(SAMPLES) else 1
+    from app.tme_watcher import parse_tme_preview, strip_tags
+
+    posts = parse_tme_preview(TME_FIXTURE)
+    extra = [
+        (len(posts) == 2, "parse_tme_preview: تعداد پیام‌ها"),
+        (bool(posts) and posts[0]["url"] == "https://t.me/tatili_madars/1234"
+         and "غیرحضوری" in posts[0]["text"], "parse_tme_preview: متن و لینک"),
+        (strip_tags("سلام<br>دنیا &amp; تست") == "سلام\nدنیا & تست", "strip_tags"),
+    ]
+    for got, name in extra:
+        status = "✅" if got else "❌"
+        if got:
+            ok += 1
+        print(f"{status} {name}")
+
+    total = len(SAMPLES) + len(extra)
+    print(f"\n{ok}/{total} تست موفق")
+    return 0 if ok == total else 1
 
 
 if __name__ == "__main__":
