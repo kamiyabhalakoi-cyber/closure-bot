@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>نقشهٔ تعطیلی ایران 🛑</title>
 <meta name="theme-color" content="#0d1b2a">
 <link rel="manifest" href="manifest.json">
@@ -11,359 +11,779 @@
 <script src="map.js"></script>
 <style>
   :root {
-    --bg: #0d1b2a; --card: #1b263b; --card2: #22304a;
-    --text: #ffffff; --muted: #9fb0c8;
-    --red: #e63946; --green: #2a9d8f; --amber: #e9a820; --blue: #298acf;
+    --bg1: #0d1b2a; --bg2: #12233a; --glass: rgba(255,255,255,.06);
+    --glass-b: rgba(255,255,255,.12); --txt: #eef4fb; --sub: #9db2c8;
+    --red: #e63946; --amber: #e9a820; --green: #34c77b; --blue: #3aa0ff;
+    --grad: linear-gradient(135deg, #3aa0ff, #7c5cff);
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-  body {
-    font-family: Vazirmatn, Tahoma, system-ui, sans-serif;
-    background: var(--bg); color: var(--text);
-    padding: 14px 14px 40px; min-height: 100vh;
-    background-image: radial-gradient(1000px 400px at 90% -10%, rgba(230,57,70,.14), transparent),
-                      radial-gradient(800px 400px at 10% 110%, rgba(41,138,207,.12), transparent);
-  }
-  header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  h1 { font-size: 20px; font-weight: 900; }
-  .updated { font-size: 11px; color: var(--muted); }
-  .stats { display: flex; gap: 8px; margin: 12px 0; }
-  .stat {
-    flex: 1; background: var(--card); border-radius: 14px; padding: 10px 12px;
-    text-align: center; border: 1px solid rgba(255,255,255,.07);
-  }
-  .stat b { display: block; font-size: 22px; }
-  .stat span { font-size: 11px; color: var(--muted); }
-  .stat.red b { color: var(--red); } .stat.amber b { color: var(--amber); }
-  .stat.blue b { color: var(--blue); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg1); color: var(--txt);
+    font-family: Vazirmatn, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    font-size: 15px; min-height: 100vh; }
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); overflow-x: hidden; }
 
-  .map-wrap {
-    position: relative; width: 100%; aspect-ratio: 8 / 5.2;
-    background: var(--card); border-radius: 18px; margin: 6px 0 10px;
-    border: 1px solid rgba(255,255,255,.07); overflow: hidden;
+  /* پس‌زمینهٔ متحرک */
+  .bg-anim { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .35;
+    animation: drift 22s ease-in-out infinite alternate; }
+  .b1 { width: 320px; height: 320px; background: #1b4d8f; top: -90px; right: -70px; }
+  .b2 { width: 260px; height: 260px; background: #6a2e8f; top: 34%; left: -90px; animation-delay: -8s; }
+  .b3 { width: 300px; height: 300px; background: #0f5f6b; bottom: -110px; right: 20%; animation-delay: -15s; }
+  @keyframes drift {
+    from { transform: translate(0, 0) scale(1); }
+    to { transform: translate(34px, 26px) scale(1.12); }
   }
-  .tile {
-    position: absolute; width: 11.6%; height: 17.5%;
-    display: flex; align-items: center; justify-content: center;
-    border-radius: 12px; font-size: 10.5px; font-weight: 700; text-align: center;
-    cursor: pointer; transition: transform .12s, filter .12s;
-    border: 1.5px solid rgba(255,255,255,.10); padding: 2px;
-    background: rgba(255,255,255,.055); color: var(--text);
-  }
-  .tile:active { transform: scale(.93); }
-  .tile.closed { background: linear-gradient(160deg, #e63946, #b22234); border-color: #ff8b93; box-shadow: 0 4px 14px rgba(230,57,70,.45); }
-  .tile.warning { background: linear-gradient(160deg, #e9a820, #c07f10); border-color: #ffd97a; color: #221a00; box-shadow: 0 4px 14px rgba(233,168,32,.35); }
-  .tile.selected { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+  /* هدر */
+  .hero { padding: 18px 16px 6px; }
+  .hero-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  h1 { margin: 0; font-size: 21px; font-weight: 800;
+    background: linear-gradient(90deg, #7fd4ff, #b79bff, #ff9db2);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .sub { color: var(--sub); font-size: 11.5px; margin-top: 4px; display: flex; align-items: center; gap: 6px; }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green);
+    box-shadow: 0 0 0 0 rgba(52,199,123,.6); animation: pl 1.8s infinite; }
+  @keyframes pl { 70% { box-shadow: 0 0 0 9px rgba(52,199,123,0); } 100% { box-shadow: 0 0 0 0 rgba(52,199,123,0); } }
+  .icon-btn { width: 40px; height: 40px; border-radius: 13px; border: 1px solid var(--glass-b);
+    background: var(--glass); color: var(--txt); font-size: 17px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; backdrop-filter: blur(10px); }
+  .icon-btn:active { transform: scale(.92); }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0 4px; }
+  .stat { background: var(--glass); border: 1px solid var(--glass-b); border-radius: 18px;
+    padding: 12px 8px; text-align: center; backdrop-filter: blur(14px); position: relative; overflow: hidden; }
+  .stat::after { content: ''; position: absolute; inset: auto 0 0 0; height: 3px; }
+  .stat.red::after { background: var(--red); } .stat.amber::after { background: var(--amber); }
+  .stat.blue::after { background: var(--blue); }
+  .stat .num { font-size: 25px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .stat.red .num { color: #ff8b93; } .stat.amber .num { color: #ffd97a; } .stat.blue .num { color: #8ec9ff; }
+  .stat .lbl { font-size: 11px; color: var(--sub); margin-top: 2px; }
+
+  .wx-banner { display: flex; gap: 8px; overflow-x: auto; padding: 10px 2px 2px; scrollbar-width: none; }
+  .wx-banner::-webkit-scrollbar { display: none; }
+  .wx-chip { flex: 0 0 auto; background: rgba(58,160,255,.14); border: 1px solid rgba(58,160,255,.35);
+    color: #bfe2ff; border-radius: 999px; padding: 7px 13px; font-size: 11.5px; cursor: pointer; }
+  .wx-chip.hot { background: rgba(230,57,70,.16); border-color: rgba(230,57,70,.45); color: #ffb3ba; }
+
+  /* نماها */
+  main { padding: 10px 14px 20px; }
+  .view { display: none; animation: fadein .28s ease; }
+  .view.active { display: block; }
+  @keyframes fadein { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  .panel { background: var(--glass); border: 1px solid var(--glass-b); border-radius: 20px;
+    padding: 14px; margin-bottom: 12px; backdrop-filter: blur(14px); }
+  .panel h3 { margin: 0 0 10px; font-size: 14px; }
+
+  /* نقشه */
+  .map-panel { padding: 10px; position: relative; }
+  .map { position: relative; height: min(58vw, 380px); min-height: 300px; }
   #iran-svg { width: 100%; height: 100%; display: block; }
-  .pv { fill: rgba(255,255,255,.07); stroke: rgba(255,255,255,.3); stroke-width: .07; cursor: pointer; transition: fill .15s; }
-  .pv:active { filter: brightness(1.3); }
-  .pv.closed { fill: #e63946; stroke: #ff8b93; }
-  .pv.warning { fill: #e9a820; stroke: #ffd97a; }
-  .pv.selected { stroke: var(--blue); stroke-width: .22; }
-  .pv.wx { stroke-dasharray: .3 .18; stroke: #7fd4ff; stroke-width: .14; }
+  .pv { fill: rgba(255,255,255,.07); stroke: rgba(255,255,255,.28); stroke-width: .07;
+    cursor: pointer; transition: fill .18s, stroke .18s; }
+  .pv:active { filter: brightness(1.35); }
+  .pv.closed { fill: #d63a47; stroke: #ff8b93; }
+  .pv.warning { fill: #d99b1c; stroke: #ffd97a; }
+  .pv.wx { stroke: #7fd4ff; stroke-width: .14; stroke-dasharray: .3 .18; animation: wxpulse 2.2s infinite; }
+  @keyframes wxpulse { 50% { stroke-opacity: .35; } }
+  .legend { display: flex; justify-content: center; gap: 14px; padding: 10px 4px 2px;
+    font-size: 10.5px; color: var(--sub); }
+  .lg { display: flex; align-items: center; gap: 5px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 
-  .layers { display: flex; gap: 6px; margin: 8px 0 10px; flex-wrap: wrap; }
-  .layer {
-    border: 1px solid rgba(255,255,255,.12); background: var(--card);
-    color: var(--text); border-radius: 999px; padding: 7px 13px;
-    font-size: 11.5px; font-weight: 700; cursor: pointer; font-family: inherit;
-  }
-  .layer.active { background: var(--blue); border-color: var(--blue); }
+  /* چیپ‌ها */
+  .layers, .chips-row { display: flex; gap: 8px; overflow-x: auto; padding: 8px 2px; scrollbar-width: none; }
+  .layers::-webkit-scrollbar, .chips-row::-webkit-scrollbar { display: none; }
+  .chipbtn { flex: 0 0 auto; border: 1px solid var(--glass-b); background: var(--glass);
+    color: var(--txt); border-radius: 999px; padding: 8px 14px; font-size: 12px; cursor: pointer;
+    transition: all .18s; white-space: nowrap; }
+  .chipbtn.active { background: var(--grad); border-color: transparent; font-weight: 700;
+    box-shadow: 0 4px 16px rgba(58,160,255,.35); }
+  .chipbtn:active { transform: scale(.94); }
 
-  .legend { display: flex; gap: 14px; font-size: 11px; color: var(--muted); margin-bottom: 12px; }
-  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 5px; vertical-align: -1px; }
+  /* جستجو */
+  .search { width: 100%; border: 1px solid var(--glass-b); background: var(--glass);
+    color: var(--txt); border-radius: 15px; padding: 11px 14px; font-size: 13px; outline: none;
+    backdrop-filter: blur(10px); margin-bottom: 4px; }
+  .search::placeholder { color: var(--sub); }
 
-  .chart-card {
-    background: var(--card); border-radius: 16px; padding: 14px;
-    border: 1px solid rgba(255,255,255,.07); margin-bottom: 14px;
-  }
-  .chart-card h3 { font-size: 13.5px; margin-bottom: 12px; }
-  .chart { display: flex; align-items: flex-end; gap: 3px; height: 90px; direction: ltr; }
-  .bar { flex: 1; background: linear-gradient(180deg, var(--red), rgba(230,57,70,.35)); border-radius: 3px 3px 0 0; min-height: 2px; }
-  .chart-labels { display: flex; justify-content: space-between; font-size: 9px; color: var(--muted); margin-top: 5px; direction: ltr; }
-  .top { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
-  .top-item {
-    background: var(--card2); border-radius: 999px; padding: 5px 11px;
-    font-size: 10.5px; font-weight: 700;
-  }
-  .top-item b { color: var(--red); margin-right: 4px; }
+  /* کارت خبر */
+  .item { background: var(--glass); border: 1px solid var(--glass-b); border-radius: 18px;
+    padding: 12px 13px; margin-bottom: 10px; position: relative; overflow: hidden;
+    backdrop-filter: blur(12px); }
+  .item.urgent { border-color: rgba(230,57,70,.6); animation: upulse 1.6s infinite; }
+  @keyframes upulse { 50% { box-shadow: 0 0 22px rgba(230,57,70,.35); } }
+  .item .t { font-size: 13.5px; font-weight: 700; line-height: 1.85; margin: 7px 0; }
+  .item .m { display: flex; flex-wrap: wrap; gap: 9px; color: var(--sub); font-size: 10.5px; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; border-radius: 999px;
+    padding: 3px 9px; font-size: 10px; font-weight: 700; margin-left: 5px; }
+  .chip.red { background: rgba(230,57,70,.18); color: #ff9aa2; }
+  .chip.green { background: rgba(52,199,123,.16); color: #86efc0; }
+  .chip.amber { background: rgba(233,168,32,.16); color: #ffd97a; }
+  .chip.blue { background: rgba(58,160,255,.16); color: #9fd2ff; }
+  .chip.purple { background: rgba(124,92,255,.18); color: #c3b1ff; }
+  .fresh { position: absolute; top: 0; left: 12px; background: var(--grad); color: #fff;
+    font-size: 9px; padding: 2px 9px 3px; border-radius: 0 0 9px 9px; font-weight: 700; }
+  .share-btn { position: absolute; left: 10px; bottom: 10px; width: 31px; height: 31px;
+    border-radius: 10px; border: 1px solid var(--glass-b); background: var(--glass);
+    color: var(--sub); font-size: 13px; cursor: pointer; }
+  .day-head { text-align: center; color: var(--sub); font-size: 11px; margin: 14px 0 9px;
+    display: flex; align-items: center; gap: 10px; }
+  .day-head::before, .day-head::after { content: ''; flex: 1; height: 1px; background: var(--glass-b); }
 
-  h2 { font-size: 15px; margin: 4px 0 10px; display: flex; justify-content: space-between; align-items: center; }
-  .chip {
-    display: inline-block; font-size: 10.5px; font-weight: 700;
-    padding: 3px 10px; border-radius: 999px; margin-left: 6px;
+  /* تقویم */
+  .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .cal-head .ttl { font-size: 16px; font-weight: 800; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+  .cal-wd { text-align: center; color: var(--sub); font-size: 10px; padding: 5px 0; }
+  .cal-cell { aspect-ratio: 1; border-radius: 12px; background: rgba(255,255,255,.045);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 12px; cursor: pointer; position: relative; border: 1px solid transparent; }
+  .cal-cell.out { opacity: .22; pointer-events: none; }
+  .cal-cell.today { border-color: var(--blue); font-weight: 800; }
+  .cal-cell.sel { background: var(--grad); font-weight: 800; }
+  .cal-cell .dots { position: absolute; bottom: 6px; display: flex; gap: 3px; }
+  .cal-cell .dots i { width: 5px; height: 5px; border-radius: 50%; display: inline-block; }
+  .cal-day-title { margin: 12px 2px 8px; font-size: 13px; font-weight: 800; }
+
+  /* آمار */
+  .bar-row { display: flex; align-items: center; gap: 9px; margin-bottom: 9px; font-size: 11.5px; }
+  .bar-row .nm { width: 74px; flex: 0 0 auto; color: var(--sub); }
+  .bar-row .tr { flex: 1; height: 9px; border-radius: 99px; background: rgba(255,255,255,.07); overflow: hidden; }
+  .bar-row .fl { height: 100%; border-radius: 99px; background: var(--grad); width: 0;
+    transition: width .9s cubic-bezier(.2,.8,.2,1); }
+  .bar-row .vl { width: 30px; text-align: left; font-variant-numeric: tabular-nums; }
+  .donut-row { display: flex; align-items: center; gap: 16px; }
+  .donut { width: 92px; height: 92px; border-radius: 50%; position: relative; flex: 0 0 auto; }
+  .donut::after { content: ''; position: absolute; inset: 15px; border-radius: 50%; background: var(--bg2); }
+  .donut-lbl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; z-index: 1; }
+  .k-row { display: flex; align-items: center; gap: 7px; margin: 5px 0; font-size: 11.5px; color: var(--sub); }
+  .k-row b { color: var(--txt); }
+  .v-card { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding: 2px; }
+  .v-card::-webkit-scrollbar { display: none; }
+  .v-item { flex: 0 0 auto; background: rgba(255,255,255,.05); border: 1px solid var(--glass-b);
+    border-radius: 13px; padding: 8px 12px; text-align: center; font-size: 10.5px; color: var(--sub); }
+  .v-item b { display: block; font-size: 14px; color: var(--txt); }
+
+  /* شیت */
+  .sheet-wrap { position: fixed; inset: 0; z-index: 40; display: none; }
+  .sheet-wrap.open { display: block; }
+  .sheet-bg { position: absolute; inset: 0; background: rgba(0,0,0,.55); animation: fadein .2s; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #15263c;
+    border-radius: 24px 24px 0 0; padding: 18px 18px calc(20px + env(safe-area-inset-bottom));
+    max-height: 72vh; overflow-y: auto; animation: up .28s cubic-bezier(.2,.8,.2,1);
+    border-top: 1px solid var(--glass-b); }
+  @keyframes up { from { transform: translateY(60px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .sheet h2 { margin: 0 0 4px; font-size: 18px; }
+  .sheet .rowline { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0; }
+  .sheet .snews { background: rgba(255,255,255,.05); border-radius: 12px; padding: 9px 11px;
+    margin: 7px 0; font-size: 12px; line-height: 1.9; cursor: pointer; }
+
+  /* تب‌بار */
+  .tabbar { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom));
+    z-index: 30; display: flex; background: rgba(18,35,58,.82); border: 1px solid var(--glass-b);
+    border-radius: 20px; padding: 7px; backdrop-filter: blur(18px); box-shadow: 0 12px 34px rgba(0,0,0,.45); }
+  .tab { flex: 1; border: 0; background: transparent; color: var(--sub); font-size: 17px;
+    padding: 7px 0 5px; border-radius: 14px; cursor: pointer; display: flex; flex-direction: column;
+    align-items: center; gap: 2px; transition: all .2s; }
+  .tab span { font-size: 9.5px; }
+  .tab.active { background: var(--grad); color: #fff; box-shadow: 0 6px 18px rgba(58,160,255,.4); }
+
+  /* توست */
+  .toast { position: fixed; top: 14px; left: 50%; transform: translate(-50%, -80px);
+    background: #1d3350; border: 1px solid var(--glass-b); color: var(--txt); border-radius: 14px;
+    padding: 10px 18px; font-size: 12px; z-index: 60; transition: transform .35s cubic-bezier(.2,.8,.2,1);
+    box-shadow: 0 10px 30px rgba(0,0,0,.4); max-width: 88vw; text-align: center; }
+  .toast.show { transform: translate(-50%, 0); }
+
+  /* اسکلت */
+  .sk { border-radius: 14px; background: linear-gradient(90deg, rgba(255,255,255,.05), rgba(255,255,255,.11), rgba(255,255,255,.05));
+    background-size: 200% 100%; animation: shimmer 1.2s infinite; margin-bottom: 10px; }
+  @keyframes shimmer { to { background-position: -200% 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
   }
-  .chip.red { background: rgba(230,57,70,.2); color: #ff9aa2; }
-  .chip.green { background: rgba(42,157,143,.22); color: #7fe0d3; }
-  .chip.amber { background: rgba(233,168,32,.2); color: #ffd97a; }
-  .news {
-    background: var(--card); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px;
-    border: 1px solid rgba(255,255,255,.07); cursor: pointer;
-  }
-  .news:active { filter: brightness(1.15); }
-  .news .t { font-size: 13.5px; font-weight: 800; line-height: 1.9; }
-  .news .m { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; }
-  .empty, .loading { text-align: center; color: var(--muted); padding: 30px 0; font-size: 13px; }
-  .day-head { font-size: 11.5px; font-weight: 800; color: var(--muted); margin: 12px 2px 8px; }
-  .votes { font-size: 10.5px; color: var(--muted); margin-top: 4px; }
-  footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 18px; }
-  footer a { color: var(--blue); text-decoration: none; }
 </style>
 </head>
 <body>
-<header>
-  <div>
-    <h1>🗺️ نقشهٔ تعطیلی ایران</h1>
-    <div class="updated" id="updated">در حال دریافت داده‌ها…</div>
+<div class="bg-anim"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<header class="hero">
+  <div class="hero-row">
+    <div>
+      <h1>نقشهٔ تعطیلی ایران 🛑</h1>
+      <div class="sub"><span class="pulse"></span> به‌روزرسانی: <b id="updated">در حال دریافت…</b></div>
+    </div>
+    <button class="icon-btn" id="share-app">↗️</button>
   </div>
-  <div class="chip red" style="font-size:12px">🛑 اخبار تعطیلی</div>
+  <div class="stats">
+    <div class="stat red"><div class="num" id="s-closed">۰</div><div class="lbl">استان تعطیل</div></div>
+    <div class="stat amber"><div class="num" id="s-warning">۰</div><div class="lbl">هشدار / آلودگی</div></div>
+    <div class="stat blue"><div class="num" id="s-news">۰</div><div class="lbl">خبر امروز</div></div>
+  </div>
+  <div class="wx-banner" id="wx-banner"></div>
 </header>
 
-<div class="stats">
-  <div class="stat red"><b id="s-closed">–</b><span>استان تعطیل</span></div>
-  <div class="stat amber"><b id="s-warning">–</b><span>هشدار/خبر</span></div>
-  <div class="stat blue"><b id="s-news">–</b><span>خبر ثبت‌شده</span></div>
+<main>
+  <!-- 🗺️ نقشه -->
+  <section class="view active" id="view-map">
+    <div class="panel map-panel">
+      <div class="map" id="map">
+        <div class="sk" style="height:100%;border-radius:20px"></div>
+      </div>
+      <div class="legend">
+        <span class="lg"><i class="dot" style="background:#d63a47"></i> تعطیل</span>
+        <span class="lg"><i class="dot" style="background:#d99b1c"></i> هشدار</span>
+        <span class="lg"><i class="dot" style="background:rgba(255,255,255,.25)"></i> عادی</span>
+        <span class="lg"><i class="dot" style="background:#7fd4ff"></i> احتمال هواشناسی</span>
+      </div>
+    </div>
+    <div class="layers" id="layers">
+      <button class="chipbtn active" data-layer="all">همه</button>
+      <button class="chipbtn" data-layer="madrasa">📚 مدارس</button>
+      <button class="chipbtn" data-layer="daneshgah">🎓 دانشگاه‌ها</button>
+      <button class="chipbtn" data-layer="edari">🏛 اداره‌ها</button>
+      <button class="chipbtn" id="loc-btn">📍 مکان من</button>
+    </div>
+    <div id="map-list"></div>
+  </section>
+
+  <!-- 📰 اخبار -->
+  <section class="view" id="view-news">
+    <input class="search" id="q" placeholder="🔍 جستجو در اخبار…">
+    <div class="chips-row" id="kinds">
+      <button class="chipbtn active" data-kind="all">همه</button>
+      <button class="chipbtn" data-kind="closure">🔴 تعطیلی</button>
+      <button class="chipbtn" data-kind="open">✅ گشایش</button>
+      <button class="chipbtn" data-kind="urgent">⚡ فوری</button>
+    </div>
+    <div class="chips-row" id="levels">
+      <button class="chipbtn active" data-level="all">مقاطع: همه</button>
+      <button class="chipbtn" data-level="pre">پیش‌دبستانی</button>
+      <button class="chipbtn" data-level="elem">ابتدایی</button>
+      <button class="chipbtn" data-level="middle">متوسطهٔ اول</button>
+      <button class="chipbtn" data-level="high">متوسطهٔ دوم</button>
+    </div>
+    <div class="chips-row" id="city-row"><select class="search" id="city-sel"><option value="">🏙️ همهٔ شهرها</option></select></div>
+    <div id="list"><div class="sk" style="height:86px"></div><div class="sk" style="height:86px"></div><div class="sk" style="height:86px"></div></div>
+  </section>
+
+  <!-- 📅 تقویم -->
+  <section class="view" id="view-cal">
+    <div class="panel">
+      <div class="cal-head">
+        <button class="icon-btn" id="cal-prev">›</button>
+        <div class="ttl" id="cal-title">…</div>
+        <button class="icon-btn" id="cal-next">‹</button>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </div>
+    <div id="cal-day-list"></div>
+  </section>
+
+  <!-- 📊 آمار -->
+  <section class="view" id="view-stats">
+    <div class="panel">
+      <h3>🏆 پرخبرترین استان‌ها</h3>
+      <div id="bars"></div>
+    </div>
+    <div class="panel">
+      <h3>📈 روند ۳۰ روز اخیر</h3>
+      <svg id="spark" viewBox="0 0 300 80" preserveAspectRatio="none" style="width:100%;height:80px"></svg>
+    </div>
+    <div class="panel">
+      <h3>🔴🟢 ترکیب اخبار</h3>
+      <div class="donut-row">
+        <div class="donut" id="donut"><div class="donut-lbl" id="donut-lbl">—</div></div>
+        <div style="flex:1">
+          <div class="k-row"><i class="dot" style="background:#e63946"></i> تعطیلی <b id="k-closure">۰</b></div>
+          <div class="k-row"><i class="dot" style="background:#34c77b"></i> گشایش/دایر <b id="k-open">۰</b></div>
+          <div class="k-row"><i class="dot" style="background:#7c5cff"></i> مقاطع ثبت‌شده <b id="k-levels">۰</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>❓ نظرسنجی «واقعاً تعطیل بود؟»</h3>
+      <div id="verif">هنوز رأیی ثبت نشده — صبح‌ها بعد از روزهای تعطیل، نظرت را می‌پرسیم 💛</div>
+    </div>
+    <div class="panel">
+      <h3>🌤️ وضعیت هواشناسی فردا</h3>
+      <div id="wx-acc">—</div>
+    </div>
+  </section>
+</main>
+
+<div class="sheet-wrap" id="sheet-wrap">
+  <div class="sheet-bg" id="sheet-bg"></div>
+  <div class="sheet" id="sheet"></div>
 </div>
+<div class="toast" id="toast"></div>
 
-<div class="layers" id="layers">
-  <button class="layer active" data-layer="all">همه</button>
-  <button class="layer" data-layer="madrasa">📚 مدارس</button>
-  <button class="layer" data-layer="daneshgah">🎓 دانشگاه‌ها</button>
-  <button class="layer" data-layer="edari">🏛 اداره‌ها</button>
-  <button class="layer" id="loc-btn">📍 مکان من</button>
-</div>
-<div class="layers" id="levels">
-  <button class="layer active" data-level="all">مقاطع: همه</button>
-  <button class="layer" data-level="pre">پیش‌دبستانی</button>
-  <button class="layer" data-level="elem">ابتدایی</button>
-  <button class="layer" data-level="middle">متوسطهٔ اول</button>
-  <button class="layer" data-level="high">متوسطهٔ دوم</button>
-</div>
-
-<div class="map-wrap" id="map"></div>
-
-<div class="legend">
-  <div><span class="dot" style="background:#e63946"></span>تعطیل</div>
-  <div><span class="dot" style="background:#e9a820"></span>هشدار / خبر اخیر</div>
-  <div><span class="dot" style="background:rgba(255,255,255,.18)"></span>عادی</div>
-</div>
-
-<div class="chart-card">
-  <h3>📊 تعطیلی‌های ۳۰ روز اخیر</h3>
-  <div class="chart" id="chart"></div>
-  <div class="chart-labels"><span>۳۰ روز پیش</span><span>امروز</span></div>
-  <div class="top" id="top"></div>
-</div>
-
-<h2>📰 آخرین اخبار <span class="updated" id="filter-label"></span></h2>
-<div id="list" class="loading">⏳ در حال بارگذاری…</div>
-
-<footer>
-  اعلان لحظه‌ای تعطیلی مدارس و دانشگاه‌ها ·
-  <a href="https://t.me/Akhbareetatil_bot">@Akhbareetatil_bot</a>
-</footer>
+<nav class="tabbar">
+  <button class="tab active" data-view="map">🗺️<span>نقشه</span></button>
+  <button class="tab" data-view="news">📰<span>اخبار</span></button>
+  <button class="tab" data-view="cal">📅<span>تقویم</span></button>
+  <button class="tab" data-view="stats">📊<span>آمار</span></button>
+</nav>
 
 <script>
-const tg = window.Telegram ? window.Telegram.WebApp : null;
-if (tg) { tg.ready(); tg.expand(); }
+'use strict';
+const $ = (s, el) => (el || document).querySelector(s);
+const $$ = (s, el) => [...(el || document).querySelectorAll(s)];
+const FA = '۰۱۲۳۴۵۶۷۸۹';
+const fa = (x) => String(x).replace(/\d/g, (d) => FA[d]);
+const haptic = (t) => { try { const tg = window.Telegram && Telegram.WebApp; if (tg && tg.HapticFeedback) t === 'light' ? tg.HapticFeedback.impactOccurred('light') : tg.HapticFeedback.notificationOccurred(t || 'success'); } catch (e) {} };
 
-const DATA_URL = 'data.json?t=';
-let DATA = null, selectedProv = null, layer = 'all', level = 'all';
+/* ===== جلالی (آینهٔ lib/jalali.js — پورت jalaali-js) ===== */
+const JB = [-61, 9, 38, 199, 426, 686, 756, 818, 1111, 1181, 1210, 1635, 2060, 2097, 2192, 2262, 2324, 2394, 2456, 3178];
+const jdiv = (a, b) => ~~(a / b);
+const jmod = (a, b) => a - ~~(a / b) * b;
+function jalCal(jy, withoutLeap) {
+  const bl = JB.length, gy = jy + 621;
+  let leapJ = -14, jp = JB[0], jm, jump, leap, leapG, march, n, i;
+  if (jy < jp || jy >= JB[bl - 1]) throw new Error('bad jy ' + jy);
+  for (i = 1; i < bl; i += 1) { jm = JB[i]; jump = jm - jp; if (jy < jm) break;
+    leapJ = leapJ + jdiv(jump, 33) * 8 + jdiv(jmod(jump, 33), 4); jp = jm; }
+  n = jy - jp;
+  leapJ = leapJ + jdiv(n, 33) * 8 + jdiv(jmod(n, 33) + 3, 4);
+  if (jmod(jump, 33) === 4 && jump - n === 4) leapJ += 1;
+  leapG = jdiv(gy, 4) - jdiv((jdiv(gy, 100) + 1) * 3, 4) - 150;
+  march = 20 + leapJ - leapG;
+  if (withoutLeap) return { gy, march };
+  if (jump - n < 6) n = n - jump + jdiv(jump + 4, 33) * 33;
+  leap = jmod(jmod(n + 1, 33) - 1, 4);
+  if (leap === -1) leap = 4;
+  return { leap, gy, march };
+}
+function g2d(gy, gm, gd) {
+  let d = jdiv((gy + jdiv(gm - 8, 6) + 100100) * 1461, 4) + jdiv(153 * jmod(gm + 9, 12) + 2, 5) + gd - 34840408;
+  return d - jdiv(jdiv(gy + 100100 + jdiv(gm - 8, 6), 100) * 3, 4) + 752;
+}
+function d2g(jdn) {
+  let j = 4 * jdn + 139361631;
+  j = j + jdiv(jdiv(4 * jdn + 183187720, 146097) * 3, 4) * 4 - 3908;
+  const i = jdiv(jmod(j, 1461), 4) * 5 + 308;
+  const gd = jdiv(jmod(i, 153), 5) + 1;
+  const gm = jmod(jdiv(i, 153), 12) + 1;
+  const gy = jdiv(j, 1461) - 100100 + jdiv(8 - gm, 6);
+  return { gy, gm, gd };
+}
+function d2j(jdn) {
+  const gy = d2g(jdn).gy; let jy = gy - 621;
+  const r = jalCal(jy, false), jdn1f = g2d(gy, 3, r.march);
+  let k = jdn - jdn1f, jd, jm;
+  if (k >= 0) { if (k <= 185) return { jy, jm: 1 + jdiv(k, 31), jd: jmod(k, 31) + 1 }; k -= 186; }
+  else { jy -= 1; k += 179; if (r.leap === 1) k += 1; }
+  return { jy, jm: 7 + jdiv(k, 30), jd: jmod(k, 30) + 1 };
+}
+function j2d(jy, jm, jd) { const r = jalCal(jy, true); return g2d(r.gy, 3, r.march) + (jm - 1) * 31 - jdiv(jm, 7) * (jm - 7) + jd - 1; }
+const toJalali = (gy, gm, gd) => d2j(g2d(gy, gm, gd));
+const toGregorian = (jy, jm, jd) => d2g(j2d(jy, jm, jd));
+const isLeapJalali = (jy) => { try { const r = jalCal(jy, true); return jalCal(jy).leap === 0; } catch (e) { return false; } };
+const jalaliMonthLen = (jy, jm) => jm < 7 ? 31 : jm < 12 ? 30 : (jalCal(jy).leap === 0 ? 30 : 29);
+const JMONTHS = ['فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'];
+const JWD = ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'];
+const jkey = (jy, jm, jd) => jy + '/' + jm + '/' + jd;
 
-const CHIP = { closure: ['red', '🔴 تعطیلی'], open: ['green', '✅ دایر/بازگشایی'] };
-const CAT = { madrasa: '📚 مدارس', daneshgah: '🎓 دانشگاه', edari: '🏛 اداره', other: '🏢 سایر' };
+/* ===== وضعیت ===== */
+let DATA = null, selProv = null, layer = 'all', kind = 'all', level = 'all', citySel = '';
+let calY = 0, calM = 0, calSel = null;
+
+const enc = (s) => { s = String(s || ''); try { return encodeURIComponent(s); } catch (e) { return encodeURIComponent(s.replace(/[\uD800-\uDFFF]/g, '')); } };
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2600);
+}
 
 function fmtTime(ts) {
   if (!ts) return '';
+  const d = new Date(ts);
+  if (isNaN(d)) return String(ts).slice(11, 16);
+  return fa(d.getHours()) + ':' + fa(String(d.getMinutes()).padStart(2, '0'));
+}
+
+/* ===== دریافت داده ===== */
+async function load() {
   try {
-    return new Date(ts).toLocaleString('fa-IR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-  } catch (e) { return ts; }
+    const r = await fetch('data.json?t=' + Date.now());
+    DATA = await r.json();
+    renderAll();
+  } catch (e) {
+    $('#updated').textContent = 'خطا در دریافت داده';
+    toast('ارتباط برقرار نشد — دوباره تلاش کن');
+  }
 }
 
-function tileStatus(p) {
-  return layer === 'all' ? p.status : ((p.layers || {})[layer] || 'none');
+function renderAll() {
+  renderHeader(); renderMap(); renderNews(); renderCalendar(); renderStats();
 }
 
-function render() {
-  document.getElementById('updated').textContent =
-    'به‌روزرسانی: ' + new Date(DATA.updated).toLocaleString('fa-IR', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'numeric' });
-  document.getElementById('s-closed').textContent = DATA.stats.closed;
-  document.getElementById('s-warning').textContent = DATA.stats.warning;
-  document.getElementById('s-news').textContent = DATA.stats.total_news;
+function renderHeader() {
+  const d = new Date(DATA.updated);
+  $('#updated').textContent = isNaN(d) ? DATA.updated : fa(d.toLocaleDateString('fa-IR', { day: 'numeric', month: 'long' })) + ' — ' + fmtTime(DATA.updated);
+  const today = new Date().toISOString().slice(0, 10);
+  const todayNews = (DATA.news || []).filter((n) => String(n.ts || '').slice(0, 10) === today).length;
+  countUp($('#s-closed'), DATA.stats.closed);
+  countUp($('#s-warning'), DATA.stats.warning);
+  countUp($('#s-news'), todayNews || (DATA.news || []).length);
 
-  const map = document.getElementById('map');
-  if (window.IRAN_PATHS && window.IRAN_VIEWBOX) {
-    // نقشهٔ واقعی SVG
-    if (!map.dataset.svg) {
-      let paths = '';
-      for (const p of DATA.provinces) {
-        const d = window.IRAN_PATHS[p.key];
-        if (d) paths += `<path class="pv" id="pv-${p.key}" data-key="${p.key}" d="${d}"><title>${p.name}</title></path>`;
-      }
-      map.innerHTML = `<svg id="iran-svg" viewBox="${window.IRAN_VIEWBOX}" preserveAspectRatio="xMidYMid meet">${paths}</svg>`;
-      map.dataset.svg = '1';
-      map.querySelectorAll('path').forEach((el) => el.addEventListener('click', () => {
-        selectedProv = (selectedProv === el.dataset.key) ? null : el.dataset.key;
-        render();
-      }));
+  const risky = (DATA.provinces || []).filter((p) => p.weather && p.weather.risk !== 'low');
+  const wb = $('#wx-banner');
+  wb.innerHTML = risky.length
+    ? risky.map((p) => `<div class="wx-chip ${p.weather.risk === 'high' ? 'hot' : ''}" data-k="${p.key}">🌤️ ${p.name}: ${p.weather.reason || 'احتمال تعطیلی'}</div>`).join('')
+    : '';
+  $$('.wx-chip', wb).forEach((c) => c.onclick = () => { go('map'); openSheet(c.dataset.k); });
+}
+
+function countUp(el, target) {
+  let cur = 0; const step = Math.max(1, Math.round(target / 18));
+  clearInterval(el._t);
+  el._t = setInterval(() => {
+    cur = Math.min(target, cur + step);
+    el.textContent = fa(cur);
+    if (cur >= target) clearInterval(el._t);
+  }, 34);
+}
+
+/* ===== نقشه ===== */
+function provStatus(p) {
+  if (layer === 'all') return p.status || 'none';
+  return (p.layers && p.layers[layer]) || 'none';
+}
+
+function renderMap() {
+  const map = $('#map');
+  if (window.IRAN_PATHS && window.IRAN_VIEWBOX && !map.dataset.svg) {
+    let paths = '';
+    for (const p of DATA.provinces) {
+      const d = window.IRAN_PATHS[p.key];
+      if (d) paths += `<path class="pv" id="pv-${p.key}" data-key="${p.key}" d="${d}"></path>`;
     }
+    map.innerHTML = `<svg id="iran-svg" viewBox="${window.IRAN_VIEWBOX}" preserveAspectRatio="xMidYMid meet">${paths}</svg>`;
+    map.dataset.svg = '1';
+    $$('path', map).forEach((el) => el.addEventListener('click', () => { haptic('light'); openSheet(el.dataset.key); }));
+  }
+  if (map.dataset.svg) {
     for (const p of DATA.provinces) {
       const el = map.querySelector('#pv-' + CSS.escape(p.key));
       if (!el) continue;
-      const st = tileStatus(p);
+      const st = provStatus(p);
       const wx = (p.weather && p.weather.risk !== 'low') ? ' wx' : '';
-      el.setAttribute('class', 'pv ' + st + wx + (selectedProv === p.key ? ' selected' : ''));
+      el.setAttribute('class', 'pv ' + (st === 'none' ? '' : st) + wx);
     }
-  } else {
-    // نقشهٔ کاشی (پشتیبان)
+  } else if (!map.querySelector('.tile')) {
     map.innerHTML = '';
     for (const p of DATA.provinces) {
       const t = document.createElement('div');
-      t.className = 'tile ' + tileStatus(p) + (selectedProv === p.key ? ' selected' : '');
-      t.style.left = (p.x * 12.5 + 0.6) + '%';
-      t.style.top = (p.y * 20 + 1.2) + '%';
-      t.textContent = p.name;
-      t.onclick = () => { selectedProv = (selectedProv === p.key) ? null : p.key; render(); };
+      t.className = 'tile'; t.textContent = p.name;
+      t.style.cssText = `position:absolute;width:11%;height:17%;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:8.5px;cursor:pointer;left:${p.x * 12.5 + 0.6}%;top:${p.y * 20 + 1.2}%;background:rgba(255,255,255,.08)`;
+      t.onclick = () => openSheet(p.key);
       map.appendChild(t);
     }
   }
+  renderMapList();
+}
 
-  // نمودار ۳۰ روز
-  const chart = document.getElementById('chart');
-  chart.innerHTML = '';
-  const max = Math.max(1, ...(DATA.chart || []).map(c => c.count));
-  for (const c of (DATA.chart || [])) {
-    const bar = document.createElement('div');
-    bar.className = 'bar';
-    bar.style.height = Math.max(2, (c.count / max) * 100) + '%';
-    bar.title = c.date + ': ' + c.count;
-    chart.appendChild(bar);
-  }
+function renderMapList() {
+  const closed = (DATA.provinces || []).filter((p) => provStatus(p) === 'closed');
+  $('#map-list').innerHTML = closed.length
+    ? closed.map((p) => `<div class="item" data-k="${p.key}" style="cursor:pointer">
+        <span class="chip red">🔴 تعطیل</span><span class="chip blue">${p.name}</span>
+        <div class="m"><span>${fa(p.count || 0)} خبر</span>${p.weather && p.weather.reason ? `<span>🌤️ ${p.weather.reason}</span>` : ''}</div></div>`).join('')
+    : '';
+  $$('#map-list .item').forEach((el) => el.onclick = () => openSheet(el.dataset.k));
+}
 
-  // استان‌های پرتکرار
-  const top = document.getElementById('top');
-  top.innerHTML = (DATA.top || []).map(t => `<div class="top-item">${t.name}<b>${t.count}</b></div>`).join('');
+/* ===== شیت استان ===== */
+function openSheet(key) {
+  selProv = key;
+  const p = (DATA.provinces || []).find((x) => x.key === key);
+  if (!p) return;
+  const cities = (DATA.cities_by_province && DATA.cities_by_province[key]) || [];
+  const news = (DATA.news || []).filter((n) => (n.province_keys || []).includes(key)).slice(0, 4);
+  const LV = { madrasa: '📚 مدارس', daneshgah: '🎓 دانشگاه‌ها', edari: '🏛 ادارات' };
+  $('#sheet').innerHTML = `
+    <h2>${p.name}</h2>
+    <div class="rowline">
+      <span class="chip ${p.status === 'closed' ? 'red' : p.status === 'warning' ? 'amber' : 'green'}">
+        ${p.status === 'closed' ? '🔴 تعطیل' : p.status === 'warning' ? '🟡 هشدار' : '🟢 عادی'}</span>
+      ${Object.entries(p.layers || {}).map(([k, v]) => `<span class="chip ${v === 'closed' ? 'red' : v === 'warning' ? 'amber' : 'blue'}">${LV[k] || k}: ${v === 'closed' ? 'تعطیل' : v === 'warning' ? 'هشدار' : '—'}</span>`).join('')}
+    </div>
+    ${p.weather && p.weather.risk !== 'low' ? `<div class="rowline"><span class="chip ${p.weather.risk === 'high' ? 'red' : 'amber'}">🌤️ ${p.weather.reason}</span></div>` : ''}
+    ${cities.length ? `<div class="rowline">${cities.slice(0, 10).map((c) => `<span class="chip blue city-chip" data-c="${c}">🏙️ ${c}</span>`).join('')}</div>` : ''}
+    <div class="cal-day-title">آخرین اخبار ${p.name}</div>
+    ${news.length ? news.map((n) => `<div class="snews" data-u="${n.url || ''}">${n.kind === 'closure' ? '🔴' : '✅'} ${n.title || n.text}<br><span style="color:var(--sub);font-size:10px">${fmtTime(n.ts)} ${n.source ? '· ' + n.source : ''}</span></div>`).join('') : '<div style="color:var(--sub);font-size:12px">خبری ثبت نشده</div>'}
+    <div class="rowline" style="margin-top:12px">
+      <button class="chipbtn active" id="sheet-news">📰 همهٔ اخبار ${p.name}</button>
+      <button class="chipbtn" id="sheet-close">بستن</button>
+    </div>`;
+  $('#sheet-wrap').classList.add('open');
+  $('#sheet-close').onclick = closeSheet;
+  $('#sheet-news').onclick = () => { newsFilterProv = key; closeSheet(); go('news'); renderNews(); toast('فیلتر: اخبار ' + p.name); };
+  $$('.city-chip', $('#sheet')).forEach((c) => c.onclick = () => {
+    citySel = c.dataset.c; closeSheet(); go('news');
+    const sel = $('#city-sel'); if (sel) sel.value = citySel;
+    renderNews();
+  });
+  $$('.snews', $('#sheet')).forEach((el) => el.onclick = () => { if (el.dataset.u) window.open(el.dataset.u, '_blank'); });
+}
+function closeSheet() { $('#sheet-wrap').classList.remove('open'); }
+$('#sheet-bg').onclick = closeSheet;
 
-  const list = document.getElementById('list');
-  let items = DATA.news || [];
-  if (level !== 'all') {
-    items = items.filter(n => (n.levels || []).includes(level));
-  }
-  if (selectedProv) {
-    items = items.filter(n => (n.province_keys || []).includes(selectedProv));
-    const p = DATA.provinces.find(x => x.key === selectedProv);
-    let label = 'فیلتر: ' + (p ? p.name : '');
-    if (p && p.weather && p.weather.risk !== 'low') {
-      label += ' | 🌤️ ' + (p.weather.reason || 'احتمال تعطیلی');
-    }
-    document.getElementById('filter-label').textContent = label;
-  } else {
-    const wxCount = (DATA.provinces || []).filter(p => p.weather && p.weather.risk === 'high').length;
-    document.getElementById('filter-label').textContent = wxCount
-      ? `🌤️ ${wxCount} استان در معرض احتمال تعطیلی فردا`
-      : '(برای فیلتر، استان را بزن)';
-  }
+/* ===== اخبار ===== */
+function renderNews() {
+  let items = (DATA.news || []).slice();
+  if (kind === 'closure') items = items.filter((n) => n.kind === 'closure');
+  if (kind === 'open') items = items.filter((n) => n.kind !== 'closure');
+  if (kind === 'urgent') items = items.filter((n) => n.urgent);
+  if (level !== 'all') items = items.filter((n) => (n.levels || []).includes(level));
+  if (newsFilterProv) items = items.filter((n) => (n.province_keys || []).includes(newsFilterProv));
+  if (citySel) items = items.filter((n) => (n.cities || []).includes(citySel));
+  const q = ($('#q').value || '').trim();
+  if (q) items = items.filter((n) => ((n.title || '') + ' ' + (n.text || '')).includes(q));
+  items.sort((a, b) => (b.urgent ? 1 : 0) - (a.urgent ? 1 : 0));
 
+  const CAT = { madrasa: '📚 مدارس', daneshgah: '🎓 دانشگاه', edari: '🏛 اداره', other: '' };
+  const REL = { confirmed: ['chip green', '✔ تأیید رسمی'], rumor: ['chip amber', '🟡 شایعه'], denied: ['chip red', '✖ تکذیب'], unverified: null };
+  const LV = { pre: 'پیش‌دبستانی', elem: 'ابتدایی', middle: 'متوسطهٔ اول', high: 'متوسطهٔ دوم' };
+
+  const list = $('#list');
   if (!items.length) {
-    list.className = 'empty';
-    list.textContent = selectedProv ? 'برای این استان خبری ثبت نشده است.' : 'هنوز خبری ثبت نشده است. 🔔';
+    list.innerHTML = '<div style="text-align:center;color:var(--sub);padding:38px 0">😕 خبری با این فیلترها پیدا نشد</div>';
     return;
   }
-  list.className = '';
-  list.innerHTML = '';
-  const REL = { rumor: '<span class="chip amber">🟡 شایعه</span>',
-                confirmed: '<span class="chip red">✔ تأیید رسمی</span>',
-                denied: '<span class="chip green">✖ تکذیب شد</span>' };
-  let lastDay = null;
-  for (const n of items.slice(0, 30)) {
-    // سرصفحهٔ روز (تایم‌لاین)
-    const day = (n.ts || '').slice(0, 10);
-    if (day && day !== lastDay) {
-      lastDay = day;
-      const head = document.createElement('div');
-      head.className = 'day-head';
-      try {
-        head.textContent = '🗓 ' + new Date(n.ts).toLocaleDateString('fa-IR',
-          { weekday: 'long', day: 'numeric', month: 'long' });
-      } catch (e) { head.textContent = day; }
-      list.appendChild(head);
-    }
-    const [cls, label] = CHIP[n.kind] || CHIP.closure;
-    const div = document.createElement('div');
-    div.className = 'news';
-    const catTag = n.category && n.category !== 'other' ? `<span class="chip amber">${CAT[n.category] || ''}</span>` : '';
-    const relTag = (n.reliability && n.reliability !== 'unverified') ? (REL[n.reliability] || '') : '';
-    const LV = { pre: 'پیش‌دبستانی', elem: 'ابتدایی', middle: 'متوسطهٔ اول', high: 'متوسطهٔ دوم' };
-    const lvTag = (n.levels || []).map(l => `<span class="chip green">🎓 ${LV[l] || l}</span>`).join('');
-    const effTag = (n.effect || []).length ? `<span>🗓️ ${(n.effect || []).join('، ')}</span>` : '';
-    const cityTag = (n.cities || []).length ? `<span>🏙️ ${(n.cities || []).join('، ')}</span>` : '';
-    const votes = (n.votes_ok || n.votes_no)
-      ? `<div class="votes">✅ ${n.votes_ok || 0} رأی درست · ❌ ${n.votes_no || 0} رأی نادرست</div>` : '';
-    div.innerHTML =
-      `<div><span class="chip ${cls}">${label}</span>${catTag}${relTag}${lvTag}</div>` +
-      `<div class="t">${n.title || n.text}</div>` +
-      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>${cityTag}${effTag}` +
-      `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>${votes}`;
-    if (n.url) div.onclick = () => { if (tg) tg.openLink(n.url); else window.open(n.url); };
-    list.appendChild(div);
+  let html = '', lastDay = '';
+  for (const n of items) {
+    const day = String(n.ts || '').slice(0, 10);
+    if (day !== lastDay) { html += `<div class="day-head">🗓 ${dayLabel(day)}</div>`; lastDay = day; }
+    const fresh = (Date.now() - new Date(n.ts).getTime()) < 2 * 3600e3 ? '<div class="fresh">تازه ⚡</div>' : '';
+    const rel = REL[n.reliability];
+    html += `<div class="item ${n.urgent ? 'urgent' : ''}">
+      ${fresh}
+      <div>${n.urgent ? '<span class="chip red">⚡ فوری</span>' : ''}
+        <span class="chip ${n.kind === 'closure' ? 'red' : 'green'}">${n.kind === 'closure' ? '🔴 تعطیلی' : '✅ گشایش'}</span>
+        ${CAT[n.category] ? `<span class="chip amber">${CAT[n.category]}</span>` : ''}
+        ${rel ? `<span class="${rel[0]}">${rel[1]}</span>` : ''}
+        ${(n.levels || []).map((l) => `<span class="chip purple">🎓 ${LV[l] || l}</span>`).join('')}
+      </div>
+      <div class="t">${n.title || n.text}</div>
+      <div class="m">
+        <span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>
+        ${(n.cities || []).length ? `<span>🏙️ ${(n.cities || []).slice(0, 3).join('، ')}</span>` : ''}
+        ${(n.effect || []).length ? `<span>🗓️ ${(n.effect || []).join('، ')}</span>` : ''}
+        <span>🕐 ${fmtTime(n.ts)}</span>
+        ${n.source ? `<span>🗞 ${n.source}</span>` : ''}
+      </div>
+      ${n.url ? `<button class="share-btn" data-u="${enc(n.url)}" data-t="${enc((n.title || n.text || '').slice(0, 90))}">↗️</button>` : ''}
+    </div>`;
   }
+  list.innerHTML = html;
+  $$('.share-btn', list).forEach((b) => b.onclick = (e) => {
+    e.stopPropagation(); haptic('light');
+    const u = 'https://t.me/share/url?url=' + b.dataset.u + '&text=' + b.dataset.t;
+    window.open(u, '_blank');
+    toast('لینک اشتراک‌گذاری باز شد ↗️');
+  });
 }
 
-async function loadData() {
-  const r = await fetch(DATA_URL + Date.now());
-  DATA = await r.json();
-  render();
+function dayLabel(day) {
+  if (!day) return '';
+  const d = new Date(day + 'T12:00:00');
+  const j = toJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+  return `${fa(j.jd)} ${JMONTHS[j.jm - 1]}`;
 }
 
-document.getElementById('levels').addEventListener('click', (e) => {
-  const btn = e.target.closest('.layer');
-  if (!btn) return;
-  level = btn.dataset.level;
-  document.querySelectorAll('#levels .layer').forEach(b => b.classList.toggle('active', b === btn));
-  render();
+let newsFilterProv = null;
+
+/* ===== تقویم ===== */
+function renderCalendar() {
+  const now = new Date();
+  const todayJ = toJalali(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  if (!calY) { calY = todayJ.jy; calM = todayJ.jm; }
+  $('#cal-title').textContent = `${JMONTHS[calM - 1]} ${fa(calY)}`;
+
+  const groups = {};
+  for (const n of (DATA.news || [])) {
+    if (!n.ts) continue;
+    const d = new Date(n.ts);
+    if (isNaN(d)) continue;
+    const j = toJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+    const k = jkey(j.jy, j.jm, j.jd);
+    groups[k] = groups[k] || { closure: 0, open: 0, items: [] };
+    groups[k][n.kind === 'closure' ? 'closure' : 'open']++;
+    groups[k].items.push(n);
+  }
+
+  const first = toGregorian(calY, calM, 1);
+  const firstDate = new Date(first.gy, first.gm - 1, first.gd);
+  const wd = (firstDate.getDay() + 1) % 7; // شنبه = 0
+  const len = jalaliMonthLen(calY, calM);
+  const todayK = jkey(todayJ.jy, todayJ.jm, todayJ.jd);
+
+  let html = JWD.map((w) => `<div class="cal-wd">${w}</div>`).join('');
+  for (let i = 0; i < wd; i++) html += '<div class="cal-cell out"></div>';
+  for (let d = 1; d <= len; d++) {
+    const k = jkey(calY, calM, d);
+    const g = groups[k];
+    const dots = g ? (g.closure ? '<i style="background:#e63946"></i>' : '') + (g.open ? '<i style="background:#34c77b"></i>' : '') : '';
+    html += `<div class="cal-cell ${k === todayK ? 'today' : ''} ${k === calSel ? 'sel' : ''}" data-k="${k}">${fa(d)}<div class="dots">${dots}</div></div>`;
+  }
+  $('#cal-grid').innerHTML = html;
+  $$('.cal-cell[data-k]').forEach((c) => c.onclick = () => {
+    haptic('light'); calSel = c.dataset.k; renderCalendar();
+    const g = groups[calSel];
+    $('#cal-day-list').innerHTML = `<div class="cal-day-title">📌 اخبار ${calSel.replace(/\//g, '/').split('/').map((x, i) => i ? fa(x) : fa(x)).join('/')}</div>` +
+      (g && g.items.length
+        ? g.items.slice(0, 8).map((n) => `<div class="item"><span class="chip ${n.kind === 'closure' ? 'red' : 'green'}">${n.kind === 'closure' ? '🔴 تعطیلی' : '✅ گشایش'}</span><div class="t">${n.title || n.text}</div><div class="m"><span>📍 ${(n.provinces || []).join('، ')}</span><span>🕐 ${fmtTime(n.ts)}</span></div></div>`).join('')
+        : '<div style="color:var(--sub);font-size:12px;padding:8px 2px">در این روز خبری ثبت نشده</div>');
+  });
+  $('#cal-prev').onclick = () => { haptic('light'); calM--; if (calM < 1) { calM = 12; calY--; } calSel = null; $('#cal-day-list').innerHTML = ''; renderCalendar(); };
+  $('#cal-next').onclick = () => { haptic('light'); calM++; if (calM > 12) { calM = 1; calY++; } calSel = null; $('#cal-day-list').innerHTML = ''; renderCalendar(); };
+}
+
+/* ===== آمار ===== */
+function renderStats() {
+  const counts = {};
+  for (const n of (DATA.news || [])) for (const p of (n.provinces || [])) counts[p] = (counts[p] || 0) + 1;
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const max = top.length ? top[0][1] : 1;
+  $('#bars').innerHTML = top.map(([nm, c]) => `
+    <div class="bar-row"><div class="nm">${nm}</div>
+    <div class="tr"><div class="fl" data-w="${Math.round((c / max) * 100)}"></div></div>
+    <div class="vl">${fa(c)}</div></div>`).join('') || '<div style="color:var(--sub)">داده‌ای نیست</div>';
+  requestAnimationFrame(() => $$('#bars .fl').forEach((el) => el.style.width = el.dataset.w + '%'));
+
+  const chart = DATA.chart || [];
+  if (chart.length) {
+    const mx = Math.max(...chart.map((c) => c.count), 1);
+    const pts = chart.map((c, i) => `${(i / (chart.length - 1)) * 300},${76 - (c.count / mx) * 70}`).join(' ');
+    $('#spark').innerHTML = `<polyline points="${pts}" fill="none" stroke="#3aa0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="0,80 ${pts} 300,80" fill="rgba(58,160,255,.15)" stroke="none"/>`;
+  }
+
+  const cl = (DATA.news || []).filter((n) => n.kind === 'closure').length;
+  const op = (DATA.news || []).filter((n) => n.kind !== 'closure').length;
+  const tot = Math.max(cl + op, 1);
+  $('#donut').style.background = `conic-gradient(#e63946 0 ${(cl / tot) * 360}deg, #34c77b ${(cl / tot) * 360}deg 360deg)`;
+  $('#donut-lbl').textContent = fa(Math.round((cl / tot) * 100)) + '٪';
+  $('#k-closure').textContent = fa(cl);
+  $('#k-open').textContent = fa(op);
+  $('#k-levels').textContent = fa((DATA.news || []).filter((n) => (n.levels || []).length).length);
+
+  const vs = DATA.verifications || [];
+  if (vs.length) {
+    const totY = vs.reduce((s, v) => s + v.yes, 0), totN = vs.reduce((s, v) => s + v.no, 0);
+    const pct = totY + totN ? Math.round((totY / (totY + totN)) * 100) : 0;
+    $('#verif').innerHTML = `
+      <div class="k-row">کل آرا: <b>${fa(totY + totN)}</b> — ✅ ${fa(totY)} تعطیل بود / ❌ ${fa(totN)} دایر بود</div>
+      <div class="k-row">درصد تأیید تعطیلی: <b>${fa(pct)}٪</b></div>
+      <div class="v-card">${vs.slice(0, 8).map((v) => {
+        const d = new Date(v.date.slice(0, 4) + '-' + v.date.slice(4, 6) + '-' + v.date.slice(6, 8) + 'T12:00:00');
+        const j = toJalali(d.getFullYear(), d.getMonth() + 1, d.getDate());
+        return `<div class="v-item"><b>${fa(j.jd)} ${JMONTHS[j.jm - 1]}</b>✅${fa(v.yes)} · ❌${fa(v.no)}</div>`;
+      }).join('')}</div>`;
+  }
+
+  const risky = (DATA.provinces || []).filter((p) => p.weather && p.weather.risk !== 'low');
+  $('#wx-acc').innerHTML = risky.length
+    ? risky.map((p) => `<div class="k-row"><i class="dot" style="background:${p.weather.risk === 'high' ? '#e63946' : '#e9a820'}"></i> ${p.name}: <b>${p.weather.reason || ''}</b></div>`).join('')
+    : 'فردا هشدار هواشناسی فعالی نیست 🌤️';
+}
+
+/* ===== تعاملات ===== */
+function go(view) {
+  $$('.tab').forEach((t) => t.classList.toggle('active', t.dataset.view === view));
+  $$('.view').forEach((v) => v.classList.toggle('active', v.id === 'view-' + view));
+  if (view === 'news') renderNews();
+  if (view === 'cal') renderCalendar();
+  if (view === 'stats') renderStats();
+}
+$$('.tab').forEach((t) => t.onclick = () => { haptic('light'); go(t.dataset.view); });
+
+$('#layers').addEventListener('click', (e) => {
+  const b = e.target.closest('.chipbtn'); if (!b) return;
+  haptic('light');
+  if (b.id === 'loc-btn') {
+    const tg = window.Telegram && Telegram.WebApp;
+    if (tg && tg.LocationManager) toast('در حال دریافت مکان…');
+    else toast('دکمهٔ «مکان من» در تلگرام فعال است');
+    return;
+  }
+  layer = b.dataset.layer;
+  $$('#layers .chipbtn').forEach((x) => x.classList.toggle('active', x === b));
+  renderMap();
 });
 
-document.getElementById('layers').addEventListener('click', (e) => {
-  const btn = e.target.closest('.layer');
-  if (!btn) return;
-  if (btn.id === 'loc-btn') return; // جدا مدیریت می‌شود
-  layer = btn.dataset.layer;
-  document.querySelectorAll('.layer').forEach(b => b.classList.toggle('active', b === btn));
-  render();
+$('#kinds').addEventListener('click', (e) => {
+  const b = e.target.closest('.chipbtn'); if (!b) return;
+  haptic('light'); kind = b.dataset.kind;
+  $$('#kinds .chipbtn').forEach((x) => x.classList.toggle('active', x === b));
+  renderNews();
 });
 
-// تشخیص خودکار استان با مکان‌یابی
-document.getElementById('loc-btn').addEventListener('click', () => {
-  if (!navigator.geolocation) { alert('مکان‌یابی در دسترس نیست'); return; }
-  const btn = document.getElementById('loc-btn');
-  btn.textContent = '⏳ در حال شناسایی…';
-  navigator.geolocation.getCurrentPosition((pos) => {
-    const { latitude: lat, longitude: lon } = pos.coords;
-    let best = null, bestD = 1e9;
-    for (const [k, [clat, clon]] of Object.entries(DATA.centers || {})) {
-      const d = (clat - lat) ** 2 + (clon - lon) ** 2;
-      if (d < bestD) { bestD = d; best = k; }
+$('#levels').addEventListener('click', (e) => {
+  const b = e.target.closest('.chipbtn'); if (!b) return;
+  haptic('light'); level = b.dataset.level;
+  $$('#levels .chipbtn').forEach((x) => x.classList.toggle('active', x === b));
+  renderNews();
+});
+
+$('#q').addEventListener('input', () => renderNews());
+
+$('#share-app').onclick = () => {
+  haptic('light');
+  const url = location.href.split('?')[0];
+  window.open('https://t.me/share/url?url=' + enc(url) + '&text=' + enc('نقشهٔ لحظه‌ای تعطیلی مدارس، دانشگاه‌ها و ادارات ایران 🛑'), '_blank');
+};
+
+/* ===== نوتیفیکیشن + SW ===== */
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+async function askNotify() {
+  try {
+    if (!('Notification' in window)) return;
+    if (Notification.permission === 'default') await Notification.requestPermission();
+  } catch (e) {}
+}
+document.addEventListener('click', askNotify, { once: true });
+
+function notifyUrgent(n) {
+  try {
+    if ('Notification' in window && Notification.permission === 'granted') {
+      new Notification('⚡ خبر فوری تعطیلی', { body: (n.title || n.text || '').slice(0, 90), icon: 'icon.png' });
     }
-    btn.textContent = '📍 مکان من';
-    if (best) {
-      selectedProv = best;
-      render();
-      const p = DATA.provinces.find(x => x.key === best);
-      if (tg) tg.HapticFeedback && tg.HapticFeedback.notificationOccurred('success');
-      alert('📍 استان شما: ' + (p ? p.name : best) + '\n(برای لغو فیلتر، دوباره روی استان بزن)');
+  } catch (e) {}
+}
+
+/* به‌روزرسانی زنده هر ۹۰ ثانیه */
+let knownIds = null;
+setInterval(async () => {
+  try {
+    const r = await fetch('data.json?t=' + Date.now());
+    const d = await r.json();
+    const urgentNew = (d.news || []).filter((n) => n.urgent && knownIds && !knownIds.has(n.title));
+    DATA = d;
+    renderHeader(); renderMap(); if ($('#view-news').classList.contains('active')) renderNews();
+    if (urgentNew.length) {
+      haptic('success'); toast('⚡ ' + (urgentNew[0].title || 'خبر فوری جدید'));
+      notifyUrgent(urgentNew[0]);
     }
-  }, () => {
-    btn.textContent = '📍 مکان من';
-    alert('دسترسی به مکان داده نشد.');
-  }, { timeout: 10000 });
-});
+    knownIds = new Set((d.news || []).map((n) => n.title));
+  } catch (e) {}
+}, 90000);
 
-// رفرش زنده هر ۶۰ ثانیه
-setInterval(() => { if (document.visibilityState === 'visible') loadData().catch(() => {}); }, 60000);
-
-loadData().catch(() => {
-  document.getElementById('list').className = 'empty';
-  document.getElementById('list').textContent = 'خطا در دریافت داده‌ها — دوباره تلاش کن.';
-});
+/* ===== شروع ===== */
+try {
+  const tg = window.Telegram && Telegram.WebApp;
+  if (tg && tg.ready) {
+    tg.ready(); tg.expand();
+    try { tg.setHeaderColor('#0d1b2a'); tg.setBackgroundColor('#0d1b2a'); } catch (e) {}
+  }
+} catch (e) {}
+load();
 </script>
 </body>
 </html>

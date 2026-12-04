@@ -5,7 +5,7 @@ import asyncio
 import html
 import logging
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from aiogram import Bot
@@ -113,22 +113,103 @@ def build_digest(rows, provinces: set[str], cities: set[str], weather=None) -> s
     return header + "\n" + body
 
 
-async def maybe_send_daily_digest(bot: Bot, db: Database) -> int:
-    """هر شب ساعت DIGEST_HOUR فقط یک‌بار؛ تعداد ارسال را برمی‌گرداند."""
+def verif_kb(date8: str) -> InlineKeyboardMarkup:
+    """کیبورد نظرسنجی «آیا واقعاً تعطیل بود؟» — تاریخ YYYYMMDD."""
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="✅ بله، تعطیل بود", callback_data=f"verif:{date8}:y"),
+         InlineKeyboardButton(text="❌ خیر، دایر بود", callback_data=f"verif:{date8}:n")],
+    ])
+
+
+def build_weekly_summary(rows: list[dict], verif: dict | None = None) -> str:
+    """📊 گزارش آماری هفته — خروجی متنی خالص (تست‌پذیر)."""
+    from collections import Counter
+
+    from .provinces import PROVINCE_NAMES
+
+    by_prov: Counter = Counter()
+    by_kind: Counter = Counter()
+    for r in rows:
+        by_kind[r.get("kind") or "?"] += 1
+        for p in (r.get("provinces") or "").split(","):
+            if p:
+                by_prov[p] += 1
+    top = "، ".join(
+        f"{PROVINCE_NAMES.get(p, p)} ({c})" for p, c in by_prov.most_common(5)
+    ) or "—"
+    lines = [
+        "📊 <b>گزارش هفتگی تعطیلی‌ها</b>",
+        "",
+        f"📰 کل اخبار هفته: <b>{len(rows)}</b>",
+        f"🔴 تعطیلی: <b>{by_kind.get('closure', 0)}</b> | ✅ گشایش/دایر: <b>{by_kind.get('open', 0)}</b>",
+        f"🏆 پرخبرترین استان‌ها: {top}",
+    ]
+    if verif:
+        yes, no = int(verif.get("yes", 0)), int(verif.get("no", 0))
+        total = yes + no
+        if total:
+            lines.append(f"❓ نظرسنجی تعطیلی: <b>{total}</b> رأی — {yes} بله / {no} خیر")
+    lines += ["", "🤖 @Akhbareetatil_bot"]
+    return "\n".join(lines)
+
+
+async def maybe_send_weekly_report(bot: Bot, db: Database) -> int:
+    """گزارش هفتگی — جمعه‌ها ساعت ۱۰، یک‌بار در هفته."""
     now = datetime.now(TEHRAN)
-    if now.hour < DIGEST_HOUR:
+    if now.weekday() != 4 or now.hour < 10:
         return 0
-    key = f"digest:{now.date().isoformat()}"
+    iso = now.isocalendar()
+    key = f"weekly:{iso[0]}-{iso[1]:02d}"
     if await db.get_setting(key) == "1":
         return 0
     await db.set_setting(key, "1")
+    rows = await db.recent_news(120)
+    from .provinces import PROVINCE_NAMES  # noqa: F401
+
+    verif: dict = {"yes": 0, "no": 0}
+    for i in range(1, 8):
+        d8 = (now.date() - timedelta(days=i)).strftime("%Y%m%d")
+        verif["yes"] += int((await db.get_setting(f"verifc:{d8}:y")) or 0)
+        verif["no"] += int((await db.get_setting(f"verifc:{d8}:n")) or 0)
+    users = await db.get_active_users()
+    sent = 0
+    for u in users:
+        text = build_weekly_summary(rows, verif)
+        try:
+            await bot.send_message(u["user_id"], text, parse_mode="HTML")
+            sent += 1
+        except Exception as e:  # noqa: BLE001
+            log.info("weekly to %s failed: %s", u["user_id"], e)
+        await asyncio.sleep(0.05)
+    log.info("weekly report sent to %d users", sent)
+    return sent
+
+
+async def maybe_send_daily_digest(bot: Bot, db: Database) -> int:
+    """خلاصهٔ شامگاهی — ساعت دلخواه هر کاربر (پیش‌فرض DIGEST_HOUR) فقط یک‌بار در روز."""
+    now = datetime.now(TEHRAN)
+    users = await db.get_active_users()
+    due = []
+    for u in users:
+        hour_raw = await db.get_setting(f"digest_hour:{u['user_id']}") or ""
+        try:
+            hour = int(hour_raw) if hour_raw else DIGEST_HOUR
+        except ValueError:
+            hour = DIGEST_HOUR
+        if now.hour == hour:
+            due.append(u)
+    if not due:
+        return 0
     rows = await db.recent_news(50)
     from .weather import fetch_weather_async
 
     weather = await fetch_weather_async()
-    users = await db.get_active_users()
     sent = 0
-    for u in users:
+    for u in due:
+        key = f"digest:{now.date().isoformat()}:{u['user_id']}"
+        if await db.get_setting(key) == "1":
+            continue
+        await db.set_setting(key, "1")
         prov = set(p for p in (u["provinces"] or "").split(",") if p)
         city_raw = await db.get_setting(f"cities:{u['user_id']}") or ""
         cities = set(c.strip() for c in city_raw.split(",") if c.strip())
@@ -164,9 +245,15 @@ async def maybe_send_morning(bot: Bot, db: Database) -> int:
         city_raw = await db.get_setting(f"cities:{u['user_id']}") or ""
         cities = set(c.strip() for c in city_raw.split(",") if c.strip())
         text = "☀️ <b>صبح بخیر!</b>\nوضعیت امروز شما:\n\n" + build_status(rows, prov, cities, weather)
+        yday = (now.date() - timedelta(days=1)).isoformat()
+        kb = STATUS_KB
+        if any(str(r.get("ts") or "")[:10] == yday and r.get("kind") == "closure" for r in rows):
+            text += ("\n\n❓ <b>آیا دیروز واقعاً تعطیل بود؟</b>\n"
+                     "نظرت به سنجش دقت پیش‌بینی‌ها و خبرها کمک می‌کند.")
+            kb = verif_kb(yday.replace("-", ""))
         try:
             await bot.send_message(u["user_id"], text, parse_mode="HTML",
-                                   reply_markup=STATUS_KB)
+                                   reply_markup=kb)
             sent += 1
         except Exception as e:  # noqa: BLE001
             log.info("morning to %s failed: %s", u["user_id"], e)
@@ -181,6 +268,7 @@ async def digest_loop(bot: Bot, db: Database) -> None:
         try:
             await maybe_send_daily_digest(bot, db)
             await maybe_send_morning(bot, db)
+            await maybe_send_weekly_report(bot, db)
         except Exception as e:  # noqa: BLE001
             log.error("digest check failed: %s", e)
         await asyncio.sleep(60)

@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from app.extractor import classify_reliability, detect_category, detect_effect, detect_levels  # noqa: E402
+from app.extractor import classify_reliability, detect_category, detect_effect, detect_levels, detect_urgent  # noqa: E402
 from app.geo import PROVINCE_CENTERS  # noqa: E402
 from app.provinces import PROVINCE_NAMES, detect_cities  # noqa: E402
 from app.weather import fetch_weather_sync  # noqa: E402
@@ -100,6 +100,7 @@ def main() -> None:
             "reliability": classify_reliability(text),
             "levels": detect_levels(text),
             "effect": detect_effect(text),
+            "urgent": detect_urgent(text),
             "votes_ok": votes.get(r["id"], (0, 0))[0],
             "votes_no": votes.get(r["id"], (0, 0))[1],
             "cities": [c for c, _p in detect_cities(text)][:4],
@@ -130,10 +131,34 @@ def main() -> None:
         w = weather.get(p["key"], {})
         p["weather"] = {"risk": w.get("risk", "low"), "reason": w.get("reason", "")}
 
+    # شهرهای هر استان + نتایج نظرسنجی «واقعاً تعطیل بود؟»
+    from app.provinces import CITY_TO_PROVINCE  # noqa: E402
+
+    cities_by_province: dict[str, list[str]] = {}
+    for city, pk in CITY_TO_PROVINCE.items():
+        cities_by_province.setdefault(pk, []).append(city)
+    verifications = []
+    try:
+        con3 = sqlite3.connect(os.path.join(ROOT, "data", "bot.db"))
+        cur = con3.execute("SELECT key, value FROM settings WHERE key LIKE 'verifc:%'")
+        agg: dict[str, dict[str, int]] = {}
+        for k, v in cur.fetchall():
+            parts = (k or "").split(":")
+            if len(parts) != 3:
+                continue
+            agg.setdefault(parts[1], {})[parts[2]] = int(v or 0)
+        for d in sorted(agg, reverse=True)[:14]:
+            verifications.append({"date": d, "yes": agg[d].get("y", 0), "no": agg[d].get("n", 0)})
+        con3.close()
+    except Exception:
+        pass
+
     payload = {
         "updated": datetime.now(TEHRAN).isoformat(),
         "provinces": provinces_out,
         "centers": {k: list(v) for k, v in PROVINCE_CENTERS.items()},
+        "cities_by_province": cities_by_province,
+        "verifications": verifications,
         "weather": weather,
         "news": news_out[:50],
         "chart": chart,

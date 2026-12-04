@@ -106,6 +106,7 @@ class NewsItem:
     reliability: str = "unverified"  # confirmed | rumor | denied | unverified
     levels: list[str] = field(default_factory=list)   # pre|elem|middle|high
     effect: list[str] = field(default_factory=list)   # تاریخ/روز اثر خبر
+    urgent: bool = False                              # ⚡ خبر فوری
     score: int = 0
     hash: str = ""
 
@@ -175,6 +176,15 @@ def detect_effect(text: str) -> list[str]:
     return found[:3]
 
 
+def detect_urgent(text: str) -> bool:
+    """⚡ خبر فوری: فوری/اضطراری/همین حالا + اعلان رسمی تعطیلی."""
+    import re as _re
+
+    if _re.search(r"فوری|اضطراری|همین حالا|فوراً|فورا |بی‌درنگ|آنی", text):
+        return True
+    return False
+
+
 def classify_reliability(text: str) -> str:
     """اعتبار خبر: تأیید رسمی / شایعه / تکذیب‌شده / تأییدنشده."""
     import re as _re
@@ -228,7 +238,8 @@ def extract(text: str, source: str = "", url: str = "", title: str = "") -> News
         reliability=classify_reliability(mtext),
         levels=detect_levels(mtext),
         effect=detect_effect(mtext),
-        score=score,
+        urgent=detect_urgent(mtext),
+        score=score + (4 if detect_urgent(mtext) else 0),
         hash=text_hash(f"{title}\n{text}"),
     )
 

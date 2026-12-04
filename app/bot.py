@@ -121,7 +121,9 @@ MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="🗺️ نقشهٔ تعطیلی ایران",
                           web_app=WebAppInfo(url=MINIAPP_URL))],
     [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open"),
-     InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
+     InlineKeyboardButton(text="🏙 شهر من", callback_data="mycity_open")],
+    [InlineKeyboardButton(text="⏰ ساعت خلاصهٔ شامگاهی", callback_data="hour_open")],
+    [InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
     [InlineKeyboardButton(text="🔕 توقف اعلان‌ها", callback_data="stop", style="danger")],
 ])
 
@@ -416,6 +418,80 @@ async def cb_vote(callback: CallbackQuery, db):
         await db.record_vote(int(nid), callback.from_user.id, v)
         ok, no = await db.vote_counts(int(nid))
         await callback.answer(f"✅ رأی ثبت شد ({to_fa_digits(str(ok + no))} رأی)")
+    except Exception:  # noqa: BLE001
+        await callback.answer()
+
+
+@router.callback_query(F.data.startswith("verif:"))
+async def cb_verif(callback: CallbackQuery, db):
+    """نظرسنجی «آیا واقعاً تعطیل بود؟» — verif:{YYYYMMDD}:{y|n}."""
+    try:
+        _tag, date8, ans = callback.data.split(":")
+        uid = callback.from_user.id
+        prev = await db.get_setting(f"verif:{date8}:{uid}")
+        if prev == ans:
+            await callback.answer("قبلاً ثبت کرده‌ای ✅")
+            return
+        if prev in ("y", "n"):
+            await db.set_setting(f"verifc:{date8}:{prev}",
+                                 str(max(0, int((await db.get_setting(f"verifc:{date8}:{prev}")) or 0) - 1)))
+        await db.set_setting(f"verif:{date8}:{uid}", ans)
+        await db.set_setting(f"verifc:{date8}:{ans}",
+                             str(int((await db.get_setting(f"verifc:{date8}:{ans}")) or 0) + 1))
+        label = "✅ بله، تعطیل بود" if ans == "y" else "❌ خیر، دایر بود"
+        await callback.answer(f"ثبت شد: {label}\nممنون! 💛")
+        try:
+            await callback.message.edit_reply_markup(reply_markup=None)
+        except Exception:  # noqa: BLE001
+            pass
+    except Exception:  # noqa: BLE001
+        await callback.answer()
+
+
+@router.callback_query(F.data == "mycity_open")
+async def cb_mycity_open(callback: CallbackQuery, db):
+    uid = callback.from_user.id
+    current = await db.get_setting(f"cities:{uid}") or ""
+    cur = [c for c in current.split(",") if c]
+    await callback.message.answer(
+        "🏙️ <b>شهرهای من</b>\n\n"
+        f"وضعیت فعلی: <b>{html.escape('، '.join(cur) if cur else 'تنظیم نشده')}</b>\n\n"
+        "نام شهر را بفرست: <code>/mycity نیشابور</code>\n"
+        "چندتایی: <code>/mycity مشهد، نیشابور</code> | حذف: <code>/mycity پاک</code>")
+    await callback.answer()
+
+
+@router.callback_query(F.data == "hour_open")
+async def cb_hour_open(callback: CallbackQuery, db):
+    uid = callback.from_user.id
+    cur = await db.get_setting(f"digest_hour:{uid}") or "20"
+    rows_kb = []
+    for start in (17, 20):
+        rows_kb.append([
+            InlineKeyboardButton(
+                text=(f"🕘 {to_fa_digits(str(h))}" if str(h) == cur else f"{to_fa_digits(str(h))}:۰۰"),
+                callback_data=f"hr:{h}") for h in range(start, start + 3)])
+    await callback.message.answer(
+        "⏰ <b>ساعت دریافت خلاصهٔ شامگاهی</b>\n\n"
+        f"ساعت فعلی: <b>{to_fa_digits(cur)}</b>\nساعت دلخواهت را انتخاب کن:",
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=rows_kb))
+    await callback.answer()
+
+
+@router.callback_query(F.data.startswith("hr:"))
+async def cb_hour(callback: CallbackQuery, db):
+    try:
+        h = int(callback.data.split(":")[1])
+        if not 0 <= h <= 23:
+            raise ValueError
+        await db.set_setting(f"digest_hour:{callback.from_user.id}", str(h))
+        await callback.answer(f"✅ خلاصهٔ شامگاهی هر روز ساعت {to_fa_digits(str(h))}")
+        try:
+            await callback.message.edit_text(
+                f"⏰ ساعت خلاصهٔ شامگاهی: <b>{to_fa_digits(str(h))}:۰۰</b> تنظیم شد.",
+                reply_markup=None)
+        except Exception:  # noqa: BLE001
+            pass
     except Exception:  # noqa: BLE001
         await callback.answer()
 

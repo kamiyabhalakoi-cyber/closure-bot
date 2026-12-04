@@ -129,8 +129,9 @@ def format_news(item: NewsItem, ts: str = "") -> str:
         meta.append(f'🔗 <a href="{html.escape(item.url, quote=True)}">متن کامل خبر</a>')
 
     quote = f"<blockquote expandable>{body}</blockquote>"
+    urgent_line = "⚡ <b>فوری</b> — " if getattr(item, "urgent", False) else ""
     return (
-        f"{chip_emoji} <b>{chip_label}</b>\n\n"
+        f"{urgent_line}{chip_emoji} <b>{chip_label}</b>\n\n"
         f"<b>{title}</b>\n\n"
         f"{quote}\n\n"
         f"━━━━━━━━━━━━━━\n" + "\n".join(meta) + "\n" +
@@ -145,7 +146,7 @@ def format_news_caption(item: NewsItem, ts: str = "") -> str:
     rel = rel_time_fa(ts) if ts else ""
     clock = f"🕐 {_fmt_time()}" + (f" — {rel}" if rel else "")
     lines = [
-        f"{chip_emoji} <b>{chip_label}</b>",
+        (f"⚡ <b>فوری</b> — " if getattr(item, "urgent", False) else "") + f"{chip_emoji} <b>{chip_label}</b>",
         f"<b>{title}</b>",
         "",
         f"📍 {html.escape(province_label(item.provinces))} | {clock}",
