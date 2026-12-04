@@ -36,7 +36,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Bot session
-        run: timeout --signal=TERM 230s python -m app.main || true
+        run: timeout --signal=TERM --kill-after=15 230s python -m app.main || true
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           BROADCAST_ON_FIRST_RUN: 'false'

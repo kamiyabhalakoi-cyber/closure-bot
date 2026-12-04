@@ -92,8 +92,8 @@ async def main() -> None:
     extra_channels = await db.list_channels()
     tasks = [
         asyncio.create_task(supervise(
-            "bot", lambda: dp.start_polling(bot, db=db, pipeline=pipeline,
-                                            admin_ids=cfg.admin_ids)),
+            "bot", lambda: dp.start_polling(bot, handle_signals=False, db=db,
+                                            pipeline=pipeline, admin_ids=cfg.admin_ids)),
             name="bot"),
         asyncio.create_task(supervise(
             "web", lambda: web_watcher.run(pipeline, cfg)), name="web"),
