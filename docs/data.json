@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:34:17.072107+03:30",
+ "updated": "2026-12-05T01:45:08.465852+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1136,7 +1136,7 @@
    "snow": 0.0,
    "precip": 2.3,
    "tmin": 4.6,
-   "pm25": 121
+   "pm25": 102
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 3.1,
    "tmin": 5.1,
-   "pm25": 35
+   "pm25": 33
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.0,
-   "pm25": 16
+   "pm25": 17
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.2,
-   "pm25": 5
+   "pm25": 6
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.8,
    "precip": 1.8,
    "tmin": -0.9,
-   "pm25": 5
+   "pm25": 6
   },
   "isfahan": {
    "risk": "low",
@@ -1176,7 +1176,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.7,
-   "pm25": 76
+   "pm25": 80
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 3.4,
    "tmin": 5.1,
-   "pm25": 46
+   "pm25": 67
   },
   "bushehr": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.2,
-   "pm25": 53
+   "pm25": 26
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.8,
-   "pm25": 59
+   "pm25": 62
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 4.8,
    "tmin": 4.0,
-   "pm25": 14
+   "pm25": 17
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.2,
-   "pm25": 12
+   "pm25": 15
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 15.0,
-   "pm25": 49
+   "pm25": 85
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.3,
    "tmin": 2.4,
-   "pm25": 11
+   "pm25": 8
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.1,
-   "pm25": 13
+   "pm25": 12
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 9.6,
-   "pm25": 14
+   "pm25": 21
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.4,
    "tmin": 9.0,
-   "pm25": 58
+   "pm25": 64
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 3.7,
    "tmin": 3.3,
-   "pm25": 29
+   "pm25": 25
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 2.9,
    "tmin": 6.9,
-   "pm25": 33
+   "pm25": 32
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 1.8,
    "tmin": 2.2,
-   "pm25": 9
+   "pm25": 8
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.3,
    "tmin": 8.3,
-   "pm25": 27
+   "pm25": 25
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 6.5,
    "tmin": 3.9,
-   "pm25": 40
+   "pm25": 26
   },
   "kohgiluyeh": {
    "risk": "high",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 25.7,
    "tmin": 5.7,
-   "pm25": 84
+   "pm25": 72
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.3,
-   "pm25": 16
+   "pm25": 13
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 4.0,
    "tmin": 8.1,
-   "pm25": 11
+   "pm25": 14
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 3.9,
    "tmin": 7.0,
-   "pm25": 38
+   "pm25": 76
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 4.7,
-   "pm25": 11
+   "pm25": 12
   },
   "markazi": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 1.2,
    "tmin": 3.0,
-   "pm25": 64
+   "pm25": 60
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 17.8,
-   "pm25": 48
+   "pm25": 46
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 0.0,
    "precip": 3.3,
    "tmin": 1.9,
-   "pm25": 12
+   "pm25": 20
   },
   "yazd": {
    "risk": "low",
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس کرمان روز شنبه غیر حضوری شد",
+   "text": "مدارس کرمان روز شنبه غیر حضوری شد\n\nکرمان - ایرنا - مدیرکل مدیریت بحران استانداری کرمان گفت: با توجه به افزایش گزارش‌های مربوط به شیوع ویروس آنفلوآنزا و در راستای پیشگیری از گسترش بیماری و صیانت از سلامت دانش‌آموزان، مدار",
+   "url": "https://www.irna.ir/news/86340679/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۴ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-04T22:12:49+00:00"
+  },
   {
    "title": "مدارس استان کرمان شنبه ۱۴ آذرماه غیرحضوری شد",
    "text": "مدارس استان کرمان شنبه ۱۴ آذرماه غیرحضوری شد\n\nکرمان- مدیرکل مدیریت بحران استانداری کرمان از غیرحضوری شدن مدارس این استان در روز شنبه ۱۴ آذرماه به دلیل شیوع ویروس آنفولانزا خبر داد.",
@@ -2779,31 +2805,6 @@
     "fars"
    ],
    "ts": "2026-12-04T17:43:05+00:00"
-  },
-  {
-   "title": "🔴 مدارس خراسان شمالی شنبه و یکشنبه غیرحضوری شد \n\n 🔹 مدیرکل دفتر مدیریت بحران استانداری خراسان شمالی گفت: مدارس همه مقاطع",
-   "text": "🔴 مدارس خراسان شمالی شنبه و یکشنبه غیرحضوری شد \n\n 🔹 مدیرکل دفتر مدیریت بحران استانداری خراسان شمالی گفت: مدارس همه مقاطع تحصیلی در روزهای شنبه و یکشنبه به دلیل گسترش آنفلوانزا غیرحضوری و آموزش در بستر شاد ارائه می‌شود!\n\n",
-   "url": "https://t.me/Akhbare_madrs/34587",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان شمالی"
-   ],
-   "province_keys": [
-    "khorasan_north"
-   ],
-   "ts": "2026-12-04T17:43:05+00:00"
   }
  ],
  "chart": [
@@ -2921,7 +2922,7 @@
   },
   {
    "date": "2026-12-04",
-   "count": 143
+   "count": 144
   },
   {
    "date": "2026-12-05",
@@ -2965,6 +2966,6 @@
  "stats": {
   "closed": 31,
   "warning": 0,
-  "total_news": 146
+  "total_news": 147
  }
 }
