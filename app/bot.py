@@ -25,8 +25,8 @@ from .provinces import PROVINCE_NAMES, province_label
 log = logging.getLogger(__name__)
 TEHRAN = ZoneInfo("Asia/Tehran")
 
-# نشانی مینی‌اپ نقشهٔ تعطیلی (از مخزن با jsDelivr سرو می‌شود)
-MINIAPP_URL = "https://cdn.jsdelivr.net/gh/kamiyabhalakoi-cyber/closure-bot@main/docs/miniapp.html"
+# نشانی مینی‌اپ نقشهٔ تعطیلی (GitHub Pages — با Content-Type درست text/html)
+MINIAPP_URL = "https://kamiyabhalakoi-cyber.github.io/closure-bot/miniapp.html"
 
 # آیکون سفارشی دکمه‌ها (قابلیت Bot API 9.4) — برای فعال‌سازی نیاز به
 # پرمیوم تلگرام یا یوزرنیم Fragment مالک ربات است؛ کلیدها را اینجا بگذارید:

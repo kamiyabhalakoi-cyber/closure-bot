@@ -108,7 +108,7 @@
 const tg = window.Telegram ? window.Telegram.WebApp : null;
 if (tg) { tg.ready(); tg.expand(); }
 
-const DATA_URL = 'https://raw.githubusercontent.com/kamiyabhalakoi-cyber/closure-bot/main/docs/data.json';
+const DATA_URL = 'data.json'; // همان میزبان (GitHub Pages) — بدون نیاز به CORS
 let DATA = null, selectedProv = null;
 
 const CHIP = { closure: ['red', '🔴 تعطیلی'], open: ['green', '✅ دایر/بازگشایی'] };
