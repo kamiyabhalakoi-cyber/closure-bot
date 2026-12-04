@@ -131,6 +131,21 @@ def main() -> int:
          and assess_risk(0, 0, 10, 20, 20)[0] == "low", "assess_risk: ریسک هواشناسی"),
         ("window.IRAN_PATHS" in _mj and _mj.count(": 'M") == 31, "map.js: ۳۱ استان"),
     ]
+
+    # --- یادآوری + OCR ---
+    from app.ocr import extract_text_from_image
+    from app.reminders import is_due, parse_reminder
+    _r1 = parse_reminder("07:30 کیف مدرسه")
+    _r2 = parse_reminder("ساعت ۲۱ جلسه")
+    extra += [
+        (_r1 is not None and _r1["text"] == "کیف مدرسه"
+         and _r2 is not None and _r2["text"] == "جلسه"
+         and parse_reminder("") is None, "parse_reminder: یادآوری"),
+        (is_due({"at": "2020-01-01T00:00:00+03:30"})
+         and not is_due({"at": "2999-01-01T00:00:00+03:30"}), "is_due: سررسید"),
+        (isinstance(extract_text_from_image(b"not-an-image"), str),
+         "ocr: fallback امن"),
+    ]
     for got, name in extra:
         status = "✅" if got else "❌"
         if got:

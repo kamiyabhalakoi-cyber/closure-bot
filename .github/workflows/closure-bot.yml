@@ -36,7 +36,9 @@ jobs:
             botdata-
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-fas
+          pip install -r requirements.txt
 
       - name: Bot session
         run: timeout --signal=TERM --kill-after=15 290s python -m app.main || true

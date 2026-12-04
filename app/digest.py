@@ -262,6 +262,34 @@ async def maybe_send_morning(bot: Bot, db: Database) -> int:
     return sent
 
 
+async def maybe_send_reminders(bot: Bot, db: Database) -> int:
+    """⏰ ارسال یادآوری‌های شخصی سررسیده."""
+    from .reminders import deserialize, is_due, serialize
+
+    users = await db.get_active_users()
+    sent = 0
+    for u in users:
+        uid = u["user_id"]
+        key = f"reminds:{uid}"
+        items = deserialize(await db.get_setting(key))
+        if not items:
+            continue
+        due = [r for r in items if is_due(r)]
+        if not due:
+            continue
+        keep = [r for r in items if not is_due(r)]
+        await db.set_setting(key, serialize(keep))
+        for r in due:
+            try:
+                await bot.send_message(uid, f"⏰ <b>یادآوری!</b>\n📌 {html.escape(r['text'])}",
+                                       parse_mode="HTML")
+                sent += 1
+            except Exception as e:  # noqa: BLE001
+                log.info("reminder to %s failed: %s", uid, e)
+            await asyncio.sleep(0.05)
+    return sent
+
+
 async def digest_loop(bot: Bot, db: Database) -> None:
     """حلقهٔ نظارت بر ارسال خلاصهٔ شامگاهی و یادآوری صبحگاهی."""
     while True:
@@ -269,6 +297,7 @@ async def digest_loop(bot: Bot, db: Database) -> None:
             await maybe_send_daily_digest(bot, db)
             await maybe_send_morning(bot, db)
             await maybe_send_weekly_report(bot, db)
+            await maybe_send_reminders(bot, db)
         except Exception as e:  # noqa: BLE001
             log.error("digest check failed: %s", e)
         await asyncio.sleep(60)

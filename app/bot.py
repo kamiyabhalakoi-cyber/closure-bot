@@ -92,10 +92,12 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 <code>/tomorrow</code> — 🔮 وضعیت فردا/امروز بر اساس فیلتر شما
 <code>/search متن</code> — 🔍 جست‌وجو در آرشیو اخبار
 <code>/invite</code> — 🎁 لینک دعوت دوستان + رتبه‌بندی
+<code>/remind ساعت متن</code> — ⏰ یادآوری شخصی (مثلاً: <code>/remind 07:30 کیف مدرسه</code>)
 <code>/stop</code> — 🔕 توقف اعلان‌ها
 
 <b>🔹 نکته</b>
 📍 می‌توانی لوکیشن خودت را بفرستی تا استانت <b>خودکار</b> شناسایی و تنظیم شود!
+📸 عکس اطلاعیه/اسکرین‌شات را بفرست — متنش را می‌خوانم، تحلیل و ثبت می‌کنم!
 
 <b>🔹 نقشهٔ زندهٔ تعطیلی</b>
 از دکمهٔ «🗺️ نقشهٔ تعطیلی ایران» در منوی اصلی، وضعیت لحظه‌ای استان‌ها را روی نقشه ببین.
@@ -494,6 +496,94 @@ async def cb_hour(callback: CallbackQuery, db):
             pass
     except Exception:  # noqa: BLE001
         await callback.answer()
+
+
+@router.message(F.photo)
+async def msg_photo(message: Message, db, pipeline):
+    """📸 تحلیل عکس اطلاعیه — OCR + تحلیل ساختاریافته + ثبت خبر."""
+    import io as _io
+
+    from .extractor import extract
+    from .ocr import extract_text_from_image
+
+    photo = message.photo[-1]
+    buf = _io.BytesIO()
+    file = await message.bot.get_file(photo.file_id)
+    await message.bot.download_file(file.file_path, buf)
+    text = extract_text_from_image(buf.getvalue()) or (message.caption or "").strip()
+    if not text:
+        await message.answer(
+            "⚠️ متنی در تصویر خوانده نشد.\n"
+            "💡 عکس واضح‌تر بفرست یا متن را به‌صورت caption زیر عکس بنویس.")
+        return
+    from .provinces import detect_cities, province_label
+
+    item = extract(text, source="عکس کاربر")
+    lines = ["📸 <b>تحلیل تصویر:</b>", f"<blockquote expandable>{html.escape(text[:600])}</blockquote>", ""]
+    if item:
+        _lv = {"pre": "پیش‌دبستانی", "elem": "ابتدایی", "middle": "متوسطهٔ اول", "high": "متوسطهٔ دوم"}
+        lines += [
+            f"🔹 نوع: {item.label}",
+            f"📍 استان: {html.escape(province_label(item.provinces))}",
+            f"🗂 دسته: {item.category}",
+        ]
+        if item.cities:
+            lines.append(f"🏙️ شهر: {html.escape('، '.join(item.cities[:4]))}")
+        if getattr(item, "levels", None):
+            lines.append("🎓 مقاطع: " + html.escape('، '.join(_lv.get(l, l) for l in item.levels)))
+        if getattr(item, "effect", None):
+            lines.append("🗓️ تاریخ اثر: " + html.escape('، '.join(item.effect)))
+        if getattr(item, "urgent", False):
+            lines.append("⚡ فوریت: فوری")
+        lines.append(f"✔️ اعتبار: {item.reliability}")
+        registered = await pipeline.handle(text, source="عکس کاربر", force=False)
+        lines.append("✅ به‌عنوان خبر ثبت و ارسال شد." if registered else "ℹ️ قبلاً ثبت شده بود.")
+    else:
+        lines.append("⚠️ به‌عنوان خبر تعطیلی/دایر تشخیص داده نشد.")
+    await message.answer("\n".join(lines), parse_mode="HTML")
+
+
+@router.message(Command("remind"))
+async def cmd_remind(message: Message, command: CommandObject, db):
+    """⏰ یادآوری شخصی — /remind 07:30 متن."""
+    from datetime import datetime as _dt
+    from zoneinfo import ZoneInfo as _ZI
+
+    from .reminders import deserialize, parse_reminder, serialize
+
+    uid = message.from_user.id
+    args = (command.args or "").strip()
+    key = f"reminds:{uid}"
+    if not args:
+        items = deserialize(await db.get_setting(key))
+        if not items:
+            await message.answer(
+                "⏰ یادآوری فعالی نداری.\n\nمثال: <code>/remind 07:30 کیف مدرسه</code>\n"
+                "فهرست: <code>/remind</code> | پاک کردن: <code>/remind پاک</code>")
+            return
+        lines = ["⏰ <b>یادآوری‌های تو:</b>"]
+        for r in items:
+            at = _dt.fromisoformat(r["at"])
+            lines.append(f"• {to_fa_digits(at.strftime('%H:%M'))} — {html.escape(r['text'])}")
+        lines.append("\nپاک کردن همه: <code>/remind پاک</code>")
+        await message.answer("\n".join(lines))
+        return
+    if args in ("پاک", "clear", "حذف"):
+        await db.set_setting(key, "[]")
+        await message.answer("🗑️ همهٔ یادآوری‌ها پاک شد.")
+        return
+    r = parse_reminder(args)
+    if not r:
+        await message.answer("⚠️ قالب: <code>/remind 07:30 متن یادآوری</code>")
+        return
+    items = deserialize(await db.get_setting(key))
+    items.append(r)
+    await db.set_setting(key, serialize(items))
+    at = _dt.fromisoformat(r["at"])
+    today = _dt.now(_ZI("Asia/Tehran")).date()
+    when = "امروز" if at.date() == today else "فردا"
+    await message.answer(
+        f"✅ یادآوری ثبت شد: ساعت <b>{to_fa_digits(at.strftime('%H:%M'))}</b> ({when})\n📌 {html.escape(r['text'])}")
 
 
 @router.message(F.location)
