@@ -12,6 +12,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 from . import tg_watcher, tme_watcher, web_watcher
+from .digest import digest_loop
 from .bot import COMMANDS, setup_handlers
 from .config import Config
 from .db import Database
@@ -82,7 +83,8 @@ async def main() -> None:
     await db.init()
 
     bot = Bot(cfg.bot_token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
-    pipeline = NewsPipeline(bot, db, broadcast_on_first=cfg.broadcast_on_first_run)
+    pipeline = NewsPipeline(bot, db, broadcast_on_first=cfg.broadcast_on_first_run,
+                            channel=cfg.news_channel)
 
     dp = Dispatcher()
     setup_handlers(dp)
@@ -100,6 +102,8 @@ async def main() -> None:
         asyncio.create_task(supervise(
             "tme", lambda: tme_watcher.run(pipeline, cfg, extra_channels)),
             name="tme"),
+        asyncio.create_task(supervise(
+            "digest", lambda: digest_loop(bot, db)), name="digest"),
     ]
     if cfg.api_id and cfg.api_hash:
         tasks.append(asyncio.create_task(supervise(

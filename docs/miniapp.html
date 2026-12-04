@@ -34,7 +34,7 @@
 
   .map-wrap {
     position: relative; width: 100%; aspect-ratio: 8 / 5.2;
-    background: var(--card); border-radius: 18px; margin: 6px 0 14px;
+    background: var(--card); border-radius: 18px; margin: 6px 0 10px;
     border: 1px solid rgba(255,255,255,.07); overflow: hidden;
   }
   .tile {
@@ -50,8 +50,31 @@
   .tile.warning { background: linear-gradient(160deg, #e9a820, #c07f10); border-color: #ffd97a; color: #221a00; box-shadow: 0 4px 14px rgba(233,168,32,.35); }
   .tile.selected { outline: 3px solid var(--blue); outline-offset: 2px; }
 
+  .layers { display: flex; gap: 6px; margin: 8px 0 10px; flex-wrap: wrap; }
+  .layer {
+    border: 1px solid rgba(255,255,255,.12); background: var(--card);
+    color: var(--text); border-radius: 999px; padding: 7px 13px;
+    font-size: 11.5px; font-weight: 700; cursor: pointer; font-family: inherit;
+  }
+  .layer.active { background: var(--blue); border-color: var(--blue); }
+
   .legend { display: flex; gap: 14px; font-size: 11px; color: var(--muted); margin-bottom: 12px; }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 5px; vertical-align: -1px; }
+
+  .chart-card {
+    background: var(--card); border-radius: 16px; padding: 14px;
+    border: 1px solid rgba(255,255,255,.07); margin-bottom: 14px;
+  }
+  .chart-card h3 { font-size: 13.5px; margin-bottom: 12px; }
+  .chart { display: flex; align-items: flex-end; gap: 3px; height: 90px; direction: ltr; }
+  .bar { flex: 1; background: linear-gradient(180deg, var(--red), rgba(230,57,70,.35)); border-radius: 3px 3px 0 0; min-height: 2px; }
+  .chart-labels { display: flex; justify-content: space-between; font-size: 9px; color: var(--muted); margin-top: 5px; direction: ltr; }
+  .top { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .top-item {
+    background: var(--card2); border-radius: 999px; padding: 5px 11px;
+    font-size: 10.5px; font-weight: 700;
+  }
+  .top-item b { color: var(--red); margin-right: 4px; }
 
   h2 { font-size: 15px; margin: 4px 0 10px; display: flex; justify-content: space-between; align-items: center; }
   .chip {
@@ -88,12 +111,26 @@
   <div class="stat blue"><b id="s-news">–</b><span>خبر ثبت‌شده</span></div>
 </div>
 
+<div class="layers" id="layers">
+  <button class="layer active" data-layer="all">همه</button>
+  <button class="layer" data-layer="madrasa">📚 مدارس</button>
+  <button class="layer" data-layer="daneshgah">🎓 دانشگاه‌ها</button>
+  <button class="layer" data-layer="edari">🏛 اداره‌ها</button>
+</div>
+
 <div class="map-wrap" id="map"></div>
 
 <div class="legend">
   <div><span class="dot" style="background:#e63946"></span>تعطیل</div>
   <div><span class="dot" style="background:#e9a820"></span>هشدار / خبر اخیر</div>
   <div><span class="dot" style="background:rgba(255,255,255,.18)"></span>عادی</div>
+</div>
+
+<div class="chart-card">
+  <h3>📊 تعطیلی‌های ۳۰ روز اخیر</h3>
+  <div class="chart" id="chart"></div>
+  <div class="chart-labels"><span>۳۰ روز پیش</span><span>امروز</span></div>
+  <div class="top" id="top"></div>
 </div>
 
 <h2>📰 آخرین اخبار <span class="updated" id="filter-label"></span></h2>
@@ -108,17 +145,21 @@
 const tg = window.Telegram ? window.Telegram.WebApp : null;
 if (tg) { tg.ready(); tg.expand(); }
 
-const DATA_URL = 'data.json'; // همان میزبان (GitHub Pages) — بدون نیاز به CORS
-let DATA = null, selectedProv = null;
+const DATA_URL = 'data.json?t=';
+let DATA = null, selectedProv = null, layer = 'all';
 
 const CHIP = { closure: ['red', '🔴 تعطیلی'], open: ['green', '✅ دایر/بازگشایی'] };
+const CAT = { madrasa: '📚 مدارس', daneshgah: '🎓 دانشگاه', edari: '🏛 اداره', other: '🏢 سایر' };
 
 function fmtTime(ts) {
   if (!ts) return '';
   try {
-    const d = new Date(ts);
-    return d.toLocaleString('fa-IR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return new Date(ts).toLocaleString('fa-IR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
   } catch (e) { return ts; }
+}
+
+function tileStatus(p) {
+  return layer === 'all' ? p.status : ((p.layers || {})[layer] || 'none');
 }
 
 function render() {
@@ -132,16 +173,29 @@ function render() {
   map.innerHTML = '';
   for (const p of DATA.provinces) {
     const t = document.createElement('div');
-    t.className = 'tile ' + p.status + (selectedProv === p.key ? ' selected' : '');
+    t.className = 'tile ' + tileStatus(p) + (selectedProv === p.key ? ' selected' : '');
     t.style.left = (p.x * 12.5 + 0.6) + '%';
     t.style.top = (p.y * 20 + 1.2) + '%';
     t.textContent = p.name;
-    t.onclick = () => {
-      selectedProv = (selectedProv === p.key) ? null : p.key;
-      render();
-    };
+    t.onclick = () => { selectedProv = (selectedProv === p.key) ? null : p.key; render(); };
     map.appendChild(t);
   }
+
+  // نمودار ۳۰ روز
+  const chart = document.getElementById('chart');
+  chart.innerHTML = '';
+  const max = Math.max(1, ...(DATA.chart || []).map(c => c.count));
+  for (const c of (DATA.chart || [])) {
+    const bar = document.createElement('div');
+    bar.className = 'bar';
+    bar.style.height = Math.max(2, (c.count / max) * 100) + '%';
+    bar.title = c.date + ': ' + c.count;
+    chart.appendChild(bar);
+  }
+
+  // استان‌های پرتکرار
+  const top = document.getElementById('top');
+  top.innerHTML = (DATA.top || []).map(t => `<div class="top-item">${t.name}<b>${t.count}</b></div>`).join('');
 
   const list = document.getElementById('list');
   let items = DATA.news || [];
@@ -164,23 +218,39 @@ function render() {
     const [cls, label] = CHIP[n.kind] || CHIP.closure;
     const div = document.createElement('div');
     div.className = 'news';
+    const catTag = n.category && n.category !== 'other' ? `<span class="chip amber">${CAT[n.category] || ''}</span>` : '';
+    const cityTag = (n.cities || []).length ? `<span>🏙️ ${(n.cities || []).join('، ')}</span>` : '';
     div.innerHTML =
-      `<div><span class="chip ${cls}">${label}</span></div>` +
+      `<div><span class="chip ${cls}">${label}</span>${catTag}</div>` +
       `<div class="t">${n.title || n.text}</div>` +
-      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>` +
+      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>${cityTag}` +
       `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>`;
     if (n.url) div.onclick = () => { if (tg) tg.openLink(n.url); else window.open(n.url); };
     list.appendChild(div);
   }
 }
 
-fetch(DATA_URL + '?t=' + Date.now())
-  .then(r => r.json())
-  .then(d => { DATA = d; render(); })
-  .catch(() => {
-    document.getElementById('list').className = 'empty';
-    document.getElementById('list').textContent = 'خطا در دریافت داده‌ها — دوباره تلاش کن.';
-  });
+async function loadData() {
+  const r = await fetch(DATA_URL + Date.now());
+  DATA = await r.json();
+  render();
+}
+
+document.getElementById('layers').addEventListener('click', (e) => {
+  const btn = e.target.closest('.layer');
+  if (!btn) return;
+  layer = btn.dataset.layer;
+  document.querySelectorAll('.layer').forEach(b => b.classList.toggle('active', b === btn));
+  render();
+});
+
+// رفرش زنده هر ۶۰ ثانیه
+setInterval(() => { if (document.visibilityState === 'visible') loadData().catch(() => {}); }, 60000);
+
+loadData().catch(() => {
+  document.getElementById('list').className = 'empty';
+  document.getElementById('list').textContent = 'خطا در دریافت داده‌ها — دوباره تلاش کن.';
+});
 </script>
 </body>
 </html>

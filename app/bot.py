@@ -56,7 +56,9 @@ _pending: dict[int, set[str]] = {}
 COMMANDS = [
     BotCommand(command="start", description="عضویت و شروع دریافت اعلان‌ها"),
     BotCommand(command="myregion", description="انتخاب استان‌های من"),
+    BotCommand(command="mycity", description="انتخاب شهر من (فیلتر شهری)"),
     BotCommand(command="latest", description="آخرین اخبار تعطیلی"),
+    BotCommand(command="tomorrow", description="وضعیت فردا/امروز"),
     BotCommand(command="stop", description="لغو اشتراک اعلان‌ها"),
     BotCommand(command="help", description="راهنما"),
 ]
@@ -83,7 +85,9 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 <b>🔹 دستورهای اصلی</b>
 <code>/start</code> — عضویت و فعال‌سازی اعلان‌ها
 <code>/myregion</code> — 📍 انتخاب استان‌های مورد نظرت
+<code>/mycity نام شهر</code> — 🏙️ اعلان فقط برای شهر خودت (مثلاً: <code>/mycity نیشابور</code>)
 <code>/latest</code> — 📰 آخرین اخبار ثبت‌شده
+<code>/tomorrow</code> — 🔮 وضعیت فردا/امروز بر اساس فیلتر شما
 <code>/stop</code> — 🔕 توقف اعلان‌ها
 
 <b>🔹 نقشهٔ زندهٔ تعطیلی</b>
@@ -105,7 +109,8 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 
 MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all", style="success")],
-    [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest", style="primary")],
+    [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest", style="primary"),
+     InlineKeyboardButton(text="🔮 وضعیت فردا", callback_data="tomorrow")],
     [InlineKeyboardButton(text="🗺️ نقشهٔ تعطیلی ایران",
                           web_app=WebAppInfo(url=MINIAPP_URL))],
     [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open"),
@@ -301,6 +306,70 @@ async def cb_latest(callback: CallbackQuery, db):
     except Exception:
         await callback.message.answer(await _latest_text(db))
     await callback.answer()
+
+
+async def _status_text(db, user_id: int) -> str:
+    from .digest import build_status
+
+    user = await db.get_user(user_id)
+    prov = set()
+    if user and user["provinces"] not in ("all", ""):
+        prov = set(p for p in user["provinces"].split(",") if p)
+    city_raw = await db.get_setting(f"cities:{user_id}") or ""
+    cities = set(c.strip() for c in city_raw.split(",") if c.strip())
+    rows = await db.recent_news(50)
+    return build_status(rows, prov, cities)
+
+
+@router.message(Command("tomorrow"))
+async def cmd_tomorrow(message: Message, db):
+    from .digest import STATUS_KB
+
+    await message.answer(await _status_text(db, message.from_user.id),
+                         reply_markup=STATUS_KB)
+
+
+@router.callback_query(F.data == "tomorrow")
+async def cb_tomorrow(callback: CallbackQuery, db):
+    from .digest import STATUS_KB
+
+    text = await _status_text(db, callback.from_user.id)
+    try:
+        await callback.message.edit_text(text, reply_markup=STATUS_KB)
+    except Exception:
+        await callback.message.answer(text, reply_markup=STATUS_KB)
+    await callback.answer()
+
+
+@router.message(Command("mycity"))
+async def cmd_mycity(message: Message, command: CommandObject, db):
+    from .provinces import CITY_TO_PROVINCE
+
+    uid = message.from_user.id
+    args = (command.args or "").replace("،", ",")
+    if not args.strip():
+        current = await db.get_setting(f"cities:{uid}") or ""
+        cur = [c for c in current.split(",") if c]
+        await message.answer(
+            "🏙️ <b>شهرهای من</b>\n\n"
+            f"وضعیت فعلی: <b>{html.escape('، '.join(cur) if cur else 'تنظیم نشده')}</b>\n\n"
+            "برای انتخاب شهر، نام آن را بفرست:\n"
+            "<code>/mycity نیشابور</code> یا چندتایی: <code>/mycity مشهد، نیشابور</code>\n\n"
+            "💡 با انتخاب شهر، فقط اخبار همان شهر (و استان‌های انتخابی) برایت ارسال می‌شود.")
+        return
+    names = [a.strip() for a in args.split(",") if a.strip()]
+    valid = [n for n in names if n in CITY_TO_PROVINCE]
+    invalid = [n for n in names if n not in CITY_TO_PROVINCE]
+    await db.set_setting(f"cities:{uid}", ",".join(valid))
+    parts = [f"✅ <b>شهرها ذخیره شد:</b> {html.escape('، '.join(valid)) if valid else 'خالی'}"]
+    if invalid:
+        parts.append(f"⚠️ ناشناخته: {html.escape('، '.join(invalid))}")
+    parts.append("\nبرای تغییر: /mycity | حذف همه: <code>/mycity پاک</code>")
+    if valid == ["پاک"] or args.strip() == "پاک":
+        await db.set_setting(f"cities:{uid}", "")
+        await message.answer("🗑️ فیلتر شهری پاک شد.")
+        return
+    await message.answer("\n".join(parts))
 
 
 @router.message(Command("stop"))

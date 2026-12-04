@@ -7,7 +7,8 @@ import re
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 
-from .provinces import detect_provinces, province_label
+from .provinces import detect_provinces
+from .provinces import detect_cities as _detect_cities, province_label
 
 log = logging.getLogger(__name__)
 
@@ -100,12 +101,27 @@ class NewsItem:
     title: str = ""
     kind: str = "closure"          # closure | open
     provinces: list[str] = field(default_factory=list)
+    cities: list[str] = field(default_factory=list)
+    category: str = "other"        # madrasa | daneshgah | edari | other
     score: int = 0
     hash: str = ""
 
     @property
     def label(self) -> str:
         return "🔴 اعلام تعطیلی" if self.kind == "closure" else "✅ وضعیت دایر / بازگشایی"
+
+
+def detect_category(text: str) -> str:
+    """دستهٔ خبر: مدارس / دانشگاه‌ها / ادارات / سایر."""
+    import re as _re
+
+    if _re.search(r"مدارس|مدرسه|آموزش‌وپرورش|آموزش و پرورش|ابتدایی|متوسطه|پیش‌دبستانی|دبستان|دبیرستان", text):
+        return "madrasa"
+    if _re.search(r"دانشگاه|آموزش‌عالی|دانشکده|دانشجو|پردیس", text):
+        return "daneshgah"
+    if _re.search(r"ادارات|اداره|کارکنان دولت|دولتی|استانداری|فرمانداری|بانک", text):
+        return "edari"
+    return "other"
 
 
 def extract(text: str, source: str = "", url: str = "", title: str = "") -> NewsItem | None:
@@ -143,6 +159,8 @@ def extract(text: str, source: str = "", url: str = "", title: str = "") -> News
         title=title.strip(),
         kind=kind,
         provinces=provinces,
+        cities=[c for c, _p in _detect_cities(mtext)],
+        category=detect_category(mtext),
         score=score,
         hash=text_hash(f"{title}\n{text}"),
     )

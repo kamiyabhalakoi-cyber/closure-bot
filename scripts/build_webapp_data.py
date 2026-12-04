@@ -12,7 +12,8 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from app.provinces import PROVINCE_NAMES  # noqa: E402
+from app.extractor import detect_category  # noqa: E402
+from app.provinces import PROVINCE_NAMES, detect_cities  # noqa: E402
 
 TEHRAN = ZoneInfo("Asia/Tehran")
 
@@ -30,6 +31,8 @@ LAYOUT = {
     "khuzestan": (2, 4), "bushehr": (3, 4), "hormozgan": (5, 4),
 }
 
+LAYERS = ("madrasa", "daneshgah", "edari")
+
 
 def main() -> None:
     db_path = os.path.join(ROOT, "data", "bot.db")
@@ -39,28 +42,44 @@ def main() -> None:
     else:
         con = sqlite3.connect(db_path)
         con.row_factory = sqlite3.Row
-        rows = con.execute("SELECT * FROM news ORDER BY id DESC LIMIT 50").fetchall()
+        rows = con.execute("SELECT * FROM news ORDER BY id DESC LIMIT 200").fetchall()
         con.close()
 
     week_ago = (datetime.now(TEHRAN) - timedelta(days=7)).isoformat()
     prov_status: dict[str, str] = {k: "none" for k in PROVINCE_NAMES}
+    layer_status: dict[str, dict[str, str]] = {
+        c: {k: "none" for k in PROVINCE_NAMES} for c in LAYERS}
     prov_count: dict[str, int] = {k: 0 for k in PROVINCE_NAMES}
+    daily: dict[str, int] = {}
 
     news_out = []
     for r in rows:
+        text = r["text"] or ""
+        cat = detect_category(text)
         keys = [p for p in (r["provinces"] or "").split(",") if p in PROVINCE_NAMES]
+        recent_closure = r["kind"] == "closure" and (r["ts"] or "") >= week_ago
         for k in keys:
             prov_count[k] += 1
-            if r["kind"] == "closure" and (r["ts"] or "") >= week_ago:
+            if recent_closure:
                 prov_status[k] = "closed"
+                if cat in layer_status:
+                    layer_status[cat][k] = "closed"
             elif prov_status[k] == "none":
                 prov_status[k] = "warning"
+                if cat in layer_status and layer_status[cat][k] == "none":
+                    layer_status[cat][k] = "warning"
+        if r["kind"] == "closure":
+            day = (r["ts"] or "")[:10]
+            if day:
+                daily[day] = daily.get(day, 0) + 1
         news_out.append({
-            "title": (r["title"] or r["text"] or "")[:120],
-            "text": (r["text"] or "")[:220],
+            "title": (r["title"] or text)[:120],
+            "text": text[:220],
             "url": r["url"] or "",
             "source": r["source"] or "",
             "kind": r["kind"] or "closure",
+            "category": cat,
+            "cities": [c for c, _p in detect_cities(text)][:4],
             "provinces": [PROVINCE_NAMES.get(k, k) for k in keys],
             "province_keys": keys,
             "ts": r["ts"] or "",
@@ -72,12 +91,23 @@ def main() -> None:
         provinces_out.append({
             "key": k, "name": name, "x": x, "y": y,
             "status": prov_status[k], "count": prov_count[k],
+            "layers": {c: layer_status[c][k] for c in LAYERS},
         })
+
+    chart = []
+    for i in range(29, -1, -1):
+        d = (datetime.now(TEHRAN) - timedelta(days=i)).date().isoformat()
+        chart.append({"date": d, "count": daily.get(d, 0)})
+
+    top = [{"name": PROVINCE_NAMES[k], "count": c}
+           for k, c in sorted(prov_count.items(), key=lambda kv: -kv[1])[:8] if c]
 
     payload = {
         "updated": datetime.now(TEHRAN).isoformat(),
         "provinces": provinces_out,
         "news": news_out[:30],
+        "chart": chart,
+        "top": top,
         "stats": {
             "closed": sum(1 for p in provinces_out if p["status"] == "closed"),
             "warning": sum(1 for p in provinces_out if p["status"] == "warning"),

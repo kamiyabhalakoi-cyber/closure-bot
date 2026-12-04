@@ -125,3 +125,26 @@ def province_label(keys: list[str]) -> str:
     if not keys:
         return "سراسر کشور"
     return "، ".join(PROVINCE_NAMES.get(k, k) for k in keys)
+
+
+# نقشهٔ شهر -> استان (از کلیدواژه‌ها؛ نام خود استان حذف می‌شود)
+CITY_TO_PROVINCE: dict[str, str] = {}
+for _k, (_n, _kws) in PROVINCES.items():
+    for _kw in _kws:
+        if _kw != _n and _kw not in CITY_TO_PROVINCE:
+            CITY_TO_PROVINCE[_kw] = _k
+
+
+def detect_cities(text: str) -> list[tuple[str, str]]:
+    """شهرهای ذکرشده در متن: لیست (نام شهر، کلید استان)."""
+    import re as _re
+
+    found: list[tuple[str, str]] = []
+    for city, prov in CITY_TO_PROVINCE.items():
+        if _re.search(r"(?<![\wآ-ی])" + _re.escape(city) + r"(?![\wآ-ی])", text):
+            found.append((city, prov))
+    return found
+
+
+def city_label(cities: list[str]) -> str:
+    return "، ".join(cities) if cities else ""

@@ -13,11 +13,13 @@ log = logging.getLogger(__name__)
 
 
 class NewsPipeline:
-    def __init__(self, bot: Bot, db: Database, broadcast_on_first: bool = False):
+    def __init__(self, bot: Bot, db: Database, broadcast_on_first: bool = False,
+                 channel: str = ""):
         self.bot = bot
         self.db = db
         self.deduper = Deduper()
         self.broadcast_on_first = broadcast_on_first
+        self.channel = channel
 
     async def handle(self, text: str, source: str = "", url: str = "",
                      title: str = "", force: bool = False,
@@ -45,5 +47,6 @@ class NewsPipeline:
             news_id = row["id"] if row else 0
         self.deduper.remember(item)
         if broadcast or force:
-            await deliver(self.bot, self.db, item, news_id)
+            await deliver(self.bot, self.db, item, news_id,
+                          channel=self.channel or None)
         return item

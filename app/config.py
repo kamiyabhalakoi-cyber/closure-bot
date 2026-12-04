@@ -23,6 +23,8 @@ class Config:
     web_poll_interval: int = 120
     broadcast_on_first_run: bool = False
     log_level: str = "INFO"
+    news_channel: str = ""          # نام کاربری کانال رسمی اخبار (مثلاً @akhbaretatil)
+    digest_hour: int = 20           # ساعت ارسال خلاصهٔ شامگاهی (به وقت تهران)
 
     @classmethod
     def load(cls) -> "Config":
@@ -57,6 +59,8 @@ class Config:
                 "BROADCAST_ON_FIRST_RUN", "false"
             ).strip().lower() in ("1", "true", "yes"),
             log_level=os.environ.get("LOG_LEVEL", "INFO").strip().upper(),
+            news_channel=os.environ.get("NEWS_CHANNEL", "@akhbare_tatili_iran_news").strip(),
+            digest_hour=int(os.environ.get("DIGEST_HOUR", "20") or 20),
         )
 
 

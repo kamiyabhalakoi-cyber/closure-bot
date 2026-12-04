@@ -86,6 +86,25 @@ def main() -> int:
          "rel_time_fa: زمان نسبی"),
         (png[:8] == b"\x89PNG\r\n\x1a\n" and len(png) > 10000, "cardgen: خروجی PNG"),
     ]
+
+    # --- شهر + دسته‌بندی + وضعیت ---
+    from app.digest import build_status
+    from app.extractor import detect_category
+    from app.provinces import CITY_TO_PROVINCE, detect_cities
+
+    fake_rows = [
+        {"provinces": "tehran", "text": "فردا مدارس تهران تعطیل است", "kind": "closure", "title": "تعطیلی مدارس تهران"},
+    ]
+    st = build_status(fake_rows, {"tehran"}, set())
+    extra += [
+        (detect_category("فردا مدارس مشهد تعطیل است") == "madrasa"
+         and detect_category("دانشگاه شیراز غیرحضوری شد") == "daneshgah"
+         and detect_category("ادارات خوزستان فردا تعطیل") == "edari", "detect_category"),
+        (any(c == "نیشابور" for c, _p in detect_cities("مدارس نیشابور فردا تعطیل است")),
+         "detect_cities: تشخیص شهر"),
+        (CITY_TO_PROVINCE.get("کرج") == "alborz", "CITY_TO_PROVINCE: نقشهٔ شهر"),
+        ("تعطیلی مدارس تهران" in st and "🔴" in st, "build_status: وضعیت فردا"),
+    ]
     for got, name in extra:
         status = "✅" if got else "❌"
         if got:

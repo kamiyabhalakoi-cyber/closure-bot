@@ -38,6 +38,10 @@ CREATE TABLE IF NOT EXISTS channels (
     username TEXT PRIMARY KEY,
     added_at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS settings (
+    key   TEXT PRIMARY KEY,
+    value TEXT
+);
 """
 
 
@@ -128,6 +132,17 @@ class Database:
             "SELECT * FROM news ORDER BY id DESC LIMIT ?", (limit,)
         )
         return await cur.fetchall()
+
+    async def get_setting(self, key: str) -> str | None:
+        cur = await self.db.execute(
+            "SELECT value FROM settings WHERE key = ?", (key,))
+        row = await cur.fetchone()
+        return row["value"] if row else None
+
+    async def set_setting(self, key: str, value: str) -> None:
+        await self.db.execute(
+            "INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)", (key, value))
+        await self.db.commit()
 
     async def mark_sent(self, user_id: int, news_id: int) -> None:
         await self.db.execute(

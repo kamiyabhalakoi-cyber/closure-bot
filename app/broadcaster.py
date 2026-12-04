@@ -17,7 +17,7 @@ from aiogram.exceptions import (
 from aiogram.types import BufferedInputFile
 
 from .db import Database
-from .extractor import NewsItem
+from .extractor import NewsItem, detect_category
 from .provinces import province_label
 
 log = logging.getLogger(__name__)
@@ -25,6 +25,13 @@ log = logging.getLogger(__name__)
 TEHRAN = ZoneInfo("Asia/Tehran")
 MAX_LEN = 4000
 _DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+
+CATEGORY_LABEL = {
+    "madrasa": "📚 مدارس",
+    "daneshgah": "🎓 دانشگاه‌ها",
+    "edari": "🏛 ادارات",
+    "other": "",
+}
 
 
 def to_fa_digits(s: str) -> str:
@@ -94,6 +101,11 @@ def format_news(item: NewsItem, ts: str = "") -> str:
 
     rel = rel_time_fa(ts) if ts else ""
     meta = [f"📍 <b>استان:</b> {html.escape(province_label(item.provinces))}"]
+    if item.cities:
+        meta.insert(0, f"🏙️ <b>شهر:</b> {html.escape('، '.join(item.cities[:4]))}")
+    cat = CATEGORY_LABEL.get(item.category, "")
+    if cat:
+        meta.insert(0, f"🗂 <b>نوع:</b> {cat}")
     clock = f"🕐 <b>ساعت:</b> {_fmt_time()}"
     if rel:
         clock += f" — {rel}"
@@ -154,29 +166,48 @@ def make_news_card(item: NewsItem, ts: str = "") -> bytes | None:
         return None
 
 
-def _user_matches(user_provinces: str, item: NewsItem) -> bool:
-    if user_provinces == "all":
+def _user_matches(user_provinces: str, user_cities: set[str], item: NewsItem) -> bool:
+    if user_provinces == "all" and not user_cities:
         return True
     # خبر سراسری (بدون استان مشخص) به همه می‌رسد
     if not item.provinces:
         return True
     selected = set(p for p in user_provinces.split(",") if p)
-    return bool(selected & set(item.provinces))
+    if selected & set(item.provinces):
+        return True
+    if user_cities and (user_cities & set(item.cities or [])):
+        return True
+    return False
 
 
 async def deliver(bot: Bot, db: Database, item: NewsItem, news_id: int,
-                  only_user: int | None = None, ts: str = "") -> int:
+                  only_user: int | None = None, ts: str = "",
+                  channel: str | None = None) -> int:
     """خبر را برای مشترکان واجد شرایط می‌فرستد (کارت تصویری برای تعطیلی)؛ تعداد ارسال موفق."""
     text = format_news(item, ts)
     caption = format_news_caption(item, ts)
     card = make_news_card(item, ts) if item.kind == "closure" else None
+
+    # ارسال به کانال رسمی اخبار (در صورت تنظیم)
+    if channel and only_user is None:
+        try:
+            if card:
+                await bot.send_photo(channel, BufferedInputFile(card, filename="news.png"),
+                                     caption=caption, parse_mode="HTML")
+            else:
+                await bot.send_message(channel, text, parse_mode="HTML")
+        except Exception as e:  # noqa: BLE001
+            log.warning("channel post failed: %s", e)
+
     users = await db.get_active_users()
     sent = 0
     for u in users:
         uid = u["user_id"]
         if only_user is not None and uid != only_user:
             continue
-        if not _user_matches(u["provinces"], item):
+        city_raw = await db.get_setting(f"cities:{uid}") or ""
+        user_cities = set(c.strip() for c in city_raw.split(",") if c.strip())
+        if not _user_matches(u["provinces"], user_cities, item):
             continue
         if card:
             ok = await _send_photo_safe(bot, uid, card, caption)
