@@ -12,9 +12,10 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from app.extractor import classify_reliability, detect_category  # noqa: E402
+from app.extractor import classify_reliability, detect_category, detect_effect, detect_levels  # noqa: E402
 from app.geo import PROVINCE_CENTERS  # noqa: E402
 from app.provinces import PROVINCE_NAMES, detect_cities  # noqa: E402
+from app.weather import fetch_weather_sync  # noqa: E402
 
 TEHRAN = ZoneInfo("Asia/Tehran")
 
@@ -97,6 +98,8 @@ def main() -> None:
             "kind": r["kind"] or "closure",
             "category": cat,
             "reliability": classify_reliability(text),
+            "levels": detect_levels(text),
+            "effect": detect_effect(text),
             "votes_ok": votes.get(r["id"], (0, 0))[0],
             "votes_no": votes.get(r["id"], (0, 0))[1],
             "cities": [c for c, _p in detect_cities(text)][:4],
@@ -122,10 +125,16 @@ def main() -> None:
     top = [{"name": PROVINCE_NAMES[k], "count": c}
            for k, c in sorted(prov_count.items(), key=lambda kv: -kv[1])[:8] if c]
 
+    weather = fetch_weather_sync()
+    for p in provinces_out:
+        w = weather.get(p["key"], {})
+        p["weather"] = {"risk": w.get("risk", "low"), "reason": w.get("reason", "")}
+
     payload = {
         "updated": datetime.now(TEHRAN).isoformat(),
         "provinces": provinces_out,
         "centers": {k: list(v) for k, v in PROVINCE_CENTERS.items()},
+        "weather": weather,
         "news": news_out[:50],
         "chart": chart,
         "top": top,

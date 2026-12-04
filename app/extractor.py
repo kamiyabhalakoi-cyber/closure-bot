@@ -104,6 +104,8 @@ class NewsItem:
     cities: list[str] = field(default_factory=list)
     category: str = "other"        # madrasa | daneshgah | edari | other
     reliability: str = "unverified"  # confirmed | rumor | denied | unverified
+    levels: list[str] = field(default_factory=list)   # pre|elem|middle|high
+    effect: list[str] = field(default_factory=list)   # تاریخ/روز اثر خبر
     score: int = 0
     hash: str = ""
 
@@ -123,6 +125,54 @@ def detect_category(text: str) -> str:
     if _re.search(r"ادارات|اداره|کارکنان دولت|دولتی|استانداری|فرمانداری|بانک", text):
         return "edari"
     return "other"
+
+
+def detect_levels(text: str) -> list[str]:
+    """مقاطع تحصیلی ذکرشده: pre|elem|middle|high."""
+    import re as _re
+
+    out: list[str] = []
+    if _re.search(r"پیش‌دبستانی|پیش دبستانی|کودکستان|مهدکودک", text):
+        out.append("pre")
+    if _re.search(r"ابتدایی|دبستان", text):
+        out.append("elem")
+    if _re.search(r"متوسطهٔ اول|متوسطه اول|راهنمایی", text):
+        out.append("middle")
+    if _re.search(r"متوسطهٔ دوم|متوسطه دوم|دبیرستان|هنرستان", text):
+        out.append("high")
+    return out
+
+
+_WEEKDAYS = ["شنبه", "یکشنبه", "دوشنبه", "سه‌شنبه", "سه شنبه", "چهارشنبه", "پنجشنبه", "جمعه"]
+_MONTHS = ["فروردین", "اردیبهشت", "خرداد", "تیر", "مرداد", "شهریور",
+           "مهر", "آبان", "آذر", "دی", "بهمن", "اسفند"]
+
+
+def detect_effect(text: str) -> list[str]:
+    """روز/تاریخ اثر خبر: فردا، شنبه، ۱۵ آذر، آخر هفته و…"""
+    import re as _re
+
+    found: list[str] = []
+
+    def add(x: str) -> None:
+        x = x.replace("سه شنبه", "سه‌شنبه")
+        if x not in found:
+            found.append(x)
+
+    if "پس‌فردا" in text or "پس فردا" in text:
+        add("پس‌فردا")
+    if "فردا" in text:
+        add("فردا")
+    if "امروز" in text:
+        add("امروز")
+    if "آخر هفته" in text or "آخر هفته" in text:
+        add("آخر هفته")
+    for wd in _WEEKDAYS:
+        if wd in text:
+            add(wd)
+    for m in _re.finditer(r"(۱[۰-۹]|[۱-۹]|۲[۰-۹]|۳[۰۱])\s*(" + "|".join(_MONTHS) + r")", text):
+        add(f"{m.group(1)} {m.group(2)}")
+    return found[:3]
 
 
 def classify_reliability(text: str) -> str:
@@ -176,6 +226,8 @@ def extract(text: str, source: str = "", url: str = "", title: str = "") -> News
         cities=[c for c, _p in _detect_cities(mtext)],
         category=detect_category(mtext),
         reliability=classify_reliability(mtext),
+        levels=detect_levels(mtext),
+        effect=detect_effect(mtext),
         score=score,
         hash=text_hash(f"{title}\n{text}"),
     )

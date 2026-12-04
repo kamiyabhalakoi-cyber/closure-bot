@@ -106,6 +106,14 @@ def format_news(item: NewsItem, ts: str = "") -> str:
 
     rel = rel_time_fa(ts) if ts else ""
     meta = [f"📍 <b>استان:</b> {html.escape(province_label(item.provinces))}"]
+    if getattr(item, "effect", None):
+        meta.insert(0, f"🗓️ <b>تاریخ اثر:</b> {html.escape('، '.join(item.effect))}")
+    if getattr(item, "levels", None):
+        from .extractor import detect_levels  # noqa: F401
+
+        _lv = {"pre": "پیش‌دبستانی", "elem": "ابتدایی", "middle": "متوسطهٔ اول",
+               "high": "متوسطهٔ دوم"}
+        meta.insert(0, f"🎓 <b>مقاطع:</b> {html.escape('، '.join(_lv.get(l, l) for l in item.levels))}")
     if item.cities:
         meta.insert(0, f"🏙️ <b>شهر:</b> {html.escape('، '.join(item.cities[:4]))}")
     cat = CATEGORY_LABEL.get(item.category, "")

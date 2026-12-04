@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>نقشهٔ تعطیلی ایران 🛑</title>
+<meta name="theme-color" content="#0d1b2a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="map.js"></script>
 <style>
   :root {
     --bg: #0d1b2a; --card: #1b263b; --card2: #22304a;
@@ -49,6 +53,13 @@
   .tile.closed { background: linear-gradient(160deg, #e63946, #b22234); border-color: #ff8b93; box-shadow: 0 4px 14px rgba(230,57,70,.45); }
   .tile.warning { background: linear-gradient(160deg, #e9a820, #c07f10); border-color: #ffd97a; color: #221a00; box-shadow: 0 4px 14px rgba(233,168,32,.35); }
   .tile.selected { outline: 3px solid var(--blue); outline-offset: 2px; }
+  #iran-svg { width: 100%; height: 100%; display: block; }
+  .pv { fill: rgba(255,255,255,.07); stroke: rgba(255,255,255,.3); stroke-width: .07; cursor: pointer; transition: fill .15s; }
+  .pv:active { filter: brightness(1.3); }
+  .pv.closed { fill: #e63946; stroke: #ff8b93; }
+  .pv.warning { fill: #e9a820; stroke: #ffd97a; }
+  .pv.selected { stroke: var(--blue); stroke-width: .22; }
+  .pv.wx { stroke-dasharray: .3 .18; stroke: #7fd4ff; stroke-width: .14; }
 
   .layers { display: flex; gap: 6px; margin: 8px 0 10px; flex-wrap: wrap; }
   .layer {
@@ -120,6 +131,13 @@
   <button class="layer" data-layer="edari">🏛 اداره‌ها</button>
   <button class="layer" id="loc-btn">📍 مکان من</button>
 </div>
+<div class="layers" id="levels">
+  <button class="layer active" data-level="all">مقاطع: همه</button>
+  <button class="layer" data-level="pre">پیش‌دبستانی</button>
+  <button class="layer" data-level="elem">ابتدایی</button>
+  <button class="layer" data-level="middle">متوسطهٔ اول</button>
+  <button class="layer" data-level="high">متوسطهٔ دوم</button>
+</div>
 
 <div class="map-wrap" id="map"></div>
 
@@ -149,7 +167,7 @@ const tg = window.Telegram ? window.Telegram.WebApp : null;
 if (tg) { tg.ready(); tg.expand(); }
 
 const DATA_URL = 'data.json?t=';
-let DATA = null, selectedProv = null, layer = 'all';
+let DATA = null, selectedProv = null, layer = 'all', level = 'all';
 
 const CHIP = { closure: ['red', '🔴 تعطیلی'], open: ['green', '✅ دایر/بازگشایی'] };
 const CAT = { madrasa: '📚 مدارس', daneshgah: '🎓 دانشگاه', edari: '🏛 اداره', other: '🏢 سایر' };
@@ -173,15 +191,40 @@ function render() {
   document.getElementById('s-news').textContent = DATA.stats.total_news;
 
   const map = document.getElementById('map');
-  map.innerHTML = '';
-  for (const p of DATA.provinces) {
-    const t = document.createElement('div');
-    t.className = 'tile ' + tileStatus(p) + (selectedProv === p.key ? ' selected' : '');
-    t.style.left = (p.x * 12.5 + 0.6) + '%';
-    t.style.top = (p.y * 20 + 1.2) + '%';
-    t.textContent = p.name;
-    t.onclick = () => { selectedProv = (selectedProv === p.key) ? null : p.key; render(); };
-    map.appendChild(t);
+  if (window.IRAN_PATHS && window.IRAN_VIEWBOX) {
+    // نقشهٔ واقعی SVG
+    if (!map.dataset.svg) {
+      let paths = '';
+      for (const p of DATA.provinces) {
+        const d = window.IRAN_PATHS[p.key];
+        if (d) paths += `<path class="pv" id="pv-${p.key}" data-key="${p.key}" d="${d}"><title>${p.name}</title></path>`;
+      }
+      map.innerHTML = `<svg id="iran-svg" viewBox="${window.IRAN_VIEWBOX}" preserveAspectRatio="xMidYMid meet">${paths}</svg>`;
+      map.dataset.svg = '1';
+      map.querySelectorAll('path').forEach((el) => el.addEventListener('click', () => {
+        selectedProv = (selectedProv === el.dataset.key) ? null : el.dataset.key;
+        render();
+      }));
+    }
+    for (const p of DATA.provinces) {
+      const el = map.querySelector('#pv-' + CSS.escape(p.key));
+      if (!el) continue;
+      const st = tileStatus(p);
+      const wx = (p.weather && p.weather.risk !== 'low') ? ' wx' : '';
+      el.setAttribute('class', 'pv ' + st + wx + (selectedProv === p.key ? ' selected' : ''));
+    }
+  } else {
+    // نقشهٔ کاشی (پشتیبان)
+    map.innerHTML = '';
+    for (const p of DATA.provinces) {
+      const t = document.createElement('div');
+      t.className = 'tile ' + tileStatus(p) + (selectedProv === p.key ? ' selected' : '');
+      t.style.left = (p.x * 12.5 + 0.6) + '%';
+      t.style.top = (p.y * 20 + 1.2) + '%';
+      t.textContent = p.name;
+      t.onclick = () => { selectedProv = (selectedProv === p.key) ? null : p.key; render(); };
+      map.appendChild(t);
+    }
   }
 
   // نمودار ۳۰ روز
@@ -202,12 +245,22 @@ function render() {
 
   const list = document.getElementById('list');
   let items = DATA.news || [];
+  if (level !== 'all') {
+    items = items.filter(n => (n.levels || []).includes(level));
+  }
   if (selectedProv) {
     items = items.filter(n => (n.province_keys || []).includes(selectedProv));
     const p = DATA.provinces.find(x => x.key === selectedProv);
-    document.getElementById('filter-label').textContent = 'فیلتر: ' + (p ? p.name : '');
+    let label = 'فیلتر: ' + (p ? p.name : '');
+    if (p && p.weather && p.weather.risk !== 'low') {
+      label += ' | 🌤️ ' + (p.weather.reason || 'احتمال تعطیلی');
+    }
+    document.getElementById('filter-label').textContent = label;
   } else {
-    document.getElementById('filter-label').textContent = '(برای فیلتر، استان را بزن)';
+    const wxCount = (DATA.provinces || []).filter(p => p.weather && p.weather.risk === 'high').length;
+    document.getElementById('filter-label').textContent = wxCount
+      ? `🌤️ ${wxCount} استان در معرض احتمال تعطیلی فردا`
+      : '(برای فیلتر، استان را بزن)';
   }
 
   if (!items.length) {
@@ -239,13 +292,16 @@ function render() {
     div.className = 'news';
     const catTag = n.category && n.category !== 'other' ? `<span class="chip amber">${CAT[n.category] || ''}</span>` : '';
     const relTag = (n.reliability && n.reliability !== 'unverified') ? (REL[n.reliability] || '') : '';
+    const LV = { pre: 'پیش‌دبستانی', elem: 'ابتدایی', middle: 'متوسطهٔ اول', high: 'متوسطهٔ دوم' };
+    const lvTag = (n.levels || []).map(l => `<span class="chip green">🎓 ${LV[l] || l}</span>`).join('');
+    const effTag = (n.effect || []).length ? `<span>🗓️ ${(n.effect || []).join('، ')}</span>` : '';
     const cityTag = (n.cities || []).length ? `<span>🏙️ ${(n.cities || []).join('، ')}</span>` : '';
     const votes = (n.votes_ok || n.votes_no)
       ? `<div class="votes">✅ ${n.votes_ok || 0} رأی درست · ❌ ${n.votes_no || 0} رأی نادرست</div>` : '';
     div.innerHTML =
-      `<div><span class="chip ${cls}">${label}</span>${catTag}${relTag}</div>` +
+      `<div><span class="chip ${cls}">${label}</span>${catTag}${relTag}${lvTag}</div>` +
       `<div class="t">${n.title || n.text}</div>` +
-      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>${cityTag}` +
+      `<div class="m"><span>📍 ${(n.provinces || []).join('، ') || 'سراسر ایران'}</span>${cityTag}${effTag}` +
       `<span>🕐 ${fmtTime(n.ts)}</span>${n.source ? `<span>🗞 ${n.source}</span>` : ''}</div>${votes}`;
     if (n.url) div.onclick = () => { if (tg) tg.openLink(n.url); else window.open(n.url); };
     list.appendChild(div);
@@ -257,6 +313,14 @@ async function loadData() {
   DATA = await r.json();
   render();
 }
+
+document.getElementById('levels').addEventListener('click', (e) => {
+  const btn = e.target.closest('.layer');
+  if (!btn) return;
+  level = btn.dataset.level;
+  document.querySelectorAll('#levels .layer').forEach(b => b.classList.toggle('active', b === btn));
+  render();
+});
 
 document.getElementById('layers').addEventListener('click', (e) => {
   const btn = e.target.closest('.layer');

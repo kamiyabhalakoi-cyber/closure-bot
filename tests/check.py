@@ -114,6 +114,23 @@ def main() -> int:
         (detect_province_by_location(35.69, 51.39) == "tehran", "geo: تشخیص تهران"),
         (detect_province_by_location(36.30, 59.60) == "khorasan_razavi", "geo: مشهد"),
     ]
+
+    # --- مقاطع تحصیلی + تاریخ اثر + هواشناسی + نقشه ---
+    from app.extractor import detect_effect, detect_levels
+    from app.weather import assess_risk
+    _mjp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "map.js")
+    _mj = open(_mjp, encoding="utf-8").read() if os.path.exists(_mjp) else ""
+    extra += [
+        ("elem" in detect_levels("مدارس ابتدایی تهران تعطیل شد")
+         and "high" in detect_levels("دبیرستان‌های اصفهان تعطیل است"), "detect_levels: مقاطع"),
+        ("شنبه" in detect_effect("شنبه و یکشنبه مدارس تعطیل است")
+         and "فردا" in detect_effect("فردا مدارس تعطیل است")
+         and "۱۵ آذر" in detect_effect("۱۵ آذر مدارس تعطیل است"), "detect_effect: تاریخ اثر"),
+        (assess_risk(8, 2, -5, 40, 20)[0] == "high"
+         and assess_risk(0, 2, 5, 20, 160)[0] == "high"
+         and assess_risk(0, 0, 10, 20, 20)[0] == "low", "assess_risk: ریسک هواشناسی"),
+        ("window.IRAN_PATHS" in _mj and _mj.count(": 'M") == 31, "map.js: ۳۱ استان"),
+    ]
     for got, name in extra:
         status = "✅" if got else "❌"
         if got:

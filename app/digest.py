@@ -58,13 +58,31 @@ def _row_matches(row, provinces: set[str], cities: set[str]) -> bool:
     return False
 
 
-def build_status(rows, provinces: set[str], cities: set[str]) -> str:
+def build_status(rows, provinces: set[str], cities: set[str], weather=None) -> str:
     """وضعیت امروز/فردا بر اساس اخبار ۲۴ ساعت اخیر کاربر."""
+    from .provinces import PROVINCE_NAMES
+
     matched = [r for r in rows if _row_matches(r, provinces, cities)]
     closed = [r for r in matched if r["kind"] == "closure"]
     opened = [r for r in matched if r["kind"] != "closure"]
 
     parts = ["🔮 <b>وضعیت فردا / امروز</b>", ""]
+
+    # پیش‌بینی هواشناسی — احتمال تعطیلی پیش از اعلام رسمی
+    if weather:
+        risky = []
+        scope = provinces or {p for p, w in weather.items() if w.get("risk") in ("high", "medium")}
+        for p in sorted(scope):
+            w = weather.get(p)
+            if w and w.get("risk") in ("high", "medium") and w.get("reason"):
+                risky.append((p, w))
+        if risky:
+            parts.append("🌤️ <b>پیش‌بینی احتمال تعطیلی فردا:</b>")
+            for p, w in risky[:5]:
+                icon = "🔴" if w["risk"] == "high" else "🟡"
+                name = PROVINCE_NAMES.get(p, p)
+                parts.append(f"  {icon} {html.escape(name)}: {html.escape(w['reason'])}")
+            parts.append("")
     if closed:
         parts.append("🔴 <b>خبر تعطیلی:</b>")
         for r in closed[:5]:
@@ -87,10 +105,10 @@ def build_status(rows, provinces: set[str], cities: set[str]) -> str:
     return "\n".join(parts)
 
 
-def build_digest(rows, provinces: set[str], cities: set[str]) -> str:
+def build_digest(rows, provinces: set[str], cities: set[str], weather=None) -> str:
     """خلاصهٔ شامگاهی شخصی‌شده."""
     now = datetime.now(TEHRAN)
-    body = build_status(rows, provinces, cities)
+    body = build_status(rows, provinces, cities, weather)
     header = f"🌙 <b>خلاصهٔ شامگاهی {now.strftime('%Y/%m/%d')}</b>\nوضعیت فردا بر اساس پیگیری‌های شما:\n"
     return header + "\n" + body
 
@@ -105,13 +123,16 @@ async def maybe_send_daily_digest(bot: Bot, db: Database) -> int:
         return 0
     await db.set_setting(key, "1")
     rows = await db.recent_news(50)
+    from .weather import fetch_weather_async
+
+    weather = await fetch_weather_async()
     users = await db.get_active_users()
     sent = 0
     for u in users:
         prov = set(p for p in (u["provinces"] or "").split(",") if p)
         city_raw = await db.get_setting(f"cities:{u['user_id']}") or ""
         cities = set(c.strip() for c in city_raw.split(",") if c.strip())
-        text = build_digest(rows, prov, cities)
+        text = build_digest(rows, prov, cities, weather)
         try:
             await bot.send_message(u["user_id"], text, parse_mode="HTML",
                                    reply_markup=STATUS_KB)
@@ -133,13 +154,16 @@ async def maybe_send_morning(bot: Bot, db: Database) -> int:
         return 0
     await db.set_setting(key, "1")
     rows = await db.recent_news(50)
+    from .weather import fetch_weather_async
+
+    weather = await fetch_weather_async()
     users = await db.get_active_users()
     sent = 0
     for u in users:
         prov = set(p for p in (u["provinces"] or "").split(",") if p)
         city_raw = await db.get_setting(f"cities:{u['user_id']}") or ""
         cities = set(c.strip() for c in city_raw.split(",") if c.strip())
-        text = "☀️ <b>صبح بخیر!</b>\nوضعیت امروز شما:\n\n" + build_status(rows, prov, cities)
+        text = "☀️ <b>صبح بخیر!</b>\nوضعیت امروز شما:\n\n" + build_status(rows, prov, cities, weather)
         try:
             await bot.send_message(u["user_id"], text, parse_mode="HTML",
                                    reply_markup=STATUS_KB)
