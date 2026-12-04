@@ -65,7 +65,24 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
 
     log.info("telegram watcher started: %d channels -> %s", len(available), available)
 
-    @client.on(events.NewMessage(chats=channels))
+    # پر کردن شکاف بین نشست‌ها: آخرین پیام‌های هر کانال (ضدتکرار مانع ارسال تکراری است)
+    has_history = bool(await pipeline.db.recent_news(1))
+    backlog_broadcast = cfg.broadcast_on_first_run or has_history
+    for ch in available:
+        try:
+            for msg in await client.get_messages(ch, limit=10):
+                text = msg.raw_text or ""
+                if not text:
+                    continue
+                item = await pipeline.handle(text, source=f"کانال {ch}",
+                                             broadcast=backlog_broadcast)
+                if item is not None:
+                    log.info("tg backlog captured [@%s]: %s", ch,
+                             item.text[:70].replace("\n", " "))
+        except Exception:
+            log.warning("backlog fetch failed for %s", ch)
+
+    @client.on(events.NewMessage(chats=available))
     async def handler(event):  # noqa: ANN001, ANN202
         text = event.raw_text or ""
         if not text:
