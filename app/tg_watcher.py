@@ -20,6 +20,7 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
     """
     try:
         from telethon import TelegramClient, events
+        from telethon.errors import FloodWaitError
         from telethon.sessions import StringSession
     except ImportError:
         log.error("telethon نصب نشده؛ مانیتور کانال‌ها غیرفعال است (pip install telethon)")
@@ -31,14 +32,25 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
         return
 
     session_file = Path(cfg.tg_session + ".session")
+    string_file = Path(str(cfg.tg_session) + "_mtproto.txt")
     if session_file.exists():
         client = TelegramClient(cfg.tg_session, cfg.api_id, cfg.api_hash)
         await client.start()
         log.info("telegram watcher: user session loaded (%s)", session_file.name)
     else:
-        client = TelegramClient(StringSession(), cfg.api_id, cfg.api_hash)
-        await client.start(bot_token=cfg.bot_token)
-        log.info("telegram watcher: bot session via bot_token")
+        # سشن MTProto ذخیره می‌شود تا ورود فقط یک بار انجام شود (FloodWait نگیریم)
+        saved = string_file.read_text().strip() if string_file.exists() else ""
+        client = TelegramClient(StringSession(saved or ""), cfg.api_id, cfg.api_hash)
+        try:
+            await client.start(bot_token=cfg.bot_token)
+        except FloodWaitError as e:
+            log.warning("FloodWait: %s ثانیه تا ورود بعدی مانیتور کانال — در نشست‌های بعدی خودکار درست می‌شود",
+                        e.seconds)
+            await asyncio.sleep(min(int(e.seconds) + 2, 225))
+            return
+        string_file.write_text(client.session.save())
+        log.info("telegram watcher: bot session via bot_token%s",
+                 " (session cached)" if saved else " (first login — session cached)")
 
     # فقط کانال‌هایی که عضوشان هستیم رویداد می‌دهند
     async def probe() -> tuple[list[str], list[str]]:
