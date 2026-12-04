@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:30:37.873456+03:30",
+ "updated": "2026-12-05T00:41:34.309892+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 38,
+   "count": 39,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,15 +364,15 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
-    "risk": "high",
-    "reason": "بارش شدید باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -655,257 +655,693 @@
    54.37
   ]
  },
+ "cities_by_province": {
+  "tehran": [
+   "شهرری",
+   "شهریار",
+   "اسلامشهر",
+   "اسلام‌شهر",
+   "قدس",
+   "ملارد",
+   "پاکدشت",
+   "دماوند",
+   "فیروزکوه",
+   "ورامین",
+   "پردیس",
+   "قرچک",
+   "رباط‌کریم",
+   "رباط کریم",
+   "بهارستان",
+   "باقرشهر",
+   "رودهن",
+   "بومهن"
+  ],
+  "alborz": [
+   "کرج",
+   "نظرآباد",
+   "ساوجبلاغ",
+   "طالقان",
+   "اشتهارد",
+   "فردیس",
+   "هشتگرد",
+   "محمدشهر",
+   "کمال‌شهر",
+   "گرمدره"
+  ],
+  "east_azarbaijan": [
+   "آذربايجان شرقي",
+   "تبریز",
+   "مراغه",
+   "مرند",
+   "اهر",
+   "میانه",
+   "سراب",
+   "آذرشهر",
+   "اسکو",
+   "بناب",
+   "هشترود",
+   "شبستر",
+   "ورزقان",
+   "کلیبر",
+   "جلفا",
+   "هریس",
+   "بستان‌آباد",
+   "عجب‌شیر",
+   "ملکان",
+   "ترکمانچای"
+  ],
+  "west_azarbaijan": [
+   "آذربايجان غربي",
+   "ارومیه",
+   "خوی",
+   "میاندوآب",
+   "بوکان",
+   "مهاباد",
+   "سلماس",
+   "پیرانشهر",
+   "تکاب",
+   "شاهین‌دژ",
+   "نقده",
+   "سردشت",
+   "چالدران",
+   "اشنویه",
+   "شوط",
+   "پلدشت",
+   "چایپاره"
+  ],
+  "ardabil": [
+   "پارس‌آباد",
+   "خلخال",
+   "گرمی",
+   "بیله‌سوار",
+   "نمین",
+   "کوثر",
+   "سرعین",
+   "مشگین‌شهر",
+   "نیر"
+  ],
+  "isfahan": [
+   "کاشان",
+   "خمینی‌شهر",
+   "خمینی شهر",
+   "نجف‌آباد",
+   "شهرضا",
+   "فلاورجان",
+   "مبارکه",
+   "برخوار",
+   "گلپایگان",
+   "نایین",
+   "اردستان",
+   "خوانسار",
+   "سمیرم",
+   "تیران",
+   "چادگان",
+   "دهاقان",
+   "نطنز",
+   "فریدون‌شهر",
+   "فریدن",
+   "بوئین‌میاندشت",
+   "کاشانی"
+  ],
+  "ilam": [
+   "دهلران",
+   "آبدانان",
+   "مهران",
+   "دره‌شهر",
+   "بدره",
+   "سیروان",
+   "چرداول",
+   "ملکشاهی",
+   "هلیلان",
+   "آسمان‌آباد"
+  ],
+  "bushehr": [
+   "برازجان",
+   "خورموج",
+   "اهرم",
+   "گناوه",
+   "دیلم",
+   "عسلویه",
+   "کنگان",
+   "دیر",
+   "جم",
+   "تنگستان",
+   "دشتی",
+   "دشتستان"
+  ],
+  "chaharmahal": [
+   "چهارمحال",
+   "شهرکرد",
+   "بروجن",
+   "اردل",
+   "لردگان",
+   "کوهرنگ",
+   "سامان",
+   "کیار",
+   "بن",
+   "فرخ‌شهر",
+   "هفشجان"
+  ],
+  "khorasan_razavi": [
+   "مشهد",
+   "نیشابور",
+   "سبزوار",
+   "تربت حیدریه",
+   "کاشمر",
+   "چناران",
+   "تربت جام",
+   "قوچان",
+   "خواف",
+   "درگز",
+   "سرخس",
+   "فریمان",
+   "رشتخوار",
+   "بجستان",
+   "باخرز",
+   "زاوه",
+   "مه‌ولات",
+   "فیروزه",
+   "طرقبه",
+   "شاندیز",
+   "گناباد"
+  ],
+  "khorasan_south": [
+   "بیرجند",
+   "قائن",
+   "قاینات",
+   "فردوس",
+   "طبس",
+   "نهبندان",
+   "سربیشه",
+   "درمیان",
+   "بشرویه",
+   "زیرکوه",
+   "خوسف"
+  ],
+  "khorasan_north": [
+   "بجنورد",
+   "شیروان",
+   "اسفراین",
+   "جاجرم",
+   "گرمه",
+   "فاروج",
+   "راز و جرگلان",
+   "مانه"
+  ],
+  "khuzestan": [
+   "اهواز",
+   "آبادان",
+   "خرمشهر",
+   "دزفول",
+   "اندیمشک",
+   "بهبهان",
+   "مسجدسلیمان",
+   "مسجد سلیمان",
+   "ایذه",
+   "شوشتر",
+   "شادگان",
+   "هندیجان",
+   "امیدیه",
+   "رامهرمز",
+   "گتوند",
+   "لالی",
+   "شوش",
+   "کارون",
+   "حمیدیه",
+   "باوی",
+   "آغاجاری",
+   "باغ‌ملک",
+   "هفتکل",
+   "اندیکا"
+  ],
+  "zanjan": [
+   "ابهر",
+   "خدابنده",
+   "ماه‌نشان",
+   "طارم",
+   "ایجرود",
+   "سلطانیه",
+   "خرمدره"
+  ],
+  "semnan": [
+   "شاهرود",
+   "گرمسار",
+   "دامغان",
+   "مهدی‌شهر",
+   "میامی",
+   "سرخه",
+   "آرادان"
+  ],
+  "sistan": [
+   "سیستان",
+   "بلوچستان",
+   "زاهدان",
+   "زابل",
+   "چابهار",
+   "ایرانشهر",
+   "خاش",
+   "سراوان",
+   "نیک‌شهر",
+   "زهک",
+   "هیرمند",
+   "میرجاوه",
+   "کنارک",
+   "دلگان",
+   "فنوج",
+   "قصرقند",
+   "نیمروز",
+   "هامون"
+  ],
+  "qazvin": [
+   "تاکستان",
+   "آبیک",
+   "بوئین‌زهرا",
+   "آوج",
+   "محمدیه",
+   "الوند"
+  ],
+  "qom": [
+   "قنوات",
+   "جعفریه",
+   "سلفچگان",
+   "کهک"
+  ],
+  "kurdistan": [
+   "سنندج",
+   "سقز",
+   "بیجار",
+   "مریوان",
+   "کامیاران",
+   "دیواندره",
+   "بانه",
+   "دهگلان",
+   "سروآباد"
+  ],
+  "kerman": [
+   "رفسنجان",
+   "جیرفت",
+   "بم",
+   "زرند",
+   "سیرجان",
+   "کهنوج",
+   "شهربابک",
+   "راور",
+   "ریگان",
+   "عنبرآباد",
+   "منوجان",
+   "فهرج",
+   "نرماشیر",
+   "قلعه گنج",
+   "انار",
+   "بردسیر",
+   "فاریاب",
+   "رابر"
+  ],
+  "kermanshah": [
+   "اسلام‌آباد غرب",
+   "اسلام آباد غرب",
+   "هرسین",
+   "سنقر",
+   "کنگاور",
+   "قصر شیرین",
+   "گیلانغرب",
+   "دالاهو",
+   "روانسر",
+   "پاوه",
+   "جوانرود",
+   "ثلاث باباجانی",
+   "سرپل ذهاب"
+  ],
+  "kohgiluyeh": [
+   "کهگیلویه",
+   "بویراحمد",
+   "یاسوج",
+   "گچساران",
+   "دنا",
+   "باشت",
+   "چرام",
+   "لنده",
+   "مارگون"
+  ],
+  "golestan": [
+   "گرگان",
+   "گنبد کاووس",
+   "گنبدکاووس",
+   "علی‌آباد",
+   "آق‌قلا",
+   "کلاله",
+   "مینودشت",
+   "آزادشهر",
+   "رامیان",
+   "گالیکش",
+   "مراوه‌تپه",
+   "بندرگز",
+   "ترکمن"
+  ],
+  "gilan": [
+   "رشت",
+   "انزلی",
+   "بندر انزلی",
+   "لاهیجان",
+   "تالش",
+   "آستارا",
+   "رودبار",
+   "رودسر",
+   "فومن",
+   "صومعه‌سرا",
+   "ماسال",
+   "شفت",
+   "سیاهکل",
+   "املش",
+   "خمام",
+   "ماسوله"
+  ],
+  "lorestan": [
+   "خرم‌آباد",
+   "بروجرد",
+   "دورود",
+   "الیگودرز",
+   "ازنا",
+   "کوهدشت",
+   "نورآباد",
+   "سلسله",
+   "پل‌دختر",
+   "رومشکان",
+   "دوره"
+  ],
+  "mazandaran": [
+   "ساری",
+   "بابل",
+   "آمل",
+   "قائم‌شهر",
+   "نوشهر",
+   "چالوس",
+   "تنکابن",
+   "نکا",
+   "بهشهر",
+   "رامسر",
+   "بابلسر",
+   "محمودآباد",
+   "فریدونکنار",
+   "کلاردشت",
+   "سوادکوه",
+   "گلوگاه",
+   "سیمرغ",
+   "جویبار",
+   "کیاسر"
+  ],
+  "markazi": [
+   "استان مرکزی",
+   "اراک",
+   "خمین",
+   "ساوه",
+   "دليجان",
+   "دلیجان",
+   "محلات",
+   "شازند",
+   "آشتیان",
+   "تفرش",
+   "کمیجان",
+   "فراهان",
+   "زرندیه",
+   "خنداب"
+  ],
+  "hormozgan": [
+   "بندرعباس",
+   "قشم",
+   "بندر لنگه",
+   "میناب",
+   "رودان",
+   "حاجی‌آباد",
+   "بستک",
+   "جاسک",
+   "پارسیان",
+   "سیریک",
+   "ابوموسی",
+   "خمیر",
+   "بندر خمیر"
+  ],
+  "hamedan": [
+   "ملایر",
+   "نهاوند",
+   "اسدآباد",
+   "تویسرکان",
+   "رزن",
+   "کبودراهنگ",
+   "فامنین",
+   "قهاوند"
+  ],
+  "yazd": [
+   "اردکان",
+   "میبد",
+   "بافق",
+   "تفت",
+   "مهریز",
+   "ابرکوه",
+   "خاتم",
+   "اشکذر",
+   "بهاباد"
+  ],
+  "fars": [
+   "شیراز",
+   "مرودشت",
+   "جهرم",
+   "فسا",
+   "کازرون",
+   "آباده",
+   "لار",
+   "داراب",
+   "نی‌ریز",
+   "استهبان",
+   "فیروزآباد",
+   "ممسنی",
+   "اقلید",
+   "سپیدان",
+   "قیر و کارزین",
+   "خرامه",
+   "زرین‌دشت",
+   "کوار",
+   "رستم",
+   "پاسارگاد",
+   "بوانات",
+   "خرم‌بید",
+   "سروستان"
+  ]
+ },
+ "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 2.5,
-   "tmin": 4.5,
-   "pm25": 121
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.8,
-   "tmin": 4.8,
-   "pm25": 35
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 2.3,
-   "pm25": 16
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.1,
-   "pm25": 5
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.6,
-   "precip": 1.4,
-   "tmin": -1.0,
-   "pm25": 5
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.3,
-   "pm25": 76
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.9,
-   "tmin": 4.2,
-   "pm25": 46
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 17.9,
-   "pm25": 29
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 53
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.6,
-   "tmin": 4.1,
-   "pm25": 59
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 3.9,
-   "pm25": 14
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 12
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 14.5,
-   "pm25": 49
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.4,
-   "tmin": 2.2,
-   "pm25": 11
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 3.7,
-   "pm25": 13
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 9.2,
-   "pm25": 14
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.5,
-   "tmin": 8.5,
-   "pm25": 58
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.9,
-   "tmin": 3.9,
-   "pm25": 29
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 7.1,
-   "pm25": 33
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.5,
-   "tmin": 1.7,
-   "pm25": 9
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 9.5,
-   "pm25": 27
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 7.6,
-   "tmin": 3.6,
-   "pm25": 40
+   "reason": ""
   },
   "kohgiluyeh": {
-   "risk": "high",
-   "reason": "بارش شدید باران",
-   "snow": 0.0,
-   "precip": 25.5,
-   "tmin": 6.1,
-   "pm25": 84
+   "risk": "low",
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.1,
-   "pm25": 16
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 4.8,
-   "tmin": 7.8,
-   "pm25": 11
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 6.7,
-   "pm25": 38
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.5,
-   "tmin": 4.3,
-   "pm25": 11
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 2.9,
-   "pm25": 64
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 18.3,
-   "pm25": 48
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 5.7,
-   "tmin": 1.8,
-   "pm25": 12
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.7,
-   "tmin": 8.7,
-   "pm25": 22
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۳:۵۹\n \n+ فارس : تمامی مقاطع، شنبه\n+ سیستان و بلوچستان : تمامی مقاطع، شنبه\n+ ",
+   "text": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۳:۵۹\n \n+ فارس : تمامی مقاطع، شنبه\n+ سیستان و بلوچستان : تمامی مقاطع، شنبه\n+ شهرکرد : تمامی مقاطع، شنبه\n+ خراسان رضوی : تمامی مقاطع، شنبه\n+ کرمانشاه : تمامی مقاطع، شنبه\n+ خراسان",
+   "url": "https://t.me/Akhbare_madrs/34638",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دماوند",
+    "پردیس",
+    "بومهن",
+    "شهرکرد"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "بوشهر",
+    "چهارمحال و بختیاری",
+    "آذربایجان شرقی",
+    "فارس",
+    "گیلان",
+    "گلستان",
+    "همدان",
+    "هرمزگان",
+    "ایلام",
+    "کرمانشاه",
+    "خراسان شمالی",
+    "خراسان رضوی",
+    "خراسان جنوبی",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "کردستان",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "قم",
+    "سمنان",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "bushehr",
+    "chaharmahal",
+    "east_azarbaijan",
+    "fars",
+    "gilan",
+    "golestan",
+    "hamedan",
+    "hormozgan",
+    "ilam",
+    "kermanshah",
+    "khorasan_north",
+    "khorasan_razavi",
+    "khorasan_south",
+    "khuzestan",
+    "kohgiluyeh",
+    "kurdistan",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "qom",
+    "semnan",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-04T21:02:31+00:00"
+  },
   {
    "title": "آموزش مدارس سراسر استان قم روز شنبه ۱۴ آذرماه غیرحضوری شد",
    "text": "آموزش مدارس سراسر استان قم روز شنبه ۱۴ آذرماه غیرحضوری شد\n\nبا هدف پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی، آموزش دانش‌آموزان و همچنین فعالیت معلمان و کادر مدارس سراسر استان قم، در روز شنبه ۱۴ آذرماه ۱۴۰۵، ا",
@@ -919,6 +1355,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -943,6 +1380,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 1,
    "votes_no": 0,
    "cities": [
@@ -969,6 +1407,7 @@
     "فردا",
     "شنبه"
    ],
+   "urgent": false,
    "votes_ok": 1,
    "votes_no": 0,
    "cities": [
@@ -996,6 +1435,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1020,6 +1460,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1048,6 +1489,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1075,6 +1517,7 @@
     "جمعه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1099,6 +1542,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1126,6 +1570,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1148,6 +1593,7 @@
     "فردا",
     "شنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1173,6 +1619,7 @@
    "effect": [
     "فردا"
    ],
+   "urgent": true,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1198,6 +1645,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1223,6 +1671,7 @@
    "effect": [
     "فردا"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1248,6 +1697,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1275,6 +1725,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": true,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1301,6 +1752,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1320,6 +1772,7 @@
     "elem"
    ],
    "effect": [],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1341,6 +1794,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1369,6 +1823,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1394,6 +1849,7 @@
    "effect": [
     "جمعه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1423,6 +1879,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1444,6 +1901,7 @@
    "reliability": "unverified",
    "levels": [],
    "effect": [],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1466,6 +1924,7 @@
     "شنبه",
     "یکشنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1489,6 +1948,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1518,6 +1978,7 @@
    "effect": [
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1547,6 +2008,7 @@
     "فردا",
     "شنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1574,6 +2036,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1601,6 +2064,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": true,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1627,6 +2091,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1652,6 +2117,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1680,6 +2146,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1707,6 +2174,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1732,6 +2200,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1759,6 +2228,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1784,6 +2254,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1809,6 +2280,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1837,6 +2309,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1862,6 +2335,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1887,6 +2361,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -1910,6 +2385,7 @@
    "effect": [
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1935,6 +2411,7 @@
     "elem"
    ],
    "effect": [],
+   "urgent": true,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -1966,6 +2443,7 @@
     "شنبه",
     "یکشنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -2038,6 +2516,7 @@
     "elem"
    ],
    "effect": [],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2062,6 +2541,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2086,6 +2566,7 @@
     "شنبه",
     "یکشنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2110,6 +2591,7 @@
     "شنبه",
     "۱۴ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2135,6 +2617,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [
@@ -2163,6 +2646,7 @@
     "یکشنبه",
     "۱۵ آذر"
    ],
+   "urgent": true,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2190,6 +2674,7 @@
     "شنبه",
     "یکشنبه"
    ],
+   "urgent": false,
    "votes_ok": 0,
    "votes_no": 0,
    "cities": [],
@@ -2200,23 +2685,6 @@
     "tehran"
    ],
    "ts": "2026-12-04T17:42:41+00:00"
-  },
-  {
-   "title": "♦️ امتحان باقی‌مانده دانش آموزان طبق روال برگزار می‌شود\n\nرییس مرکز اطلاع رسانی و روابط عمومی وزارت آموزش و پرورش:\n 🔹 امت",
-   "text": "♦️ امتحان باقی‌مانده دانش آموزان طبق روال برگزار می‌شود\n\nرییس مرکز اطلاع رسانی و روابط عمومی وزارت آموزش و پرورش:\n 🔹 امتحان باقی مانده دانش آموزان طبق روال و برنامه اعلامی برگزار می شود.\n ✅ اخبار تعطیلی مدارس کشور\n ✅ @cl",
-   "url": "https://t.me/Closingnews/3236",
-   "source": "کانال Closingnews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-04T17:38:07+00:00"
   }
  ],
  "chart": [
@@ -2334,7 +2802,7 @@
   },
   {
    "date": "2026-12-04",
-   "count": 138
+   "count": 139
   },
   {
    "date": "2026-12-05",
@@ -2344,40 +2812,40 @@
  "top": [
   {
    "name": "تهران",
-   "count": 38
+   "count": 39
   },
   {
    "name": "بوشهر",
-   "count": 12
+   "count": 13
   },
   {
    "name": "فارس",
-   "count": 12
+   "count": 13
   },
   {
    "name": "خوزستان",
-   "count": 9
+   "count": 10
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 9
+   "count": 10
   },
   {
    "name": "هرمزگان",
-   "count": 8
+   "count": 9
   },
   {
    "name": "یزد",
-   "count": 8
+   "count": 9
   },
   {
    "name": "کردستان",
-   "count": 7
+   "count": 8
   }
  ],
  "stats": {
   "closed": 31,
   "warning": 0,
-  "total_news": 141
+  "total_news": 142
  }
 }
