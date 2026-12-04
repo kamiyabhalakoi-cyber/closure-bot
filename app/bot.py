@@ -91,10 +91,11 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 """
 
 MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
-    [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest")],
-    [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all")],
-    [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open")],
-    [InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
+    [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all", style="success")],
+    [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest", style="primary")],
+    [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open"),
+     InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
+    [InlineKeyboardButton(text="🔕 توقف اعلان‌ها", callback_data="stop", style="danger")],
 ])
 
 
@@ -112,8 +113,8 @@ def regions_kb(selected: set[str]) -> InlineKeyboardMarkup:
     if row:
         rows.append(row)
     rows.append([
-        InlineKeyboardButton(text="✅ ذخیره", callback_data="rg:save"),
-        InlineKeyboardButton(text="📢 همهٔ ایران", callback_data="rg:all"),
+        InlineKeyboardButton(text="✅ ذخیره", callback_data="rg:save", style="success"),
+        InlineKeyboardButton(text="📢 همهٔ ایران", callback_data="rg:all", style="primary"),
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
@@ -275,6 +276,18 @@ async def cmd_stop(message: Message, db):
     await db.deactivate_user(message.from_user.id)
     await message.answer(
         "🔕 اعلان‌ها متوقف شد.\nبرای فعال‌سازی دوباره: /start")
+
+
+@router.callback_query(F.data == "stop")
+async def cb_stop(callback: CallbackQuery, db):
+    await db.deactivate_user(callback.from_user.id)
+    try:
+        await callback.message.edit_text(
+            "🔕 اعلان‌ها متوقف شد.\nبرای فعال‌سازی دوباره: /start",
+            reply_markup=None)
+    except Exception:
+        await callback.message.answer("🔕 اعلان‌ها متوقف شد.\nبرای فعال‌سازی دوباره: /start")
+    await callback.answer("🔕 اعلان‌ها متوقف شد", show_alert=True)
 
 
 # ===================== ادمین =====================
