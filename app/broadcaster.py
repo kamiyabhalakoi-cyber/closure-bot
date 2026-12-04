@@ -45,15 +45,13 @@ def format_news(item: NewsItem) -> str:
     if item.title and item.title not in item.text:
         parts.append(f"<b>{html.escape(item.title)}</b>")
     parts.append(body)
-    meta = [
-        f"📍 {html.escape(province_label(item.provinces))}",
-        f"🕐 {_fmt_time()}",
-    ]
+    meta = [f"📍 <b>استان:</b> {html.escape(province_label(item.provinces))}"]
     if item.source:
-        meta.insert(1, f"🗞 منبع: {html.escape(item.source)}")
+        meta.append(f"🗞 <b>منبع:</b> {html.escape(item.source)}")
+    meta.append(f"🕐 <b>ساعت:</b> {_fmt_time()}")
     if item.url:
         meta.append(f'🔗 <a href="{html.escape(item.url, quote=True)}">متن کامل خبر</a>')
-    parts.append("━━━━━━━━━━\n" + "\n".join(meta))
+    parts.append("━━━━━━━━━━━━━━\n" + "\n".join(meta) + "\n\n🤖 @Akhbareetatil_bot")
     return "\n\n".join(parts)
 
 

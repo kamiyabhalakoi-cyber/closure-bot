@@ -51,34 +51,47 @@ COMMANDS = [
     BotCommand(command="help", description="راهنما"),
 ]
 
-WELCOME = """سلام! 👋
-من ربات <b>«خبر تعطیلی»</b> هستم.
+def welcome_text(name: str) -> str:
+    return f"""🛑 <b>اخبار تعطیلی ایران</b>
 
-اخبار تعطیلی و غیرحضوری شدن مدارس، دانشگاه‌ها و ادارات سراسر ایران را <b>لحظه‌به‌لحظه</b> برایت می‌فرستم. 🔴
+سلام <b>{html.escape(name)}</b>! 👋
+از این پس هر تعطیلی‌ای که برای مدارس، دانشگاه‌ها و ادارات اعلام شود، <b>لحظه‌به‌لحظه</b> برایت می‌فرستم.
 
-✅ برای دریافت اعلان همهٔ ایران، دکمهٔ زیر را بزن.
-📍 می‌توانی فقط استان‌های خودت را انتخاب کنی تا فقط اخبار همان‌جا را بگیری."""
+━━━━━━━━━━━━━━
+🔴 اعلان تعطیلی و غیرحضوری شدن
+✅ اطلاع از بازگشایی و دایر بودن
+📍 فیلتر بر اساس استان‌های خودت
+🕐 پایش خبرگزاری‌ها و کانال‌های معتبر
+━━━━━━━━━━━━━━
 
-HELP_TEXT = """ℹ️ <b>راهنمای ربات خبر تعطیلی</b>
+👇 برای شروع، یکی از گزینه‌ها را بزن:"""
 
-🔹 <code>/start</code> — عضویت/فعال‌سازی اعلان‌ها
-🔹 <code>/myregion</code> — انتخاب استان‌ها (دریافت اخبار فقط همان استان‌ها)
-🔹 <code>/latest</code> — آخرین اخبار ثبت‌شده
-🔹 <code>/stop</code> — توقف اعلان‌ها
 
-<b>منابع:</b> کانال‌های تلگرامی خبری + خبرگزاری‌ها (ایسنا، باشگاه خبرنگاران، مهر، …)
+HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران 🛑</b>
 
-⚠️ تصمیم نهایی تعطیلی را همیشه آموزش‌وپرورش/استانداری هر استان اعلام می‌کند؛ این ربات فقط اطلاع‌رسان است.
+━━━━━━━━━━━━━━
+<b>🔹 دستورهای اصلی</b>
+<code>/start</code> — عضویت و فعال‌سازی اعلان‌ها
+<code>/myregion</code> — 📍 انتخاب استان‌های مورد نظرت
+<code>/latest</code> — 📰 آخرین اخبار ثبت‌شده
+<code>/stop</code> — 🔕 توقف اعلان‌ها
 
-<b>دستورات ادمین:</b>
+<b>🔹 منابع خبر</b>
+خبرگزاری‌ها (ایسنا، باشگاه خبرنگاران، مهر، ایرنا، …) + کانال‌های تلگرامی معتبر
+
+<b>🔹 نکته</b>
+تصمیم نهایی تعطیلی را همیشه آموزش‌وپرورش/استانداری اعلام می‌کند؛ این ربات فقط اطلاع‌رسان است.
+
+━━━━━━━━━━━━━━
+<b>🛡 دستورات ادمین</b>
 <code>/post متن</code> — ارسال اطلاعیه برای همه
-<code>/inject متن</code> — ارسال متن به‌عنوان خبر (با تشخیص خودکار استان)
-<code>/stats</code> — آمار
-<code>/channels</code> — کانال‌های زیر نظر
+<code>/inject متن</code> — ارسال متن به‌عنوان خبر
+<code>/stats</code> — آمار | <code>/channels</code> — کانال‌های زیر نظر
 <code>/addchannel</code> / <code>/removechannel</code> — مدیریت کانال‌ها
 """
 
 MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
+    [InlineKeyboardButton(text="📰 آخرین اخبار", callback_data="latest")],
     [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all")],
     [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open")],
     [InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
@@ -122,7 +135,8 @@ def _fmt_row_time(ts: str) -> str:
 @router.message(CommandStart())
 async def cmd_start(message: Message, db, pipeline, admin_ids):
     await db.upsert_user(message.from_user.id, "all")
-    await message.answer(WELCOME, reply_markup=MAIN_KB)
+    name = message.from_user.first_name or "دوست عزیز"
+    await message.answer(welcome_text(name), reply_markup=MAIN_KB)
 
 
 @router.callback_query(F.data == "sub_all")
@@ -229,19 +243,31 @@ async def cb_region(callback: CallbackQuery, db):
     await callback.answer()
 
 
-@router.message(Command("latest"))
-async def cmd_latest(message: Message, db):
+async def _latest_text(db) -> str:
     rows = await db.recent_news(5)
     if not rows:
-        await message.answer("هنوز خبری ثبت نشده است. به‌محض اعلام تعطیلی، اعلان دریافت می‌کنی. 🔔")
-        return
+        return "هنوز خبری ثبت نشده است. به‌محض اعلام تعطیلی، اعلان دریافت می‌کنی. 🔔"
     parts = ["🕐 <b>آخرین اخبار ثبت‌شده:</b>\n"]
     for r in rows:
         emoji = "🔴" if r["kind"] == "closure" else "✅"
         txt = html.escape((r["text"] or "")[:120])
         prov = province_label([p for p in (r["provinces"] or "").split(",") if p])
         parts.append(f"{emoji} <b>{html.escape(prov)}</b> — {_fmt_row_time(r['ts'])}\n{txt}…\n")
-    await message.answer("\n".join(parts))
+    return "\n".join(parts)
+
+
+@router.message(Command("latest"))
+async def cmd_latest(message: Message, db):
+    await message.answer(await _latest_text(db))
+
+
+@router.callback_query(F.data == "latest")
+async def cb_latest(callback: CallbackQuery, db):
+    try:
+        await callback.message.edit_text(await _latest_text(db), reply_markup=MAIN_KB)
+    except Exception:
+        await callback.message.answer(await _latest_text(db))
+    await callback.answer()
 
 
 @router.message(Command("stop"))
