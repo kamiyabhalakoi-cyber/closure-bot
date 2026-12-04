@@ -76,6 +76,16 @@ class Database:
         )
         await self.db.commit()
 
+    async def ensure_user(self, user_id: int) -> None:
+        """ثبت کاربر در اولین تعامل — بدون فعال‌سازی مجدد کاربری که /stop زده."""
+        await self.db.execute(
+            """INSERT INTO users (user_id, provinces, active, created_at)
+               VALUES (?, 'all', 1, ?)
+               ON CONFLICT(user_id) DO NOTHING""",
+            (user_id, _now()),
+        )
+        await self.db.commit()
+
     async def set_user_provinces(self, user_id: int, provinces: str) -> None:
         await self.db.execute(
             "UPDATE users SET provinces=?, active=1 WHERE user_id=?",

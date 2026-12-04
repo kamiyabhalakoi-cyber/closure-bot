@@ -1,6 +1,7 @@
 """مانیتور لحظه‌ای کانال‌های تلگرامی با Telethon."""
 from __future__ import annotations
 
+import asyncio
 import logging
 from pathlib import Path
 
@@ -40,24 +41,27 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
         log.info("telegram watcher: bot session via bot_token")
 
     # فقط کانال‌هایی که عضوشان هستیم رویداد می‌دهند
-    available: list[str] = []
-    missing: list[str] = []
-    for ch in channels:
-        try:
-            entity = await client.get_entity(ch)
-            if getattr(entity, "left", False):
-                missing.append(ch)
-            else:
-                available.append(ch)
-        except Exception:
-            missing.append(ch)
+    async def probe() -> tuple[list[str], list[str]]:
+        ok: list[str] = []
+        no: list[str] = []
+        for ch in channels:
+            try:
+                entity = await client.get_entity(ch)
+                (no if getattr(entity, "left", False) else ok).append(ch)
+            except Exception:
+                no.append(ch)
+        return ok, no
+
+    available, missing = await probe()
+    while not available:
+        log.warning(
+            "هیچ کانالی در دسترس نیست — ربات را ادمین کنید (%s)؛ ۶۰ ثانیه دیگر دوباره بررسی می‌شود",
+            ", ".join(missing) or "?")
+        await asyncio.sleep(60)
+        available, missing = await probe()
     if missing:
         log.warning("کانال‌های در دسترس نیستند — ربات را ادمین کنید: %s",
                     ", ".join(missing))
-    if not available:
-        log.warning("هیچ کانالی در دسترس نیست؛ مانیتور کانال‌ها غیرفعال می‌ماند")
-        await client.disconnect()
-        return
 
     log.info("telegram watcher started: %d channels -> %s", len(available), available)
 

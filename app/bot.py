@@ -26,6 +26,20 @@ TEHRAN = ZoneInfo("Asia/Tehran")
 router = Router(name="user")
 admin_router = Router(name="admin")
 
+
+async def _ensure_user_mw(handler, event, data):
+    """هر تعاملی (پیام/دکمه) کاربر را ثبت می‌کند؛ /stop بعداً غیرفعالش می‌کند."""
+    db = data.get("db")
+    user = getattr(event, "from_user", None)
+    if db is not None and user is not None:
+        await db.ensure_user(user.id)
+    return await handler(event, data)
+
+
+router.message.outer_middleware(_ensure_user_mw)
+router.callback_query.outer_middleware(_ensure_user_mw)
+admin_router.message.outer_middleware(_ensure_user_mw)
+
 # انتخاب‌های موقت استان کاربران تا زمان «ذخیره»
 _pending: dict[int, set[str]] = {}
 
