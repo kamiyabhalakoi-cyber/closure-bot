@@ -1,0 +1,327 @@
+"""هندلرهای ربات تلگرام (aiogram 3): اشتراک، انتخاب استان، اخبار و دستورات ادمین."""
+from __future__ import annotations
+
+import html
+import logging
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+from aiogram import F, Router
+from aiogram.filters import Command, CommandObject, CommandStart
+from aiogram.types import (
+    BotCommand,
+    CallbackQuery,
+    InlineKeyboardButton,
+    InlineKeyboardMarkup,
+    Message,
+)
+
+from .broadcaster import broadcast_raw
+from .pipeline import NewsPipeline
+from .provinces import PROVINCE_NAMES, province_label
+
+log = logging.getLogger(__name__)
+TEHRAN = ZoneInfo("Asia/Tehran")
+
+router = Router(name="user")
+admin_router = Router(name="admin")
+
+# انتخاب‌های موقت استان کاربران تا زمان «ذخیره»
+_pending: dict[int, set[str]] = {}
+
+COMMANDS = [
+    BotCommand(command="start", description="عضویت و شروع دریافت اعلان‌ها"),
+    BotCommand(command="myregion", description="انتخاب استان‌های من"),
+    BotCommand(command="latest", description="آخرین اخبار تعطیلی"),
+    BotCommand(command="stop", description="لغو اشتراک اعلان‌ها"),
+    BotCommand(command="help", description="راهنما"),
+]
+
+WELCOME = """سلام! 👋
+من ربات <b>«خبر تعطیلی»</b> هستم.
+
+اخبار تعطیلی و غیرحضوری شدن مدارس، دانشگاه‌ها و ادارات سراسر ایران را <b>لحظه‌به‌لحظه</b> برایت می‌فرستم. 🔴
+
+✅ برای دریافت اعلان همهٔ ایران، دکمهٔ زیر را بزن.
+📍 می‌توانی فقط استان‌های خودت را انتخاب کنی تا فقط اخبار همان‌جا را بگیری."""
+
+HELP_TEXT = """ℹ️ <b>راهنمای ربات خبر تعطیلی</b>
+
+🔹 <code>/start</code> — عضویت/فعال‌سازی اعلان‌ها
+🔹 <code>/myregion</code> — انتخاب استان‌ها (دریافت اخبار فقط همان استان‌ها)
+🔹 <code>/latest</code> — آخرین اخبار ثبت‌شده
+🔹 <code>/stop</code> — توقف اعلان‌ها
+
+<b>منابع:</b> کانال‌های تلگرامی خبری + خبرگزاری‌ها (ایسنا، باشگاه خبرنگاران، مهر، …)
+
+⚠️ تصمیم نهایی تعطیلی را همیشه آموزش‌وپرورش/استانداری هر استان اعلام می‌کند؛ این ربات فقط اطلاع‌رسان است.
+
+<b>دستورات ادمین:</b>
+<code>/post متن</code> — ارسال اطلاعیه برای همه
+<code>/inject متن</code> — ارسال متن به‌عنوان خبر (با تشخیص خودکار استان)
+<code>/stats</code> — آمار
+<code>/channels</code> — کانال‌های زیر نظر
+<code>/addchannel</code> / <code>/removechannel</code> — مدیریت کانال‌ها
+"""
+
+MAIN_KB = InlineKeyboardMarkup(inline_keyboard=[
+    [InlineKeyboardButton(text="📢 اعلان همهٔ ایران", callback_data="sub_all")],
+    [InlineKeyboardButton(text="📍 انتخاب استان من", callback_data="rg_open")],
+    [InlineKeyboardButton(text="ℹ️ راهنما", callback_data="help")],
+])
+
+
+def regions_kb(selected: set[str]) -> InlineKeyboardMarkup:
+    keys = sorted(PROVINCE_NAMES, key=lambda k: PROVINCE_NAMES[k])
+    rows: list[list[InlineKeyboardButton]] = []
+    row: list[InlineKeyboardButton] = []
+    for k in keys:
+        mark = "✅" if k in selected else "⬜"
+        row.append(InlineKeyboardButton(
+            text=f"{mark} {PROVINCE_NAMES[k]}", callback_data=f"rg:{k}"))
+        if len(row) == 2:
+            rows.append(row)
+            row = []
+    if row:
+        rows.append(row)
+    rows.append([
+        InlineKeyboardButton(text="✅ ذخیره", callback_data="rg:save"),
+        InlineKeyboardButton(text="📢 همهٔ ایران", callback_data="rg:all"),
+    ])
+    return InlineKeyboardMarkup(inline_keyboard=rows)
+
+
+def _is_admin(user_id: int, admin_ids: set[int]) -> bool:
+    return user_id in admin_ids
+
+
+def _fmt_row_time(ts: str) -> str:
+    try:
+        dt = datetime.fromisoformat(ts).astimezone(TEHRAN)
+        return dt.strftime("%m/%d %H:%M")
+    except Exception:
+        return ts
+
+
+# ===================== کاربران =====================
+
+@router.message(CommandStart())
+async def cmd_start(message: Message, db, pipeline, admin_ids):
+    await db.upsert_user(message.from_user.id, "all")
+    await message.answer(WELCOME, reply_markup=MAIN_KB)
+
+
+@router.callback_query(F.data == "sub_all")
+async def cb_sub_all(callback: CallbackQuery, db):
+    await db.upsert_user(callback.from_user.id, "all")
+    _pending.pop(callback.from_user.id, None)
+    await callback.answer("✅ اعلان همهٔ ایران فعال شد", show_alert=True)
+    try:
+        await callback.message.edit_text(
+            "✅ عضویت فعال شد.\nاز این پس همهٔ اخبار تعطیلی سراسر ایران برایت ارسال می‌شود.\n\n"
+            "📍 برای محدود کردن به استان خودت: /myregion",
+            reply_markup=None)
+    except Exception:
+        pass
+
+
+@router.callback_query(F.data == "help")
+async def cb_help(callback: CallbackQuery):
+    try:
+        await callback.message.edit_text(HELP_TEXT, reply_markup=MAIN_KB)
+    except Exception:
+        await callback.message.answer(HELP_TEXT)
+    await callback.answer()
+
+
+@router.message(Command("help"))
+async def cmd_help(message: Message):
+    await message.answer(HELP_TEXT, reply_markup=MAIN_KB)
+
+
+@router.message(Command("myregion"))
+async def cmd_myregion(message: Message, db):
+    user = await db.get_user(message.from_user.id)
+    current = set()
+    if user and user["provinces"] not in ("all", ""):
+        current = set(user["provinces"].split(","))
+    _pending[message.from_user.id] = current
+    await message.answer(
+        "📍 استان‌های مورد نظرت را انتخاب کن (چندتایی)، بعد «ذخیره» را بزن:\n"
+        f"وضعیت فعلی: <b>{html.escape(province_label(sorted(current)) if current else 'همهٔ ایران')}</b>",
+        reply_markup=regions_kb(current),
+    )
+
+
+@router.callback_query(F.data == "rg_open")
+async def cb_rg_open(callback: CallbackQuery, db):
+    user = await db.get_user(callback.from_user.id)
+    current = set()
+    if user and user["provinces"] not in ("all", ""):
+        current = set(user["provinces"].split(","))
+    _pending[callback.from_user.id] = current
+    try:
+        await callback.message.edit_text(
+            "📍 استان‌های مورد نظرت را انتخاب کن (چندتایی)، بعد «ذخیره» را بزن:",
+            reply_markup=regions_kb(current))
+    except Exception:
+        pass
+    await callback.answer()
+
+
+@router.callback_query(F.data.startswith("rg:"))
+async def cb_region(callback: CallbackQuery, db):
+    key = callback.data.split(":", 1)[1]
+    uid = callback.from_user.id
+
+    if key == "save":
+        sel = sorted(_pending.pop(uid, set()))
+        await db.set_user_provinces(uid, ",".join(sel) if sel else "all")
+        label = province_label(sel) if sel else "همهٔ ایران"
+        try:
+            await callback.message.edit_text(
+                f"✅ ذخیره شد.\nاز این پس فقط اخبار <b>{html.escape(label)}</b> برایت ارسال می‌شود.\n"
+                "برای تغییر: /myregion",
+                reply_markup=None)
+        except Exception:
+            pass
+        await callback.answer("✅ ذخیره شد", show_alert=True)
+        return
+
+    if key == "all":
+        _pending.pop(uid, None)
+        await db.set_user_provinces(uid, "all")
+        try:
+            await callback.message.edit_text(
+                "✅ عضویت «همهٔ ایران» فعال شد.", reply_markup=None)
+        except Exception:
+            pass
+        await callback.answer("✅ همهٔ ایران", show_alert=True)
+        return
+
+    if key not in PROVINCE_NAMES:
+        await callback.answer()
+        return
+
+    sel = _pending.setdefault(uid, set())
+    if key in sel:
+        sel.remove(key)
+    else:
+        sel.add(key)
+    try:
+        await callback.message.edit_reply_markup(reply_markup=regions_kb(sel))
+    except Exception:
+        pass
+    await callback.answer()
+
+
+@router.message(Command("latest"))
+async def cmd_latest(message: Message, db):
+    rows = await db.recent_news(5)
+    if not rows:
+        await message.answer("هنوز خبری ثبت نشده است. به‌محض اعلام تعطیلی، اعلان دریافت می‌کنی. 🔔")
+        return
+    parts = ["🕐 <b>آخرین اخبار ثبت‌شده:</b>\n"]
+    for r in rows:
+        emoji = "🔴" if r["kind"] == "closure" else "✅"
+        txt = html.escape((r["text"] or "")[:120])
+        prov = province_label([p for p in (r["provinces"] or "").split(",") if p])
+        parts.append(f"{emoji} <b>{html.escape(prov)}</b> — {_fmt_row_time(r['ts'])}\n{txt}…\n")
+    await message.answer("\n".join(parts))
+
+
+@router.message(Command("stop"))
+async def cmd_stop(message: Message, db):
+    await db.deactivate_user(message.from_user.id)
+    await message.answer(
+        "🔕 اعلان‌ها متوقف شد.\nبرای فعال‌سازی دوباره: /start")
+
+
+# ===================== ادمین =====================
+
+@admin_router.message(Command("post"))
+async def cmd_post(message: Message, command: CommandObject, db, pipeline, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    if not command.args:
+        await message.answer("استفاده: <code>/post متن اطلاعیه</code>")
+        return
+    sent = await broadcast_raw(pipeline.bot, db, command.args)
+    await message.answer(f"✅ اطلاعیه برای <b>{sent}</b> نفر ارسال شد.")
+
+
+@admin_router.message(Command("inject"))
+async def cmd_inject(message: Message, command: CommandObject, pipeline, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    if not command.args:
+        await message.answer("استفاده: <code>/inject متن خبر تعطیلی</code>")
+        return
+    item = await pipeline.handle(command.args, source="ورودی ادمین", force=True)
+    if item is None:
+        await message.answer("⚠️ این متن به‌عنوان خبر تعطیلی/دایر بودن تشخیص داده نشد.")
+    else:
+        await message.answer(
+            f"✅ ارسال شد.\nنوع: {item.label}\nاستان: {html.escape(province_label(item.provinces))}")
+
+
+@admin_router.message(Command("stats"))
+async def cmd_stats(message: Message, db, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    s = await db.stats()
+    await message.answer(
+        "📊 <b>آمار ربات</b>\n"
+        f"👤 کاربران فعال: <b>{s['users']}</b>\n"
+        f"📰 اخبار ثبت‌شده: <b>{s['news']}</b>\n"
+        f"✉️ پیام‌های ارسال‌شده: <b>{s['sent']}</b>")
+
+
+@admin_router.message(Command("channels"))
+async def cmd_channels(message: Message, db, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    from .config import load_channels
+
+    file_channels = load_channels()
+    db_channels = await db.list_channels()
+    lines = ["📡 <b>کانال‌های زیر نظر (تلگرام):</b>"]
+    for c in file_channels:
+        lines.append(f"• @{html.escape(c)} (از config/channels.json)")
+    for c in db_channels:
+        lines.append(f"• @{html.escape(c)} (دیتابیس)")
+    lines.append("\nبرای افزودن: <code>/addchannel username</code>")
+    await message.answer("\n".join(lines))
+
+
+@admin_router.message(Command("addchannel"))
+async def cmd_addchannel(message: Message, command: CommandObject, db, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    if not command.args:
+        await message.answer("استفاده: <code>/addchannel username</code>")
+        return
+    username = command.args.strip().lstrip("@")
+    await db.add_channel(username)
+    await message.answer(
+        f"✅ @{html.escape(username)} اضافه شد.\n"
+        "برای اعمال، سرویس را ری‌استارت کنید: <code>sudo systemctl restart closure-bot</code>")
+
+
+@admin_router.message(Command("removechannel"))
+async def cmd_removechannel(message: Message, command: CommandObject, db, admin_ids):
+    if not _is_admin(message.from_user.id, admin_ids):
+        return
+    if not command.args:
+        await message.answer("استفاده: <code>/removechannel username</code>")
+        return
+    username = command.args.strip().lstrip("@")
+    await db.remove_channel(username)
+    await message.answer(
+        f"✅ @{html.escape(username)} حذف شد.\n"
+        "اگر در config/channels.json هم هست، آن را هم حذف و سرویس را ری‌استارت کنید.")
+
+
+def setup_handlers(dp) -> None:
+    dp.include_router(router)
+    dp.include_router(admin_router)

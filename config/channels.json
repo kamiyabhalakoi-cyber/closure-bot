@@ -1,0 +1,10 @@
+{
+  "comment": "کانال‌های تلگرامی برای مانیتور لحظه‌ای (بدون @). برای فعال شدن باید API_ID و API_HASH در .env تنظیم شده باشد.",
+  "channels": [
+    "moallemannews",
+    "Akhbare_madrs",
+    "tatili_madars",
+    "irmadares",
+    "Closingnews"
+  ]
+}

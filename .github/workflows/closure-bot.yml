@@ -1,0 +1,44 @@
+# اجرای دوره‌ای ربات روی GitHub Actions — کاملاً رایگان، بدون سرور
+# هر ۵ دقیقه یک «نشست ربات» ~۴ دقیقه‌ای: پاسخ به دستورات + پایش خبرگزاری‌ها + اعلان
+name: closure-bot
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: closure-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      # دیتابیس (کاربران/اخبار) بین اجراها حفظ می‌شود
+      - name: Restore bot database
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: botdata-${{ github.run_id }}
+          restore-keys: |
+            botdata-
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Bot session
+        run: timeout --signal=TERM 230s python -m app.main || true
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          BROADCAST_ON_FIRST_RUN: 'false'
+          WEB_POLL_INTERVAL: '120'
+          LOG_LEVEL: 'INFO'

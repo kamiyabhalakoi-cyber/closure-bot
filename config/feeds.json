@@ -1,0 +1,17 @@
+{
+  "comment": "لیست خوراک‌های خبری (RSS). هر آدرسی که کار نکند بدون توقف برنامه نادیده گرفته می‌شود. می‌توانید اضافه/حذف کنید.",
+  "feeds": [
+    {"name": "باشگاه خبرنگاران جوان", "url": "https://www.yjc.ir/fa/rss/allnews"},
+    {"name": "ایسنا", "url": "https://www.isna.ir/rss"},
+    {"name": "مهر", "url": "https://www.mehrnews.com/rss"},
+    {"name": "تسنیم", "url": "https://www.tasnimnews.com/fa/rss"},
+    {"name": "فارس", "url": "https://www.farsnews.ir/rss"},
+    {"name": "ایرنا", "url": "https://www.irna.ir/rss"},
+    {"name": "همشهری", "url": "https://www.hamshahrionline.ir/rss"},
+    {"name": "نورنیوز", "url": "https://nournews.ir/fa/rss"},
+    {"name": "انتخاب", "url": "https://www.entekhab.ir/fa/rss"},
+    {"name": "عصرایران", "url": "https://www.asriran.com/fa/rss"},
+    {"name": "ایلنا", "url": "https://www.ilna.ir/fa/rss"},
+    {"name": "فرارو", "url": "https://www.fararu.com/fa/rss"}
+  ]
+}

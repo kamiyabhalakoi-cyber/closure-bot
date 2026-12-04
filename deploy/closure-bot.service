@@ -1,0 +1,18 @@
+[Unit]
+Description=Closure Alert Telegram Bot (اخبار لحظه‌ای تعطیلی)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/closure-bot
+EnvironmentFile=/opt/closure-bot/.env
+ExecStart=/opt/closure-bot/venv/bin/python -m app.main
+Restart=always
+RestartSec=8
+# اگر کاربر جدا ساختید (پیشنهادی): User=closurebot
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
