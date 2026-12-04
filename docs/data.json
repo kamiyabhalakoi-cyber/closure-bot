@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:33:16.913190+03:30",
+ "updated": "2026-12-04T23:53:56.952930+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,12 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 8
+   "count": 38,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "closed",
+    "edari": "none"
+   }
   },
   {
    "key": "alborz",
@@ -15,7 +20,12 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 1
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "east_azarbaijan",
@@ -23,7 +33,12 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 1
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "west_azarbaijan",
@@ -31,7 +46,12 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 2
+   "count": 3,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "ardabil",
@@ -39,7 +59,12 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 1
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "isfahan",
@@ -47,7 +72,12 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 3
+   "count": 5,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "ilam",
@@ -55,7 +85,12 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 2
+   "count": 6,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "bushehr",
@@ -63,7 +98,12 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 4
+   "count": 12,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "closed",
+    "edari": "closed"
+   }
   },
   {
    "key": "chaharmahal",
@@ -71,7 +111,12 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 5
+   "count": 6,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "khorasan_razavi",
@@ -79,7 +124,12 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 2
+   "count": 3,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "khorasan_south",
@@ -87,7 +137,12 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 1
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "khorasan_north",
@@ -95,7 +150,12 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 2
+   "count": 5,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "khuzestan",
@@ -103,7 +163,12 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 2
+   "count": 9,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "zanjan",
@@ -111,7 +176,12 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 2
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "semnan",
@@ -119,7 +189,12 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 1
+   "count": 4,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "sistan",
@@ -127,7 +202,12 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 3
+   "count": 8,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "qazvin",
@@ -135,7 +215,12 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 1
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "qom",
@@ -143,7 +228,12 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 1
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "kurdistan",
@@ -151,15 +241,25 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 2
+   "count": 7,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "kerman",
    "name": "کرمان",
    "x": 6,
    "y": 3,
-   "status": "none",
-   "count": 0
+   "status": "closed",
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "kermanshah",
@@ -167,7 +267,12 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 1
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "kohgiluyeh",
@@ -175,7 +280,12 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 5
+   "count": 7,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "golestan",
@@ -183,7 +293,12 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 1
+   "count": 1,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "gilan",
@@ -191,7 +306,12 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 1
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "lorestan",
@@ -199,7 +319,12 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 3
+   "count": 7,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "mazandaran",
@@ -207,15 +332,25 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 1
+   "count": 4,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "markazi",
    "name": "مرکزی",
    "x": 3,
    "y": 2,
-   "status": "none",
-   "count": 0
+   "status": "closed",
+   "count": 2,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "hormozgan",
@@ -223,7 +358,12 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 6
+   "count": 8,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "hamedan",
@@ -231,7 +371,12 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 1
+   "count": 4,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "yazd",
@@ -239,7 +384,12 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 2
+   "count": 8,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   },
   {
    "key": "fars",
@@ -247,16 +397,195 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 5
+   "count": 11,
+   "layers": {
+    "madrasa": "closed",
+    "daneshgah": "none",
+    "edari": "none"
+   }
   }
  ],
+ "centers": {
+  "tehran": [
+   35.69,
+   51.39
+  ],
+  "alborz": [
+   35.84,
+   50.94
+  ],
+  "east_azarbaijan": [
+   38.08,
+   46.29
+  ],
+  "west_azarbaijan": [
+   37.55,
+   45.08
+  ],
+  "ardabil": [
+   38.25,
+   48.29
+  ],
+  "isfahan": [
+   32.65,
+   51.67
+  ],
+  "ilam": [
+   33.64,
+   46.42
+  ],
+  "bushehr": [
+   28.97,
+   50.84
+  ],
+  "chaharmahal": [
+   32.33,
+   50.85
+  ],
+  "khorasan_razavi": [
+   36.3,
+   59.6
+  ],
+  "khorasan_south": [
+   32.87,
+   59.22
+  ],
+  "khorasan_north": [
+   37.47,
+   57.33
+  ],
+  "khuzestan": [
+   31.32,
+   48.69
+  ],
+  "zanjan": [
+   36.67,
+   48.5
+  ],
+  "semnan": [
+   35.58,
+   53.39
+  ],
+  "sistan": [
+   29.49,
+   60.86
+  ],
+  "fars": [
+   29.6,
+   52.54
+  ],
+  "qazvin": [
+   36.27,
+   50.0
+  ],
+  "qom": [
+   34.64,
+   50.88
+  ],
+  "kurdistan": [
+   35.31,
+   47.0
+  ],
+  "kerman": [
+   30.28,
+   57.08
+  ],
+  "kermanshah": [
+   34.31,
+   47.07
+  ],
+  "kohgiluyeh": [
+   30.66,
+   51.59
+  ],
+  "golestan": [
+   36.84,
+   54.44
+  ],
+  "gilan": [
+   37.28,
+   49.62
+  ],
+  "lorestan": [
+   33.49,
+   48.36
+  ],
+  "mazandaran": [
+   36.57,
+   53.06
+  ],
+  "markazi": [
+   34.09,
+   49.7
+  ],
+  "hormozgan": [
+   27.18,
+   56.28
+  ],
+  "hamedan": [
+   34.8,
+   48.51
+  ],
+  "yazd": [
+   31.9,
+   54.37
+  ]
+ },
  "news": [
+  {
+   "title": "مدارس استان فارس فردا شنبه ۱۴ آذر غیرحضوری شد",
+   "text": "مدارس استان فارس فردا شنبه ۱۴ آذر غیرحضوری شد\n\nمدیرکل آموزش و پرورش فارس از غیرحضوری شدن تمامی مدارس استان در پی درخواست دانشگاه‌های علوم پزشکی و تأکید استاندار خبر داد.",
+   "url": "https://www.yjc.ir/fa/news/9155398/مدارس-استان-فارس-فردا-شنبه-۱۴-آذر-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-04T20:16:23+00:00"
+  },
+  {
+   "title": "مدارس سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد",
+   "text": "مدارس سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد\n\nفعالیت مدارس استان سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد.",
+   "url": "https://www.yjc.ir/fa/news/9155399/مدارس-سیستان-و-بلوچستان-روز-شنبه-۱۴-آذرماه-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-04T20:16:22+00:00"
+  },
   {
    "title": "مدارس فارس فردا غیرحضوری شد",
    "text": "مدارس فارس فردا غیرحضوری شد\n\nشیراز -ایرنا- اداره‌کل روابط عمومی و امور بین‌الملل استانداری فارس اعلام کرد: بر اساس گزارش‌های دریافتی از اداره‌کل آموزش و پرورش فارس و در پی پیشنهاد دانشگاه علوم پزشکی شیراز و دانشگاه‌های ع",
    "url": "https://www.irna.ir/news/86340650/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%81%D8%A7%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
    "provinces": [
     "فارس"
    ],
@@ -271,6 +600,11 @@
    "url": "https://www.isna.ir/news/1405091309183/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%81%D8%A7%D8%B1%D8%B3-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B4-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "فارس"
    ],
@@ -285,6 +619,15 @@
    "url": "https://www.mehrnews.com/news/7032424/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B4-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "مهر",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان",
+    "زاهدان"
+   ],
    "provinces": [
     "سیستان و بلوچستان"
    ],
@@ -299,6 +642,11 @@
    "url": "https://www.yjc.ir/fa/news/9155393/اطلاعیه-زمان-بندی-برگزاری-کلاس‌های-غیرحضوری-در-شاد-اعلام-شد",
    "source": "باشگاه خبرنگاران جوان",
    "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-04T19:55:38+00:00"
@@ -309,6 +657,13 @@
    "url": "https://www.mehrnews.com/news/7032411/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "مهر",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کاشان"
+   ],
    "provinces": [
     "اصفهان"
    ],
@@ -323,6 +678,11 @@
    "url": "https://t.me/Akhbare_madrs/34631",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "فارس"
    ],
@@ -337,6 +697,13 @@
    "url": "https://t.me/Akhbare_madrs/34630",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "فرخ‌شهر"
+   ],
    "provinces": [
     "چهارمحال و بختیاری"
    ],
@@ -351,6 +718,11 @@
    "url": "https://t.me/moallemannews/58538",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "فارس"
    ],
@@ -365,6 +737,14 @@
    "url": "https://www.irna.ir/news/86340638/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%B1-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF-%DB%B1%DB%B4-%D9%88-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "یاسوج"
+   ],
    "provinces": [
     "کهگیلویه و بویراحمد"
    ],
@@ -379,6 +759,14 @@
    "url": "https://t.me/Akhbare_madrs/34629",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
    "provinces": [
     "سیستان و بلوچستان"
    ],
@@ -393,6 +781,11 @@
    "url": "https://www.irna.ir/news/86340634/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A7%D8%AF-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-04T19:20:43+00:00"
@@ -403,6 +796,11 @@
    "url": "https://t.me/Akhbare_madrs/34628",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-04T19:14:56+00:00"
@@ -413,6 +811,15 @@
    "url": "https://www.mehrnews.com/news/7032387/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF-%DB%B1%DB%B4-%D9%88-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
    "source": "مهر",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد",
+    "یاسوج"
+   ],
    "provinces": [
     "کهگیلویه و بویراحمد"
    ],
@@ -427,6 +834,13 @@
    "url": "https://www.irna.ir/news/86340626/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%B4%D9%87%D8%B1%DA%A9%D8%B1%D8%AF-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B4-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%B1-%D8%A8%D8%B3%D8%AA%D8%B1-%D8%B4%D8%A7%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرکرد"
+   ],
    "provinces": [
     "چهارمحال و بختیاری"
    ],
@@ -441,6 +855,13 @@
    "url": "https://www.irna.ir/news/86340278/%D8%B1%D9%88%D8%B2-%D8%AC%D9%85%D8%B9%D9%87-%DB%B5%DB%B0-%D8%B3%D9%86%D8%AF-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%D9%84%D9%85-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دیلم"
+   ],
    "provinces": [
     "بوشهر"
    ],
@@ -455,6 +876,11 @@
    "url": "https://www.irna.ir/news/86340603/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%B1-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایرنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "بوشهر"
    ],
@@ -469,6 +895,11 @@
    "url": "https://www.isna.ir/news/1405091309168/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A7%D8%AF",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-04T19:00:19+00:00"
@@ -479,6 +910,11 @@
    "url": "https://www.isna.ir/news/1405091309169/%DA%86%D8%B1%D8%A7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%86%D8%B4%D8%AF%D9%86%D8%AF",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "تهران"
    ],
@@ -493,6 +929,14 @@
    "url": "https://www.isna.ir/news/1405091309165/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
    "provinces": [
     "کهگیلویه و بویراحمد"
    ],
@@ -507,6 +951,13 @@
    "url": "https://t.me/moallemannews/58535",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کاشان"
+   ],
    "provinces": [
     "اصفهان"
    ],
@@ -521,6 +972,13 @@
    "url": "https://t.me/Akhbare_madrs/34627",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کاشان"
+   ],
    "provinces": [
     "اصفهان"
    ],
@@ -535,6 +993,13 @@
    "url": "https://www.irna.ir/news/86340618/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AE%D8%A7%D9%86%D9%87-%D8%A8%D9%85%D8%A7%D9%86%D9%86%D8%AF",
    "source": "ایرنا",
    "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "زاهدان"
+   ],
    "provinces": [
     "سیستان و بلوچستان"
    ],
@@ -549,6 +1014,14 @@
    "url": "https://t.me/Akhbare_madrs/34626",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
    "provinces": [
     "کهگیلویه و بویراحمد"
    ],
@@ -563,6 +1036,11 @@
    "url": "https://t.me/moallemannews/58534",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "هرمزگان"
    ],
@@ -577,6 +1055,14 @@
    "url": "https://t.me/moallemannews/58533",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
    "provinces": [
     "کهگیلویه و بویراحمد"
    ],
@@ -591,6 +1077,11 @@
    "url": "https://www.isna.ir/news/1405091309157/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%DB%B1%DB%B4-%D9%88-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "هرمزگان"
    ],
@@ -605,6 +1096,11 @@
    "url": "https://www.isna.ir/news/1405091309154/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%D8%B2%D8%AF-%D8%AA%D8%A7-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "ایسنا",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "یزد"
    ],
@@ -619,6 +1115,13 @@
    "url": "https://t.me/Akhbare_madrs/34625",
    "source": "کانال Akhbare_madrs",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرکرد"
+   ],
    "provinces": [
     "چهارمحال و بختیاری"
    ],
@@ -633,6 +1136,13 @@
    "url": "https://t.me/moallemannews/58531",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرکرد"
+   ],
    "provinces": [
     "چهارمحال و بختیاری"
    ],
@@ -647,6 +1157,11 @@
    "url": "https://t.me/moallemannews/58530",
    "source": "کانال moallemannews",
    "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
    "provinces": [
     "هرمزگان"
    ],
@@ -654,11 +1169,579 @@
     "hormozgan"
    ],
    "ts": "2026-12-04T18:25:12+00:00"
+  },
+  {
+   "title": "🔴 فوووری اصلاحیه چهارمحال و بختیاری | نحوه فعالیت مدارس ناحیه دو شهرکرد در روز شنبه \n\n 🔷 فعالیت آموزشی مدارس شهرکرد برای",
+   "text": "🔴 فوووری اصلاحیه چهارمحال و بختیاری | نحوه فعالیت مدارس ناحیه دو شهرکرد در روز شنبه \n\n 🔷 فعالیت آموزشی مدارس شهرکرد برای فردا شنبه ۱۴ آذرماه ۱۴۰۵، به‌صورت غیرحضوری و از طریق بستر آموزشی شاد برگزار خواهد شد.\n\n 🔹 سایر مدار",
+   "url": "https://t.me/Akhbare_madrs/34617",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال",
+    "شهرکرد"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری"
+   ],
+   "province_keys": [
+    "chaharmahal"
+   ],
+   "ts": "2026-12-04T18:14:49+00:00"
+  },
+  {
+   "title": "فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد",
+   "text": "فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد\n\nبندرعباس - ایرنا - مدیرکل مدیریت بحران استانداری هرمزگان، از غیرحضوری شدن فعالیت تمامی مدارس استان در همه مقاطع تحصیلی طی روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذر",
+   "url": "https://www.irna.ir/news/86340601/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B4-%D9%88-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بندرعباس"
+   ],
+   "provinces": [
+    "هرمزگان"
+   ],
+   "province_keys": [
+    "hormozgan"
+   ],
+   "ts": "2026-12-04T18:11:15+00:00"
+  },
+  {
+   "title": "🔴 فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد \n\n 🔹 مدیرکل مدیریت بحران استانداری هرمزگان با اشاره به",
+   "text": "🔴 فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد \n\n 🔹 مدیرکل مدیریت بحران استانداری هرمزگان با اشاره به ضرورت همکاری مردم برای کنترل زنجیره انتقال بیماری‌ها، گفت : فعالیت تمامی مدارس هرمزگان در روزهای ۱۴",
+   "url": "https://t.me/Akhbare_madrs/34608",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "هرمزگان"
+   ],
+   "province_keys": [
+    "hormozgan"
+   ],
+   "ts": "2026-12-04T18:03:31+00:00"
+  },
+  {
+   "title": "کلاس‌های نظری دانشگاه علوم پزشکی بوشهر غیرحضوری شد",
+   "text": "کلاس‌های نظری دانشگاه علوم پزشکی بوشهر غیرحضوری شد\n\nبوشهر- کلاس‌های نظری دانشجویان دانشگاه علوم پزشکی بوشهر در روزهای شنبه و یکشنبه  ۱۴ و ۱۵ آذرماه ۱۴۰۵ به دلیل شیوع آنفلوانزا تعطیل اعلام شد.",
+   "url": "https://www.mehrnews.com/news/7032324/%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D9%86%D8%B8%D8%B1%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%88%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-04T18:00:46+00:00"
+  },
+  {
+   "title": "فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد",
+   "text": "فعالیت تمامی مدارس هرمزگان در روزهای ۱۴ و ۱۵ آذرماه غیرحضوری شد\n\nبندرعباس - مدیرکل مدیریت بحران استانداری هرمزگان با اشاره به ضرورت همکاری مردم برای کنترل زنجیره انتقال بیماری‌ها، گفت : فعالیت تمامی مدارس هرمزگان در روزه",
+   "url": "https://www.mehrnews.com/news/7032340/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B4-%D9%88-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بندرعباس"
+   ],
+   "provinces": [
+    "هرمزگان"
+   ],
+   "province_keys": [
+    "hormozgan"
+   ],
+   "ts": "2026-12-04T17:58:25+00:00"
+  },
+  {
+   "title": "🔴 فوری، اصلاحیه رسمی/ مدارس ابتدایی پاکدشت تعطیل و متوسطه حضوری می باشد \n\n فرمانداری شهرستان پاکدشت:\n 🔹 مدارس دوره اول و",
+   "text": "🔴 فوری، اصلاحیه رسمی/ مدارس ابتدایی پاکدشت تعطیل و متوسطه حضوری می باشد \n\n فرمانداری شهرستان پاکدشت:\n 🔹 مدارس دوره اول و دوم متوسطه تعطیل نیستند و آموزش به‌صورت حضوری ادامه دارد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇",
+   "url": "https://t.me/Akhbare_madrs/34605",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاکدشت",
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "تهران"
+   ],
+   "province_keys": [
+    "lorestan",
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:57:22+00:00"
+  },
+  {
+   "title": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۱ \n\n+ خراسان رضوی : تمامی مقاطع، شنبه\n+ کرمانشاه : تمامی مقاطع، شنبه\n+ خراسا",
+   "text": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۱ \n\n+ خراسان رضوی : تمامی مقاطع، شنبه\n+ کرمانشاه : تمامی مقاطع، شنبه\n+ خراسان جنوبی : تمامی مقاطع، شنبه\n+ گیلان : تمامی مقاطع، شنبه\n+ قم : تمامی مقاطع، شنبه\n+ مرکزی : تمامی مقا",
+   "url": "https://t.me/Akhbare_madrs/34604",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاکدشت",
+    "دماوند",
+    "پردیس",
+    "بومهن"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "بوشهر",
+    "آذربایجان شرقی",
+    "گیلان",
+    "گلستان",
+    "همدان",
+    "ایلام",
+    "کرمانشاه",
+    "خراسان شمالی",
+    "خراسان رضوی",
+    "خراسان جنوبی",
+    "خوزستان",
+    "کردستان",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "قم",
+    "سمنان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "bushehr",
+    "east_azarbaijan",
+    "gilan",
+    "golestan",
+    "hamedan",
+    "ilam",
+    "kermanshah",
+    "khorasan_north",
+    "khorasan_razavi",
+    "khorasan_south",
+    "khuzestan",
+    "kurdistan",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "qom",
+    "semnan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-04T17:55:18+00:00"
+  },
+  {
+   "title": "🔴 مردم در تماس با صداوسیما از روش اطلاع‌رسانی تعطیلی مدارس ابتدایی تهران انتقاد کردند 🔹 کانال اطلاع‌رسانی وزارت آموزش و ",
+   "text": "🔴 مردم در تماس با صداوسیما از روش اطلاع‌رسانی تعطیلی مدارس ابتدایی تهران انتقاد کردند 🔹 کانال اطلاع‌رسانی وزارت آموزش و پرورش ابتدا خبری مبنی بر تعطیلی تمام مدارس استان تهران داد، اما ساعتی بعد آن را حذف و اعلام کرد فقط ",
+   "url": "https://t.me/Akhbare_madrs/34598",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:54:17+00:00"
+  },
+  {
+   "title": "🔴 تکذیب شایعه‌ی تعطیلی مدارس فارس \n\n 🔹 مدیرکل آموزش و پرورش فارس از بازگشایی حضوری مدارس استان از شنبه ۱۴ آذر خبر داد و ",
+   "text": "🔴 تکذیب شایعه‌ی تعطیلی مدارس فارس \n\n 🔹 مدیرکل آموزش و پرورش فارس از بازگشایی حضوری مدارس استان از شنبه ۱۴ آذر خبر داد و گفت: خانواده‌ها به شایعات فضای مجازی درباره تعطیلی مدارس توجه نکنند!\n\n اولین چنلی که خبر تعطیلی رو م",
+   "url": "https://t.me/Akhbare_madrs/34589",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "denied",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-04T17:43:05+00:00"
+  },
+  {
+   "title": "🔴 مدارس خراسان شمالی شنبه و یکشنبه غیرحضوری شد \n\n 🔹 مدیرکل دفتر مدیریت بحران استانداری خراسان شمالی گفت: مدارس همه مقاطع",
+   "text": "🔴 مدارس خراسان شمالی شنبه و یکشنبه غیرحضوری شد \n\n 🔹 مدیرکل دفتر مدیریت بحران استانداری خراسان شمالی گفت: مدارس همه مقاطع تحصیلی در روزهای شنبه و یکشنبه به دلیل گسترش آنفلوانزا غیرحضوری و آموزش در بستر شاد ارائه می‌شود!\n\n",
+   "url": "https://t.me/Akhbare_madrs/34587",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان شمالی"
+   ],
+   "province_keys": [
+    "khorasan_north"
+   ],
+   "ts": "2026-12-04T17:43:05+00:00"
+  },
+  {
+   "title": "🔴 #فورررری | مدارس کردستان روز شنبه (۱۴ آذر) غیر حضوری شد \n‌\n 🔹 بر اساس مصوبه شورای هماهنگی مدیریت بحران استان کردستان، ",
+   "text": "🔴 #فورررری | مدارس کردستان روز شنبه (۱۴ آذر) غیر حضوری شد \n‌\n 🔹 بر اساس مصوبه شورای هماهنگی مدیریت بحران استان کردستان، تمام مدارس استان در روز شنبه (۱۴ آذرماه) با هدف پیشگیری از گسترش آنفلوآنزا و قطع زنجیره انتقال، تعطی",
+   "url": "https://t.me/Akhbare_madrs/34580",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-04T17:43:05+00:00"
+  },
+  {
+   "title": "🔴 کلیه مدارس پردیس، بومهن و جاجرود در روزهای ۱۴ و ۱۵ آذر غیرحضوری شد \n\n 🔹 فرماندار پردیس از غیرحضوری‌شدن کلاس‌های درس تم",
+   "text": "🔴 کلیه مدارس پردیس، بومهن و جاجرود در روزهای ۱۴ و ۱۵ آذر غیرحضوری شد \n\n 🔹 فرماندار پردیس از غیرحضوری‌شدن کلاس‌های درس تمامی مقاطع تحصیلی شهرستان در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، خبر داد!\n\n اولین چنلی که خبر تعطیل",
+   "url": "https://t.me/Akhbare_madrs/34578",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پردیس",
+    "بومهن"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:43:04+00:00"
+  },
+  {
+   "title": "🔴 #فوری | تمام مدارس استان تهران ۲ روز غیرحضوری است 🔹 با تصمیم کمیته بحران وضعیت مدارس استان تهران و با هدف قطع زنجیره ا",
+   "text": "🔴 #فوری | تمام مدارس استان تهران ۲ روز غیرحضوری است 🔹 با تصمیم کمیته بحران وضعیت مدارس استان تهران و با هدف قطع زنجیره انتقال آنفلوآنزا، مدارس استان تهران در روزهای شنبه و یکشنبه (۱۴ و ۱۵ آذر) به‌صورت مجازی برگزار می‌شود",
+   "url": "https://t.me/Akhbare_madrs/34571",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:43:04+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی استان تهران شنبه ویکشنبه مجازی شد؛ کودکستانها تعطیل",
+   "text": "مدارس ابتدایی استان تهران شنبه ویکشنبه مجازی شد؛ کودکستانها تعطیل\n\nتهران - ایرنا - مدارس ابتدایی استان تهران در روزهای شنبه و یکشنبه به‌صورت مجازی فعالیت می‌کنند و کلاس‌های درس در بستر شبکه شاد برگزار می‌شود.",
+   "url": "https://www.irna.ir/news/86340546/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%D9%88%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:42:41+00:00"
+  },
+  {
+   "title": "♦️ امتحان باقی‌مانده دانش آموزان طبق روال برگزار می‌شود\n\nرییس مرکز اطلاع رسانی و روابط عمومی وزارت آموزش و پرورش:\n 🔹 امت",
+   "text": "♦️ امتحان باقی‌مانده دانش آموزان طبق روال برگزار می‌شود\n\nرییس مرکز اطلاع رسانی و روابط عمومی وزارت آموزش و پرورش:\n 🔹 امتحان باقی مانده دانش آموزان طبق روال و برنامه اعلامی برگزار می شود.\n ✅ اخبار تعطیلی مدارس کشور\n ✅ @cl",
+   "url": "https://t.me/Closingnews/3236",
+   "source": "کانال Closingnews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-04T17:38:07+00:00"
+  },
+  {
+   "title": "آلودگی هوا مدارس ابتدایی دوره اول(کلاس اول تا کلاس سوم) مشهد و چند منطقه دیگر را در روز شنبه تعطیل کرد.\n\nاخبار تعطیلی مد",
+   "text": "آلودگی هوا مدارس ابتدایی دوره اول(کلاس اول تا کلاس سوم) مشهد و چند منطقه دیگر را در روز شنبه تعطیل کرد.\n\nاخبار تعطیلی مدارس کشور\n ✅ @closingnews \n\n https://t.me/+Vx8MHI643DmFxBfw",
+   "url": "https://t.me/Closingnews/3235",
+   "source": "کانال Closingnews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "دوره"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "lorestan"
+   ],
+   "ts": "2026-12-04T17:38:07+00:00"
+  },
+  {
+   "title": "♦️ آخرین وضعیت مدارس برای برگزاری امتحان نهایی\n\n 🔹 مدیرکل آموزش و پرورش شهرستان‌های تهران با بیان اینکه در شهرستان‌های ا",
+   "text": "♦️ آخرین وضعیت مدارس برای برگزاری امتحان نهایی\n\n 🔹 مدیرکل آموزش و پرورش شهرستان‌های تهران با بیان اینکه در شهرستان‌های استان تهران ۲۴۲ حوزه امتحان نهایی وجود دارد گفت: امتحانات از ۲۸ اردیبهشت ساعت ۷:۳۰ صبح آغاز و تا ۲۴ خ",
+   "url": "https://t.me/Closingnews/3234",
+   "source": "کانال Closingnews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-04T17:38:07+00:00"
+  },
+  {
+   "title": "تعطیلی مدارس و لغو امتحانات در برخی از شهرهای خوزستان\n\nکلیه امتحانات در مدارس (بجز امتحانات نهایی پایه‌های نهم و دهم) در",
+   "text": "تعطیلی مدارس و لغو امتحانات در برخی از شهرهای خوزستان\n\nکلیه امتحانات در مدارس (بجز امتحانات نهایی پایه‌های نهم و دهم) در تاریخ 24 اردیبهشت ماه 1404 در شهرهای اهواز، حمیدیه، کارون، باوی، شوش، کرخه، هویزه، دشت آزادگان، شاد",
+   "url": "https://t.me/Closingnews/3233",
+   "source": "کانال Closingnews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز",
+    "آبادان",
+    "خرمشهر",
+    "شادگان"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-04T17:38:07+00:00"
+  }
+ ],
+ "chart": [
+  {
+   "date": "2026-11-05",
+   "count": 0
+  },
+  {
+   "date": "2026-11-06",
+   "count": 0
+  },
+  {
+   "date": "2026-11-07",
+   "count": 0
+  },
+  {
+   "date": "2026-11-08",
+   "count": 0
+  },
+  {
+   "date": "2026-11-09",
+   "count": 0
+  },
+  {
+   "date": "2026-11-10",
+   "count": 0
+  },
+  {
+   "date": "2026-11-11",
+   "count": 0
+  },
+  {
+   "date": "2026-11-12",
+   "count": 0
+  },
+  {
+   "date": "2026-11-13",
+   "count": 0
+  },
+  {
+   "date": "2026-11-14",
+   "count": 0
+  },
+  {
+   "date": "2026-11-15",
+   "count": 0
+  },
+  {
+   "date": "2026-11-16",
+   "count": 0
+  },
+  {
+   "date": "2026-11-17",
+   "count": 0
+  },
+  {
+   "date": "2026-11-18",
+   "count": 0
+  },
+  {
+   "date": "2026-11-19",
+   "count": 0
+  },
+  {
+   "date": "2026-11-20",
+   "count": 0
+  },
+  {
+   "date": "2026-11-21",
+   "count": 0
+  },
+  {
+   "date": "2026-11-22",
+   "count": 0
+  },
+  {
+   "date": "2026-11-23",
+   "count": 0
+  },
+  {
+   "date": "2026-11-24",
+   "count": 0
+  },
+  {
+   "date": "2026-11-25",
+   "count": 0
+  },
+  {
+   "date": "2026-11-26",
+   "count": 0
+  },
+  {
+   "date": "2026-11-27",
+   "count": 0
+  },
+  {
+   "date": "2026-11-28",
+   "count": 0
+  },
+  {
+   "date": "2026-11-29",
+   "count": 0
+  },
+  {
+   "date": "2026-11-30",
+   "count": 0
+  },
+  {
+   "date": "2026-12-01",
+   "count": 0
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0
+  },
+  {
+   "date": "2026-12-03",
+   "count": 0
+  },
+  {
+   "date": "2026-12-04",
+   "count": 135
+  }
+ ],
+ "top": [
+  {
+   "name": "تهران",
+   "count": 38
+  },
+  {
+   "name": "بوشهر",
+   "count": 12
+  },
+  {
+   "name": "فارس",
+   "count": 11
+  },
+  {
+   "name": "خوزستان",
+   "count": 9
+  },
+  {
+   "name": "سیستان و بلوچستان",
+   "count": 8
+  },
+  {
+   "name": "هرمزگان",
+   "count": 8
+  },
+  {
+   "name": "یزد",
+   "count": 8
+  },
+  {
+   "name": "کردستان",
+   "count": 7
   }
  ],
  "stats": {
-  "closed": 29,
+  "closed": 31,
   "warning": 0,
-  "total_news": 50
+  "total_news": 138
  }
 }
