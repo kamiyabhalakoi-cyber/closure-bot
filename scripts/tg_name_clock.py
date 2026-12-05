@@ -19,7 +19,7 @@ API_HASH = os.environ.get("API_HASH", "5d2ec5526f6a1812a1c4719bfbcabc47").strip(
 SESS = "/home/user/tg_second_session.txt"
 TEHRAN = datetime.timezone(datetime.timedelta(hours=3, minutes=30))
 
-NAME_FANCY = "ماهان جون"
+NAME_FANCY = "𝓜𝓪𝓱𝓪𝓷"
 BOLD_DIGITS = str.maketrans("0123456789", "𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗")
 AVATAR_DAY = "/home/user/content/avatar.jpg"
 AVATAR_NIGHT = "/home/user/content/avatar_night.jpg"
