@@ -40,6 +40,9 @@ SOURCES = [
     ("Engadget", 3, "https://www.engadget.com/rss.xml"),
     ("Zoomit", 4, "https://www.zoomit.com/rss/"),
     ("Digiato", 4, "https://digiato.com/rss"),
+    ("آی‌تی‌ایران", 3, "https://itiran.com/rss"),
+    ("فارنت", 3, "https://farnet.ir/feed/"),
+    ("ترنجی", 3, "https://toranji.ir/feed/"),
 ]
 
 WOW = ["ai", "gpt", "quantum", "breakthrough", "revolution", "first", "leak", "official",
@@ -85,6 +88,20 @@ HOOKS = [
     "بدون مقدمه، این 👇",
 ]
 
+# جملات سبک «گزارش اختصاصی خودمان»
+LEADS = [
+    "خبرهای تازه نشون میده که",
+    "شنیدیم که",
+    "گزارش‌های جدید از دنیای تک خبر میدن:",
+    "آن‌طور که پیداست،",
+    "یه اطلاعات تازه به دستمون رسیده:",
+    "چیزی که مشخصه اینه که",
+    "داره اتفاق جالبی میفته:",
+    "همه‌چی از اینجا شروع شد که",
+    "خبرایی که امروز به گوش میرسه:",
+    "ماجرا از این قراره:",
+]
+
 OPINION = [
     "به نظرم این حرکت بازارو حسابی تکون میده.",
     "فعلاً که همه‌جا خبرساز شده.",
@@ -96,6 +113,8 @@ OPINION = [
     "امیدوارم همین‌طوری ادامه بدن.",
     "اگه عملی بشه، بازی عوض میشه.",
     "هنوز جزئیاتش کامل نیست ولی خودِ خبر مهمه.",
+    "جزئیات بیشتر رو دنبال کنید، به‌روز می‌کنیم.",
+    "ما که حسابی کنجکاو شدیم.",
 ]
 
 HASHTAGS = {
@@ -217,29 +236,43 @@ def category(title):
     return "default"
 
 
+def is_persian(text):
+    fa = len(re.findall(r"[\u0600-\u06FF]", text))
+    return fa > len(text) * 0.3
+
+
 def compose(title, link, st):
-    """پست را مثل یک آدم می‌نویسد: تیتر + تحلیل فارسی + امضای کانال."""
+    """پست را مثل گزارش اختصاصیِ خود کانال می‌نویسد."""
     head = make_title(st)
     facts = read_article(link)
 
-    body_parts = []
-    fa_title = translate(title)
-    if fa_title:
-        body_parts.append(fa_title)
-    fa_facts = []
+    # خلاصهٔ خبر به فارسیِ روان — کوتاه و آدمی
+    if is_persian(title):
+        summary = title
+    else:
+        summary = translate(title) or title
+    extra = []
     for s in facts[:2]:
-        t = translate(s)
-        if t and t not in fa_facts:
-            fa_facts.append(t)
-    body_parts.extend(fa_facts)
-    if not body_parts:
-        body_parts.append(title)
+        if any(x in s for x in (":", '"', "“", "”", "|")) or len(s) > 150:
+            continue
+        if is_persian(s):
+            extra.append(s)
+        else:
+            t = translate(s)
+            if t:
+                extra.append(t)
+        if len(extra) >= 1:
+            break
+    story = " ".join([summary] + extra)
+    if len(story) > 330:
+        story = story[:330].rsplit(" ", 1)[0] + "…"
 
+    lead = random.choice(LEADS)
     opinion = random.choice(OPINION)
     tags = " ".join(HASHTAGS[category(title)])
 
     post = f"<b>{html.escape(head)}</b>\n\n"
-    post += html.escape(" ".join(body_parts)) + "\n\n"
+    post += html.escape(f"{lead} {story}") + "\n\n"
     post += html.escape(opinion) + "\n\n"
     post += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
     post += tags
