@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """🚀 موتور اختصاصی اخبار تک — @teknews_farsi
 
-خبر می‌خواند (RSS معتبر) → صفحهٔ مقاله را باز می‌کند → تحلیل می‌کند →
-خلاصهٔ فارسی می‌نویسد → با تیتر انسانیِ غیرتکراری پست می‌کند.
-بدون نام منبع، بدون لینک خارجی — کاملاً به سبک نویسندهٔ کانال.
+خبر می‌خواند (RSS معتبر خارجی + ایرانی) → صفحهٔ مقاله را باز می‌کند →
+تحلیل می‌کند → با عکس واقعیِ خودِ خبر و تیتر انسانیِ غیرتکراری پست می‌کند.
+بدون نام منبع، بدون لینک خارجی — کاملاً به سبک گزارشِ اختصاصیِ کانال.
 """
 import hashlib
 import html
@@ -49,7 +49,6 @@ WOW = ["ai", "gpt", "quantum", "breakthrough", "revolution", "first", "leak", "o
        "launch", "record", "billion", "humanoid", "robot", "spacex", "nasa", "chip",
        "apple", "google", "openai", "tesla", "بهترین", "مهم", "بزرگ"]
 
-# تیترهای انسانی — سبک «خودم دارم می‌نویسم» — غیرتکراری
 HOOKS = [
     "دارم بهتون میگم این یکی واقعاً خاصه 👀",
     "خودم که خوندم شوکه شدم 😳",
@@ -88,7 +87,6 @@ HOOKS = [
     "بدون مقدمه، این 👇",
 ]
 
-# جملات سبک «گزارش اختصاصی خودمان»
 LEADS = [
     "خبرهای تازه نشون میده که",
     "شنیدیم که",
@@ -160,13 +158,23 @@ def fetch_feed(url):
 
 
 def read_article(url):
-    """صفحهٔ خبر را می‌خواند و ۲-۳ جملهٔ کلیدی بیرون می‌کشد."""
+    """صفحهٔ خبر را می‌خواند: ۲-۳ جملهٔ کلیدی + عکس واقعیِ خودِ خبر (og:image)."""
     try:
         raw = http_get(url, timeout=15).decode("utf-8", "ignore")
     except Exception:
-        return []
-    raw = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", raw)
-    paras = re.findall(r"(?is)<p[^>]*>(.*?)</p>", raw)
+        return [], None
+    img = None
+    for pat in (r'property=["\']og:image["\']\s+content=["\']([^"\']+)',
+                r'content=["\']([^"\']+)["\']\s+property=["\']og:image["\']',
+                r'name=["\']twitter:image["\']\s+content=["\']([^"\']+)'):
+        m = re.search(pat, raw, re.I)
+        if m:
+            img = html.unescape(m.group(1).strip())
+            break
+    if img:
+        img = urllib.parse.urljoin(url, img)
+    raw2 = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", raw)
+    paras = re.findall(r"(?is)<p[^>]*>(.*?)</p>", raw2)
     sents = []
     for p in paras:
         text = html.unescape(re.sub(r"<[^>]+>", " ", p))
@@ -177,7 +185,7 @@ def read_article(url):
                 sents.append(s)
     scored = sorted(sents, key=lambda s: (
         2 * bool(re.search(r"\d", s)) + 1 * bool(re.search(r"[A-Z][a-z]+", s)) - 0.001 * len(s)), reverse=True)
-    return scored[:3]
+    return scored[:3], img
 
 
 def translate(text):
@@ -194,6 +202,11 @@ def translate(text):
     except Exception:
         pass
     return ""
+
+
+def is_persian(text):
+    fa = len(re.findall(r"[\u0600-\u06FF]", text))
+    return fa > len(text) * 0.3
 
 
 def norm_hash(s):
@@ -236,17 +249,11 @@ def category(title):
     return "default"
 
 
-def is_persian(text):
-    fa = len(re.findall(r"[\u0600-\u06FF]", text))
-    return fa > len(text) * 0.3
-
-
 def compose(title, link, st):
-    """پست را مثل گزارش اختصاصیِ خود کانال می‌نویسد."""
+    """پست = گزارش اختصاصیِ کانال + عکس واقعیِ خبر."""
     head = make_title(st)
-    facts = read_article(link)
+    facts, img = read_article(link)
 
-    # خلاصهٔ خبر به فارسیِ روان — کوتاه و آدمی
     if is_persian(title):
         summary = title
     else:
@@ -271,20 +278,57 @@ def compose(title, link, st):
     opinion = random.choice(OPINION)
     tags = " ".join(HASHTAGS[category(title)])
 
-    post = f"<b>{html.escape(head)}</b>\n\n"
-    post += html.escape(f"{lead} {story}") + "\n\n"
-    post += html.escape(opinion) + "\n\n"
-    post += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
-    post += tags
-    return post
+    post_text = f"<b>{html.escape(head)}</b>\n\n"
+    post_text += html.escape(f"{lead} {story}") + "\n\n"
+    post_text += html.escape(opinion) + "\n\n"
+    post_text += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
+    post_text += tags
+    return post_text, img
 
 
-def post(text):
-    body = json.dumps({"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
-                       "disable_web_page_preview": True}).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-                                data=body, headers={"Content-Type": "application/json"})
-    return json.load(urllib.request.urlopen(req, timeout=20)).get("ok")
+def _multipart(fields, file_field, filename, file_bytes):
+    bound = "----tnews" + hashlib.sha1(str(time.time()).encode()).hexdigest()[:12]
+    parts = []
+    for k, v in fields.items():
+        parts.append(f"--{bound}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
+    parts.append((f"--{bound}\r\nContent-Disposition: form-data; name=\"{file_field}\"; "
+                  f"filename=\"{filename}\"\r\nContent-Type: image/jpeg\r\n\r\n").encode()
+                 + file_bytes + b"\r\n")
+    parts.append(f"--{bound}--\r\n".encode())
+    return b"".join(parts), bound
+
+
+def post(text, img_url=None):
+    """با عکس واقعیِ خودِ خبر (sendPhoto) یا بدون عکس (sendMessage)."""
+    def send(api, payload, files=None):
+        if files:
+            body, bound = files
+            req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/{api}", data=body,
+                                         headers={"Content-Type": f"multipart/form-data; boundary={bound}"})
+        else:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/{api}",
+                                         data=json.dumps(payload).encode(),
+                                         headers={"Content-Type": "application/json"})
+        return json.load(urllib.request.urlopen(req, timeout=25)).get("ok")
+
+    if img_url:
+        try:
+            if send("sendPhoto", {"chat_id": CHANNEL, "photo": img_url,
+                                  "caption": text[:1024], "parse_mode": "HTML"}):
+                return True
+        except Exception as e:
+            print("photo-url-err", type(e).__name__)
+        try:
+            data = http_get(img_url, timeout=20)
+            if data and len(data) < 9_500_000:
+                body = _multipart({"chat_id": CHANNEL, "caption": text[:1024],
+                                   "parse_mode": "HTML"}, "photo", "news.jpg", data)
+                if send("sendPhoto", None, files=body):
+                    return True
+        except Exception as e:
+            print("photo-up-err", type(e).__name__)
+    return send("sendMessage", {"chat_id": CHANNEL, "text": text,
+                                "parse_mode": "HTML", "disable_web_page_preview": True})
 
 
 def main():
@@ -309,9 +353,9 @@ def main():
         print("NOTHING_NEW"); return
     score, title, link, h = best
 
-    text = compose(title, link, st)
-    ok = post(text)
-    print("POSTED" if ok else "POST_FAIL", "|", title[:60])
+    text, img = compose(title, link, st)
+    ok = post(text, img)
+    print("POSTED" if ok else "POST_FAIL", "|", title[:60], "| img:", bool(img))
     if ok:
         st["used_urls"].append(link)
         st.setdefault("used_hashes", []).append(h)
