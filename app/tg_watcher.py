@@ -33,11 +33,23 @@ async def run(pipeline: NewsPipeline, cfg: Config, extra_channels: list[str] | N
 
     session_file = Path(cfg.tg_session + ".session")
     string_file = Path(str(cfg.tg_session) + "_mtproto.txt")
-    if session_file.exists():
+    if cfg.tg_user_session:
+        # اولویت با سشن کاربری (اکانت دوم) — خواندن کانال‌ها بدون نیاز به ادمین
+        client = TelegramClient(StringSession(cfg.tg_user_session), cfg.api_id, cfg.api_hash)
+        await client.connect()
+        if await client.is_user_authorized():
+            log.info("telegram watcher: USER session (account #2) loaded")
+        else:
+            log.error("telegram watcher: user session نامعتبر است — برگشت به توکن ربات")
+            await client.disconnect()
+            client = None
+    else:
+        client = None
+    if client is None and session_file.exists():
         client = TelegramClient(cfg.tg_session, cfg.api_id, cfg.api_hash)
         await client.start()
         log.info("telegram watcher: user session loaded (%s)", session_file.name)
-    else:
+    elif client is None:
         # سشن MTProto ذخیره می‌شود تا ورود فقط یک بار انجام شود (FloodWait نگیریم)
         saved = string_file.read_text().strip() if string_file.exists() else ""
         client = TelegramClient(StringSession(saved or ""), cfg.api_id, cfg.api_hash)

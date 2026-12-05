@@ -19,6 +19,7 @@ class Config:
     api_id: int = 0
     api_hash: str = ""
     tg_session: str = "data/tg"
+    tg_user_session: str = ""    # StringSession اکانت دوم (کاربری) برای مانیتور کانال‌ها
     database_path: str = "data/bot.db"
     web_poll_interval: int = 120
     broadcast_on_first_run: bool = False
@@ -53,6 +54,7 @@ class Config:
             api_id=int(api_id_raw) if api_id_raw.isdigit() else 0,
             api_hash=os.environ.get("API_HASH", "").strip(),
             tg_session=_abs(os.environ.get("TG_SESSION", "data/tg")),
+            tg_user_session=os.environ.get("TG_USER_SESSION", "").strip(),
             database_path=_abs(os.environ.get("DATABASE_PATH", "data/bot.db")),
             web_poll_interval=int(os.environ.get("WEB_POLL_INTERVAL", "120")),
             broadcast_on_first_run=os.environ.get(
