@@ -63,3 +63,24 @@ jobs:
           git add docs/data.json
           git diff --cached --quiet || git commit -m "chore: miniapp data refresh [skip ci]"
           git push origin HEAD:main || true
+
+  # 🕘 ساعت تهران کنار اسم اکانت دوم — موازی با شغل ربات (کلید A فقط همین‌جا؛ اجراها سریالی‌اند)
+  name-clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install telethon
+        run: pip install telethon
+
+      - name: Update profile name every minute
+        env:
+          TG_USER_SESSION: ${{ secrets.TG_USER_SESSION }}
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+        run: python scripts/tg_name_clock.py --duration 240
