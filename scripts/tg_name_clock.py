@@ -19,10 +19,18 @@ SESS = "/home/user/tg_second_session.txt"
 FA = "۰۱۲۳۴۵۶۷۸۹"
 TEHRAN = datetime.timezone(datetime.timedelta(hours=3, minutes=30))
 
+# ✨ استایل اسم و ساعت: 𝓜𝓪𝓱𝓪𝓷 (بلد-اسکریپت) + اعداد بلد
+NAME_FANCY = "𝓜𝓪𝓱𝓪𝓷"
+BOLD_DIGITS = str.maketrans("0123456789", "𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗")
+
 
 def tehran_hm() -> str:
     hm = datetime.datetime.now(TEHRAN).strftime("%H:%M")
-    return "".join(FA[int(c)] if c.isdigit() else ":" for c in hm)
+    return hm.translate(BOLD_DIGITS)
+
+
+def display_name() -> str:
+    return NAME_FANCY + " 🕘 " + tehran_hm()
 
 
 def load_session() -> str:
@@ -42,7 +50,7 @@ async def main() -> None:
     while True:
         hm = tehran_hm()
         try:
-            await client(UpdateProfileRequest(first_name="🕘 " + hm, last_name="."))
+            await client(UpdateProfileRequest(first_name=display_name(), last_name=""))
             print("updated", hm, flush=True)
         except Exception as e:
             wait = getattr(e, "seconds", 0)
