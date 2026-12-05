@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:00:32.509139+03:30",
+ "updated": "2026-12-05T07:11:09.155934+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -354,8 +354,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -1134,16 +1134,16 @@
    "risk": "medium",
    "reason": "آلودگی هوا",
    "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 4.6,
+   "precip": 1.2,
+   "tmin": 4.4,
    "pm25": 102
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.3,
-   "tmin": 5.0,
+   "precip": 2.4,
+   "tmin": 4.6,
    "pm25": 33
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.8,
+   "tmin": 0.9,
    "pm25": 17
   },
   "west_azarbaijan": {
@@ -1159,47 +1159,47 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.2,
+   "tmin": 1.0,
    "pm25": 6
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 0.8,
-   "precip": 1.7,
-   "tmin": -0.9,
+   "snow": 0.3,
+   "precip": 0.5,
+   "tmin": -0.8,
    "pm25": 6
   },
   "isfahan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.5,
+   "precip": 0.1,
+   "tmin": 3.9,
    "pm25": 80
   },
   "ilam": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.7,
-   "tmin": 5.1,
+   "precip": 4.2,
+   "tmin": 5.6,
    "pm25": 67
   },
   "bushehr": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 17.7,
+   "precip": 0.0,
+   "tmin": 17.8,
    "pm25": 29
   },
   "chaharmahal": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.0,
+   "precip": 0.1,
+   "tmin": 1.6,
    "pm25": 26
   },
   "khorasan_razavi": {
@@ -1207,15 +1207,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.1,
+   "tmin": 3.8,
    "pm25": 62
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.8,
-   "tmin": 3.5,
+   "precip": 1.4,
+   "tmin": 4.6,
    "pm25": 17
   },
   "khorasan_north": {
@@ -1230,23 +1230,23 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 14.8,
+   "precip": 1.4,
+   "tmin": 15.2,
    "pm25": 85
   },
   "zanjan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 2.1,
+   "precip": 1.3,
+   "tmin": 2.2,
    "pm25": 8
   },
   "semnan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
+   "precip": 0.1,
    "tmin": 3.1,
    "pm25": 12
   },
@@ -1255,63 +1255,63 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.5,
+   "tmin": 9.3,
    "pm25": 21
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 9.1,
+   "precip": 0.0,
+   "tmin": 9.4,
    "pm25": 64
   },
   "qazvin": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.1,
-   "tmin": 3.3,
+   "precip": 1.7,
+   "tmin": 3.5,
    "pm25": 25
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.0,
-   "tmin": 7.0,
+   "precip": 1.9,
+   "tmin": 6.4,
    "pm25": 32
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.8,
-   "tmin": 2.1,
+   "precip": 1.2,
+   "tmin": 1.7,
    "pm25": 8
   },
   "kerman": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 8.6,
+   "precip": 0.0,
+   "tmin": 8.3,
    "pm25": 25
   },
   "kermanshah": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 6.9,
-   "tmin": 3.9,
+   "precip": 9.0,
+   "tmin": 4.6,
    "pm25": 26
   },
   "kohgiluyeh": {
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 26.8,
-   "tmin": 5.7,
+   "precip": 16.3,
+   "tmin": 6.7,
    "pm25": 72
   },
   "golestan": {
@@ -1319,22 +1319,22 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.3,
+   "tmin": 5.9,
    "pm25": 13
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.0,
-   "tmin": 8.1,
+   "precip": 1.7,
+   "tmin": 7.9,
    "pm25": 14
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.7,
+   "precip": 2.0,
    "tmin": 7.0,
    "pm25": 76
   },
@@ -1342,16 +1342,16 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 4.7,
+   "precip": 0.0,
+   "tmin": 4.3,
    "pm25": 12
   },
   "markazi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 2.5,
+   "precip": 0.8,
+   "tmin": 2.4,
    "pm25": 60
   },
   "hormozgan": {
@@ -1359,15 +1359,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 18.0,
+   "tmin": 18.4,
    "pm25": 46
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.3,
-   "tmin": 1.6,
+   "precip": 3.9,
+   "tmin": 2.0,
    "pm25": 20
   },
   "yazd": {
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس کرمان امروز شنبه غیرحضوری شد",
+   "text": "مدارس کرمان امروز شنبه غیرحضوری شد\n\nمدیرکل مدیریت بحران استانداری کرمان گفت: با توجه به افزایش گزارش‌های مربوط به شیوع ویروس آنفلوآنزا و در راستای پیشگیری از گسترش بیماری و صیانت از سلامت دانش‌آموزان، مدارس استان کرمان ا",
+   "url": "https://www.yjc.ir/fa/news/9155416/مدارس-کرمان-امروز-شنبه-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۴ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-05T03:31:03+00:00"
+  },
   {
    "title": "باید تعطیلی مدارس را به حداقل برسانیم/ وزارت ارتباطات برای تقویت شبکه شاد کمک کند",
    "text": "باید تعطیلی مدارس را به حداقل برسانیم/ وزارت ارتباطات برای تقویت شبکه شاد کمک کند\n\nنماینده مجلس می‌گوید باید به سمتی حرکت کنیم که تعطیلی مدارس را به حداقل برسانیم و این کار با آماده‌سازی زیرساخت‌ها برای آموزش مجازی امکان",
@@ -2724,82 +2750,6 @@
     "tehran"
    ],
    "ts": "2026-12-04T17:57:22+00:00"
-  },
-  {
-   "title": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۱ \n\n+ خراسان رضوی : تمامی مقاطع، شنبه\n+ کرمانشاه : تمامی مقاطع، شنبه\n+ خراسا",
-   "text": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۲۱ \n\n+ خراسان رضوی : تمامی مقاطع، شنبه\n+ کرمانشاه : تمامی مقاطع، شنبه\n+ خراسان جنوبی : تمامی مقاطع، شنبه\n+ گیلان : تمامی مقاطع، شنبه\n+ قم : تمامی مقاطع، شنبه\n+ مرکزی : تمامی مقا",
-   "url": "https://t.me/Akhbare_madrs/34604",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "پاکدشت",
-    "دماوند",
-    "پردیس",
-    "بومهن"
-   ],
-   "provinces": [
-    "البرز",
-    "اردبیل",
-    "بوشهر",
-    "آذربایجان شرقی",
-    "گیلان",
-    "گلستان",
-    "همدان",
-    "ایلام",
-    "کرمانشاه",
-    "خراسان شمالی",
-    "خراسان رضوی",
-    "خراسان جنوبی",
-    "خوزستان",
-    "کردستان",
-    "لرستان",
-    "مازندران",
-    "قزوین",
-    "قم",
-    "سمنان",
-    "تهران",
-    "آذربایجان غربی",
-    "یزد",
-    "زنجان"
-   ],
-   "province_keys": [
-    "alborz",
-    "ardabil",
-    "bushehr",
-    "east_azarbaijan",
-    "gilan",
-    "golestan",
-    "hamedan",
-    "ilam",
-    "kermanshah",
-    "khorasan_north",
-    "khorasan_razavi",
-    "khorasan_south",
-    "khuzestan",
-    "kurdistan",
-    "lorestan",
-    "mazandaran",
-    "qazvin",
-    "qom",
-    "semnan",
-    "tehran",
-    "west_azarbaijan",
-    "yazd",
-    "zanjan"
-   ],
-   "ts": "2026-12-04T17:55:18+00:00"
   }
  ],
  "chart": [
@@ -2921,7 +2871,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 1
+   "count": 2
   }
  ],
  "top": [
@@ -2961,6 +2911,6 @@
  "stats": {
   "closed": 31,
   "warning": 0,
-  "total_news": 149
+  "total_news": 150
  }
 }
