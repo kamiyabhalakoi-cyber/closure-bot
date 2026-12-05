@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:10:37.348725+03:30",
+ "updated": "2026-12-05T22:21:37.636643+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 20,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 33,
+   "count": 36,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,110 @@
   }
  },
  "news": [
+  {
+   "title": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد",
+   "text": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد\n\nمشهد- ایرنا- مدیر روابط عمومی اداره کل آموزش و پرورش خراسان رضوی گفت: در راستای پیشگیری از گسترش بیماری‌های حاد تنفسی فردا یکشنبه علاوه بر مدارس استا",
+   "url": "https://www.irna.ir/news/86341670/%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%88-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T18:49:10+00:00"
+  },
+  {
+   "title": "🔴 مدارس شهرستان های ممسنی، خنج و ارسنجان و‌گراش استان فارس در تمام مقاطع تعطیل شدند \n\n اولین چنلی که خبر تعطیلی رو میذار",
+   "text": "🔴 مدارس شهرستان های ممسنی، خنج و ارسنجان و‌گراش استان فارس در تمام مقاطع تعطیل شدند \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34755",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ممسنی"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-05T18:48:45+00:00"
+  },
+  {
+   "title": "🔴 فعالیت تمامی مدارس و کودکستان‌های شهرستان لامرد فارس فردا غیرحضوری شد . \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
+   "text": "🔴 فعالیت تمامی مدارس و کودکستان‌های شهرستان لامرد فارس فردا غیرحضوری شد . \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34756",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-05T18:46:40+00:00"
+  },
+  {
+   "title": "🔴 مدارس شهرستان های ممسنی، خنج و ارسنجان استان فارس در تمام مقاطع تعطیل شدند \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 ",
+   "text": "🔴 مدارس شهرستان های ممسنی، خنج و ارسنجان استان فارس در تمام مقاطع تعطیل شدند \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34755",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ممسنی"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-05T18:45:27+00:00"
+  },
   {
    "title": "🔴 تمام مدارس و مراکز آموزشی شهرستان ارسنجان فارس در روز یکشنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
    "text": "🔴 تمام مدارس و مراکز آموزشی شهرستان ارسنجان فارس در روز یکشنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
@@ -2594,121 +2698,6 @@
     "fars"
    ],
    "ts": "2026-12-05T16:40:15+00:00"
-  },
-  {
-   "title": "مدارس در ۸ شهرستان کرمان غیرحضوری شد",
-   "text": "مدارس در ۸ شهرستان کرمان غیرحضوری شد\n\nکرمان - ایرنا - مدیرکل آموزش و پرورش استان کرمان گفت: آموزش در مدارس هشت شهرستان استان با تشخیص دانشگاه علوم پزشکی و اعلام وضعیت هشدار، فردا یکشنبه ۱۵ آذر ۱۴۰۵ به صورت غیرحضوری ارائه",
-   "url": "https://www.irna.ir/news/86341598/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%DB%B8-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-05T16:36:16+00:00"
-  },
-  {
-   "title": "غیرحضوری شدن مقطع ابتدایی شیراز و صدرا در ۱۵ آذر",
-   "text": "غیرحضوری شدن مقطع ابتدایی شیراز و صدرا در ۱۵ آذر\n\nبر اساس اطلاعیه آموزش‌وپرورش فارس، مدارس ابتدایی شیراز و صدرا فردا به صورت مجازی برگزار می‌شود و سایر دوره‌ها حضوری است.",
-   "url": "https://www.yjc.ir/fa/news/9155742/غیرحضوری-شدن-مقطع-ابتدایی-شیراز-و-صدرا-در-۱۵-آذر",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره",
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس",
-    "لرستان"
-   ],
-   "province_keys": [
-    "fars",
-    "lorestan"
-   ],
-   "ts": "2026-12-05T16:35:17+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی شیراز و صدرا فردا یکشنبه ۱۵ آذرماه غیرحضوری شد",
-   "text": "مدارس ابتدایی شیراز و صدرا فردا یکشنبه ۱۵ آذرماه غیرحضوری شد\n\nشیراز- روابط عمومی آموزش و پرورش فارس از غیرحضوری شدن مدارس ابتدایی و کودکستان‌های شیراز و صدرا در روز یکشنبه ۱۵ آذر خبر داد.",
-   "url": "https://www.mehrnews.com/news/7033435/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D8%B5%D8%AF%D8%B1%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T16:30:39+00:00"
-  },
-  {
-   "title": "مدارس ۸ شهرستان استان کرمان یکشنبه غیرحضوری است/ کرمانی‌ها به مدرسه می‌روند",
-   "text": "مدارس ۸ شهرستان استان کرمان یکشنبه غیرحضوری است/ کرمانی‌ها به مدرسه می‌روند\n\nمدیرکل آموزش و پرورش استان کرمان گفت: با تشخیص دانشگاه علوم پزشکی و اعلام وضعیت هشدار، آموزش در مدارس هشت شهرستان استان کرمان در روز یکشنبه ۱۵ ",
-   "url": "https://www.isna.ir/news/1405091409931/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B8-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D9%85%DB%8C-%D8%B1%D9%88%D9%86%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-05T16:30:35+00:00"
   }
  ],
  "chart": [
@@ -2840,11 +2829,11 @@
   },
   {
    "name": "فارس",
-   "count": 33
+   "count": 36
   },
   {
    "name": "خراسان رضوی",
-   "count": 20
+   "count": 21
   },
   {
    "name": "کرمان",
