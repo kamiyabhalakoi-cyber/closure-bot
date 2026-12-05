@@ -26,12 +26,6 @@ jobs:
           restore-keys: |
             techstate-
 
-      - name: Post best tech news
-        env:
-          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
-          TECH_NEWS_CHANNEL: '@teknews_farsi'
-        run: python scripts/tech_news.py
-
       - name: Serve bot replies 24/7 (poll window)
         env:
           TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
