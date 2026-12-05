@@ -208,7 +208,7 @@ def make_title(st):
 
 def category(title):
     t = title.lower()
-    if any(k in t for k in ("ai", "gpt", "هوش", "ربات", "robot", "model")):
+    if re.search(r"\b(ai|gpt|llm)\b", t) or any(k in t for k in ("هوش", "ربات", "robot", "model")):
         return "ai"
     if any(k in t for k in ("space", "nasa", "spacex", "فضا", "starship")):
         return "space"
