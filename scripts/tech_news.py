@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""🚀 موتور اخبار تک — @teknews_farsi
+"""🚀 موتور اختصاصی اخبار تک — @teknews_farsi
 
-از معتبرترین منابع RSS می‌گیرد → ضدتکرار → «بهترین» را انتخاب می‌کند →
-تیتر فارسیِ رندومِ غیرتکراری می‌سازد → با نام منبع در کانال پست می‌کند.
-اجرا: هر ۵ دقیقه از GitHub Actions (سقف پست: هر ۳۰ دقیقه ۱ پست).
+خبر می‌خواند (RSS معتبر) → صفحهٔ مقاله را باز می‌کند → تحلیل می‌کند →
+خلاصهٔ فارسی می‌نویسد → با تیتر انسانیِ غیرتکراری پست می‌کند.
+بدون نام منبع، بدون لینک خارجی — کاملاً به سبک نویسندهٔ کانال.
 """
 import hashlib
 import html
@@ -13,6 +13,7 @@ import random
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -20,7 +21,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "tech_state.json"
 
-# خواندن .env اگر متغیرها ست نشده باشند
 if not os.environ.get("TECH_NEWS_BOT_TOKEN"):
     for line in (ROOT / ".env").read_text(encoding="utf-8").splitlines():
         if "=" in line and not line.strip().startswith("#"):
@@ -40,51 +40,68 @@ SOURCES = [
     ("Engadget", 3, "https://www.engadget.com/rss.xml"),
     ("Zoomit", 4, "https://www.zoomit.com/rss/"),
     ("Digiato", 4, "https://digiato.com/rss"),
-    ("آی‌تی‌ایران", 3, "https://itiran.com/rss"),
 ]
 
 WOW = ["ai", "gpt", "quantum", "breakthrough", "revolution", "first", "leak", "official",
        "launch", "record", "billion", "humanoid", "robot", "spacex", "nasa", "chip",
        "apple", "google", "openai", "tesla", "بهترین", "مهم", "بزرگ"]
 
-# قالب‌های تیتر رندوم — هر پست یکی، بدون تکرار
+# تیترهای انسانی — سبک «خودم دارم می‌نویسم» — غیرتکراری
 HOOKS = [
-    "این خبر گوشی را از دستت می‌اندازد 😳",
-    "و بالاخره اتفاق افتاد… 💥",
-    "تکنولوژی امروز دیوانه‌کننده است 🤯",
-    "خبری که منتظرش بودیم بالاخره رسید 🔥",
-    "بدون اغراق، خبر بزرگ امروز همین است ⚡",
-    "اگر این خبر را نبینی از دستش داده‌ای 👀",
-    "بازار تک امروز حسابی داغ شد 🌡️",
-    "یک قدم دیگر به آینده نزدیک‌تر شدیم 🚀",
-    "این یکی واقعاً شوکه‌کننده بود 😱",
-    "همهٔ تیترهای امروز را کنار بگذار؛ این مهم‌ترین است 🏆",
-    "آینده زودتر از چیزی که فکر می‌کردی رسید 🔮",
-    "دنیای فناوری باز هم غافلگیرمان کرد ✨",
-    "این خبر برای عاشقان تک ضروری است 💡",
-    "کار بزرگی انجام شد؛ ببین چه شده 👇",
-    "تیتر اول دنیای تک امروز 📰",
-    "یک خبر «نگاه‌کن» واقعی 👁️",
-    "وقتی تکنولوژی جدی می‌شود ⚙️",
-    "خبر داغ این ساعت‌ها ☕",
-    "این را ببین و برای رفیقت هم بفرست 📲",
-    "چیزی که همه می‌گفتند غیرممکن است، شد 🧨",
-    "مرز جدید فناوری جابه‌جا شد 🗺️",
-    "امروز یک تیتر تاریخی دیگر ثبت شد 📌",
-    "دنیای گجت‌ها امروز بی‌قرار است 📱",
-    "خبری که بحث‌های امشب را می‌سازد 💬",
-    "این یکی را واقعاً باید دانست 🧠",
-    "فناوری امروز نفس‌گیر شد 😮‍💨",
-    "یک غافلگیری تمام‌عیار از دنیای تک 🎁",
-    "صدای انقلاب فناوری را می‌شنوی؟ 📢",
-    "خبر خوبِ امروز برای آینده‌نگر‌ها 🌅",
-    "این اتفاق بازی را عوض می‌کند ♟️",
+    "دارم بهتون میگم این یکی واقعاً خاصه 👀",
+    "خودم که خوندم شوکه شدم 😳",
+    "بچه‌ها اینو حتماً ببینید…",
+    "یه خبر داغ دارم براتون، بشینید ☕",
+    "امروز یه چیزی دیدم که مجبور شدم بذارمش اینجا",
+    "جدی میگم، این خبر باحاله 🔥",
+    "اینو باید میذاشتم، نمی‌شد نذارمش 👇",
+    "بازم تکنولوژی غافلگیرم کرد 🤯",
+    "خبر مهمِ امروز همینه، بقیه‌اش حاشیه‌ست ⚡",
+    "یکی از اون خبرای «وای خدای من» هست 😱",
+    "بالاخره رونمایی شد، اونم چه رونمایی‌ای 🚀",
+    "داریم می‌بینیمش جلوی چشممون داره اتفاق میفته 👁️",
+    "دیگه وقتش بود! بالاخره شد 💥",
+    "امشب بحث اصلیتون این باشه 💬",
+    "این خبر رو صبح که دیدم کپ‌کردم 😮",
+    "باید اعتراف کنم این یکی منو هیجان‌زده کرد ✨",
+    "بهترین خبری که این چند روز شنیدم 🏆",
+    "یه قدم بزرگ دیگه برداشته شد 🗺️",
+    "اینا دارن کاری می‌کنن که فیلم‌ها نشون می‌دادن 🎬",
+    "خودم مشتاقم بیشتر بدونم، شما چطور؟ 🤔",
+    "خبر تازه از راه رسید، تازه و داغ 🔴",
+    "همین الان خوندمش، گفتم شما هم ببینید 📲",
+    "دنیای تک امروز نفس‌گیر شده 😮‍💨",
+    "این یکی رو واقعاً دوست داشتم ❤️",
+    "کاش می‌تونستم بیشتر توضیح بدم ولی خودت ببین 👀",
+    "بازار داغ داغه 🔥",
+    "یه اتفاق خوب دیگه افتاد 🎉",
+    "فکر کنم تا چند وقت بحثش باشه 🗣️",
+    "این خبر رو از دست ندید، ضرر می‌کنید 🙌",
+    "نگاه کنید چه خبر شده 😍",
+    "کم‌کم داره جدی می‌شه همه‌چی ⚙️",
+    "خبر خوبِ امروز برای شما 🌅",
+    "دیگه رسماً آینده شروع شده 🔮",
+    "یکی باید اینو می‌ذاشت، پس من گذاشتم 😌",
+    "بدون مقدمه، این 👇",
+]
+
+OPINION = [
+    "به نظرم این حرکت بازارو حسابی تکون میده.",
+    "فعلاً که همه‌جا خبرساز شده.",
+    "باید دید در عمل چطور از آب درمیاد.",
+    "خودم که مشتاقم بیشتر درباره‌اش بدونم.",
+    "نظر شما چیه؟ زیر پست بگید.",
+    "ببینیم رقبا چی جواب می‌دن.",
+    "اینا واقعاً دارن سریع جلو می‌رن.",
+    "امیدوارم همین‌طوری ادامه بدن.",
+    "اگه عملی بشه، بازی عوض میشه.",
+    "هنوز جزئیاتش کامل نیست ولی خودِ خبر مهمه.",
 ]
 
 HASHTAGS = {
     "ai": ["#هوش_مصنوعی", "#تکنولوژی", "#آینده"],
     "gadget": ["#گجت", "#تکنولوژی", "#موبایل"],
-    "space": ["#فضا", "#ناسا", "#تکنولوژی"],
+    "space": ["#فضا", "#تکنولوژی", "#آینده"],
     "default": ["#تکنولوژی", "#فناوری", "#خبرتک"],
 }
 
@@ -101,14 +118,16 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
 
 
+def http_get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (news reader)"})
+    return urllib.request.urlopen(req, timeout=timeout).read()
+
+
 def fetch_feed(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 technews/1.0"})
-    data = urllib.request.urlopen(req, timeout=20).read()
-    root = ET.fromstring(data)
+    root = ET.fromstring(http_get(url))
     items = []
     for it in root.iter():
-        tag = it.tag.split("}")[-1]
-        if tag in ("item", "entry"):
+        if it.tag.split("}")[-1] in ("item", "entry"):
             title = link = ""
             for ch2 in it:
                 t2 = ch2.tag.split("}")[-1]
@@ -121,40 +140,67 @@ def fetch_feed(url):
     return items
 
 
+def read_article(url):
+    """صفحهٔ خبر را می‌خواند و ۲-۳ جملهٔ کلیدی بیرون می‌کشد."""
+    try:
+        raw = http_get(url, timeout=15).decode("utf-8", "ignore")
+    except Exception:
+        return []
+    raw = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", raw)
+    paras = re.findall(r"(?is)<p[^>]*>(.*?)</p>", raw)
+    sents = []
+    for p in paras:
+        text = html.unescape(re.sub(r"<[^>]+>", " ", p))
+        text = re.sub(r"\s+", " ", text).strip()
+        for s in re.split(r"(?<=[.!?])\s+", text):
+            s = s.strip()
+            if 60 <= len(s) <= 220:
+                sents.append(s)
+    scored = sorted(sents, key=lambda s: (
+        2 * bool(re.search(r"\d", s)) + 1 * bool(re.search(r"[A-Z][a-z]+", s)) - 0.001 * len(s)), reverse=True)
+    return scored[:3]
+
+
+def translate(text):
+    """ترجمهٔ رایگان انگلیسی→فارسی (MyMemory، بدون کلید)."""
+    if not re.search(r"[A-Za-z]{3,}", text):
+        return text
+    try:
+        q = urllib.parse.quote(text[:450])
+        url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|fa"
+        r = json.loads(http_get(url, timeout=15))
+        out = (r.get("responseData") or {}).get("translatedText", "")
+        if out and "MYMEMORY" not in out.upper():
+            return out
+    except Exception:
+        pass
+    return ""
+
+
 def norm_hash(s):
-    s = re.sub(r"\W+", " ", s.lower())
-    return hashlib.sha1(s.encode()).hexdigest()[:16]
+    return hashlib.sha1(re.sub(r"\W+", " ", s.lower()).encode()).hexdigest()[:16]
 
 
 def pick_best(cands, st):
     used = set(st["used_urls"]) | set(st.get("used_hashes", []))
     scored = []
-    for title, link, src, w in cands:
+    for title, link, w in cands:
         h = norm_hash(title)
         if link in used or h in used:
             continue
-        score = w * 10 + sum(8 for k in WOW if k in title.lower())
-        scored.append((score, title, link, src, h))
+        scored.append((w * 10 + sum(8 for k in WOW if k in title.lower()), title, link, h))
     scored.sort(key=lambda x: -x[0])
     return scored[0] if scored else None
 
 
-def make_title(st, src):
+def make_title(st):
     used = set(st["used_titles"])
-    pool = [h for h in HOOKS if h not in used]
-    if not pool:
-        st["used_titles"] = []
-        pool = HOOKS
+    pool = [h for h in HOOKS if h not in used] or HOOKS
     hook = random.choice(pool)
-    shapes = [
-        hook,
-        hook + "\n" + random.choice(["👇", "—", "»"]),
-        random.choice(["⚡ ", "🔥 ", "🚀 ", "💥 "]) + hook,
-    ]
-    title = random.choice(shapes)
+    title = hook
     tries = 0
-    while title in used and tries < 10:
-        title = random.choice(HOOKS) + " " + random.choice(["⚡", "🔥", "💫", "✨"])
+    while title in used and tries < 12:
+        title = random.choice(HOOKS) + " " + random.choice(["🔥", "⚡", "💫", "✨", "👀"])
         tries += 1
     st["used_titles"].append(title)
     return title
@@ -164,20 +210,48 @@ def category(title):
     t = title.lower()
     if any(k in t for k in ("ai", "gpt", "هوش", "ربات", "robot", "model")):
         return "ai"
-    if any(k in t for k in ("space", "nasa", "spacex", "فضا", "ماه", "starship")):
+    if any(k in t for k in ("space", "nasa", "spacex", "فضا", "starship")):
         return "space"
     if any(k in t for k in ("phone", "iphone", "galaxy", "گوشی", "laptop", "chip", "گجت")):
         return "gadget"
     return "default"
 
 
+def compose(title, link, st):
+    """پست را مثل یک آدم می‌نویسد: تیتر + تحلیل فارسی + امضای کانال."""
+    head = make_title(st)
+    facts = read_article(link)
+
+    body_parts = []
+    fa_title = translate(title)
+    if fa_title:
+        body_parts.append(fa_title)
+    fa_facts = []
+    for s in facts[:2]:
+        t = translate(s)
+        if t and t not in fa_facts:
+            fa_facts.append(t)
+    body_parts.extend(fa_facts)
+    if not body_parts:
+        body_parts.append(title)
+
+    opinion = random.choice(OPINION)
+    tags = " ".join(HASHTAGS[category(title)])
+
+    post = f"<b>{html.escape(head)}</b>\n\n"
+    post += html.escape(" ".join(body_parts)) + "\n\n"
+    post += html.escape(opinion) + "\n\n"
+    post += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
+    post += tags
+    return post
+
+
 def post(text):
     body = json.dumps({"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
-                       "disable_web_page_preview": False}).encode()
+                       "disable_web_page_preview": True}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
                                 data=body, headers={"Content-Type": "application/json"})
-    r = json.load(urllib.request.urlopen(req, timeout=20))
-    return r.get("ok")
+    return json.load(urllib.request.urlopen(req, timeout=20)).get("ok")
 
 
 def main():
@@ -193,27 +267,18 @@ def main():
     for src, w, url in SOURCES:
         try:
             for title, link in fetch_feed(url)[:12]:
-                cands.append((title, link, src, w))
+                cands.append((title, link, w))
         except Exception as e:
             print("feed-err", src, type(e).__name__)
 
     best = pick_best(cands, st)
     if not best:
         print("NOTHING_NEW"); return
-    score, title, link, src, h = best
+    score, title, link, h = best
 
-    gen = make_title(st, src)
-    cats = category(title)
-    tags = " ".join(HASHTAGS[cats])
-    post_html = (
-        f"<b>{html.escape(gen)}</b>\n\n"
-        f"{html.escape(title)}\n\n"
-        f"🔗 <a href=\"{html.escape(link, quote=True)}\">ادامهٔ خبر</a>\n"
-        f"📰 منبع: <b>{html.escape(src)}</b>\n\n"
-        f"{tags}"
-    )
-    ok = post(post_html)
-    print("POSTED" if ok else "POST_FAIL", "|", src, "|", title[:60])
+    text = compose(title, link, st)
+    ok = post(text)
+    print("POSTED" if ok else "POST_FAIL", "|", title[:60])
     if ok:
         st["used_urls"].append(link)
         st.setdefault("used_hashes", []).append(h)
