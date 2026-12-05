@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:57:49.910521+03:30",
+ "updated": "2026-12-06T00:08:49.004340+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,53 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 مدارس کدام استان‌ها فردا مجازی است؟\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "text": "🔴 مدارس کدام استان‌ها فردا مجازی است؟\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34767",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T20:35:01+00:00"
+  },
+  {
+   "title": "🔴 مدارس خراسان رضوی هم به جز گناباد فردا یک شنبه غیر حضوری شدند\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_m",
+   "text": "🔴 مدارس خراسان رضوی هم به جز گناباد فردا یک شنبه غیر حضوری شدند\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34766",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T20:32:52+00:00"
+  },
   {
    "title": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد",
    "text": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد\n\nمدیر روابط عمومی اداره کل آموزش و پرورش خراسان رضوی گفت: فردا یکشنبه علاوه بر مدارس استان، مراکز آموزش زبان‌های خارجی، آموزشگاه‌های علمی آزاد، کودکست",
@@ -2605,65 +2652,9 @@
     "fars"
    ],
    "ts": "2026-12-05T17:32:02+00:00"
-  },
-  {
-   "title": "زمان‌بندی فعالیت مدارس گلستان در شبکه شاد اعلام شد/ کلاس‌ها غیرحضوری برگزار می‌شود",
-   "text": "زمان‌بندی فعالیت مدارس گلستان در شبکه شاد اعلام شد/ کلاس‌ها غیرحضوری برگزار می‌شود\n\nرئیس اداره ارزیابی عملکرد و پاسخگویی به شکایات آموزش‌وپرورش گلستان از غیرحضوری شدن فعالیت آموزشی همه مقاطع تحصیلی استان خبر داد و گفت: ب",
-   "url": "https://www.isna.ir/news/1405091409943/%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%86%D8%AF%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%B4%D8%A7%D8%AF-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2026-12-05T17:32:00+00:00"
-  },
-  {
-   "title": "🔴 🔹   تمام مدارس و مراکز آموزشی شهرستان جهرم در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "text": "🔴 🔹   تمام مدارس و مراکز آموزشی شهرستان جهرم در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58577",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "جهرم"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:32:00+00:00"
   }
  ],
  "chart": [
-  {
-   "date": "2026-11-06",
-   "count": 0
-  },
   {
    "date": "2026-11-07",
    "count": 0
@@ -2779,6 +2770,10 @@
   {
    "date": "2026-12-05",
    "count": 191
+  },
+  {
+   "date": "2026-12-06",
+   "count": 0
   }
  ],
  "top": [
@@ -2792,18 +2787,18 @@
   },
   {
    "name": "کرمان",
-   "count": 18
+   "count": 17
   },
   {
    "name": "لرستان",
    "count": 16
   },
   {
-   "name": "تهران",
-   "count": 13
+   "name": "خراسان رضوی",
+   "count": 14
   },
   {
-   "name": "خراسان رضوی",
+   "name": "تهران",
    "count": 13
   },
   {
