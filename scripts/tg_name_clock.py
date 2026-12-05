@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
-"""🕘 ساعت تهران کنار اسم اکانت دوم — به‌روزرسانی خودکار هر دقیقه (نام = 🕘 HH:MM).
-
-در محیط GitHub Actions با --duration 280 اجرا می‌شود (پنجرهٔ ۵ دقیقه‌ای هر اجرا).
-سشن از متغیر TG_USER_SESSION (یا فایل tg_second_session.txt) خوانده می‌شود.
+"""🕘 پروفایل زندهٔ اکانت اصلی — فقط با کد:
+اسم «ماهان جون» + ساعت تهران (هر دقیقه) + بیوی آمار زندهٔ کانال + آواتار روز/شب + همیشه آنلاین.
+در GitHub Actions با --duration 240 اجرا می‌شود.
 """
 import asyncio
 import datetime
@@ -11,31 +10,50 @@ import sys
 
 from telethon import TelegramClient
 from telethon.sessions import StringSession
-from telethon.tl.functions.account import UpdateProfileRequest
+from telethon.tl.functions.account import UpdateProfileRequest, UpdateStatusRequest
+from telethon.tl.functions.photos import UploadProfilePhotoRequest
+from telethon.tl.functions.channels import GetFullChannelRequest
 
 API_ID = int(os.environ.get("API_ID", "38536341") or 38536341)
 API_HASH = os.environ.get("API_HASH", "5d2ec5526f6a1812a1c4719bfbcabc47").strip()
 SESS = "/home/user/tg_second_session.txt"
-FA = "۰۱۲۳۴۵۶۷۸۹"
 TEHRAN = datetime.timezone(datetime.timedelta(hours=3, minutes=30))
 
-# ✨ استایل اسم و ساعت: 𝓜𝓪𝓱𝓪𝓷 (بلد-اسکریپت) + اعداد بلد
 NAME_FANCY = "ماهان جون"
 BOLD_DIGITS = str.maketrans("0123456789", "𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗")
+AVATAR_DAY = "/home/user/content/avatar.jpg"
+AVATAR_NIGHT = "/home/user/content/avatar_night.jpg"
+AVATAR_STATE = "/home/user/.avatar_mode"
+CHANNEL = "akhbare_tatili_iran_news"
 
 
 def tehran_hm() -> str:
-    hm = datetime.datetime.now(TEHRAN).strftime("%H:%M")
-    return hm.translate(BOLD_DIGITS)
+    return datetime.datetime.now(TEHRAN).strftime("%H:%M").translate(BOLD_DIGITS)
 
 
 def display_name() -> str:
     return NAME_FANCY + " 🕘 " + tehran_hm()
 
 
+def fa_num(n: int) -> str:
+    return str(n).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
+
+
 def load_session() -> str:
     s = os.environ.get("TG_USER_SESSION", "").strip()
     return s or open(SESS).read().strip()
+
+
+async def sync_avatar(client) -> str:
+    """آواتار روز (۸-۲۰) / شب (۲۰-۸) — فقط هنگام تغییر حالت آپلود می‌شود."""
+    hour = datetime.datetime.now(TEHRAN).hour
+    mode = "day" if 8 <= hour < 20 else "night"
+    prev = open(AVATAR_STATE).read().strip() if os.path.exists(AVATAR_STATE) else ""
+    if mode != prev:
+        path = AVATAR_DAY if mode == "day" else AVATAR_NIGHT
+        await client(UploadProfilePhotoRequest(file=await client.upload_file(path)))
+        open(AVATAR_STATE, "w").write(mode)
+    return mode
 
 
 async def main() -> None:
@@ -47,16 +65,34 @@ async def main() -> None:
     await client.connect()
     print("connected", flush=True)
     started = datetime.datetime.now()
+    members = None
     while True:
-        hm = tehran_hm()
         try:
-            await client(UpdateProfileRequest(first_name=display_name(), last_name=""))
-            print("updated", hm, flush=True)
+            await client(UpdateStatusRequest(offline=False))  # همیشه آنلاین
+        except Exception as e:
+            print("online-err", type(e).__name__, flush=True)
+        try:
+            if members is None or datetime.datetime.now().minute % 10 == 0:
+                full = await client(GetFullChannelRequest(CHANNEL))
+                members = full.full_chat.participants_count
+        except Exception:
+            pass
+        about = "🤖 ربات و اتوماسیون | 📢 @akhbare_tatili_iran_news"
+        if members is not None:
+            about += " | 👥 " + fa_num(members)
+        try:
+            await client(UpdateProfileRequest(first_name=display_name(), last_name="", about=about))
+            print("updated", tehran_hm(), "members:", members, flush=True)
         except Exception as e:
             wait = getattr(e, "seconds", 0)
             print("err", type(e).__name__, e, flush=True)
             if wait:
                 await asyncio.sleep(wait + 5)
+        try:
+            mode = await sync_avatar(client)
+            print("avatar:", mode, flush=True)
+        except Exception as e:
+            print("avatar-err", type(e).__name__, flush=True)
         now = datetime.datetime.now(TEHRAN)
         await asyncio.sleep(60 - now.second + 1)
         if duration and (datetime.datetime.now() - started).total_seconds() >= duration:
