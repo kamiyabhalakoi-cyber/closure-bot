@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:29:55.947837+03:30",
+ "updated": "2026-12-05T16:40:53.927293+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 15,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 22,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 16,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 23,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,367 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس سیستان‌وبلوچستان روز یکشنبه غیرحضوری شد",
+   "text": "فعالیت مدارس سیستان‌وبلوچستان روز یکشنبه غیرحضوری شد\n\nبنابر تصمیم کمیته سلامت اداره کل آموزش و پرورش سیستان و. بلوچستان فعالیت تمامی مدارس در همه مقاطع تحصیلی در ۲ شیفت صبح و عصر در سطح استان طی روز یکشنبه مورخ ۱۵ آذرماه",
+   "url": "https://www.isna.ir/news/1405091409818/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۵ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-05T13:10:42+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی استان اصفهان فردا غیرحضوری شد؛ کودکستان‌ها تعطیل هستند",
+   "text": "مدارس ابتدایی استان اصفهان فردا غیرحضوری شد؛ کودکستان‌ها تعطیل هستند\n\nاصفهان-مدیرکل آموزش و پرورش استان اصفهان از غیرحضوری شدن فعالیت تمامی مدارس ابتدایی استان و تعطیلی کودکستان‌ها در روز یکشنبه خبر داد و گفت: کلاس‌های د",
+   "url": "https://www.mehrnews.com/news/7033261/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-05T13:06:10+00:00"
+  },
+  {
+   "title": "ضرب‌الاجل یک ماهه رئیس دادگستری تهران برای تأمین فضای آموزشی جایگزین مدارس فرسوده قرچک",
+   "text": "ضرب‌الاجل یک ماهه رئیس دادگستری تهران برای تأمین فضای آموزشی جایگزین مدارس فرسوده قرچک\n\nرئیس کل دادگستری استان تهران در رابطه با گزارش‌های رسیده مبنی بر غیر حضوری شدن اجباری چهار مدرسه در شهرستان قرچک، بر ضرورت صیانت از ",
+   "url": "https://www.isna.ir/news/1405091409811/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%A7%D8%AC%D9%84-%DB%8C%DA%A9-%D9%85%D8%A7%D9%87%D9%87-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%81%D8%B6%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "قرچک"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-05T13:06:08+00:00"
+  },
+  {
+   "title": "🔴 #فوری | غیرحضوری شدن مدارس ابتدایی سراسر استان اصفهان در روزهای یکشنبه و دوشنبه ۱۵ و ۱۶ آذرماه \n\n 🔹 اداره‌کل آموزش‌وپر",
+   "text": "🔴 #فوری | غیرحضوری شدن مدارس ابتدایی سراسر استان اصفهان در روزهای یکشنبه و دوشنبه ۱۵ و ۱۶ آذرماه \n\n 🔹 اداره‌کل آموزش‌وپرورش استان اصفهان: بنا بر تصمیم کمیته بهداشت و سلامت آموزش‌وپرورش استان و بر اساس گزارش دانشگاه علوم ",
+   "url": "https://t.me/Akhbare_madrs/34698",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "اصفهان",
+    "لرستان"
+   ],
+   "province_keys": [
+    "isfahan",
+    "lorestan"
+   ],
+   "ts": "2026-12-05T13:06:06+00:00"
+  },
+  {
+   "title": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۱۶\n \n+ تهران : فقط ابتدایی،  یکشنبه\n+ آذربایجان شرقی :  تمامی مقاطع،  یکشنبه\n",
+   "text": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۱۶\n \n+ تهران : فقط ابتدایی،  یکشنبه\n+ آذربایجان شرقی :  تمامی مقاطع،  یکشنبه\n+ کهگیلویه و بویراحمد : تمامی مقاطع،  یکشنبه\n+ البرز : تمامی مقاطع،  یکشنبه\n+ اردبیل : تمامی مقاطع، ",
+   "url": "https://t.me/Akhbare_madrs/34692",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دماوند",
+    "پردیس",
+    "بومهن",
+    "سیستان"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "بوشهر",
+    "آذربایجان شرقی",
+    "گیلان",
+    "گلستان",
+    "همدان",
+    "هرمزگان",
+    "اصفهان",
+    "کرمانشاه",
+    "خراسان شمالی",
+    "خراسان رضوی",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "قم",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "bushehr",
+    "east_azarbaijan",
+    "gilan",
+    "golestan",
+    "hamedan",
+    "hormozgan",
+    "isfahan",
+    "kermanshah",
+    "khorasan_north",
+    "khorasan_razavi",
+    "khuzestan",
+    "kohgiluyeh",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "qom",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-05T13:06:05+00:00"
+  },
+  {
+   "title": "🔴 #فورررری اصفهان | غیرحضوری شدن مدارس ابتدایی و استثنایی و تعطیلی کودکستان‌های سراسر استان اصفهان در روزهای یکشنبه و دو",
+   "text": "🔴 #فورررری اصفهان | غیرحضوری شدن مدارس ابتدایی و استثنایی و تعطیلی کودکستان‌های سراسر استان اصفهان در روزهای یکشنبه و دوشنبه ۱۵ و ۱۶ آذرماه \n\n ◀️ تمامی کودکستان‌ها و مراکز پیش‌دبستانی سراسر استان در این دو روز تعطیل خواه",
+   "url": "https://t.me/moallemannews/58558",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-05T13:03:39+00:00"
+  },
+  {
+   "title": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۱۶\n \n+ تهران : فقط ابتدایی،  یکشنبه\n+ آذربایجان شرقی :  تمامی مقاطع،  یکشنبه\n",
+   "text": "🔴 آخرین وضعیت تعطیلی مدارس - آپدیت تا ساعت ۱۶\n \n+ تهران : فقط ابتدایی،  یکشنبه\n+ آذربایجان شرقی :  تمامی مقاطع،  یکشنبه\n+ کهگیلویه و بویراحمد : تمامی مقاطع،  یکشنبه\n+ البرز : تمامی مقاطع،  یکشنبه\n+ اردبیل : تمامی مقاطع، ",
+   "url": "https://t.me/Akhbare_madrs/34692",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دماوند",
+    "پردیس",
+    "بومهن",
+    "سیستان"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "بوشهر",
+    "آذربایجان شرقی",
+    "گیلان",
+    "گلستان",
+    "همدان",
+    "هرمزگان",
+    "اصفهان",
+    "کرمانشاه",
+    "خراسان شمالی",
+    "خراسان رضوی",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "قم",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "bushehr",
+    "east_azarbaijan",
+    "gilan",
+    "golestan",
+    "hamedan",
+    "hormozgan",
+    "isfahan",
+    "kermanshah",
+    "khorasan_north",
+    "khorasan_razavi",
+    "khuzestan",
+    "kohgiluyeh",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "qom",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-05T13:02:36+00:00"
+  },
+  {
+   "title": "🔴 #فورررری اصفهان | غیرحضوری شدن مدارس ابتدایی و استثنایی و تعطیلی کودکستان‌های سراسر استان اصفهان در روزهای یکشنبه و دو",
+   "text": "🔴 #فورررری اصفهان | غیرحضوری شدن مدارس ابتدایی و استثنایی و تعطیلی کودکستان‌های سراسر استان اصفهان در روزهای یکشنبه و دوشنبه ۱۵ و ۱۶ آذرماه \n\n 🔹 اداره‌کل آموزش‌وپرورش استان اصفهان: بنا بر تصمیم کمیته بهداشت و سلامت آموزش",
+   "url": "https://t.me/moallemannews/58558",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "اصفهان",
+    "لرستان"
+   ],
+   "province_keys": [
+    "isfahan",
+    "lorestan"
+   ],
+   "ts": "2026-12-05T13:01:33+00:00"
+  },
+  {
+   "title": "آموزش ابتدایی گیلان یکشنبه غیرحضوری شد",
+   "text": "آموزش ابتدایی گیلان یکشنبه غیرحضوری شد\n\nرشت- اداره‌کل آموزش‌ و پرورش گیلان از غیرحضوری شدن فعالیت آموزشی کودکستان‌ ها، مدارس ابتدایی و استثنایی استان در روز یکشنبه ۱۵ آذرماه به دلیل شیوع بیماری آنفلوآنزا خبر داد.",
+   "url": "https://www.mehrnews.com/news/7033239/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۵ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "رشت"
+   ],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-05T13:00:37+00:00"
+  },
   {
    "title": "مدارس ابتدایی و استثنایی گیلان ۱۵ آذر غیر حضوری شد/ مقاطع متوسطه حضوری",
    "text": "مدارس ابتدایی و استثنایی گیلان ۱۵ آذر غیر حضوری شد/ مقاطع متوسطه حضوری\n\nاداره کل آموزش و پرورش استان گیلان اعلام کرد: در پی شیوع بیماری آنفلوآنزا و با هدف پیشگیری از انتقال آن، آموزش در کودکستان‌ها، مدارس ابتدایی و استثن",
@@ -2597,237 +2958,6 @@
     "khorasan_razavi"
    ],
    "ts": "2026-12-05T11:29:11+00:00"
-  },
-  {
-   "title": "مدارس قم یکشنبه ۱۵ آذرماه غیرحضوری شد",
-   "text": "مدارس قم یکشنبه ۱۵ آذرماه غیرحضوری شد\n\nقم-فعالیت آموزشی تمامی مدارس استان قم در روز یکشنبه ۱۵ آذرماه با هدف پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی غیرحضوری شد.",
-   "url": "https://www.mehrnews.com/news/7033142/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D9%85-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-05T11:29:10+00:00"
-  },
-  {
-   "title": "بانوان شاغل دارای فرزند زیر هفت سال در کهگیلویه و بویراحمد امروز و فردا دورکارند",
-   "text": "بانوان شاغل دارای فرزند زیر هفت سال در کهگیلویه و بویراحمد امروز و فردا دورکارند\n\nمعاون توسعه مدیریت و منابع استانداری کهگیلویه و بویراحمد گفت: بانوان شاغل در دستگاه‌های اجرایی استان که دارای فرزند زیر هفت سال، هستند، در",
-   "url": "https://www.isna.ir/news/1405091409730/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%B4%D8%A7%D8%BA%D9%84-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B2%DB%8C%D8%B1-%D9%87%D9%81%D8%AA-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "امروز",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-05T11:29:07+00:00"
-  },
-  {
-   "title": "دورکاری بانوان شاغل دارای فرزند زیر هفت سال در کهگیلویه و بویراحمد",
-   "text": "دورکاری بانوان شاغل دارای فرزند زیر هفت سال در کهگیلویه و بویراحمد\n\nمعاون توسعه مدیریت و منابع استانداری کهگیلویه و بویراحمد گفت: بانوان شاغل در دستگاه‌های اجرایی استان که دارای فرزند زیر هفت سال، هستند، در روزهای ۱۴ و ۱",
-   "url": "https://www.isna.ir/news/1405091409730/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%B4%D8%A7%D8%BA%D9%84-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B2%DB%8C%D8%B1-%D9%87%D9%81%D8%AA-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-05T11:28:26+00:00"
-  },
-  {
-   "title": "🔴 #مهم گیلان / به نقل از مدیر یکی از مدارس رشت فردا تمامی مقاطع تحصیلی استان گیلان تعطیل است. \n غیر رسمیه ولی احتمال خیل",
-   "text": "🔴 #مهم گیلان / به نقل از مدیر یکی از مدارس رشت فردا تمامی مقاطع تحصیلی استان گیلان تعطیل است. \n غیر رسمیه ولی احتمال خیلی زیاد رسمی بشه \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34677",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "رشت"
-   ],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-05T11:21:38+00:00"
-  },
-  {
-   "title": "🔴 # فوری | مدارس قم در روز یکشنبه مجازی شد! \n\n ◀️ در راستای پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی، فعالی",
-   "text": "🔴 # فوری | مدارس قم در روز یکشنبه مجازی شد! \n\n ◀️ در راستای پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی، فعالیت آموزشی مدارس سراسر استان قم در روز یکشنبه ۱۵ آذرماه ۱۴۰۵، در تمامی مقاطع تحصیلی و هر دو نوبت صبح و",
-   "url": "https://t.me/moallemannews/58550",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-05T11:21:36+00:00"
-  },
-  {
-   "title": "مدارس اصفهان با نظر مدیران غیرحضوری می‌شوند",
-   "text": "مدارس اصفهان با نظر مدیران غیرحضوری می‌شوند\n\nاصفهان - ایرنا - آموزش و پرورش استان اصفهان با صدور اطلاعیه‌ای درباره تداوم فعالیت حضوری مدارس در روز جاری اعلام کرد که مدیران مدارس اصفهان می‌توانند با توجه به وضعیت شیوع بیم",
-   "url": "https://www.irna.ir/news/86341314/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D9%86%D8%B8%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-05T11:18:37+00:00"
-  },
-  {
-   "title": "🔴 مدارس قم برای دومین روز غیرحضوری شد/ آموزش روز یکشنبه مجازی است \n 🔺 معلمان و عوامل اجرایی مدارس نیز از منزل فعالیت می‌",
-   "text": "🔴 مدارس قم برای دومین روز غیرحضوری شد/ آموزش روز یکشنبه مجازی است \n 🔺 معلمان و عوامل اجرایی مدارس نیز از منزل فعالیت می‌کنند\n\n ▫️ در راستای پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی، فعالیت آموزشی مدارس سراسر",
-   "url": "https://t.me/Akhbare_madrs/34676",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "pre",
-    "elem",
-    "middle",
-    "high"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-05T11:18:28+00:00"
-  },
-  {
-   "title": "تعطیلی مجازی مدارس البرز با چه شرطی؟  دستورالعمل جدید آموزش‌وپرورش برای دانش‌آموزان مبتلا به آنفلوآنزا",
-   "text": "تعطیلی مجازی مدارس البرز با چه شرطی؟  دستورالعمل جدید آموزش‌وپرورش برای دانش‌آموزان مبتلا به آنفلوآنزا\n\nمدیرکل آموزش‌وپرورش استان البرز با تشریح ضوابط جدید مدیریت بحران در مدارس، از عدم نیاز دانش‌آموزان مبتلا به آنفلوآنز",
-   "url": "https://www.yjc.ir/fa/news/9155625/تعطیلی-مجازی-مدارس-البرز-با-چه-شرطی-دستورالعمل-جدید-آموزش‌وپرورش-برای-دانش‌آموزان-مبتلا-به-آنفلوآنزا",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-05T11:12:05+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس با هدف قطع زنجیره آنفلوآنزا / بیمارستان‌ها تخت خالی دارند",
-   "text": "تعطیلی مدارس با هدف قطع زنجیره آنفلوآنزا / بیمارستان‌ها تخت خالی دارند\n\nرئیس دانشگاه علوم پزشکی البرز با اشاره به وضعیت هشدار شیوع آنفلوآنزا در استان، تعطیلی مراکز آموزشی را اقدامی پیشگیرانه برای قطع زنجیره انتقال ویروس ",
-   "url": "https://www.yjc.ir/fa/news/9155628/تعطیلی-مدارس-با-هدف-قطع-زنجیره-آنفلوآنزا-بیمارستان‌ها-تخت-خالی-دارند",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-05T11:12:04+00:00"
   }
  ],
  "chart": [
@@ -2945,44 +3075,44 @@
   },
   {
    "date": "2026-12-04",
-   "count": 89
+   "count": 80
   },
   {
    "date": "2026-12-05",
-   "count": 107
+   "count": 116
   }
  ],
  "top": [
   {
-   "name": "تهران",
-   "count": 23
-  },
-  {
    "name": "سیستان و بلوچستان",
-   "count": 23
+   "count": 25
   },
   {
    "name": "خراسان رضوی",
+   "count": 24
+  },
+  {
+   "name": "تهران",
    "count": 22
   },
   {
-   "name": "خوزستان",
-   "count": 16
-  },
-  {
    "name": "اصفهان",
-   "count": 15
+   "count": 20
   },
   {
-   "name": "کرمان",
-   "count": 15
+   "name": "خوزستان",
+   "count": 18
   },
   {
    "name": "مازندران",
+   "count": 16
+  },
+  {
+   "name": "قم",
    "count": 15
   },
   {
-   "name": "فارس",
+   "name": "کرمانشاه",
    "count": 15
   }
  ],
