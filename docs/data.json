@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:21:37.636643+03:30",
+ "updated": "2026-12-05T22:32:10.032442+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 38,
+   "count": 37,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 21,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 36,
+   "count": 35,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,74 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوری همدان تا آخر هفته تعطیل | مدارس، دانشگاه‌ها و کلیه مراکز آموزشی همدان تا آخر هفته غیرحضوری شد \n\n 🔹   اداره کل روا",
+   "text": "🔴 فوری همدان تا آخر هفته تعطیل | مدارس، دانشگاه‌ها و کلیه مراکز آموزشی همدان تا آخر هفته غیرحضوری شد \n\n 🔹   اداره کل روابط عمومی و امور بین الملل استانداری همدان‌: به اطلاع مردم شریف استان همدان می‌رساند؛ با توجه به درخو",
+   "url": "https://t.me/Akhbare_madrs/34759",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "آخر هفته",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2026-12-05T18:59:25+00:00"
+  },
+  {
+   "title": "🔴 مدارس شهرستان زرین دشت هم فردا غیرحضوری شد . \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدار",
+   "text": "🔴 مدارس شهرستان زرین دشت هم فردا غیرحضوری شد . \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34758",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T18:57:20+00:00"
+  },
+  {
+   "title": "غیبت ۶ دانش‌آموز قمی بیمار، آموزش کلاس را غیرحضوری می‌کند",
+   "text": "غیبت ۶ دانش‌آموز قمی بیمار، آموزش کلاس را غیرحضوری می‌کند\n\nقم- مدیرکل آموزش و پرورش استان قم گفت: در صورت غیبت دست‌کم ۶ دانش‌آموز یک کلاس به دلیل بیماری یا ابتلای ۲۰ درصد دانش‌آموزان، آموزش آن کلاس غیرحضوری می‌شود.",
+   "url": "https://www.mehrnews.com/news/7033493/%D8%BA%DB%8C%D8%A8%D8%AA-%DB%B6-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2-%D9%82%D9%85%DB%8C-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DA%A9%D9%84%D8%A7%D8%B3-%D8%B1%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-05T18:56:45+00:00"
+  },
   {
    "title": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد",
    "text": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد\n\nمشهد- ایرنا- مدیر روابط عمومی اداره کل آموزش و پرورش خراسان رضوی گفت: در راستای پیشگیری از گسترش بیماری‌های حاد تنفسی فردا یکشنبه علاوه بر مدارس استا",
@@ -2591,113 +2659,6 @@
     "fars"
    ],
    "ts": "2026-12-05T16:47:30+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی و کودکستان‌های شیراز و صدرا در روز یکشنبه غیرحضوری شد",
-   "text": "فعالیت مدارس ابتدایی و کودکستان‌های شیراز و صدرا در روز یکشنبه غیرحضوری شد\n\nاداره‌کل آموزش و پرورش فارس طی اطلاعیه‌ای از غیرحضوری شدن فعالیت کودکستان‌ها و تنها مقاطع ابتدایی شهرهای شیراز و صدرا در روز یکشنبه ۱۵ آذر خبر د",
-   "url": "https://www.isna.ir/news/1405091409937/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%88-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D8%B5%D8%AF%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T16:44:15+00:00"
-  },
-  {
-   "title": "🔴 استان‌هایی که در روز یکشنبه ۱۵ آذر بصورت حضوری فعالیت خواهند کرد - آپدیت تا ساعت ۲۰\n \n 🔹 تهران (متوسطه اول و دوم)\n 🔹 گ",
-   "text": "🔴 استان‌هایی که در روز یکشنبه ۱۵ آذر بصورت حضوری فعالیت خواهند کرد - آپدیت تا ساعت ۲۰\n \n 🔹 تهران (متوسطه اول و دوم)\n 🔹 گیلان (متوسطه اول و دوم)\n 🔹 اصفهان (متوسطه اول و دوم)\n 🔹 فارس (متوسطه اول و دوم)\n 🔹 چهارمحال و بختیار",
-   "url": "https://t.me/Akhbare_madrs/34731",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "middle"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "چهارمحال"
-   ],
-   "provinces": [
-    "چهارمحال و بختیاری",
-    "فارس",
-    "گیلان",
-    "ایلام",
-    "اصفهان",
-    "کرمان",
-    "خراسان جنوبی",
-    "تهران"
-   ],
-   "province_keys": [
-    "chaharmahal",
-    "fars",
-    "gilan",
-    "ilam",
-    "isfahan",
-    "kerman",
-    "khorasan_south",
-    "tehran"
-   ],
-   "ts": "2026-12-05T16:42:53+00:00"
-  },
-  {
-   "title": "🔴 فارس | مدارس ابتدایی مرودشت غیرحضوری شدند. \n\n 🔹 به‌دلیل شیوع آنفلوآنزا، تمامی کودکستان‌ها و مدارس ابتدایی شهرستان مرود",
-   "text": "🔴 فارس | مدارس ابتدایی مرودشت غیرحضوری شدند. \n\n 🔹 به‌دلیل شیوع آنفلوآنزا، تمامی کودکستان‌ها و مدارس ابتدایی شهرستان مرودشت فردا یکشنبه ۱۵ آذرماه غیرحضوری خواهند بود.\n 🔹 فعالیت مدارس متوسطه اول و دوم به‌صورت حضوری خواهد ب",
-   "url": "https://t.me/Akhbare_madrs/34730",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مرودشت"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T16:40:15+00:00"
   }
  ],
  "chart": [
@@ -2825,19 +2786,19 @@
  "top": [
   {
    "name": "اصفهان",
-   "count": 38
+   "count": 37
   },
   {
    "name": "فارس",
-   "count": 36
+   "count": 35
   },
   {
    "name": "خراسان رضوی",
-   "count": 21
+   "count": 19
   },
   {
    "name": "کرمان",
-   "count": 19
+   "count": 18
   },
   {
    "name": "لرستان",
@@ -2845,15 +2806,15 @@
   },
   {
    "name": "تهران",
-   "count": 14
+   "count": 13
   },
   {
    "name": "گیلان",
-   "count": 14
+   "count": 13
   },
   {
    "name": "مازندران",
-   "count": 14
+   "count": 13
   }
  ],
  "stats": {
