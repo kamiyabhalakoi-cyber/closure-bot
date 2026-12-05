@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:57:37.142408+03:30",
+ "updated": "2026-12-05T16:08:14.139312+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 20,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,112 @@
   }
  },
  "news": [
+  {
+   "title": "🟥 مدارس کدام استان ها فردا غیر حضوری می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در ",
+   "text": "🟥 مدارس کدام استان ها فردا غیر حضوری می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در روز یکشنبه 15 آذر 1405 تعطیل بوده و آموزش در مقاطع اعلام شده به صورت غیرحضوری برگزار می شود.\n\n 🔹 یزد",
+   "url": "https://t.me/irmadares/4046",
+   "source": "کانال irmadares",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاکدشت",
+    "دماوند",
+    "پردیس",
+    "گناباد"
+   ],
+   "provinces": [
+    "البرز",
+    "همدان",
+    "هرمزگان",
+    "خراسان رضوی",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "hamedan",
+    "hormozgan",
+    "khorasan_razavi",
+    "khuzestan",
+    "kohgiluyeh",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-05T12:33:27+00:00"
+  },
+  {
+   "title": "مدارس کدام استان‌ها در ۱۵ و ۱۶ آذر تعطیل است؟",
+   "text": "مدارس کدام استان‌ها در ۱۵ و ۱۶ آذر تعطیل است؟\n\nدر پی شیوع بیماری و با هدف پیشگیری از گسترش ابتلا، مدارس چند استان کشور در روزهای یکشنبه و دوشنبه، ۱۵ و ۱۶ آذرماه تعطیل اعلام شدند.",
+   "url": "https://www.yjc.ir/fa/news/9155674/مدارس-کدام-استان‌ها-در-۱۵-و-۱۶-آذر-تعطیل-است",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T12:33:26+00:00"
+  },
+  {
+   "title": "⭕️ سخنگوی وزارت آموزش‌وپرورش تهران : هدف تعطیلی مدارس قطع زنجیرهٔ انتقال آنفلوآنزا است ! در مقاطع متوسطهٔ اول و دوم، وضع",
+   "text": "⭕️ سخنگوی وزارت آموزش‌وپرورش تهران : هدف تعطیلی مدارس قطع زنجیرهٔ انتقال آنفلوآنزا است ! در مقاطع متوسطهٔ اول و دوم، وضعیت شیوع در سطح هشدار قرار ندارد و شرایط تحت کنترل است ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n",
+   "url": "https://t.me/Akhbare_madrs/34687",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "middle"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-05T12:33:25+00:00"
+  },
   {
    "title": "تعطیلی کودکستان‌ها و غیرحضوری شدن مدارس مازندران در روزهای ۱۵ و ۱۶ آذر",
    "text": "تعطیلی کودکستان‌ها و غیرحضوری شدن مدارس مازندران در روزهای ۱۵ و ۱۶ آذر\n\nمعاون توسعه مدیریت و منابع استانداری مازندران از تعطیلی کودکستان‌ها و غیرحضوری شدن مدارس مازندران در روزهای یکشنبه و دوشنبه هفته جاری خبر داد.",
@@ -2558,68 +2664,6 @@
     "tehran"
    ],
    "ts": "2026-12-05T09:05:31+00:00"
-  },
-  {
-   "title": "🔴 سیستم گرمایشی مدارس در صورت دایر بودن باید فعال باشد \n\n 👤 علی فرهادی، سخنگوی وزارت آموزش ‌و پرورش:\n\n 🔹 رویکرد آموزش‌وپ",
-   "text": "🔴 سیستم گرمایشی مدارس در صورت دایر بودن باید فعال باشد \n\n 👤 علی فرهادی، سخنگوی وزارت آموزش ‌و پرورش:\n\n 🔹 رویکرد آموزش‌وپرورش برای کمک به رفع ناترازی انرژی، مدیریت مصرف و صرفه‌جویی انرژی در مدارس است.\n\n 🔹 در صورتی که مدرس",
-   "url": "https://t.me/Akhbare_madrs/34666",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-05T08:53:53+00:00"
-  },
-  {
-   "title": "🔴 استاندار کرمان | استانداری تصمیم‌گیر تعطیلی دانشگاه‌ها نیست؛ ما فقط درمورد تعطیلی مدارس تصمیم میگیریم \n\nطالبی استاندار",
-   "text": "🔴 استاندار کرمان | استانداری تصمیم‌گیر تعطیلی دانشگاه‌ها نیست؛ ما فقط درمورد تعطیلی مدارس تصمیم میگیریم \n\nطالبی استاندار کرمان:\n 🔹 تصمیم‌گیری درباره تعطیلی مدارس با توجه به شرایط و گزارش‌های دستگاه‌های مرتبط، از جمله آمو",
-   "url": "https://t.me/Akhbare_madrs/34665",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-05T08:47:20+00:00"
-  },
-  {
-   "title": "🔴 #فوری نامه شورای صنفی دانشگاه فرهنگیان مازندران و درخواست مجازی شدن کلاس های آموزشی در پی شیوع گسترده بیماری آنفولانزا",
-   "text": "🔴 #فوری نامه شورای صنفی دانشگاه فرهنگیان مازندران و درخواست مجازی شدن کلاس های آموزشی در پی شیوع گسترده بیماری آنفولانزا \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34664",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-05T08:45:14+00:00"
   }
  ],
  "chart": [
@@ -2737,11 +2781,11 @@
   },
   {
    "date": "2026-12-04",
-   "count": 102
+   "count": 99
   },
   {
    "date": "2026-12-05",
-   "count": 93
+   "count": 96
   }
  ],
  "top": [
@@ -2751,14 +2795,18 @@
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 20
+   "count": 21
   },
   {
    "name": "خراسان رضوی",
-   "count": 19
+   "count": 20
   },
   {
    "name": "کرمان",
+   "count": 14
+  },
+  {
+   "name": "مازندران",
    "count": 14
   },
   {
@@ -2770,12 +2818,8 @@
    "count": 13
   },
   {
-   "name": "مازندران",
-   "count": 13
-  },
-  {
    "name": "خوزستان",
-   "count": 11
+   "count": 12
   }
  ],
  "stats": {
