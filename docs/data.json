@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:02:09.507776+03:30",
+ "updated": "2026-12-05T17:12:48.464120+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 21,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 24,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,112 @@
   }
  },
  "news": [
+  {
+   "title": "هشدار درباره شیوع آنفلوآنزا در مدارس؛ چه زمانی مدارس تعطیل می‌شوند؟",
+   "text": "هشدار درباره شیوع آنفلوآنزا در مدارس؛ چه زمانی مدارس تعطیل می‌شوند؟\n\nمعاون بهداشت وزارت بهداشت با هشدار نسبت به عبور موج آنفلوآنزا از مرز ۳۰ درصد و درگیری تمام استان‌های کشور با این بیماری، از سهم ۴۸.۵ درصدی کودکان در می",
+   "url": "https://fararu.com/fa/news/1021932/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%86%D9%87-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T13:38:18+00:00"
+  },
+  {
+   "title": "🔴 # فوری آموزش و پرورش تهران : به محض اینکه شدت شیوع در سطح استان به مرز ۳۰٪ برسد کلیه مقاطع تحصیلی را تعطیل خواهیم کرد\n",
+   "text": "🔴 # فوری آموزش و پرورش تهران : به محض اینکه شدت شیوع در سطح استان به مرز ۳۰٪ برسد کلیه مقاطع تحصیلی را تعطیل خواهیم کرد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34705",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-05T13:35:49+00:00"
+  },
+  {
+   "title": "🔴 فووووری، به تمامی استانداری ها اعلام شده اختیار کامل و آزاد تعطیلی همه مقاطع را دارید ولی این تعطیلی ها رو یک روز یک ر",
+   "text": "🔴 فووووری، به تمامی استانداری ها اعلام شده اختیار کامل و آزاد تعطیلی همه مقاطع را دارید ولی این تعطیلی ها رو یک روز یک روز یا دو روز دو روز اعلام کنید و نه بیشتر!!!\n\n(+این یعنی حداقل تا آخر هفته کشور تعطیله)\n \n اولین چنل",
+   "url": "https://t.me/Akhbare_madrs/34704",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "آخر هفته"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T13:34:47+00:00"
+  },
+  {
+   "title": "🔴 #فوری احتمال تمدید تعطیلی مدارس فارس \n\n 🔹 معاون فنی معاونت بهداشت دانشگاه علوم پزشکی شیراز : میزان نمونه‌های مثبت آنفل",
+   "text": "🔴 #فوری احتمال تمدید تعطیلی مدارس فارس \n\n 🔹 معاون فنی معاونت بهداشت دانشگاه علوم پزشکی شیراز : میزان نمونه‌های مثبت آنفلوآنزا از ۲۵.۵ درصد به ۲۷.۵درصد رسیده است و روند افزایشی دارد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤",
+   "url": "https://t.me/Akhbare_madrs/34703",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-05T13:32:43+00:00"
+  },
+  {
+   "title": "🔴 تمامی مراکز آموزشی در همه مقاطع تحصیلی شهرستان شاهین‌شهر در روزهای یکشنبه ۱۵ آذرماه و دوشنبه ۱۶ آذرماه به‌صورت غیرحضور",
+   "text": "🔴 تمامی مراکز آموزشی در همه مقاطع تحصیلی شهرستان شاهین‌شهر در روزهای یکشنبه ۱۵ آذرماه و دوشنبه ۱۶ آذرماه به‌صورت غیرحضوری فعالیت خواهند کرد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34702",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T13:32:41+00:00"
+  },
   {
    "title": "فقط خوندن کافی نیست؛ یاد گرفتن مهمه! \n\n 🔹 دو دانش‌آموز رو تصور کن: \n\n 1️⃣ دانش‌آموز اول: \n کتاب رو چندین بار می‌خونه، زی",
    "text": "فقط خوندن کافی نیست؛ یاد گرفتن مهمه! \n\n 🔹 دو دانش‌آموز رو تصور کن: \n\n 1️⃣ دانش‌آموز اول: \n کتاب رو چندین بار می‌خونه، زیر مطالب خط می‌کشه و تصور می‌کنه همه‌چیز رو بلده. \n\n 2️⃣ دانش‌آموز دوم: \n مطالب رو می‌خونه، کتاب رو م",
@@ -2831,128 +2937,6 @@
     "mazandaran"
    ],
    "ts": "2026-12-05T11:45:31+00:00"
-  },
-  {
-   "title": "🔴 فووووری مازندران | معاون استاندار مازندران خبر داد؛\n\n 🔹 تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تما",
-   "text": "🔴 فووووری مازندران | معاون استاندار مازندران خبر داد؛\n\n 🔹 تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای یکشنبه و دوشنبه ۱۵ و ۱۶ آذر\n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58553",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-05T11:43:14+00:00"
-  },
-  {
-   "title": "🔴 #فوری | اختیار غیرحضوری کردن مدارس اصفهان به مدیران داده شد! \n\n ◀️ مدیرکل آموزش‌وپرورش اصفهان اعلام کرد مدیران مدارس م",
-   "text": "🔴 #فوری | اختیار غیرحضوری کردن مدارس اصفهان به مدیران داده شد! \n\n ◀️ مدیرکل آموزش‌وپرورش اصفهان اعلام کرد مدیران مدارس می‌توانند با توجه به میزان شیوع آنفلوانزا و با تأیید مدیر آموزش‌وپرورش منطقه ، کلاس‌های درس را غیرحضو",
-   "url": "https://t.me/moallemannews/58552",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-05T11:37:28+00:00"
-  },
-  {
-   "title": "🔴 مهم اصفهان | اختیار غیرحضوری کردن مدارس به مدیران داده شد! \n\n 🔹 مدیرکل آموزش‌وپرورش اصفهان اعلام کرد مدیران مدارس می‌ت",
-   "text": "🔴 مهم اصفهان | اختیار غیرحضوری کردن مدارس به مدیران داده شد! \n\n 🔹 مدیرکل آموزش‌وپرورش اصفهان اعلام کرد مدیران مدارس می‌توانند با توجه به میزان شیوع آنفلوانزا و با تأیید مدیر آموزش‌وپرورش منطقه ، کلاس‌های درس را غیرحضوری ",
-   "url": "https://t.me/Akhbare_madrs/34679",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-05T11:36:25+00:00"
-  },
-  {
-   "title": "🔴 فعالیت آموزشی مدارس استان خراسان جنوبی از فردا یکشنبه ۱۵ آذرماه، مطابق روال عادی و به‌صورت حضوری از سر گرفته خواهد شد.",
-   "text": "🔴 فعالیت آموزشی مدارس استان خراسان جنوبی از فردا یکشنبه ۱۵ آذرماه، مطابق روال عادی و به‌صورت حضوری از سر گرفته خواهد شد. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58551",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2026-12-05T11:35:22+00:00"
-  },
-  {
-   "title": "در چه صورتی تمامی مدارس چهارمحال و بختیاری برای کنترل آنفلوآنزا غیرحضوری می‌شود؟",
-   "text": "در چه صورتی تمامی مدارس چهارمحال و بختیاری برای کنترل آنفلوآنزا غیرحضوری می‌شود؟\n\nرئیس اداره اطلاع‌رسانی و روابط عمومی اداره‌کل آموزش و پرورش چهارمحال و بختیاری با اشاره به نحوه اجرای دستورالعمل پیشگیری، مراقبت و کنترل ع",
-   "url": "https://www.isna.ir/news/1405091409736/%D8%AF%D8%B1-%DA%86%D9%87-%D8%B5%D9%88%D8%B1%D8%AA%DB%8C-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%86%D9%87%D8%A7%D8%B1%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "چهارمحال"
-   ],
-   "provinces": [
-    "چهارمحال و بختیاری"
-   ],
-   "province_keys": [
-    "chaharmahal"
-   ],
-   "ts": "2026-12-05T11:34:24+00:00"
   }
  ],
  "chart": [
@@ -3070,21 +3054,21 @@
   },
   {
    "date": "2026-12-04",
-   "count": 76
+   "count": 71
   },
   {
    "date": "2026-12-05",
-   "count": 120
+   "count": 125
   }
  ],
  "top": [
   {
    "name": "سیستان و بلوچستان",
-   "count": 26
+   "count": 25
   },
   {
    "name": "خراسان رضوی",
-   "count": 24
+   "count": 23
   },
   {
    "name": "تهران",
@@ -3092,11 +3076,11 @@
   },
   {
    "name": "اصفهان",
-   "count": 21
+   "count": 20
   },
   {
    "name": "خوزستان",
-   "count": 18
+   "count": 17
   },
   {
    "name": "قم",
