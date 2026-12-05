@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:55:25.405035+03:30",
+ "updated": "2026-12-05T13:06:11.352388+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -286,8 +286,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -371,8 +371,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش باران"
+    "risk": "high",
+    "reason": "بارش شدید باران"
    }
   },
   {
@@ -1134,24 +1134,24 @@
    "risk": "medium",
    "reason": "آلودگی هوا",
    "snow": 0.0,
-   "precip": 2.7,
-   "tmin": 4.4,
+   "precip": 7.1,
+   "tmin": 4.9,
    "pm25": 102
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.6,
-   "tmin": 4.6,
+   "precip": 4.0,
+   "tmin": 4.8,
    "pm25": 33
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 1.1,
+   "precip": 0.2,
+   "tmin": 1.3,
    "pm25": 17
   },
   "west_azarbaijan": {
@@ -1159,31 +1159,31 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.0,
+   "tmin": 1.2,
    "pm25": 6
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 0.5,
-   "tmin": -0.8,
+   "snow": 0.1,
+   "precip": 0.3,
+   "tmin": -0.9,
    "pm25": 6
   },
   "isfahan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 4.1,
+   "precip": 2.6,
+   "tmin": 3.3,
    "pm25": 80
   },
   "ilam": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.3,
-   "tmin": 5.6,
+   "precip": 2.7,
+   "tmin": 4.5,
    "pm25": 67
   },
   "bushehr": {
@@ -1198,7 +1198,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 3.1,
    "tmin": 1.4,
    "pm25": 26
   },
@@ -1207,15 +1207,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.8,
+   "tmin": 3.9,
    "pm25": 62
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.1,
-   "tmin": 4.0,
+   "precip": 0.8,
+   "tmin": 3.5,
    "pm25": 17
   },
   "khorasan_north": {
@@ -1223,14 +1223,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.5,
+   "tmin": 0.6,
    "pm25": 15
   },
   "khuzestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.4,
+   "precip": 0.8,
    "tmin": 15.4,
    "pm25": 85
   },
@@ -1238,15 +1238,15 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 2.6,
+   "precip": 2.4,
+   "tmin": 2.4,
    "pm25": 8
   },
   "semnan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
+   "precip": 0.4,
    "tmin": 3.2,
    "pm25": 12
   },
@@ -1255,63 +1255,63 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.3,
+   "tmin": 9.1,
    "pm25": 21
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 9.3,
+   "precip": 0.2,
+   "tmin": 8.6,
    "pm25": 64
   },
   "qazvin": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 2.4,
-   "tmin": 3.7,
+   "precip": 8.6,
+   "tmin": 3.3,
    "pm25": 25
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.0,
-   "tmin": 6.6,
+   "precip": 1.1,
+   "tmin": 6.8,
    "pm25": 32
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 1.7,
+   "precip": 2.9,
+   "tmin": 2.0,
    "pm25": 8
   },
   "kerman": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 8.3,
+   "precip": 0.2,
+   "tmin": 8.5,
    "pm25": 25
   },
   "kermanshah": {
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 8.8,
+   "precip": 8.6,
    "tmin": 4.6,
    "pm25": 26
   },
   "kohgiluyeh": {
-   "risk": "medium",
-   "reason": "بارش باران",
+   "risk": "high",
+   "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 14.9,
-   "tmin": 6.5,
+   "precip": 17.8,
+   "tmin": 6.4,
    "pm25": 72
   },
   "golestan": {
@@ -1319,22 +1319,22 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.1,
+   "tmin": 6.4,
    "pm25": 13
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.9,
-   "tmin": 7.9,
+   "precip": 4.1,
+   "tmin": 7.6,
    "pm25": 14
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.6,
+   "precip": 2.3,
    "tmin": 7.0,
    "pm25": 76
   },
@@ -1342,16 +1342,16 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.5,
+   "precip": 0.3,
+   "tmin": 4.8,
    "pm25": 12
   },
   "markazi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.9,
-   "tmin": 2.4,
+   "precip": 1.2,
+   "tmin": 2.5,
    "pm25": 60
   },
   "hormozgan": {
@@ -1366,20 +1366,38 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.3,
-   "tmin": 1.9,
+   "precip": 4.1,
+   "tmin": 1.7,
    "pm25": 20
   },
   "yazd": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 8.9,
+   "precip": 0.2,
+   "tmin": 8.3,
    "pm25": 22
   }
  },
  "news": [
+  {
+   "title": "🔴 سویه شدیدتر آنفلوآنزا در حال گسترش ؛ وضعیت فعالیت مدارس زیر ذره‌بین \n\n 🔹 مهشید ناصحی، رئیس اداره بیماری‌های تنفسی وزار",
+   "text": "🔴 سویه شدیدتر آنفلوآنزا در حال گسترش ؛ وضعیت فعالیت مدارس زیر ذره‌بین \n\n 🔹 مهشید ناصحی، رئیس اداره بیماری‌های تنفسی وزارت بهداشت، با اشاره به تغییر الگوی شیوع آنفلوآنزا اعلام کرد سهم سویه B کاهش یافته و سویه A، به‌ویژه ز",
+   "url": "https://t.me/Akhbare_madrs/34668",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T09:30:00+00:00"
+  },
   {
    "title": "🔴 فوری تهران | اطلاعیه مرکز مدیریت بحران استانداری تهران درباره غیرحضوری شدن مهدکودک‌ها و دبستان‌ها \n\n 🔹 در پی افزایش نگ",
    "text": "🔴 فوری تهران | اطلاعیه مرکز مدیریت بحران استانداری تهران درباره غیرحضوری شدن مهدکودک‌ها و دبستان‌ها \n\n 🔹 در پی افزایش نگرانی‌ها از شیوع بیماری‌های فصلی از جمله آنفولانزا و سرماخوردگی، فعالیت مهدکودک‌ها و مدارس مقطع ابتدا",
@@ -2647,32 +2665,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-05T02:37:02+00:00"
-  },
-  {
-   "title": "مدارس کرمان امروز شنبه غیرحضوری شد",
-   "text": "مدارس کرمان امروز شنبه غیرحضوری شد\n\nکرمان - ایرنا - مدیرکل مدیریت بحران استانداری کرمان گفت: با توجه به افزایش گزارش‌های مربوط به شیوع ویروس آنفلوآنزا و در راستای پیشگیری از گسترش بیماری و صیانت از سلامت دانش‌آموزان، مدا",
-   "url": "https://www.irna.ir/news/86340679/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-04T22:20:55+00:00"
   }
  ],
  "chart": [
@@ -2794,7 +2786,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 49
+   "count": 50
   }
  ],
  "top": [
@@ -2834,6 +2826,6 @@
  "stats": {
   "closed": 31,
   "warning": 0,
-  "total_news": 197
+  "total_news": 198
  }
 }
