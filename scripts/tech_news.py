@@ -402,6 +402,7 @@ def main():
         st["last_post"] = time.time()
         st["used_urls"] = st["used_urls"][-400:]
         st["used_hashes"] = st["used_hashes"][-400:]
+        st["recent"] = (st.get("recent", []) + [re.sub(r"<[^>]+>", "", text)[:450]])[-5:]
         save_state(st)
 
 
