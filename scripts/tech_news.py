@@ -32,17 +32,31 @@ CHANNEL = os.environ.get("TECH_NEWS_CHANNEL", "@teknews_farsi").strip()
 MIN_GAP_SEC = 30 * 60
 
 SOURCES = [
+    # خبرگزاری‌های تک خارجی
     ("The Verge", 5, "https://www.theverge.com/rss/index.xml"),
     ("Ars Technica", 5, "https://feeds.arstechnica.com/arstechnica/index"),
     ("TechCrunch", 4, "https://techcrunch.com/feed/"),
     ("Wired", 4, "https://www.wired.com/feed/rss"),
     ("MIT Technology Review", 5, "https://www.technologyreview.com/feed/"),
     ("Engadget", 3, "https://www.engadget.com/rss.xml"),
+    ("9to5Google", 3, "https://9to5google.com/feed/"),
+    ("MacRumors", 3, "https://feeds.macrumors.com/macrumors"),
+    # فضای مجازی — شبکه‌های اجتماعی
+    ("Reddit Technology", 4, "https://www.reddit.com/r/technology/.rss"),
+    ("Reddit Gadgets", 4, "https://www.reddit.com/r/gadgets/.rss"),
+    ("Reddit Artificial", 4, "https://www.reddit.com/r/artificial/.rss"),
+    ("Reddit Futurology", 3, "https://www.reddit.com/r/Futurology/.rss"),
+    ("Hacker News", 4, "https://news.ycombinator.com/rss"),
+    ("Product Hunt", 3, "https://www.producthunt.com/feed"),
+    ("MKBHD", 3, "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ"),
+    ("Linus Tech Tips", 3, "https://www.youtube.com/feeds/videos.xml?channel_id=UCXuqSBlHAE6Xw-yeJA0Tunw"),
+    # منابع مجازی ایرانی
     ("Zoomit", 4, "https://www.zoomit.com/rss/"),
     ("Digiato", 4, "https://digiato.com/rss"),
     ("آی‌تی‌ایران", 3, "https://itiran.com/rss"),
     ("فارنت", 3, "https://farnet.ir/feed/"),
     ("ترنجی", 3, "https://toranji.ir/feed/"),
+    ("مجله دیجی‌کالا", 3, "https://www.digikala.com/mag/feed/"),
 ]
 
 WOW = ["ai", "gpt", "quantum", "breakthrough", "revolution", "first", "leak", "official",
