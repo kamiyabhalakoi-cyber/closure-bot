@@ -84,3 +84,28 @@ jobs:
           API_ID: ${{ secrets.API_ID }}
           API_HASH: ${{ secrets.API_HASH }}
         run: python scripts/tg_name_clock.py --duration 240
+
+  # 🚀 اخبار تک — @teknews_farsi (با توکن ربات؛ بدون سشن کاربری)
+  tech-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore bot database
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: botdata-${{ github.run_id }}
+          restore-keys: |
+            botdata-
+
+      - name: Post best tech news
+        env:
+          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
+          TECH_NEWS_CHANNEL: '@teknews_farsi'
+        run: python scripts/tech_news.py
