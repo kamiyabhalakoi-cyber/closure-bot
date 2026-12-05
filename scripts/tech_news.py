@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """🚀 موتور اختصاصی اخبار تک — @teknews_farsi
 
-خبر می‌خواند (RSS معتبر خارجی + ایرانی + فضای مجازی) → صفحهٔ مقاله را باز می‌کند →
-«کیست/چیست» را توضیح می‌دهد → بعد می‌گوید چی شده → با عکس واقعیِ خودِ خبر و
-تیتر انسانیِ غیرتکراری پست می‌کند. بدون نام منبع — سبک گزارش اختصاصیِ کانال.
+خبر می‌خواند → صفحهٔ مقاله را باز می‌کند → «کیست/چیست» را توضیح می‌دهد →
+«چی شده» را می‌گوید → با ترجمهٔ گوگل، عکس واقعیِ خودِ خبر و تیتر انسانیِ
+غیرتکراری پست می‌کند. بدون نام منبع — سبک گزارش اختصاصیِ کانال.
 """
 import hashlib
 import html
@@ -32,7 +32,6 @@ CHANNEL = os.environ.get("TECH_NEWS_CHANNEL", "@teknews_farsi").strip()
 MIN_GAP_SEC = 30 * 60
 
 SOURCES = [
-    # خبرگزاری‌های تک خارجی
     ("The Verge", 5, "https://www.theverge.com/rss/index.xml"),
     ("Ars Technica", 5, "https://feeds.arstechnica.com/arstechnica/index"),
     ("TechCrunch", 4, "https://techcrunch.com/feed/"),
@@ -41,7 +40,6 @@ SOURCES = [
     ("Engadget", 3, "https://www.engadget.com/rss.xml"),
     ("9to5Google", 3, "https://9to5google.com/feed/"),
     ("MacRumors", 3, "https://feeds.macrumors.com/macrumors"),
-    # فضای مجازی — شبکه‌های اجتماعی
     ("Reddit Technology", 4, "https://www.reddit.com/r/technology/.rss"),
     ("Reddit Gadgets", 4, "https://www.reddit.com/r/gadgets/.rss"),
     ("Reddit Artificial", 4, "https://www.reddit.com/r/artificial/.rss"),
@@ -50,7 +48,6 @@ SOURCES = [
     ("Product Hunt", 3, "https://www.producthunt.com/feed"),
     ("MKBHD", 3, "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ"),
     ("Linus Tech Tips", 3, "https://www.youtube.com/feeds/videos.xml?channel_id=UCXuqSBlHAE6Xw-yeJA0Tunw"),
-    # منابع مجازی ایرانی
     ("Zoomit", 4, "https://www.zoomit.com/rss/"),
     ("Digiato", 4, "https://digiato.com/rss"),
     ("آی‌تی‌ایران", 3, "https://itiran.com/rss"),
@@ -101,10 +98,9 @@ HOOKS = [
     "بدون مقدمه، این 👇",
 ]
 
-# شروع روایت — قبل از توضیح
 LEADS = [
     "بذارید اول بگم ماجرا از چه قراره:",
-    "قبل از خودِ خبر، یه توضیح کوتاه بدهم:",
+    "قبل از خودِ خبر، یه توضیح کوتاه:",
     "اول بگم این وسط چه خبره، بعد بریم سراغ اصل ماجرا:",
     "بذارید قصه رو از اول بگم:",
     "یه مقدمهٔ کوتاه لازمه:",
@@ -113,7 +109,6 @@ LEADS = [
     "داستان از اینجا شروع می‌شه:",
 ]
 
-# گذار از «توضیح» به «خبر اصلی»
 TRANSITIONS = [
     "خب، خودِ خبر:",
     "و اما اصل ماجرا:",
@@ -147,7 +142,14 @@ HASHTAGS = {
     "default": ["#تکنولوژی", "#فناوری", "#خبرتک"],
 }
 
-# جملات «تعریفی» — کیست/چیست را مشخص می‌کنند
+# متن‌های تبلیغاتی/رابط کاربری — هرگز نباید وارد پست شوند
+PROMO = re.compile(
+    r"(newsletter|subscribe|subscription|sign ?up|email digest|your (email|inbox|feed|browser|device)"
+    r"|homepage|cookie|privacy|terms of|all rights|click here|read more|share this|follow us"
+    r"|podcast|sponsor(ed|ship)?|advertisement|discount|coupon|log ?in|register|download our"
+    r"|we may earn|affiliate|leave a comment|posted in|filed under|tagged)",
+    re.I)
+
 DEFINITIONAL = re.compile(
     r"(,\s*(the|a|an)\s+\w+.{0,40}(of|show|program|series|host|founder|CEO|researcher|scientist|professor|company|startup))"
     r"|\b(who is|who was|which is|which was|known as|hosted by|founded by|created by|the creator of|"
@@ -195,7 +197,7 @@ def fetch_feed(url):
 
 
 def read_article(url):
-    """کیست/چیست (توضیح) + چی شده (رویداد) + عکس واقعیِ خودِ خبر."""
+    """کیست/چیست + چی شده + عکس واقعی — با فیلتر متن‌های بی‌ربط."""
     try:
         raw = http_get(url, timeout=15).decode("utf-8", "ignore")
     except Exception:
@@ -210,31 +212,47 @@ def read_article(url):
             break
     if img:
         img = urllib.parse.urljoin(url, img)
-    raw2 = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", raw)
+    raw2 = re.sub(r"(?is)<(script|style|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", raw)
     paras = re.findall(r"(?is)<p[^>]*>(.*?)</p>", raw2)
     sents = []
-    for p in paras:
+    for idx, p in enumerate(paras[:12]):
         text = html.unescape(re.sub(r"<[^>]+>", " ", p))
         text = re.sub(r"\s+", " ", text).strip()
         for s in re.split(r"(?<=[.!?])\s+", text):
             s = s.strip()
-            if 55 <= len(s) <= 240 and not any(x in s for x in (":", '"', "“", "”", "|", "©")):
-                sents.append(s)
-    defs = [s for s in sents[:8] if DEFINITIONAL.search(s)][:2]
-    events = [s for s in sents if EVENTY.search(s) and s not in defs][:2]
+            if not (45 <= len(s) <= 220):
+                continue
+            if PROMO.search(s) or any(x in s for x in (":", '"', "“", "”", "|", "©", "�")):
+                continue
+            if re.search(r"\b(\w+) \1\b", s, re.I):
+                continue
+            sents.append((idx, s))
+    # جملات نزدیک به شروع مقاله = متن واقعیِ خبر
+    defs = [s for i, s in sents if i < 6 and DEFINITIONAL.search(s)][:1]
+    events = [s for i, s in sents if EVENTY.search(s) and s not in defs][:2]
     if not events:
-        events = [s for s in sents if s not in defs][:1]
+        events = [s for i, s in sents if s not in defs][:1]
     return defs, events, img
 
 
 def translate(text):
-    """ترجمهٔ رایگان انگلیسی→فارسی (MyMemory، بدون کلید)."""
+    """ترجمهٔ باکیفیت انگلیسی→فارسی: گوگل (gtx) اول، MyMemory پشتیبان."""
     if not re.search(r"[A-Za-z]{3,}", text):
         return text
     try:
-        q = urllib.parse.quote(text[:450])
-        url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|fa"
+        q = urllib.parse.quote(text[:1000])
+        url = ("https://translate.googleapis.com/translate_a/single"
+               f"?client=gtx&sl=en&tl=fa&dt=t&q={q}")
         r = json.loads(http_get(url, timeout=15))
+        out = "".join(part[0] for part in r[0] if part and part[0])
+        if out:
+            return out
+    except Exception:
+        pass
+    try:
+        q = urllib.parse.quote(text[:450])
+        r = json.loads(http_get(
+            f"https://api.mymemory.translated.net/get?q={q}&langpair=en|fa", timeout=15))
         out = (r.get("responseData") or {}).get("translatedText", "")
         if out and "MYMEMORY" not in out.upper():
             return out
@@ -243,14 +261,13 @@ def translate(text):
     return ""
 
 
-def fa(text):
-    """فارسیِ روان برای متن انگلیسی/فارسی."""
-    return translate(text) if not is_persian(text) else text
-
-
 def is_persian(text):
     fa_n = len(re.findall(r"[\u0600-\u06FF]", text))
     return fa_n > len(text) * 0.3
+
+
+def fa(text):
+    return text if is_persian(text) else (translate(text) or text)
 
 
 def norm_hash(s):
@@ -286,7 +303,7 @@ def category(title):
     t = title.lower()
     if re.search(r"\b(ai|gpt|llm)\b", t) or any(k in t for k in ("هوش", "ربات", "robot", "model")):
         return "ai"
-    if any(k in t for k in ("space", "nasa", "spacex", "فضا", "starship")):
+    if any(k in t for k in ("space", "nasa", "spacex", "فضا", "starship", "rocket", "orbit", "satellite", "missile")):
         return "space"
     if any(k in t for k in ("phone", "iphone", "galaxy", "گوشی", "laptop", "chip", "گجت")):
         return "gadget"
@@ -294,32 +311,28 @@ def category(title):
 
 
 def compose(title, link, st):
-    """پست = تیتر ← توضیح (کیست/چیست) ← گذار ← چی شده ← نظر ← امضا."""
+    """تیتر انسانی ← سرخط فارسیِ واضح ← توضیح ← چی شده ← نظر ← امضا."""
     head = make_title(st)
     defs, events, img = read_article(link)
 
-    # لایهٔ توضیح — کیست/چیست
+    headline = fa(title)  # سرخطِ فهمیدنی — همیشه
     expl = " ".join(x for x in (fa(s) for s in defs) if x)
-    # لایهٔ رویداد — چی شده
     what = " ".join(x for x in (fa(s) for s in events) if x)
 
-    if not expl and not what:
-        expl = fa(title) or title
-
     body = ""
-    body += f"{random.choice(LEADS)}\n"
     if expl:
-        body += expl + "\n\n"
+        body += f"{random.choice(LEADS)}\n{expl}\n\n"
     if what:
         body += f"{random.choice(TRANSITIONS)} {what}\n\n"
-    if len(body) > 850:
-        body = body[:850].rsplit(" ", 1)[0] + "…"
+    if len(body) > 820:
+        body = body[:820].rsplit(" ", 1)[0] + "…"
 
     opinion = random.choice(OPINION)
     tags = " ".join(HASHTAGS[category(title)])
 
     post_text = f"<b>{html.escape(head)}</b>\n\n"
-    post_text += html.escape(body) + "\n"
+    post_text += f"«<b>{html.escape(headline)}</b>»\n\n"
+    post_text += html.escape(body)
     post_text += html.escape(opinion) + "\n\n"
     post_text += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
     post_text += tags
