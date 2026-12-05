@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:29:35.272360+03:30",
+ "updated": "2026-12-05T11:40:15.817656+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 39,
+   "count": 40,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,253 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت آموزشی مدارس خراسان رضوی به استثنای شهرستان گناباد روز یکشنبه غیرحضوری شد",
+   "text": "فعالیت آموزشی مدارس خراسان رضوی به استثنای شهرستان گناباد روز یکشنبه غیرحضوری شد\n\nرئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی از فعالیت آموزشی مدارس خراسان رضوی به استثنای شهرستان گناباد در روز یکشنبه ۱",
+   "url": "https://www.isna.ir/news/1405091409490/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%DA%AF%D9%86%D8%A7%D8%A8%D8%A7%D8%AF-%D8%B1%D9%88%D8%B2",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۵ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:10:12+00:00"
+  },
+  {
+   "title": "مدارس خراسان رضوی یکشنبه غیرحضوری شد",
+   "text": "مدارس خراسان رضوی یکشنبه غیرحضوری شد\n\nمشهد- ایرنا - مدیرکل آموزش‌وپرورش خراسان رضوی گفت: با توجه به روند افزایشی غیبت دانش‌آموزان در مدارس طی هفته اخیر و رشد فزاینده بیماری‌های تنفسی در میان دانش‌آموزان، فعالیت تمام مدار",
+   "url": "https://www.irna.ir/news/86340922/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:07:58+00:00"
+  },
+  {
+   "title": "فعالیت آموزشی مدارس خراسان رضوی به استثنای گناباد یکشنبه غیرحضوری است",
+   "text": "فعالیت آموزشی مدارس خراسان رضوی به استثنای گناباد یکشنبه غیرحضوری است\n\nمشهد- رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی گفت: با توجه به تداوم شیوع آنفلوانزا فعالیت آموزشی مدارس خراسان رضوی به استثنای گ",
+   "url": "https://www.mehrnews.com/news/7032815/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C-%DA%AF%D9%86%D8%A7%D8%A8%D8%A7%D8%AF-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:07:54+00:00"
+  },
+  {
+   "title": "🔴 #فوری خراسان رضوی | مدارس استان یکشنبه غیرحضوری شد! \n\n 🔹 آموزش‌وپرورش خراسان رضوی اعلام کرد به دلیل تداوم شیوع آنفلوان",
+   "text": "🔴 #فوری خراسان رضوی | مدارس استان یکشنبه غیرحضوری شد! \n\n 🔹 آموزش‌وپرورش خراسان رضوی اعلام کرد به دلیل تداوم شیوع آنفلوانزا، تمامی مدارس استان به‌جز شهرستان گناباد، روز یکشنبه ۱۵ آذرماه غیرحضوری خواهند بود.\n\n 🔹 کودکستان‌ه",
+   "url": "https://t.me/moallemannews/58543",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۵ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:05:27+00:00"
+  },
+  {
+   "title": "🔴 اطلاعیه مشهد فعالیت آموزشی مدارس خراسان رضوی به استثنائ شهرستان گناباد روز یکشنبه غیرحضوری شد محمد رهنما، رئیس اداره ا",
+   "text": "🔴 اطلاعیه مشهد فعالیت آموزشی مدارس خراسان رضوی به استثنائ شهرستان گناباد روز یکشنبه غیرحضوری شد محمد رهنما، رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی، اعلام کرد: با توجه به تداوم شیوع آنفلوانزا و سایر",
+   "url": "https://t.me/Akhbare_madrs/34656",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:03:16+00:00"
+  },
+  {
+   "title": "تدوین دستورالعمل تعطیلی مدارس/  ارزیابی وضعیت آموزشی هر استان",
+   "text": "تدوین دستورالعمل تعطیلی مدارس/  ارزیابی وضعیت آموزشی هر استان\n\nرئیس پژوهشگاه مطالعات آموزش و پرورش با اشاره به پژوهش انجام‌شده درباره ساماندهی تعطیلات مدارس گفت: یکی از مسائل مهم آموزش و پرورش، تعطیلی‌های مکرر مدارس به د",
+   "url": "https://www.isna.ir/news/1405091409480/%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%87%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-05T08:02:33+00:00"
+  },
+  {
+   "title": "🔴 اطلاعیه مشهد فعالیت آموزشی مدارس خراسان رضوی به استثنائ شهرستان گناباد روز یکشنبه غیرحضوری شد \n\nمحمد رهنما، رئیس اداره",
+   "text": "🔴 اطلاعیه مشهد فعالیت آموزشی مدارس خراسان رضوی به استثنائ شهرستان گناباد روز یکشنبه غیرحضوری شد \n\nمحمد رهنما، رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی، اعلام کرد: با توجه به تداوم شیوع آنفلوانزا و سا",
+   "url": "https://t.me/Akhbare_madrs/34656",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۵ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "گناباد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-05T08:02:13+00:00"
+  },
+  {
+   "title": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 یکشنبه تعـــطیل شـــد !!! 🔴 یکشنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل",
+   "text": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 یکشنبه تعـــطیل شـــد !!! 🔴 یکشنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل شده رو استانتون کلیک کنید 👇 خراسان رضوی  تهران  اصفهان  بوشهر  آذربایجان شرقی  فارس  خوزستان  ایلام",
+   "url": "https://t.me/Akhbare_madrs/34654",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان"
+   ],
+   "provinces": [
+    "البرز",
+    "بوشهر",
+    "آذربایجان شرقی",
+    "فارس",
+    "گیلان",
+    "ایلام",
+    "اصفهان",
+    "کرمان",
+    "خراسان رضوی",
+    "خوزستان",
+    "مازندران",
+    "سمنان",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "alborz",
+    "bushehr",
+    "east_azarbaijan",
+    "fars",
+    "gilan",
+    "ilam",
+    "isfahan",
+    "kerman",
+    "khorasan_razavi",
+    "khuzestan",
+    "mazandaran",
+    "semnan",
+    "sistan",
+    "tehran",
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-05T08:01:09+00:00"
+  },
   {
    "title": "آنفلوآنزا درقم شدت گرفت؛تایید فوت یک بیمار و احتمال تداوم تعطیلی مدارس",
    "text": "آنفلوآنزا درقم شدت گرفت؛تایید فوت یک بیمار و احتمال تداوم تعطیلی مدارس\n\nقم- هم‌زمان با تشدید موج آنفلوآنزا در قم، مراجعات بیماران به مراکز درمانی طی هفته‌های اخیر سه برابر افزایش یافته و حدود ۲۰ درصد نمونه‌های آزمایش‌شده",
@@ -2487,216 +2734,6 @@
     "sistan"
    ],
    "ts": "2026-12-04T20:24:29+00:00"
-  },
-  {
-   "title": "مدارس استان فارس فردا شنبه ۱۴ آذر غیرحضوری شد",
-   "text": "مدارس استان فارس فردا شنبه ۱۴ آذر غیرحضوری شد\n\nمدیرکل آموزش و پرورش فارس از غیرحضوری شدن تمامی مدارس استان در پی درخواست دانشگاه‌های علوم پزشکی و تأکید استاندار خبر داد.",
-   "url": "https://www.yjc.ir/fa/news/9155398/مدارس-استان-فارس-فردا-شنبه-۱۴-آذر-غیرحضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-04T20:16:23+00:00"
-  },
-  {
-   "title": "مدارس سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد",
-   "text": "مدارس سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد\n\nفعالیت مدارس استان سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد.",
-   "url": "https://www.yjc.ir/fa/news/9155399/مدارس-سیستان-و-بلوچستان-روز-شنبه-۱۴-آذرماه-غیرحضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-04T20:16:22+00:00"
-  },
-  {
-   "title": "مدارس فارس فردا غیرحضوری شد",
-   "text": "مدارس فارس فردا غیرحضوری شد\n\nشیراز -ایرنا- اداره‌کل روابط عمومی و امور بین‌الملل استانداری فارس اعلام کرد: بر اساس گزارش‌های دریافتی از اداره‌کل آموزش و پرورش فارس و در پی پیشنهاد دانشگاه علوم پزشکی شیراز و دانشگاه‌های ع",
-   "url": "https://www.irna.ir/news/86340650/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%81%D8%A7%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-04T19:58:39+00:00"
-  },
-  {
-   "title": "مدارس فارس شنبه ۱۴ آذرماه غیرحضوری شد",
-   "text": "مدارس فارس شنبه ۱۴ آذرماه غیرحضوری شد\n\nاداره‌کل روابط عمومی و امور بین‌الملل استانداری فارس شامگاه جمعه ۱۳ آذر طی اطلاعیه‌ای اعلام کرد که به منظور قطع زنجیره انتقال بیماری آنفلوآنزا، مدارس استان در شنبه ۱۴ آذرماه غیرحضور",
-   "url": "https://www.isna.ir/news/1405091309183/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%81%D8%A7%D8%B1%D8%B3-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B4-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "جمعه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-04T19:58:00+00:00"
-  },
-  {
-   "title": "مدارس سیستان و بلوچستان شنبه ۱۴ آذر غیرحضوری شد",
-   "text": "مدارس سیستان و بلوچستان شنبه ۱۴ آذر غیرحضوری شد\n\nزاهدان- فعالیت تمامی مدارس سیستان و بلوچستان در همه مقاطع تحصیلی، روز شنبه ۱۴ آذرماه با هدف پیشگیری از شیوع آنفلوآنزا غیرحضوری خواهد بود.",
-   "url": "https://www.mehrnews.com/news/7032424/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B4-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان",
-    "زاهدان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-04T19:55:44+00:00"
-  },
-  {
-   "title": "اطلاعیه زمان بندی برگزاری کلاس‌های غیرحضوری در شاد اعلام شد",
-   "text": "اطلاعیه زمان بندی برگزاری کلاس‌های غیرحضوری در شاد اعلام شد\n\nکمیته اجرایی و پشتیبانی شاد در اطلاعیه‌ای زمان بندی آموزش غیر حضوری در روز‌های ۱۴ و ۱۵ آذرماه را اعلام کرد.",
-   "url": "https://www.yjc.ir/fa/news/9155393/اطلاعیه-زمان-بندی-برگزاری-کلاس‌های-غیرحضوری-در-شاد-اعلام-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۵ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-04T19:55:38+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی کاشان فردا شنبه غیرحضوری شد",
-   "text": "مدارس ابتدایی کاشان فردا شنبه غیرحضوری شد\n\nکاشان- رئیس آموزش و پرورش کاشان گفت: مدارس ابتدایی کاشان فردا شنبه غیرحضوری شد.",
-   "url": "https://www.mehrnews.com/news/7032411/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کاشان"
-   ],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-04T19:45:03+00:00"
-  },
-  {
-   "title": "🔴 #فوری فارس | مدارس فردا تعطیل شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "🔴 #فوری فارس | مدارس فردا تعطیل شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34631",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-04T19:38:23+00:00"
   }
  ],
  "chart": [
@@ -2818,46 +2855,46 @@
   },
   {
    "date": "2026-12-05",
-   "count": 32
+   "count": 40
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 39
+   "count": 40
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 16
+   "count": 17
   },
   {
    "name": "بوشهر",
-   "count": 13
+   "count": 14
   },
   {
    "name": "فارس",
+   "count": 14
+  },
+  {
+   "name": "خراسان رضوی",
    "count": 13
+  },
+  {
+   "name": "خوزستان",
+   "count": 11
   },
   {
    "name": "کرمانشاه",
    "count": 11
   },
   {
-   "name": "خوزستان",
-   "count": 10
-  },
-  {
-   "name": "لرستان",
-   "count": 9
-  },
-  {
-   "name": "هرمزگان",
+   "name": "کرمان",
    "count": 9
   }
  ],
  "stats": {
   "closed": 31,
   "warning": 0,
-  "total_news": 180
+  "total_news": 188
  }
 }
