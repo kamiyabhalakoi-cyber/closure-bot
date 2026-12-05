@@ -20,7 +20,7 @@ FA = "۰۱۲۳۴۵۶۷۸۹"
 TEHRAN = datetime.timezone(datetime.timedelta(hours=3, minutes=30))
 
 # ✨ استایل اسم و ساعت: 𝓜𝓪𝓱𝓪𝓷 (بلد-اسکریپت) + اعداد بلد
-NAME_FANCY = "𝓜𝓪𝓱𝓪𝓷"
+NAME_FANCY = "ماهان جون"
 BOLD_DIGITS = str.maketrans("0123456789", "𝟎𝟏𝟐𝟑𝟒𝟓𝟔𝟕𝟖𝟗")
 
 
