@@ -85,32 +85,19 @@ jobs:
           API_HASH: ${{ secrets.API_HASH }}
         run: python scripts/tg_name_clock.py --duration 240
 
-  # 🚀 اخبار تک — @teknews_farsi (با توکن ربات؛ بدون سشن کاربری)
-  tech-news:
+  # 🚀 کیکر: workflow مستقل «⚡ Tech News Bot» را هر ۵ دقیقه صدا می‌زند
+  kick-tech-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Restore bot database
-        uses: actions/cache@v4
-        with:
-          path: data
-          key: botdata-${{ github.run_id }}
-          restore-keys: |
-            botdata-
-
-      - name: Post best tech news
+      - name: Dispatch tech-news workflow
         env:
-          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
-          TECH_NEWS_CHANNEL: '@teknews_farsi'
-        run: python scripts/tech_news.py
-
-      - name: Serve bot replies 24/7 (poll window)
-        env:
-          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
-        run: python scripts/tech_bot.py --window 170
+          PAT: ${{ secrets.REPO_PAT }}
+        run: |
+          curl -s -X POST \
+            -H "Authorization: Bearer $PAT" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/kamiyabhalakoi-cyber/closure-bot/actions/workflows/tech-news.yml/dispatches \
+            -d '{"ref":"main"}'
+          echo "dispatched tech-news"

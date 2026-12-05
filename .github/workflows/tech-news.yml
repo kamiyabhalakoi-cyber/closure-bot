@@ -1,0 +1,38 @@
+name: "⚡ Tech News Bot — تک‌نیوز"
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: tech-news
+  cancel-in-progress: false
+
+jobs:
+  post-and-serve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore tech state
+        uses: actions/cache@v4
+        with:
+          path: data/tech_state.json
+          key: techstate-${{ github.run_id }}
+          restore-keys: |
+            techstate-
+
+      - name: Post best tech news
+        env:
+          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
+          TECH_NEWS_CHANNEL: '@teknews_farsi'
+        run: python scripts/tech_news.py
+
+      - name: Serve bot replies 24/7 (poll window)
+        env:
+          TECH_NEWS_BOT_TOKEN: ${{ secrets.TECH_NEWS_BOT_TOKEN }}
+        run: python scripts/tech_bot.py --window 170
