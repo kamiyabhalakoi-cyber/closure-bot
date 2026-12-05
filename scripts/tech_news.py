@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """🚀 موتور اختصاصی اخبار تک — @teknews_farsi
 
-خبر می‌خواند (RSS معتبر خارجی + ایرانی) → صفحهٔ مقاله را باز می‌کند →
-تحلیل می‌کند → با عکس واقعیِ خودِ خبر و تیتر انسانیِ غیرتکراری پست می‌کند.
-بدون نام منبع، بدون لینک خارجی — کاملاً به سبک گزارشِ اختصاصیِ کانال.
+خبر می‌خواند (RSS معتبر خارجی + ایرانی + فضای مجازی) → صفحهٔ مقاله را باز می‌کند →
+«کیست/چیست» را توضیح می‌دهد → بعد می‌گوید چی شده → با عکس واقعیِ خودِ خبر و
+تیتر انسانیِ غیرتکراری پست می‌کند. بدون نام منبع — سبک گزارش اختصاصیِ کانال.
 """
 import hashlib
 import html
@@ -101,17 +101,28 @@ HOOKS = [
     "بدون مقدمه، این 👇",
 ]
 
+# شروع روایت — قبل از توضیح
 LEADS = [
-    "خبرهای تازه نشون میده که",
-    "شنیدیم که",
-    "گزارش‌های جدید از دنیای تک خبر میدن:",
-    "آن‌طور که پیداست،",
-    "یه اطلاعات تازه به دستمون رسیده:",
-    "چیزی که مشخصه اینه که",
-    "داره اتفاق جالبی میفته:",
-    "همه‌چی از اینجا شروع شد که",
-    "خبرایی که امروز به گوش میرسه:",
-    "ماجرا از این قراره:",
+    "بذارید اول بگم ماجرا از چه قراره:",
+    "قبل از خودِ خبر، یه توضیح کوتاه بدهم:",
+    "اول بگم این وسط چه خبره، بعد بریم سراغ اصل ماجرا:",
+    "بذارید قصه رو از اول بگم:",
+    "یه مقدمهٔ کوتاه لازمه:",
+    "اول یه سری توضیح، بعد خبرِ اصلی:",
+    "بگذارید اول آب‌خوش از گلویتان پایین برود، بعد خبر 👇",
+    "داستان از اینجا شروع می‌شه:",
+]
+
+# گذار از «توضیح» به «خبر اصلی»
+TRANSITIONS = [
+    "خب، خودِ خبر:",
+    "و اما اصل ماجرا:",
+    "چی شده؟ این:",
+    "اتفاقی که افتاده:",
+    "خبرِ اصلی اینه:",
+    "حالا برسیم به چیزی که افتاده:",
+    "و اما چی شد:",
+    "ماجرا همین‌جا جدی می‌شه:",
 ]
 
 OPINION = [
@@ -135,6 +146,18 @@ HASHTAGS = {
     "space": ["#فضا", "#تکنولوژی", "#آینده"],
     "default": ["#تکنولوژی", "#فناوری", "#خبرتک"],
 }
+
+# جملات «تعریفی» — کیست/چیست را مشخص می‌کنند
+DEFINITIONAL = re.compile(
+    r"(,\s*(the|a|an)\s+\w+.{0,40}(of|show|program|series|host|founder|CEO|researcher|scientist|professor|company|startup))"
+    r"|\b(who is|who was|which is|which was|known as|hosted by|founded by|created by|the creator of|"
+    r"is a |is an |is the (host|founder|creator|program|show|series|company|startup))",
+    re.I)
+
+EVENTY = re.compile(
+    r"\b(said|says|announced|launched|released|revealed|confirmed|plans to|will|is set to|"
+    r"admitted|agreed|acquired|raised|unveiled|introduced|began|started|broke|reported)\b"
+    r"|\d", re.I)
 
 
 def load_state():
@@ -172,11 +195,11 @@ def fetch_feed(url):
 
 
 def read_article(url):
-    """صفحهٔ خبر را می‌خواند: ۲-۳ جملهٔ کلیدی + عکس واقعیِ خودِ خبر (og:image)."""
+    """کیست/چیست (توضیح) + چی شده (رویداد) + عکس واقعیِ خودِ خبر."""
     try:
         raw = http_get(url, timeout=15).decode("utf-8", "ignore")
     except Exception:
-        return [], None
+        return [], [], None
     img = None
     for pat in (r'property=["\']og:image["\']\s+content=["\']([^"\']+)',
                 r'content=["\']([^"\']+)["\']\s+property=["\']og:image["\']',
@@ -195,11 +218,13 @@ def read_article(url):
         text = re.sub(r"\s+", " ", text).strip()
         for s in re.split(r"(?<=[.!?])\s+", text):
             s = s.strip()
-            if 60 <= len(s) <= 220:
+            if 55 <= len(s) <= 240 and not any(x in s for x in (":", '"', "“", "”", "|", "©")):
                 sents.append(s)
-    scored = sorted(sents, key=lambda s: (
-        2 * bool(re.search(r"\d", s)) + 1 * bool(re.search(r"[A-Z][a-z]+", s)) - 0.001 * len(s)), reverse=True)
-    return scored[:3], img
+    defs = [s for s in sents[:8] if DEFINITIONAL.search(s)][:2]
+    events = [s for s in sents if EVENTY.search(s) and s not in defs][:2]
+    if not events:
+        events = [s for s in sents if s not in defs][:1]
+    return defs, events, img
 
 
 def translate(text):
@@ -218,9 +243,14 @@ def translate(text):
     return ""
 
 
+def fa(text):
+    """فارسیِ روان برای متن انگلیسی/فارسی."""
+    return translate(text) if not is_persian(text) else text
+
+
 def is_persian(text):
-    fa = len(re.findall(r"[\u0600-\u06FF]", text))
-    return fa > len(text) * 0.3
+    fa_n = len(re.findall(r"[\u0600-\u06FF]", text))
+    return fa_n > len(text) * 0.3
 
 
 def norm_hash(s):
@@ -264,36 +294,32 @@ def category(title):
 
 
 def compose(title, link, st):
-    """پست = گزارش اختصاصیِ کانال + عکس واقعیِ خبر."""
+    """پست = تیتر ← توضیح (کیست/چیست) ← گذار ← چی شده ← نظر ← امضا."""
     head = make_title(st)
-    facts, img = read_article(link)
+    defs, events, img = read_article(link)
 
-    if is_persian(title):
-        summary = title
-    else:
-        summary = translate(title) or title
-    extra = []
-    for s in facts[:2]:
-        if any(x in s for x in (":", '"', "“", "”", "|")) or len(s) > 150:
-            continue
-        if is_persian(s):
-            extra.append(s)
-        else:
-            t = translate(s)
-            if t:
-                extra.append(t)
-        if len(extra) >= 1:
-            break
-    story = " ".join([summary] + extra)
-    if len(story) > 330:
-        story = story[:330].rsplit(" ", 1)[0] + "…"
+    # لایهٔ توضیح — کیست/چیست
+    expl = " ".join(x for x in (fa(s) for s in defs) if x)
+    # لایهٔ رویداد — چی شده
+    what = " ".join(x for x in (fa(s) for s in events) if x)
 
-    lead = random.choice(LEADS)
+    if not expl and not what:
+        expl = fa(title) or title
+
+    body = ""
+    body += f"{random.choice(LEADS)}\n"
+    if expl:
+        body += expl + "\n\n"
+    if what:
+        body += f"{random.choice(TRANSITIONS)} {what}\n\n"
+    if len(body) > 850:
+        body = body[:850].rsplit(" ", 1)[0] + "…"
+
     opinion = random.choice(OPINION)
     tags = " ".join(HASHTAGS[category(title)])
 
     post_text = f"<b>{html.escape(head)}</b>\n\n"
-    post_text += html.escape(f"{lead} {story}") + "\n\n"
+    post_text += html.escape(body) + "\n"
     post_text += html.escape(opinion) + "\n\n"
     post_text += "⚡ <b>تک‌نیوز</b> | @teknews_farsi\n"
     post_text += tags
