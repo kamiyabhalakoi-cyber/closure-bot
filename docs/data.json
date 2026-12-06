@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:08:08.554550+03:30",
+ "updated": "2026-12-06T21:19:11.533988+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 18,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -142,10 +142,10 @@
    "name": "چهارمحال و بختیاری",
    "x": 3,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,111 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 🔹 غیرحضوری شدن فعالیت مدارس تمامی مقاطع تحصیلی استان اصفهان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه \n\n 🔹 ادارۀ اطلاع",
+   "text": "🔴 🔹 غیرحضوری شدن فعالیت مدارس تمامی مقاطع تحصیلی استان اصفهان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه \n\n 🔹 ادارۀ اطلاع‌رسانی و روابط عمومی اداره‌کل آموزش‌وپرورش استان اصفهان: بنابر گزارش دانشگاه علوم پزشکی اصفهان از وض",
+   "url": "https://t.me/moallemannews/58660",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-06T17:48:33+00:00"
+  },
+  {
+   "title": "مدارس استان اصفهان دوشنبه و سه‌شنبه در همه مقاطع غیرحضوری شد",
+   "text": "مدارس استان اصفهان دوشنبه و سه‌شنبه در همه مقاطع غیرحضوری شد\n\nاصفهان-با تصمیم کمیته سلامت و بهداشت آموزش و پرورش استان اصفهان، فعالیت آموزشی تمامی مقاطع تحصیلی مدارس استان در روزهای دوشنبه ۱۶ آذر و سه‌شنبه ۱۷ آذر به‌صورت",
+   "url": "https://www.mehrnews.com/news/7034726/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D8%B1-%D9%87%D9%85%D9%87-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-06T17:46:50+00:00"
+  },
+  {
+   "title": "دورکاری بانوان شاغل دارای فرزند زیر ۷ سال در کهگیلویه و بویراحمد",
+   "text": "دورکاری بانوان شاغل دارای فرزند زیر ۷ سال در کهگیلویه و بویراحمد\n\nمعاون توسعه مدیریت و منابع استانداری کهگیلویه و بویراحمد گفت: به‌دلیل غیرحضوری شدن مدارس، فعالیت بانوان شاغل در دستگاه‌های اجرایی استان به‌صورت دورکاری خو",
+   "url": "https://www.isna.ir/news/1405091510754/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%B4%D8%A7%D8%BA%D9%84-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B2%DB%8C%D8%B1-%DB%B7-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-06T17:46:45+00:00"
+  },
+  {
+   "title": "🔴 #فوری فارس | مدارس ارسنجان و پاسارگاد و سروستان از استان فارس دوشنبه غیر حضوری شد.\n \n اولین چنلی که خبر تعطیلی رو میذا",
+   "text": "🔴 #فوری فارس | مدارس ارسنجان و پاسارگاد و سروستان از استان فارس دوشنبه غیر حضوری شد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35002",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاسارگاد",
+    "سروستان"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-06T17:46:27+00:00"
+  },
   {
    "title": "🔴 #فوری خراسان شمالی | آموزش و پرورش استان : از سرگیری فعالیت حضوری مدارس از دوشنبه ۱۶ آذر / تصمیم‌گیری درباره غیرحضوری ",
    "text": "🔴 #فوری خراسان شمالی | آموزش و پرورش استان : از سرگیری فعالیت حضوری مدارس از دوشنبه ۱۶ آذر / تصمیم‌گیری درباره غیرحضوری شدن آموزش مدارس به‌صورت نقطه‌ای انجام می‌شود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare",
@@ -2636,98 +2741,6 @@
     "kohgiluyeh"
    ],
    "ts": "2026-12-06T16:06:08+00:00"
-  },
-  {
-   "title": "🔴 وزیر آموزش و پرورش: من کلا با تعطیلی مدرسه مخالفم! مدرسه خوبه با دوستامون بازی میکنیم \n\n اولین چنلی که خبر تعطیلی رو م",
-   "text": "🔴 وزیر آموزش و پرورش: من کلا با تعطیلی مدرسه مخالفم! مدرسه خوبه با دوستامون بازی میکنیم \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34966",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T16:05:58+00:00"
-  },
-  {
-   "title": "⭕️ فوری تهران | یک منبع آگاه در گفت‌وگو با «شرق» اعلام کرد تا الان هیچ جلسه‌ای برای تصمیم‌گیری درباره تعطیلی مدارس تهران",
-   "text": "⭕️ فوری تهران | یک منبع آگاه در گفت‌وگو با «شرق» اعلام کرد تا الان هیچ جلسه‌ای برای تصمیم‌گیری درباره تعطیلی مدارس تهران تشکیل نشده است. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34965",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T16:03:30+00:00"
-  },
-  {
-   "title": "مدارس، کودکستان‌ها و آموزشگاه‌های استان بوشهر غیرحضوری شد",
-   "text": "مدارس، کودکستان‌ها و آموزشگاه‌های استان بوشهر غیرحضوری شد\n\nبوشهر- سخنگوی آموزش و پرورش استان بوشهر از غیرحضوری شدن فعالیت آموزشی مدارس، کودکستان‌ها و آموزشگاه‌های استان در روز دوشنبه ۱۶ آذرماه، با هدف پیشگیری از بیماری‌ه",
-   "url": "https://www.mehrnews.com/news/7034592/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-06T15:59:43+00:00"
-  },
-  {
-   "title": "🔴 خبرگزاری فارس : تا دقایقی دیگر آخرین وضعیت تعطیلی مدارس استان تهران منتشر مبشود ! \n\n اولین چنلی که خبر تعطیلی رو میذار",
-   "text": "🔴 خبرگزاری فارس : تا دقایقی دیگر آخرین وضعیت تعطیلی مدارس استان تهران منتشر مبشود ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34963",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس",
-    "تهران"
-   ],
-   "province_keys": [
-    "fars",
-    "tehran"
-   ],
-   "ts": "2026-12-06T15:59:15+00:00"
   }
  ],
  "chart": [
@@ -2858,12 +2871,12 @@
    "count": 21
   },
   {
-   "name": "فارس",
-   "count": 19
+   "name": "اصفهان",
+   "count": 20
   },
   {
-   "name": "اصفهان",
-   "count": 18
+   "name": "فارس",
+   "count": 20
   },
   {
    "name": "لرستان",
@@ -2871,7 +2884,7 @@
   },
   {
    "name": "کهگیلویه و بویراحمد",
-   "count": 15
+   "count": 16
   },
   {
    "name": "یزد",
@@ -2887,7 +2900,7 @@
   }
  ],
  "stats": {
-  "closed": 29,
+  "closed": 28,
   "warning": 0,
   "total_news": 200
  }
