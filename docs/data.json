@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:24:52.858793+03:30",
+ "updated": "2026-12-06T18:35:32.526677+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 21,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -176,10 +176,10 @@
    "name": "خراسان جنوبی",
    "x": 7,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,114 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوووری مازندران | کلیه مدارس در همه مقاطع تحصیلی استان مازندران به دلیل قطع زنجیره آنفلوآنزا تا پایان هفته به صورت غی",
+   "text": "🔴 #فوووری مازندران | کلیه مدارس در همه مقاطع تحصیلی استان مازندران به دلیل قطع زنجیره آنفلوآنزا تا پایان هفته به صورت غیرحضوری خواهد بود. \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58645",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-06T15:04:54+00:00"
+  },
+  {
+   "title": "🔴 مدارس و دانشگاه‌های مازندران تا پایان هفته مجازی شد\n\n 🔹 کلاس‌های مدارس و دانشگاه‌های استان مازندران تا پایان هفته به ص",
+   "text": "🔴 مدارس و دانشگاه‌های مازندران تا پایان هفته مجازی شد\n\n 🔹 کلاس‌های مدارس و دانشگاه‌های استان مازندران تا پایان هفته به صورت مجازی برگزار می‌شود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34948",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-06T15:03:51+00:00"
+  },
+  {
+   "title": "🔴 احتمال تمدید تعطیلی مدارس در هفته آینده | سخنگوی وزارت بهداشت: آمار آنفلوآنزا همچنان افزایشی است \n\n 🔹 میزان موارد مثبت",
+   "text": "🔴 احتمال تمدید تعطیلی مدارس در هفته آینده | سخنگوی وزارت بهداشت: آمار آنفلوآنزا همچنان افزایشی است \n\n 🔹 میزان موارد مثبت آنفلوآنزا از ۳۳ درصد در هفتۀ گذشته به ۴۴.۸ درصد رسیده است. گردش آنفلوآنزا همچنان کنترل نشده و برای ",
+   "url": "https://t.me/moallemannews/58644",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T15:03:49+00:00"
+  },
+  {
+   "title": "مدارس شهرستان های سیرجان و بم دوشنبه غیرحضوری شد",
+   "text": "مدارس شهرستان های سیرجان و بم دوشنبه غیرحضوری شد\n\nکرمان_ مدیرکل آموزش و پرورش استان کرمان از غیرحضوری شدن مدارس شهرستان های بم و سیرجان در روز دوشنبه به دلیل شیوع آنفولانزا خبر داد.",
+   "url": "https://www.mehrnews.com/news/7034588/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D9%88-%D8%A8%D9%85-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بم",
+    "سیرجان"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T15:00:49+00:00"
+  },
+  {
+   "title": "🔴 #فوری احتمال تمدید مدارس در هفته آینده | سخنگوی وزارت بهداشت: آمار آنفلوآنزا همچنان افزایشی است \n\n 🔹 میزان موارد مثبت ",
+   "text": "🔴 #فوری احتمال تمدید مدارس در هفته آینده | سخنگوی وزارت بهداشت: آمار آنفلوآنزا همچنان افزایشی است \n\n 🔹 میزان موارد مثبت آنفلوآنزا از ۳۳ درصد در هفتۀ گذشته به ۴۴.۸ درصد رسیده است. گردش آنفلوآنزا همچنان کنترل نشده و برای م",
+   "url": "https://t.me/Akhbare_madrs/34946",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T14:58:30+00:00"
+  },
   {
    "title": "🔴 فارس | کلاسهای مدارس داراب در روز دوشنبه ۱۶ آذرماه به صورت غیر حضوری و در بستر شاد برگزار میگردد.\n \n اولین چنلی که خبر",
    "text": "🔴 فارس | کلاسهای مدارس داراب در روز دوشنبه ۱۶ آذرماه به صورت غیر حضوری و در بستر شاد برگزار میگردد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2598,116 +2706,6 @@
     "semnan"
    ],
    "ts": "2026-12-06T13:20:03+00:00"
-  },
-  {
-   "title": "🔴 #فوری سخنگوی وزارت بهداشت: در استان‌هایی که درصد ابتلا به آنفلوآنزا بالاست، احتمالاً غیرحضوری‌شدن مدارس ادامه پیدا می‌",
-   "text": "🔴 #فوری سخنگوی وزارت بهداشت: در استان‌هایی که درصد ابتلا به آنفلوآنزا بالاست، احتمالاً غیرحضوری‌شدن مدارس ادامه پیدا می‌کند. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34910",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T13:18:39+00:00"
-  },
-  {
-   "title": "مدارس آذربایجان شرقی تا پایان هفته غیر حضوری شد",
-   "text": "مدارس آذربایجان شرقی تا پایان هفته غیر حضوری شد\n\nبر اساس مصوبه کمیته برنامه ریزی سلامت و بهداشت مدارس آذربایجان شرقی به منظور پیشگیری از گسترش بیماری آنفلوانزا فعالیت آموزشی مدارس استان تا پایان هفته غیرحضوری خواهد بود.",
-   "url": "https://www.yjc.ir/fa/news/9156066/مدارس-آذربایجان-شرقی-تا-پایان-هفته-غیر-حضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان شرقی"
-   ],
-   "province_keys": [
-    "east_azarbaijan"
-   ],
-   "ts": "2026-12-06T13:17:03+00:00"
-  },
-  {
-   "title": "🔴 رسمی البرز / فعالیت آموزشی در مدارس استان البرز در کلیه مقاطع تحصیلی در روز دوشنبه ۱۶ آذرماه ۱۴۰۵ غیرحضوری خواهد بود. ",
-   "text": "🔴 رسمی البرز / فعالیت آموزشی در مدارس استان البرز در کلیه مقاطع تحصیلی در روز دوشنبه ۱۶ آذرماه ۱۴۰۵ غیرحضوری خواهد بود. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34909",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-06T13:15:28+00:00"
-  },
-  {
-   "title": "وزیر آموزش‌وپرورش: جوسازی نکنیم؛ چرا همه مدارس را بی‌خود و بی‌جهت تعطیل می‌کنید؟",
-   "text": "وزیر آموزش‌وپرورش: جوسازی نکنیم؛ چرا همه مدارس را بی‌خود و بی‌جهت تعطیل می‌کنید؟\n\nوزیر آموزش و پرورش گفت: چرا بی‌خود و بی‌جهت همه مدارس را مجازی کنیم. چرا به بچه‌ها آسیب می‌زنیم؟ چرا به فکر تربیت و آموزش بچه‌ها نیستیم؟ چ",
-   "url": "https://fararu.com/fa/news/1022205/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D8%AC%D9%88%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%DA%A9%D9%86%DB%8C%D9%85-%DA%86%D8%B1%D8%A7-%D9%87%D9%85%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B1%D8%A7-%D8%A8%DB%8C-%D8%AE%D9%88%D8%AF-%D8%A8%DB%8C-%D8%AC%D9%87%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T13:14:59+00:00"
-  },
-  {
-   "title": "🔴 فوری یزد کلیه کلاس‌های آموزشی دانشگاه یزد در همه مقاطع در روزهای سه‌شنبه و چهارشنبه غیرحضوری خواهد بود \n\n اولین چنلی ک",
-   "text": "🔴 فوری یزد کلیه کلاس‌های آموزشی دانشگاه یزد در همه مقاطع در روزهای سه‌شنبه و چهارشنبه غیرحضوری خواهد بود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34908",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-06T13:10:12+00:00"
   }
  ],
  "chart": [
@@ -2839,7 +2837,7 @@
   },
   {
    "name": "البرز",
-   "count": 21
+   "count": 20
   },
   {
    "name": "کهگیلویه و بویراحمد",
@@ -2854,20 +2852,20 @@
    "count": 13
   },
   {
-   "name": "اصفهان",
-   "count": 11
-  },
-  {
    "name": "کرمان",
    "count": 11
   },
   {
    "name": "آذربایجان شرقی",
    "count": 10
+  },
+  {
+   "name": "اصفهان",
+   "count": 10
   }
  ],
  "stats": {
-  "closed": 30,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
