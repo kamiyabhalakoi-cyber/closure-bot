@@ -1,4 +1,4 @@
-aiogram>=3.13,<4
+aiogram>=3.13,<3.14
 telethon>=1.36
 aiosqlite>=0.20
 feedparser>=6.0

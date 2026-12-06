@@ -52,6 +52,7 @@ admin_router.message.outer_middleware(_ensure_user_mw)
 
 # انتخاب‌های موقت استان کاربران تا زمان «ذخیره»
 _pending: dict[int, set[str]] = {}
+_trade_waiting: set[int] = set()
 
 COMMANDS = [
     BotCommand(command="start", description="عضویت و شروع دریافت اعلان‌ها"),
@@ -62,6 +63,8 @@ COMMANDS = [
     BotCommand(command="search", description="جست‌وجو در اخبار"),
     BotCommand(command="invite", description="دعوت دوستان + لینک اختصاصی"),
     BotCommand(command="stop", description="لغو اشتراک اعلان‌ها"),
+    BotCommand(command="trade", description="ارزیابی پلن معاملاتی با داده‌های خودت"),
+    BotCommand(command="trade_cancel", description="لغو دریافت دادهٔ تحلیل بازار"),
     BotCommand(command="help", description="راهنما"),
 ]
 
@@ -92,6 +95,8 @@ HELP_TEXT = """ℹ️ <b>راهنما — اخبار تعطیلی ایران �
 <code>/tomorrow</code> — 🔮 وضعیت فردا/امروز بر اساس فیلتر شما
 <code>/search متن</code> — 🔍 جست‌وجو در آرشیو اخبار
 <code>/invite</code> — 🎁 لینک دعوت دوستان + رتبه‌بندی
+<code>/trade</code> — 📈 ارزیابی پلن معامله با داده‌های خودت
+<code>/trade_cancel</code> — لغو دریافت دادهٔ تحلیل
 <code>/remind ساعت متن</code> — ⏰ یادآوری شخصی (مثلاً: <code>/remind 07:30 کیف مدرسه</code>)
 <code>/stop</code> — 🔕 توقف اعلان‌ها
 
@@ -160,6 +165,17 @@ def _fmt_row_time(ts: str) -> str:
         return dt.strftime("%m/%d %H:%M")
     except Exception:
         return ts
+
+
+async def _add_llm_review(report: str, metrics: dict, user_id: int) -> str:
+    """Optional LLM commentary; the deterministic report is never modified."""
+    from .llm import review_trade
+
+    note = await review_trade(metrics, user_id=user_id)
+    if not note:
+        return report
+    return ("🧠 <b>بازبینی کمکی LLM (غیرتصمیم‌گیر):</b>\n"
+            f"{html.escape(note)}\n\n{report}")
 
 
 # ===================== کاربران =====================
@@ -314,6 +330,84 @@ async def _latest_text(db) -> str:
         prov = province_label([p for p in (r["provinces"] or "").split(",") if p])
         parts.append(f"{emoji} <b>{html.escape(prov)}</b> — {_fmt_row_time(r['ts'])}\n{txt}…\n")
     return "\n".join(parts)
+
+
+@router.message(Command("trade"))
+async def cmd_trade(message: Message, command: CommandObject):
+    """دریافت JSON بازار و ارزیابی محافظه‌کارانهٔ پلن، بدون قیمت‌سازی."""
+    from .trading import TradeDataError, analyze, schema_text
+
+    uid = message.from_user.id
+    raw = (command.args or "").strip()
+    if not raw:
+        _trade_waiting.add(uid)
+        await message.answer(schema_text())
+        return
+    try:
+        report, _metrics = analyze(raw)
+    except TradeDataError as exc:
+        _trade_waiting.add(uid)
+        await message.answer(f"⚠️ داده قابل تحلیل نیست: {html.escape(str(exc))}\n\nبرای اصلاح، JSON را دوباره بفرست یا /trade_cancel بزن.")
+        return
+    _trade_waiting.discard(uid)
+    await message.answer(await _add_llm_review(report, _metrics, uid))
+
+
+@router.message(Command("trade_cancel"))
+async def cmd_trade_cancel(message: Message):
+    _trade_waiting.discard(message.from_user.id)
+    await message.answer("✅ دریافت دادهٔ تحلیل لغو شد.")
+
+
+@router.message(F.document)
+async def msg_trade_json_document(message: Message):
+    """پذیرش فایل JSON برای داده‌های OHLCV که از محدودیت متن تلگرام بزرگ‌ترند."""
+    uid = message.from_user.id
+    if uid not in _trade_waiting:
+        return
+    document = message.document
+    if document.file_size and document.file_size > 256 * 1024:
+        await message.answer("⚠️ فایل بیش از ۲۵۶ کیلوبایت است؛ فقط JSON فشردهٔ کندل‌ها را بفرست.")
+        return
+    if not (document.file_name or "").lower().endswith(".json"):
+        await message.answer("⚠️ لطفاً فایل با پسوند .json بفرست.")
+        return
+    import io
+
+    from .trading import TradeDataError, analyze
+
+    try:
+        remote = await message.bot.get_file(document.file_id)
+        buffer = io.BytesIO()
+        await message.bot.download_file(remote.file_path, destination=buffer)
+        report, _metrics = analyze(buffer.getvalue().decode("utf-8"))
+    except UnicodeDecodeError:
+        await message.answer("⚠️ فایل باید JSON با کدگذاری UTF-8 باشد.")
+        return
+    except TradeDataError as exc:
+        await message.answer(f"⚠️ داده قابل تحلیل نیست: {html.escape(str(exc))}\nفایل را اصلاح یا /trade_cancel بزن.")
+        return
+    _trade_waiting.discard(uid)
+    await message.answer(await _add_llm_review(report, _metrics, uid))
+
+
+@router.message(F.text & ~F.text.startswith("/"))
+async def msg_trade_payload(message: Message):
+    """متن بعد از /trade فقط برای همان کاربر به‌عنوان دادهٔ تحلیل مصرف می‌شود."""
+    uid = message.from_user.id
+    if uid not in _trade_waiting:
+        return
+    from .trading import TradeDataError, analyze
+
+    try:
+        report, _metrics = analyze(message.text or "")
+    except TradeDataError as exc:
+        await message.answer(
+            f"⚠️ داده قابل تحلیل نیست: {html.escape(str(exc))}\n\n"
+            "JSON را اصلاح و دوباره بفرست یا /trade_cancel بزن.")
+        return
+    _trade_waiting.discard(uid)
+    await message.answer(await _add_llm_review(report, _metrics, uid))
 
 
 @router.message(Command("latest"))
