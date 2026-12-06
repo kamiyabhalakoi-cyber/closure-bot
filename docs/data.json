@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:00:02.224022+03:30",
+ "updated": "2026-12-06T15:11:00.898510+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -40,10 +40,10 @@
    "name": "آذربایجان شرقی",
    "x": 2,
    "y": 0,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,10 +160,10 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,10 +211,10 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "warning",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 1,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 26,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,347 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فووری تبریز | مدارس استان آذربایجان شرقی تا پایان هفته غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akh",
+   "text": "🔴 فووری تبریز | مدارس استان آذربایجان شرقی تا پایان هفته غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34861",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-06T11:40:22+00:00"
+  },
+  {
+   "title": "🔴 #فوری مدارس استان آذربایجان شرقی تا پایان هفته غیرحضوری شد \n\n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری مدارس استان آذربایجان شرقی تا پایان هفته غیرحضوری شد \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58616",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-06T11:40:21+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های کردستان تا ۱۸ آذر غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های کردستان تا ۱۸ آذر غیرحضوری شد\n\nسنندج- فعالیت مدارس و دانشگاه‌های کردستان با هدف کنترل شیوع آنفلوآنزا، از دوشنبه تا پایان چهارشنبه ۱۸ آذرماه غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7034365/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سنندج"
+   ],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-06T11:38:35+00:00"
+  },
+  {
+   "title": "‌ 🔴 #فووری   لرستان| مدارس و دانشگاه‌های لرستان تا پایان هفته تعطیل می‌شود \n\n 🔹 با ورود موج سرما از روزهای دوشنبه و سه‌ش",
+   "text": "‌ 🔴 #فووری   لرستان| مدارس و دانشگاه‌های لرستان تا پایان هفته تعطیل می‌شود \n\n 🔹 با ورود موج سرما از روزهای دوشنبه و سه‌شنبه، کاهش شدید دما و افزایش مصرف انرژی، علاوه بر شیوع آنفلوانزا، سرمای هوا نیز از عوامل تعطیلی مدارس",
+   "url": "https://t.me/Akhbare_madrs/34858",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-06T11:36:14+00:00"
+  },
+  {
+   "title": "🔴 #فوری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته\n\n 🔹 بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های ا",
+   "text": "🔴 #فوری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته\n\n 🔹 بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های استان کردستان تا پایان هفته جاری تعطیل بوده و فعالیت‌های آموزشی در این مدت متوقف خواهد بود\n\n اولین چن",
+   "url": "https://t.me/Akhbare_madrs/34855",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-06T11:36:12+00:00"
+  },
+  {
+   "title": "‌ 🔴 #فووری   لرستان| مدارس و دانشگاه‌های لرستان تا پایان هفته تعطیل می‌شود \n\n ◀️ با ورود موج سرما از روزهای دوشنبه و سه‌",
+   "text": "‌ 🔴 #فووری   لرستان| مدارس و دانشگاه‌های لرستان تا پایان هفته تعطیل می‌شود \n\n ◀️ با ورود موج سرما از روزهای دوشنبه و سه‌شنبه، کاهش شدید دما و افزایش مصرف انرژی، علاوه بر شیوع آنفلوانزا، سرمای هوا نیز از عوامل تعطیلی مدار",
+   "url": "https://t.me/moallemannews/58614",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-06T11:33:41+00:00"
+  },
+  {
+   "title": "آموزش دانش‌آموزان ابتدایی و استثنایی گیلان دوشنبه  غیرحضوری شد",
+   "text": "آموزش دانش‌آموزان ابتدایی و استثنایی گیلان دوشنبه  غیرحضوری شد\n\nرشت - ایرنا - فعالیت آموزشی کودکستان‌ها، واحدهای آموزشی ابتدایی و مدارس استثنایی گیلان روز دوشنبه به‌صورت غیرحضوری و از طریق شبکه شاد دنبال می‌شود.",
+   "url": "https://www.irna.ir/news/86342348/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "رشت"
+   ],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-06T11:33:06+00:00"
+  },
+  {
+   "title": "آموزش‌وپرورش لرستان ضوابط غیرحضوری‌شدن مدارس را تشریح کرد",
+   "text": "آموزش‌وپرورش لرستان ضوابط غیرحضوری‌شدن مدارس را تشریح کرد\n\nخرم‌آباد- آموزش‌وپرورش استان لرستان ضوابط غیرحضوری‌شدن مدارس در موج بیماری‌های تنفسی را تشریح کرد.",
+   "url": "https://www.mehrnews.com/news/7034349/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B1%D8%A7-%D8%AA%D8%B4%D8%B1%DB%8C%D8%AD-%DA%A9%D8%B1%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خرم‌آباد"
+   ],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-06T11:33:02+00:00"
+  },
+  {
+   "title": "تاکید رییس نظام پزشکی مشهد بر تعطیلی مراکز آموزشی و دانشگاه‌ها برای کنترل آنفلوآنزا",
+   "text": "تاکید رییس نظام پزشکی مشهد بر تعطیلی مراکز آموزشی و دانشگاه‌ها برای کنترل آنفلوآنزا\n\nمشهد- ایرنا- رییس سازمان نظام پزشکی مشهد با اشاره به افزایش موارد ابتلا به آنفلوآنزا، تعطیلی مراکز آموزشی و دانشگاه‌ها در شرایط فعلی را",
+   "url": "https://www.irna.ir/news/86342316/%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%86%D8%B8%D8%A7%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-06T11:30:43+00:00"
+  },
+  {
+   "title": "کلاس‌های کارشناسی دانشگاه‌های خوزستان تا پایان هفته غیرحضوری شد",
+   "text": "کلاس‌های کارشناسی دانشگاه‌های خوزستان تا پایان هفته غیرحضوری شد\n\nاهواز - کلاس‌های مقطع کارشناسی دانشگاه‌های خوزستان تا پنج‌شنبه ۱۹ آذرماه غیرحضوری برگزار می‌شود و آموزش در مقاطع کارشناسی ارشد و دکترا طبق روال عادی و به‌ص",
+   "url": "https://www.mehrnews.com/news/7034345/%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۹ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-06T11:30:37+00:00"
+  },
+  {
+   "title": "🔴 فوری هرمزگان تعطیل / فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 ",
+   "text": "🔴 فوری هرمزگان تعطیل / فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34856",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "هرمزگان"
+   ],
+   "province_keys": [
+    "hormozgan"
+   ],
+   "ts": "2026-12-06T11:30:34+00:00"
+  },
+  {
+   "title": "🔴 فوری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته \n\n ◀️ بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های ",
+   "text": "🔴 فوری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته \n\n ◀️ بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های استان کردستان تا پایان هفته جاری تعطیل بوده و فعالیت‌های آموزشی در این مدت متوقف خواهد بود\n\n 🔗 @Moal",
+   "url": "https://t.me/moallemannews/58613",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-06T11:30:32+00:00"
+  },
+  {
+   "title": "موج آنفلوآنزا مدارس برخی استان‌ها را در روز دوشنبه ۱۶ آذر ماه تعطیل کرد",
+   "text": "موج آنفلوآنزا مدارس برخی استان‌ها را در روز دوشنبه ۱۶ آذر ماه تعطیل کرد\n\nفعالیت آموزشی مدارس در برخی از استان‌های کشور روز دوشنبه ۱۶ آذر ماه، به‌صورت غیرحضوری برگزار می‌شود.",
+   "url": "https://www.yjc.ir/fa/news/9156034/موج-آنفلوآنزا-مدارس-برخی-استان‌ها-را-در-روز-دوشنبه-۱۶-آذر-ماه-تعطیل-کرد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T11:30:31+00:00"
+  },
+  {
+   "title": "🔴 فوری هرمزگان | فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 فوری هرمزگان | فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58612",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "هرمزگان"
+   ],
+   "province_keys": [
+    "hormozgan"
+   ],
+   "ts": "2026-12-06T11:30:30+00:00"
+  },
   {
    "title": "🔴 فوووری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته\n\n 🔹 بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های ",
    "text": "🔴 فوووری کردستان | تعطیلی مراکز آموزشی در کردستان تا پایان هفته\n\n 🔹 بر اساس اعلام صورت‌گرفته، تمامی مدارس و دانشگاه‌های استان کردستان تا پایان هفته جاری تعطیل بوده و فعالیت‌های آموزشی در این مدت متوقف خواهد بود\n\n 🔗 @Moal",
@@ -2320,347 +2661,6 @@
     "kohgiluyeh"
    ],
    "ts": "2026-12-06T10:26:16+00:00"
-  },
-  {
-   "title": "🔴 # فوری قزوین  تکمیلی آموزش و پرورش قزوین | به اطلاع اولیای گرامی می‌رساند؛ با توجه به درخواست‌های مکرر خانواده‌ها، فعا",
-   "text": "🔴 # فوری قزوین  تکمیلی آموزش و پرورش قزوین | به اطلاع اولیای گرامی می‌رساند؛ با توجه به درخواست‌های مکرر خانواده‌ها، فعالیت مدارس استثنایی استان قزوین به‌صورت حضوری خواهد بود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n ",
-   "url": "https://t.me/Akhbare_madrs/34832",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-06T10:23:07+00:00"
-  },
-  {
-   "title": "🔴 استانداری کهگیلویه و بویراحمد : تصمیم‌گیری در خصوص تداوم غیرحضوری شدن آموزش در مدارس استان به جلسه عصر امروز (یک‌شنبه)",
-   "text": "🔴 استانداری کهگیلویه و بویراحمد : تصمیم‌گیری در خصوص تداوم غیرحضوری شدن آموزش در مدارس استان به جلسه عصر امروز (یک‌شنبه) شورای آموزش و پرورش موکول شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبار",
-   "url": "https://t.me/Akhbare_madrs/34831",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T10:22:03+00:00"
-  },
-  {
-   "title": "🔴 فوری ایلام / تعطیلی سراسری مدارس ایلام منتفی شد و تصمیم‌گیری به صورت نقطه‌ای انجام می‌شود \n\n 🔹 آموزش و پرورش استان ایل",
-   "text": "🔴 فوری ایلام / تعطیلی سراسری مدارس ایلام منتفی شد و تصمیم‌گیری به صورت نقطه‌ای انجام می‌شود \n\n 🔹 آموزش و پرورش استان ایلام اعلام کرد تعطیلی مدارس به دلیل شیوع آنفلوآنزا به صورت سراسری نیست و تصمیم‌گیری به صورت نقطه‌ای ان",
-   "url": "https://t.me/Akhbare_madrs/34830",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "ایلام"
-   ],
-   "province_keys": [
-    "ilam"
-   ],
-   "ts": "2026-12-06T10:20:59+00:00"
-  },
-  {
-   "title": "🔴 فوری کهگیلویه و بویراحمد | دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته جاری غیرحضوری شدند \n\n 🔹 معاون توسعه مدیریت و ",
-   "text": "🔴 فوری کهگیلویه و بویراحمد | دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته جاری غیرحضوری شدند \n\n 🔹 معاون توسعه مدیریت و منابع استانداری کهگیلویه و بویراحمد از غیرحضوری شدن کلاس‌های درس دانشگاه‌های استان تا پایان هفته جار",
-   "url": "https://t.me/moallemannews/58604",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T10:20:57+00:00"
-  },
-  {
-   "title": "غیرحضوری شدن مدارس و کلیه مراکز آموزشی دانشگاهی  کهگیلویه و بویراحمد تا پایان هفته",
-   "text": "غیرحضوری شدن مدارس و کلیه مراکز آموزشی دانشگاهی  کهگیلویه و بویراحمد تا پایان هفته\n\nمدیرکل مدیریت بحران استان کهگیلویه و بویراحمد از غیرحضوری شدن مدارس و کلیه مراکز آموزشی دانشگاهی  کهگیلویه و بویراحمد از روز  دوشنبه ۱۶ ",
-   "url": "https://www.isna.ir/news/1405091510423/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87%DB%8C-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "جمعه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T10:20:12+00:00"
-  },
-  {
-   "title": "🔴 #فوری   | دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته جاری غیرحضوری شدند \n\n 🔹 معاون توسعه مدیریت و منابع استانداری ک",
-   "text": "🔴 #فوری   | دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته جاری غیرحضوری شدند \n\n 🔹 معاون توسعه مدیریت و منابع استانداری کهگیلویه و بویراحمد از غیرحضوری شدن کلاس‌های درس دانشگاه‌های استان تا پایان هفته جاری به دلیل شیوع بی",
-   "url": "https://t.me/Akhbare_madrs/34829",
-   "source": "کانال Akhbare_madrs · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T10:16:33+00:00"
-  },
-  {
-   "title": "«غیبت» دانش‌آموزان بیمار در ایام امتحانات موجه است؟/ شرط مجازی شدن کلاسهای درس",
-   "text": "«غیبت» دانش‌آموزان بیمار در ایام امتحانات موجه است؟/ شرط مجازی شدن کلاسهای درس\n\nوزیر آموزش‌وپرورش، با تشریح دستورالعمل‌های مدیریت بیماری‌های واگیردار در مدارس اعلام کرد دانش‌آموزان بیمار نباید در کلاس‌های درس حاضر شوند و",
-   "url": "https://fararu.com/fa/news/1022162/%D8%BA%DB%8C%D8%A8%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%A7%D9%85-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%88%D8%AC%D9%87-%D8%A7%D8%B3%D8%AA-%D8%B4%D8%B1%D8%B7-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF%D9%86-%DA%A9%D9%84%D8%A7%D8%B3%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%B3",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T10:15:49+00:00"
-  },
-  {
-   "title": "🔴   استاندار سیستان و بلوچستان خبر تعطیلی مدارس سیستان و بلوچستان در روز دوشنبه را تکذیب کرد‌ \n\n اولین چنلی که خبر تعطیل",
-   "text": "🔴   استاندار سیستان و بلوچستان خبر تعطیلی مدارس سیستان و بلوچستان در روز دوشنبه را تکذیب کرد‌ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34828",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "denied",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-06T10:11:10+00:00"
-  },
-  {
-   "title": "🔴 کرمانشاه هم دارن تصمیم میگیرن و اطلاع‌رسانی درباره وضعیت فعالیت مدارس تا ساعات آینده اعلام میشه\n\n اولین چنلی که خبر تع",
-   "text": "🔴 کرمانشاه هم دارن تصمیم میگیرن و اطلاع‌رسانی درباره وضعیت فعالیت مدارس تا ساعات آینده اعلام میشه\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34827",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-06T10:04:46+00:00"
-  },
-  {
-   "title": "🔴 لرستان | عصر امروز دانشگاه علوم پزشکی، استانداری لرستان و آموزش و پرورش درباره وضعیت فعالیت مدارس در روز دوشنبه و دیگر",
-   "text": "🔴 لرستان | عصر امروز دانشگاه علوم پزشکی، استانداری لرستان و آموزش و پرورش درباره وضعیت فعالیت مدارس در روز دوشنبه و دیگر روزهای پایانی هفته تصمیم‌گیری خواهند کرد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_mad",
-   "url": "https://t.me/Akhbare_madrs/34826",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-06T10:03:27+00:00"
-  },
-  {
-   "title": "🔴 دبیر کمیسیون آموزش: با کارشناسی وزارت بهداشت تصمیم‌گیری برای غیرحضوری شدن دانشگاه‌ها و متوسطه دوم باید انجام شود \n\nدبی",
-   "text": "🔴 دبیر کمیسیون آموزش: با کارشناسی وزارت بهداشت تصمیم‌گیری برای غیرحضوری شدن دانشگاه‌ها و متوسطه دوم باید انجام شود \n\nدبیر کمیسیون آموزش مجلس ::\n 🔹 پیشنهاد وزارت بهداشت برای تعطیلی پنج‌روزه مدارس به دلیل آنفلوآنزا، موضوعی",
-   "url": "https://t.me/Akhbare_madrs/34823",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "high"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-06T09:54:01+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی و استثنایی گیلان فردا مجازی است",
-   "text": "فعالیت مدارس ابتدایی و استثنایی گیلان فردا مجازی است\n\nبنا بر اعلام اداره کل آموزش و پرورش گیلان، فعالیت آموزشی مدارس ابتدایی و استثنایی و مهد‌های کودک استان فردا به صورت غیرحضوری است.",
-   "url": "https://www.yjc.ir/fa/news/9155980/فعالیت-مدارس-ابتدایی-و-استثنایی-گیلان-فردا-مجازی-است",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-06T09:51:02+00:00"
-  },
-  {
-   "title": "تعیین ضوابط غیرحضوری شدن کلاس‌ها در صورت رسیدن غیبت به ۲۰ درصد",
-   "text": "تعیین ضوابط غیرحضوری شدن کلاس‌ها در صورت رسیدن غیبت به ۲۰ درصد\n\nوزیر آموزش و پرورش از پروتکل‌های جدید مدیریت حضور و غیاب دانش‌آموزان خبر داد.",
-   "url": "https://www.yjc.ir/fa/news/9155974/تعیین-ضوابط-غیرحضوری-شدن-کلاس‌ها-در-صورت-رسیدن-غیبت-به-۲۰-درصد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T09:51:00+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی گیلان فردا مجازی است",
-   "text": "فعالیت مدارس ابتدایی گیلان فردا مجازی است\n\nبنا بر اعلام اداره کل آموزش و پرورش گیلان، فعالیت آموزشی مدارس ابتدایی و استثنایی و مهد‌های کودک استان فردا به صورت غیرحضوری است.",
-   "url": "https://www.yjc.ir/fa/news/9155980/فعالیت-مدارس-ابتدایی-گیلان-فردا-مجازی-است",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-06T09:45:40+00:00"
   }
  ],
  "chart": [
@@ -2778,33 +2778,29 @@
   },
   {
    "date": "2026-12-05",
-   "count": 63
+   "count": 52
   },
   {
    "date": "2026-12-06",
-   "count": 130
+   "count": 144
   }
  ],
  "top": [
   {
    "name": "فارس",
-   "count": 26
+   "count": 21
   },
   {
    "name": "خراسان رضوی",
-   "count": 13
-  },
-  {
-   "name": "کرمان",
-   "count": 13
+   "count": 14
   },
   {
    "name": "خوزستان",
-   "count": 12
+   "count": 13
   },
   {
    "name": "لرستان",
-   "count": 10
+   "count": 13
   },
   {
    "name": "قم",
@@ -2817,10 +2813,14 @@
   {
    "name": "زنجان",
    "count": 8
+  },
+  {
+   "name": "کرمان",
+   "count": 8
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
