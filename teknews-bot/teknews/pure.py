@@ -149,13 +149,25 @@ def is_near_dup(a: list, b: list, threshold: float = 0.86,
 _NUM = re.compile(r"[\d٠-٩]+(?:[.,٫][\d٠-٩]+)?\s?(?:%|٪)?")
 _DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹٫", "01234567890123456789.")
 _NAME = re.compile(r"\b[A-Z][a-zA-Z]+(?:\s[A-Z][a-zA-Z]+){0,3}\b")
+_NON_ENTITY_EN = {
+    "the", "a", "an", "common", "how", "why", "what", "when", "where", "who",
+    "which", "here", "there", "this", "that", "these", "those", "new", "best",
+    "top", "first", "last", "next", "more", "most", "some", "many", "every",
+    "all", "both", "each", "other", "another", "such", "only", "own", "same",
+    "just", "now", "after", "before", "inside", "under", "over", "with", "from",
+    "into", "during", "until", "against", "among", "despite", "towards", "upon",
+    "about", "above", "across", "around", "behind", "below", "between", "beyond",
+    "can", "will", "should", "could", "would", "may", "might", "must", "watch",
+    "read", "report", "study", "update", "review", "guide", "fix", "error",
+    "problem", "problems", "device", "devices", "feature", "features", "users",
+}
 
 
 def extract_facts(text: str) -> list:
     """ادعاهای قابل‌بررسی: اعداد + نام‌های خاص (برای قفل واقعیت)."""
     nums = [m.group(0).strip().lower() for m in _NUM.finditer(text)]
     names = [m.group(0).strip() for m in _NAME.finditer(text)
-             if m.group(0).lower() not in {"the", "a", "an"}]
+             if m.group(0).lower() not in _NON_ENTITY_EN]
     return nums + names
 
 

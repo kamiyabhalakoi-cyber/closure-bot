@@ -193,6 +193,9 @@ _EN_STOPWORDS = frozenset("""
 the there this that these those with from your you our have has had will would
 could should about into than then they them their were was been being also just
 when while what which who how why and but or not very words like some any
+common problem problems fix error update new best guide review report study
+device devices feature features user users system security future world market
+price free launch release more most first last next every after before under over
 """.split())
 
 _LATIN_LOWER_OK = frozenset("""

@@ -36,24 +36,20 @@ jobs:
         run: pip install -q -r teknews-bot/requirements.txt
 
       - name: Restore teknews .env from encrypted secret
-        working-directory: teknews-bot
         env:
           ENV_B64: ${{ secrets.TEKNEWS_ENV_B64 }}
         run: |
-          echo "$ENV_B64" | base64 -d > .env
-          mkdir -p data
+          echo "$ENV_B64" | base64 -d > teknews-bot/.env
+          cp teknews-bot/.env .env
+          grep -q '^TECH_BOT_TOKEN=' .env || echo "TECH_BOT_TOKEN=$(grep '^TELEGRAM_BOT_TOKEN=' .env | cut -d= -f2-)" >> .env
+          grep -q '^GEMINI_API_KEY=' .env || echo "GEMINI_API_KEY=$(grep '^LLM_API_KEY=' .env | cut -d= -f2-)" >> .env
+          mkdir -p teknews-bot/data
 
       - name: Run 7-Engine TekNews Pipeline (150s window)
         working-directory: teknews-bot
         run: python -m teknews.pipeline --duration 150
 
       - name: Run Interactive Bot Reply Handler (@teknews_farsi_bot)
-        env:
-          TECH_BOT_TOKEN: ${{ secrets.TECH_BOT_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          APINEX_API_KEY: ${{ secrets.APINEX_API_KEY }}
         run: |
           python -c '
           import asyncio, httpx

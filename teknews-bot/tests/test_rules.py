@@ -155,6 +155,16 @@ class TestQualityFixes(unittest.TestCase):
         self.assertTrue(_has_mixed_word("کazinوهای قفل‌شده"))
         self.assertFalse(_has_mixed_word("کازینوهای قفل‌شده در GTA 6"))
 
+    def test_untranslated_en_and_facts(self):
+        from teknews.pure import extract_facts
+        from teknews.writer import validate_title
+        facts = extract_facts("Common problems with Fitbit devices and how to fix them")
+        self.assertNotIn("Common", facts)
+        self.assertIn("Fitbit", facts)
+        ok, reason = validate_title("🤖 چرا رفع خطای Common تو فیت‌بیت برای سلامتت مهمه؟")
+        self.assertFalse(ok)
+        self.assertEqual(reason, "latin-word")
+
 
 if __name__ == "__main__":
     unittest.main()
