@@ -146,6 +146,64 @@ def main() -> int:
         (isinstance(extract_text_from_image(b"not-an-image"), str),
          "ocr: fallback امن"),
     ]
+    # --- Telegram profile clock: avatar mode persists across ephemeral runners ---
+    import asyncio as _asyncio
+    import tempfile as _tempfile
+    from pathlib import Path as _Path
+    from scripts import tg_name_clock as _clock
+
+    async def _avatar_state_test():
+        old_values = (_clock.PROFILE_HOME, _clock.AVATAR_DAY,
+                      _clock.AVATAR_NIGHT, _clock.AVATAR_STATE,
+                      _clock._upstash_avatar_cmd, _clock._AVATAR_MODE_CACHE)
+        state = {}
+
+        async def fake_upstash(args):
+            if args[0] == "GET":
+                return state.get(args[1]), True
+            if args[0] == "SET":
+                state[args[1]] = args[2]
+                return "OK", True
+            return None, False
+
+        class FakeClient:
+            def __init__(self):
+                self.uploads = 0
+
+            async def upload_file(self, path):
+                return path
+
+            async def __call__(self, _request):
+                self.uploads += 1
+
+        try:
+            with _tempfile.TemporaryDirectory() as td:
+                home = _Path(td)
+                avatar_dir = home / "content"
+                avatar_dir.mkdir()
+                (avatar_dir / "avatar.jpg").write_bytes(b"day")
+                (avatar_dir / "avatar_night.jpg").write_bytes(b"night")
+                _clock.PROFILE_HOME = home
+                _clock.AVATAR_DAY = avatar_dir / "avatar.jpg"
+                _clock.AVATAR_NIGHT = avatar_dir / "avatar_night.jpg"
+                _clock.AVATAR_STATE = home / ".avatar_mode"
+                _clock._upstash_avatar_cmd = fake_upstash
+                _clock._AVATAR_MODE_CACHE = None
+                client = FakeClient()
+                first = await _clock.sync_avatar(client)
+                _clock._AVATAR_MODE_CACHE = None  # simulate the next ephemeral Actions runner
+                second = await _clock.sync_avatar(client)
+                return (first in ("day", "night") and second == first
+                        and client.uploads == 1
+                        and state.get(_clock.AVATAR_REDIS_KEY) == first)
+        finally:
+            (_clock.PROFILE_HOME, _clock.AVATAR_DAY, _clock.AVATAR_NIGHT,
+             _clock.AVATAR_STATE, _clock._upstash_avatar_cmd,
+             _clock._AVATAR_MODE_CACHE) = old_values
+
+    extra.append((_asyncio.run(_avatar_state_test()),
+                  "tg_name_clock: avatar state persists"))
+
     for got, name in extra:
         status = "✅" if got else "❌"
         if got:

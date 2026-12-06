@@ -16,15 +16,18 @@ from .pure import NewsItem
 
 def load_sources(path: str = "config/sources.yaml") -> list:
     data = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
-    return data["sources"]
+    return [src for src in data["sources"] if src.get("enabled", True)]
 
 
 async def _backoff(coro_factory, retries: int = 3):
-    """فراخوانی با retry و backoff نمایی + jitter."""
+    """فراخوانی با retry و backoff؛ خطاهای ۴xx غیرموقتی دوباره درخواست نمی‌شوند."""
     for attempt in range(retries):
         try:
             return await coro_factory()
         except Exception as e:
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            if status is not None and status < 500 and status != 429:
+                raise
             if attempt == retries - 1:
                 raise
             await asyncio.sleep(2 ** attempt + random.random())
@@ -86,15 +89,66 @@ def robots_allowed(url: str) -> bool:
         return True
 
 
+async def _source_get(client, url: str, params: dict | None = None):
+    """GET مستقیم یا از مسیر پروکسی امن Supabase Edge؛ query در بدنه می‌رود تا لاگ URL افشا نشود."""
+    import httpx
+    import os
+
+    proxy_url = os.environ.get("TEKNEWS_PROXY_URL", "").strip()
+    proxy_token = os.environ.get("TEKNEWS_PROXY_TOKEN", "").strip()
+    if proxy_url:
+        if not proxy_token:
+            raise RuntimeError("TEKNEWS_PROXY_TOKEN is required when TEKNEWS_PROXY_URL is set")
+        target_url = httpx.URL(url)
+        if params:
+            target_url = target_url.copy_merge_params(params)
+        target = str(target_url)
+        response = await client.post(
+            proxy_url,
+            json={"url": target},
+            headers={"X-TekNews-Proxy-Key": proxy_token},
+            timeout=35,
+        )
+    else:
+        response = await client.get(url, params=params)
+    response.raise_for_status()
+    return response
+
+
+def _safe_exception(exc: Exception) -> str:
+    """خلاصهٔ امن: host/status/علت اتصال، بدون query که ممکن است کلید API داشته باشد."""
+    try:
+        import httpx
+        if isinstance(exc, httpx.HTTPStatusError):
+            host = exc.response.headers.get("x-teknews-upstream-host") or exc.request.url.host
+            return f"HTTP {exc.response.status_code} host={host}"
+        if isinstance(exc, httpx.RequestError):
+            request = getattr(exc, "request", None)
+            host = request.url.host if request is not None else "unknown"
+            cause = exc.__cause__ or exc.__context__
+            detail = (f"{type(cause).__name__}: {cause}" if cause else "no transport detail")
+            return f"{type(exc).__name__} host={host} cause={detail[:180]}"
+    except Exception:
+        pass
+    import re
+    text = str(exc)
+    text = re.sub(r"""https?://[^\s'\"<>]+""", "[URL]", text)
+    text = re.sub(r"(?i)(api[_-]?key|token|secret|password)=([^&\s]+)",
+                  r"\1=[REDACTED]", text)
+    return f"{type(exc).__name__}: {text[:220]}"
+
+
 # --------------------------------------------------------------- APIهای رسمی
 
 async def fetch_hn(src: dict) -> list:
     import httpx
     async with httpx.AsyncClient(timeout=20) as c:
-        ids = (await _backoff(lambda: c.get(f"{src['url']}/v0/topstories.json"))).json()[:15]
+        ids = (await _backoff(lambda: _source_get(
+            c, f"{src['url']}/v0/topstories.json"))).json()[:15]
         items = []
         for i in ids:
-            r = await c.get(f"{src['url']}/v0/item/{i}.json")
+            r = await _backoff(lambda: _source_get(
+                c, f"{src['url']}/v0/item/{i}.json"))
             d = r.json() or {}
             if d.get("url") and d.get("title"):
                 items.append(NewsItem(
@@ -110,11 +164,11 @@ async def fetch_github(src: dict) -> list:
     import os
     headers = {"Accept": "application/vnd.github+json",
                "User-Agent": "teknews-collector"}
-    if os.environ.get("GITHUB_TOKEN"):
+    if os.environ.get("GITHUB_TOKEN") and not os.environ.get("TEKNEWS_PROXY_URL"):
         headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     async with httpx.AsyncClient(timeout=20, headers=headers) as c:
-        r = await _backoff(lambda: c.get(
-            f"{src['url']}/search/repositories",
+        r = await _backoff(lambda: _source_get(
+            c, f"{src['url']}/search/repositories",
             params={"q": "stars:>500", "sort": "updated", "per_page": 10}))
         items = []
         for repo in r.json().get("items", []):
@@ -131,19 +185,25 @@ async def fetch_github(src: dict) -> list:
 
 async def fetch_gdelt(src: dict) -> list:
     import httpx
-    try:
-        async with httpx.AsyncClient(timeout=25) as c:
-            r = await _backoff(lambda: c.get(src["url"], params={
-                "query": "technology OR artificial intelligence",
-                "mode": "artlist", "maxrecords": 15, "format": "json"}))
-            if r.status_code == 429:           # سقف نرخ GDELT: یک درخواست در ۵ ثانیه
-                await asyncio.sleep(8)
-                r = await c.get(src["url"], params={
-                    "query": "technology OR artificial intelligence",
-                    "mode": "artlist", "maxrecords": 15, "format": "json"})
+    params = {"query": "(technology OR artificial intelligence)",
+              "mode": "artlist", "maxrecords": 15, "format": "json"}
+    async with httpx.AsyncClient(timeout=25) as c:
+        try:
+            r = await _source_get(c, src["url"], params=params)
+        except httpx.HTTPStatusError as exc:
+            if exc.response.status_code != 429:
+                raise
+            # GDELT documents a minimum five-second interval; use one delayed retry only.
+            await asyncio.sleep(8)
+            r = await _source_get(c, src["url"], params=params)
+        except httpx.RequestError:
+            r = await _backoff(lambda: _source_get(c, src["url"], params=params))
+        if "json" not in r.headers.get("content-type", "").lower():
+            raise ValueError("GDELT returned a non-JSON response")
+        try:
             arts = r.json().get("articles", [])
-    except Exception:
-        return []                              # کندی/تایم‌اوت سرور عمومی GDELT یا پاسخ غیرJSON → خالی
+        except ValueError as exc:
+            raise ValueError("GDELT returned malformed JSON") from exc
     items = []
     for art in arts:
         items.append(NewsItem(
@@ -162,8 +222,8 @@ async def fetch_guardian(src: dict) -> list:
     if not key or not spend("guardian", 1000, "day"):   # سقف ۱۰۰۰/روز (زیر سهمیهٔ ۵۰۰۰تایی)
         return []
     async with httpx.AsyncClient(timeout=20) as c:
-        r = await _backoff(lambda: c.get(
-            src.get("url") or "https://content.guardianapis.com/search",
+        r = await _backoff(lambda: _source_get(
+            c, src.get("url") or "https://content.guardianapis.com/search",
             params={
                 "section": src.get("section", "technology"),
                 "show-fields": "trailText,bodyText,thumbnail",
@@ -197,8 +257,8 @@ async def fetch_gnews(src: dict) -> list:
     if not key or not spend("gnews", 85, "day"):
         return []
     async with httpx.AsyncClient(timeout=20) as c:
-        r = await _backoff(lambda: c.get(
-            src.get("url") or "https://gnews.io/api/v4/top-headlines",
+        r = await _backoff(lambda: _source_get(
+            c, src.get("url") or "https://gnews.io/api/v4/top-headlines",
             params={
                 "category": "technology",
                 "lang": src.get("lang", "en"),
@@ -231,8 +291,8 @@ async def fetch_newsdata(src: dict) -> list:
     if not key or not spend("newsdata", 160, "day"):
         return []
     async with httpx.AsyncClient(timeout=20) as c:
-        r = await _backoff(lambda: c.get(
-            src.get("url") or "https://newsdata.io/api/1/latest",
+        r = await _backoff(lambda: _source_get(
+            c, src.get("url") or "https://newsdata.io/api/1/latest",
             params={
                 "apikey": key,
                 "category": "technology",
@@ -265,7 +325,7 @@ async def fetch_newsapi(src: dict) -> list:
     if not spend("newsapi", 90, "day"):    # سقف ۹۰ درخواست/روز (زیر سهمیهٔ ۱۰۰تایی)
         return []
     async with httpx.AsyncClient(timeout=20) as c:
-        r = await _backoff(lambda: c.get(src["url"], params={
+        r = await _backoff(lambda: _source_get(c, src["url"], params={
             "category": "technology", "language": "en", "pageSize": 15,
             "apiKey": key}))
         items = []
@@ -312,8 +372,8 @@ async def fetch_youtube(src: dict) -> list:
         uploads_id = "UU" + cid[2:]
         try:
             async with httpx.AsyncClient(timeout=15) as c:
-                r = await c.get(
-                    "https://www.googleapis.com/youtube/v3/playlistItems",
+                r = await _source_get(
+                    c, "https://www.googleapis.com/youtube/v3/playlistItems",
                     params={"part": "snippet", "playlistId": uploads_id,
                             "maxResults": 8, "key": key})
                 if r.status_code == 200:
@@ -344,7 +404,7 @@ async def fetch_youtube(src: dict) -> list:
     # Fallback خودکار به فید رسمی XML یوتیوب (بدون نیاز به کلید یا در صورت محدودیت API key)
     feed_url = src.get("url") or f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
     async with httpx.AsyncClient(timeout=20) as c:
-        r = await _backoff(lambda: c.get(feed_url))
+        r = await _backoff(lambda: _source_get(c, feed_url))
         return await asyncio.to_thread(_parse_yt_feed_sync, r.content, src)
 
 
@@ -355,8 +415,10 @@ async def fetch_source(src: dict) -> list:
         if t == "web" and not robots_allowed(src["url"]):
             return []
         import httpx
+        import os
         url = src["url"]
-        if src.get("scraper"):      # زنجیرهٔ ۳لایهٔ سایت‌های بلاک‌شده: ۱. Cloudflare Worker ← ۲. ScraperAPI ← ۳. Bing RSS
+        proxy_enabled = bool(os.environ.get("TEKNEWS_PROXY_URL", "").strip())
+        if src.get("scraper") and not proxy_enabled:
             import os
             from urllib.parse import quote
             from .budget import spend
@@ -383,8 +445,17 @@ async def fetch_source(src: dict) -> list:
             elif src.get("fallback_url"):
                 url = src["fallback_url"]
         async with httpx.AsyncClient(timeout=60) as c:
-            r = await _backoff(lambda: c.get(url))
-            return await asyncio.to_thread(_parse_feed_sync, r.content, src)
+            try:
+                r = await _backoff(lambda: _source_get(c, url))
+            except Exception:
+                if not (src.get("scraper") and proxy_enabled and src.get("fallback_url")):
+                    raise
+                r = await _backoff(lambda: _source_get(c, src["fallback_url"]))
+            parsed = await asyncio.to_thread(_parse_feed_sync, r.content, src)
+            if not parsed and src.get("scraper") and proxy_enabled and src.get("fallback_url"):
+                r = await _backoff(lambda: _source_get(c, src["fallback_url"]))
+                parsed = await asyncio.to_thread(_parse_feed_sync, r.content, src)
+            return parsed
     if t == "hn":
         return await fetch_hn(src)
     if t == "github":
@@ -417,7 +488,8 @@ class Collector:
         from .verify import is_tech_relevant
         while True:
             try:
-                batch = [it for it in await fetch_source(src)
+                fetched = await fetch_source(src)
+                batch = [it for it in fetched
                          if it.uid not in self.seen and is_tech_relevant(it.title, it.text, src.get("name", ""))]
                 for it in batch:
                     self.seen.add(it.uid)
@@ -431,9 +503,9 @@ class Collector:
                     if db is not None:
                         await db.save_news({**item.__dict__, "uid": item.uid})
                     await self.queue.push(item.__dict__)
-                log.info(f"collector ok {src['name']}")
+                log.info(f"collector ok {src['name']} fetched={len(fetched)} queued={len(batch)}")
             except Exception as e:
-                log.error(f"collector fail {src['name']}: {e}")
+                log.error(f"collector fail {src['name']}: {_safe_exception(e)}")
             await asyncio.sleep(src.get("interval_min", 30) * 60)
 
     async def run(self):

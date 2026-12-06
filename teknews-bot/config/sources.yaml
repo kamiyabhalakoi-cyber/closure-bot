@@ -13,11 +13,13 @@ sources:
 
   # ── شبکه‌های اجتماعی / APIهای رسمی ──
   - { name: "Hacker News",      type: hn,     url: "https://hacker-news.firebaseio.com",           lang: en, credibility: 6, interval_min: 25, topic: tech }
-  - { name: "Reddit-technology",type: reddit, url: "https://www.reddit.com/r/technology/new.rss",   lang: en, credibility: 5, interval_min: 25, topic: tech }
-  - { name: "Reddit-AI",        type: reddit, url: "https://www.reddit.com/r/artificial/new.rss",   lang: en, credibility: 5, interval_min: 25, topic: ai }
+  # Reddit public RSS/JSON currently returns 403/404 from the official endpoints; disabled until OAuth access is configured.
+  - { name: "Reddit-technology",type: reddit, enabled: false, url: "https://www.reddit.com/r/technology/new.rss", lang: en, credibility: 5, interval_min: 25, topic: tech }
+  - { name: "Reddit-AI",        type: reddit, enabled: false, url: "https://www.reddit.com/r/artificial/new.rss",   lang: en, credibility: 5, interval_min: 25, topic: ai }
   - { name: "GitHub-Trending",  type: github, url: "https://api.github.com",                       lang: en, credibility: 6, interval_min: 60, topic: dev }
-  - { name: "arXiv-AI",         type: arxiv,  url: "https://export.arxiv.org/rss/cs.AI",           lang: en, credibility: 7, interval_min: 60, topic: ai }
-  - { name: "GDELT-Tech",       type: gdelt,  url: "https://api.gdeltproject.org/api/v2/doc/doc",  lang: en, credibility: 6, interval_min: 45, topic: tech }
+  - { name: "arXiv-AI",         type: arxiv,  url: "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&start=0&max_results=15", lang: en, credibility: 7, interval_min: 60, topic: ai }
+  # The shared Supabase egress IP is being rate-limited by GDELT (429 even after its documented cooldown); pause until a dedicated route is available.
+  - { name: "GDELT-Tech",       type: gdelt,  enabled: false, url: "https://api.gdeltproject.org/api/v2/doc/doc", lang: en, credibility: 6, interval_min: 45, topic: tech }
   - { name: "NewsAPI",         type: newsapi, url: "https://newsapi.org/v2/top-headlines",         lang: en, credibility: 6, interval_min: 30, topic: tech }
   - { name: "Guardian-Tech",   type: guardian, url: "https://content.guardianapis.com/search",     lang: en, credibility: 9, interval_min: 25, topic: tech }
   - { name: "GNews-Tech",      type: gnews,   url: "https://gnews.io/api/v4/top-headlines",        lang: en, credibility: 7, interval_min: 30, topic: tech }
@@ -26,7 +28,7 @@ sources:
   # ── منابع دولتی و رسمی ──
   - { name: "GOV.UK",           type: rss,    url: "https://www.gov.uk/search/news-and-communications.atom", lang: en, credibility: 9, interval_min: 60, topic: policy }
   - { name: "EU-Commission",    type: rss,    url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", lang: en, credibility: 9, interval_min: 60, topic: policy }
-  - { name: "WhiteHouse",       type: rss,    url: "https://www.whitehouse.gov/feed/",              lang: en, credibility: 9, interval_min: 60, topic: policy }
+  - { name: "WhiteHouse",       type: rss,    url: "https://www.whitehouse.gov/news/feed/",         lang: en, credibility: 9, interval_min: 60, topic: policy }
   - { name: "NIST",             type: rss,    url: "https://www.nist.gov/news-events/news/rss.xml", lang: en, credibility: 9, interval_min: 90, topic: policy }
   - { name: "FTC",              type: rss,    url: "https://www.ftc.gov/feeds/press-release.xml",   lang: en, credibility: 9, interval_min: 90, topic: policy }
 

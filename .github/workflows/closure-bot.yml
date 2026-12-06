@@ -75,12 +75,32 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Telethon
-        run: pip install telethon
+      - name: Install Telethon and HTTP client
+        run: pip install telethon httpx
+
+      - name: Restore profile avatars from encrypted secrets
+        env:
+          AVATAR_DAY_B64: ${{ secrets.TG_AVATAR_DAY_B64 }}
+          AVATAR_NIGHT_B64: ${{ secrets.TG_AVATAR_NIGHT_B64 }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/tg-profile/content"
+          if [[ -n "$AVATAR_DAY_B64" && -n "$AVATAR_NIGHT_B64" ]] \
+            && printf '%s' "$AVATAR_DAY_B64" | base64 --decode > "$RUNNER_TEMP/tg-profile/content/avatar.jpg" \
+            && printf '%s' "$AVATAR_NIGHT_B64" | base64 --decode > "$RUNNER_TEMP/tg-profile/content/avatar_night.jpg" \
+            && test -s "$RUNNER_TEMP/tg-profile/content/avatar.jpg" \
+            && test -s "$RUNNER_TEMP/tg-profile/content/avatar_night.jpg"; then
+            echo "Avatar assets restored."
+          else
+            rm -f "$RUNNER_TEMP/tg-profile/content/avatar.jpg" "$RUNNER_TEMP/tg-profile/content/avatar_night.jpg"
+            echo "::warning::Avatar assets unavailable; continuing profile-name clock without photo updates."
+          fi
 
       - name: Update profile name every minute
         env:
+          TG_PROFILE_HOME: ${{ runner.temp }}/tg-profile
           TG_USER_SESSION: ${{ secrets.TG_USER_SESSION }}
           API_ID: ${{ secrets.API_ID }}
           API_HASH: ${{ secrets.API_HASH }}
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
         run: python scripts/tg_name_clock.py --duration 240
