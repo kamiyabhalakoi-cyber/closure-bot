@@ -414,9 +414,11 @@ class Collector:
 
     async def _loop(self, src: dict):
         from .infra import log
+        from .verify import is_tech_relevant
         while True:
             try:
-                batch = [it for it in await fetch_source(src) if it.uid not in self.seen]
+                batch = [it for it in await fetch_source(src)
+                         if it.uid not in self.seen and is_tech_relevant(it.title, it.text, src.get("name", ""))]
                 for it in batch:
                     self.seen.add(it.uid)
                 db = getattr(self, "db", None)

@@ -25,7 +25,8 @@ from .titles import TitleEngine, load_style
 from .localize import LocalizeEngine
 from .publish import Publisher
 from .human import HumanRhythm
-from .infra import DbWriter, LLMClient, RedisQueue, log, make_engine, init_db
+from .infra import (DbWriter, LLMClient, RedisQueue, SupabaseRestWriter,
+                    log, make_engine, init_db)
 
 
 async def build_vector_search(engine, max_distance: float = 0.60):
@@ -82,18 +83,28 @@ async def main():
     q_localized = QueueCls(redis_url, "q:localized")
     q_publish = QueueCls(redis_url, "q:publish")
 
-    if os.environ.get("DATABASE_URL"):
-        engine = make_engine(os.environ["DATABASE_URL"])
+    engine = None
+    db_writer = None
+    database_url = os.environ.get("DATABASE_URL", "").strip()
+    db_transport = os.environ.get("DB_TRANSPORT", "postgres").strip().lower()
+    supabase_url = os.environ.get("SUPABASE_URL", "").strip()
+    supabase_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+    if database_url and db_transport != "rest":
+        engine = make_engine(database_url)
         await init_db(engine)
         vsearch = await build_vector_search(
                      engine, max_distance=float(os.environ.get("DEDUP_DB_MAX_DISTANCE", "0.60")))
+        db_writer = DbWriter(engine)
+    elif supabase_url and supabase_key:
+        # Daytona permits HTTPS to Supabase but drops outbound Postgres TCP.
+        db_writer = SupabaseRestWriter(supabase_url, supabase_key)
+        vsearch = None
     else:
         vsearch = None
 
     collector = Collector(load_sources(), q_raw)
     dedup = Deduplicator(q_raw, q_clusters, llm=llm, vector_search=vsearch,
                          similarity=float(os.environ.get("DEDUP_SIMILARITY", "0.56")))
-    db_writer = DbWriter(engine) if os.environ.get("DATABASE_URL") else None
     if db_writer:
         collector.db = db_writer
         dedup.db = db_writer
@@ -216,8 +227,10 @@ async def main():
     else:
         await asyncio.gather(*tasks)
     await bot.session.close()
-    if os.environ.get("DATABASE_URL"):
+    if engine is not None:
         await engine.dispose()
+    if db_writer is not None and hasattr(db_writer, "close"):
+        await db_writer.close()
 
 
 if __name__ == "__main__":

@@ -1,8 +1,7 @@
 name: Tech News Bot (@teknews_farsi)
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  # The server now runs this pipeline continuously. Keep manual dispatch for recovery.
   workflow_dispatch:
 
 concurrency:

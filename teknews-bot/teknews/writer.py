@@ -196,6 +196,7 @@ when while what which who how why and but or not very words like some any
 common problem problems fix error update new best guide review report study
 device devices feature features user users system security future world market
 price free launch release more most first last next every after before under over
+western eastern northern southern global local major minor huge big small
 """.split())
 
 _LATIN_LOWER_OK = frozenset("""

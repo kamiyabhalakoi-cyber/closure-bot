@@ -341,6 +341,142 @@ class DbWriter:
              "url": lead.get("url"), "mid": message_id,
              "score": job.get("score")})
 
+# ------------------------------------------------------------------ Supabase REST fallback (Daytona egress permits HTTPS, not Postgres TCP)
+
+
+class SupabaseRestWriter:
+    """Small REST-backed DB adapter for hosts that cannot open Supabase Postgres TCP.
+
+    Posts remain durable in Supabase. News/cluster de-duplication uses the existing
+    Upstash/local path; vector search is disabled in REST mode.
+    """
+
+    def __init__(self, url: str, key: str):
+        self.url = url.strip().rstrip("/") + "/rest/v1"
+        self.key = key.strip()
+        self._client = None
+
+    async def _request(self, method: str, table: str, *, params=None, json_body=None,
+                       prefer: str = "return=minimal"):
+        import httpx
+        if self._client is None:
+            self._client = httpx.AsyncClient(timeout=10)
+        headers = {
+            "apikey": self.key,
+            "Authorization": f"Bearer {self.key}",
+            "Content-Type": "application/json",
+            "Prefer": prefer,
+        }
+        try:
+            response = await self._client.request(
+                method, f"{self.url}/{table}", headers=headers,
+                params=params, json=json_body)
+            response.raise_for_status()
+            return response
+        except Exception as e:
+            log.warning(f"supabase REST {method} {table} failed: {type(e).__name__}")
+            return None
+
+    @staticmethod
+    def _in_filter(values: list[str]) -> str:
+        def quote(value: str) -> str:
+            return '"' + str(value).replace("\\", "\\\\").replace('"', '\\"') + '"'
+        return "in.(" + ",".join(quote(v) for v in values) + ")"
+
+    async def filter_unseen_news(self, items: list) -> list:
+        if not items:
+            return []
+        seen_u, seen_l = set(), set()
+        uids = list(dict.fromkeys(i.uid for i in items if getattr(i, "uid", "")))
+        urls = list(dict.fromkeys(i.url for i in items if getattr(i, "url", "")))
+        for column, values, seen in (("uid", uids, seen_u), ("url", urls, seen_l)):
+            if not values:
+                continue
+            response = await self._request(
+                "GET", "news", params={"select": column, column: self._in_filter(values)},
+                prefer="return=representation")
+            if response is not None:
+                try:
+                    seen.update(row[column] for row in response.json() if row.get(column))
+                except Exception:
+                    pass
+        return [i for i in items if i.uid not in seen_u and i.url not in seen_l]
+
+    async def news_exists(self, uid: str, url: str = "") -> bool:
+        for column, value in (("uid", uid), ("url", url)):
+            if not value:
+                continue
+            response = await self._request(
+                "GET", "news", params={"select": column, column: f"eq.{value}", "limit": "1"},
+                prefer="return=representation")
+            if response is not None and response.json():
+                return True
+        return False
+
+    async def save_news(self, d: dict):
+        row = {key: d.get(key) for key in (
+            "uid", "url", "title", "text", "source_name", "lang",
+            "credibility", "cluster_id", "image_url")}
+        row["text"] = (row.get("text") or "")[:4000]
+        await self._request(
+            "POST", "news", params={"on_conflict": "uid"}, json_body=row,
+            prefer="resolution=ignore-duplicates,return=minimal")
+
+    async def save_cluster(self, cl, vec):
+        # The vector column is intentionally omitted in REST mode; pgvector
+        # similarity is local-only here, while the cluster metadata still persists.
+        row = {"id": cl.cluster_id, "lead_title": cl.lead.title,
+               "lead_url": cl.lead.url, "sources": str(cl.members)}
+        await self._request(
+            "POST", "clusters", params={"on_conflict": "id"}, json_body=row,
+            prefer="resolution=merge-duplicates,return=minimal")
+
+    async def last_post_age_minutes(self) -> Optional[float]:
+        from datetime import datetime, timezone
+        response = await self._request(
+            "GET", "posts", params={"select": "created_at", "order": "created_at.desc", "limit": "1"},
+            prefer="return=representation")
+        if response is None:
+            return None
+        try:
+            rows = response.json()
+            if not rows or not rows[0].get("created_at"):
+                return None
+            created = datetime.fromisoformat(rows[0]["created_at"].replace("Z", "+00:00"))
+            if created.tzinfo is None:
+                created = created.replace(tzinfo=timezone.utc)
+            return max(0.0, (datetime.now(timezone.utc) - created).total_seconds() / 60.0)
+        except Exception:
+            return None
+
+    async def title_recent(self, title: str, hours: int = 24) -> bool:
+        from datetime import datetime, timedelta, timezone
+        cutoff = (datetime.now(timezone.utc) - timedelta(hours=max(1, int(hours)))).isoformat()
+        response = await self._request(
+            "GET", "posts", params={"select": "id", "title": f"eq.{title}",
+                                      "created_at": f"gte.{cutoff}", "limit": "1"},
+            prefer="return=representation")
+        return bool(response is not None and response.json())
+
+    async def save_post(self, job: dict, message_id=None):
+        lead = job.get("lead", {})
+        row = {
+            "cluster_id": job.get("cluster_id"),
+            "title": job.get("post_title"),
+            "summary": job.get("summary"),
+            "source_name": lead.get("source_name"),
+            "source_url": lead.get("url"),
+            "message_id": message_id,
+            "score": job.get("score"),
+        }
+        await self._request("POST", "posts", json_body=row)
+
+    async def close(self):
+        if self._client is not None:
+            await self._client.aclose()
+            self._client = None
+
+
 # ------------------------------------------------------------------ Upstash REST Cache
 
 
@@ -400,9 +536,11 @@ def get_upstash() -> Optional[UpstashCache]:
 
 
 # ------------------------------------------------------------------ LLM
-_LLM_MIN_INTERVAL = 4.5        # زیر سقف ۱۵ درخواست/دقیقهٔ پلن رایگان
+_LLM_MIN_INTERVAL = 1.0        # فاصلهٔ سبک بین درخواست‌ها
 _LLM_LOCK = None
 _LLM_LAST_TS = 0.0
+_PRIMARY_COOLDOWN_UNTIL = 0.0  # در صورت 429/خطای سرور اصلی، ۶۰ ثانیه مستقیم به fallback می‌رود
+_EMBED_MEM_CACHE: dict = {}    # کش درون‌حافظه برای امبدینگ محلی ONNX (بدون تأخیر شبکه)
 _FE = None                     # مدل محلی fastembed (تک‌نمونه، بارگذاری تنبل)
 
 
@@ -449,13 +587,13 @@ class LLMClient:
                     return hit
         except Exception:
             cache = None                      # Redis در دسترس نیست — بی‌کش
+        import asyncio, time as _time
         import httpx
         model = self.strong if strength == "strong" else self.small
-        global _LLM_LOCK, _LLM_LAST_TS
+        global _LLM_LOCK, _LLM_LAST_TS, _PRIMARY_COOLDOWN_UNTIL
         out = ""
-        for attempt in range(3):
+        if _time.monotonic() >= _PRIMARY_COOLDOWN_UNTIL:
             try:
-                import asyncio, time as _time
                 if _LLM_LOCK is None:
                     _LLM_LOCK = asyncio.Lock()
                 async with _LLM_LOCK:
@@ -463,22 +601,21 @@ class LLMClient:
                     if gap > 0:
                         await asyncio.sleep(gap)
                     _LLM_LAST_TS = _time.monotonic()
-                async with httpx.AsyncClient(timeout=60) as client:
+                async with httpx.AsyncClient(timeout=20) as client:
                     r = await client.post(
                         f"{self.api_base}/chat/completions",
                         headers={"Authorization": f"Bearer {self.api_key}"},
                         json={"model": model, "temperature": temperature,
                               "messages": [{"role": "system", "content": system},
                                            {"role": "user", "content": user}]})
+                    if r.status_code == 429 or r.status_code >= 500:
+                        _PRIMARY_COOLDOWN_UNTIL = _time.monotonic() + 60.0
                     r.raise_for_status()
                     out = r.json()["choices"][0]["message"]["content"].strip()
-                break
             except Exception:
                 out = ""
-                import asyncio
-                await asyncio.sleep(1.5 * (attempt + 1))
         if not out:
-            # زنجیرهٔ fallback چهارلایه: ۱) Groq فوق‌سریع  ۲) OpenRouter  ۳) APInex
+            # زنجیرهٔ fallback سریع: ۱) Groq (Qwen 3.8 27B در ۰.۲ ثانیه)  ۲) OpenRouter  ۳) Cloudflare AI  ۴) APInex
             from .budget import spend
             fallbacks = []
             gk = os.environ.get("GROQ_API_KEY", "").strip()
@@ -486,7 +623,7 @@ class LLMClient:
                 gb = os.environ.get("GROQ_API_BASE", "https://api.groq.com/openai/v1").strip().rstrip("/")
                 gm = os.environ.get(
                     "GROQ_STRONG_MODEL" if strength == "strong" else "GROQ_SMALL_MODEL",
-                    "openai/gpt-oss-120b" if strength == "strong" else "openai/gpt-oss-20b"
+                    "qwen/qwen3.8-27b"
                 ).strip()
                 fallbacks.append(("groq", 12000, gb, gk, gm))
             ork = os.environ.get("OPENROUTER_API_KEY", "").strip()
@@ -518,23 +655,18 @@ class LLMClient:
                     break
                 if not spend(fb_name, fb_limit, "day"):
                     continue
-                for attempt in range(2):
-                    try:
-                        async with httpx.AsyncClient(timeout=45) as client:
-                            r = await client.post(
-                                f"{fbase}/chat/completions",
-                                headers={"Authorization": f"Bearer {fkey}"},
-                                json={"model": fmodel, "temperature": temperature,
-                                      "messages": [{"role": "system", "content": system},
-                                                   {"role": "user", "content": user}]})
-                            r.raise_for_status()
-                            out = r.json()["choices"][0]["message"]["content"].strip()
-                        if out:
-                            break
-                    except Exception:
-                        out = ""
-                        import asyncio
-                        await asyncio.sleep(1.2 * (attempt + 1))
+                try:
+                    async with httpx.AsyncClient(timeout=20) as client:
+                        r = await client.post(
+                            f"{fbase}/chat/completions",
+                            headers={"Authorization": f"Bearer {fkey}"},
+                            json={"model": fmodel, "temperature": temperature,
+                                  "messages": [{"role": "system", "content": system},
+                                               {"role": "user", "content": user}]})
+                        r.raise_for_status()
+                        out = r.json()["choices"][0]["message"]["content"].strip()
+                except Exception:
+                    out = ""
         if not out:
             return ""                         # خطا/سهمیه/شبکه → engineها fallback دارند
         if cache:
@@ -550,16 +682,9 @@ class LLMClient:
         ⚠️ فضا باید یکدست بماند؛ فقط همین مدل یا hash — هرگز دو مدل با هم ادغام نشوند.
         """
         from .pure import hash_embed
-        key = hashlib.sha1(f"emb384m|{text}".encode()).hexdigest()   # پیشوند نو: نفی کش قدیمی
-        cache = None
-        try:
-            cache = await self._cache()
-            if cache:
-                hit = await cache.get(f"{self.cache_prefix}:{key}")
-                if hit:
-                    return json.loads(hit)
-        except Exception:
-            cache = None
+        key = hashlib.sha1(f"emb384m|{text}".encode()).hexdigest()
+        if key in _EMBED_MEM_CACHE:
+            return _EMBED_MEM_CACHE[key]
         vec = None
         # ۱) مدل چندزبانهٔ محلی (paraphrase-multilingual-MiniLM-L12-v2 — int8) — بدون شبکه
         try:
@@ -572,9 +697,7 @@ class LLMClient:
                         extra={"context": {"err": str(e)}})
         if vec is None or len(vec) != 384:
             vec = hash_embed(text, 384)       # یکدست‌سازی بُعد با pgvector(384)
-        if cache:
-            try:
-                await cache.setex(f"{self.cache_prefix}:{key}", 86400, json.dumps(vec))
-            except Exception:
-                pass
+        if len(_EMBED_MEM_CACHE) > 2000:
+            _EMBED_MEM_CACHE.clear()
+        _EMBED_MEM_CACHE[key] = vec
         return vec

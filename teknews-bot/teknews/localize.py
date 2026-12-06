@@ -124,8 +124,8 @@ def sanitize_body(text: str) -> str:
 
 
 def _has_mixed_word(text: str) -> bool:
-    """آیا واژه‌ای در متن هست که حروف فارسی و لاتین بدون فاصله به هم چسبیده باشند (مثل کazinوهای)؟"""
-    return bool(re.search(r"[\u0600-\u06FF][A-Za-z]+[\u0600-\u06FF]|[A-Za-z][\u0600-\u06FF]+[A-Za-z]", text or ""))
+    """آیا واژه‌ای در متن هست که حروف فارسی و لاتین بدون فاصله به هم چسبیده باشند (مثل کazinوهای یا اEMU)؟"""
+    return bool(re.search(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]", text or ""))
 
 
 async def enrich_with_tavily(title: str, body: str, enabled: bool = True) -> str:
