@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:30:15.438217+03:30",
+ "updated": "2026-12-06T17:41:12.653188+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 1.1,
    "tmin": 4.2,
-   "pm25": 0
+   "pm25": 138
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 3.1,
    "tmin": 4.4,
-   "pm25": 0
+   "pm25": 37
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 3.5,
    "tmin": 0.9,
-   "pm25": 0
+   "pm25": 12
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.2,
    "tmin": 1.0,
-   "pm25": 0
+   "pm25": 4
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.6,
-   "pm25": 0
+   "pm25": 11
   },
   "isfahan": {
    "risk": "low",
@@ -1176,7 +1176,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.3,
-   "pm25": 0
+   "pm25": 84
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.0,
-   "pm25": 0
+   "pm25": 40
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.2,
    "tmin": 19.0,
-   "pm25": 0
+   "pm25": 64
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 1.8,
-   "pm25": 0
+   "pm25": 22
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 3.1,
-   "pm25": 0
+   "pm25": 75
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 2.9,
    "tmin": 7.6,
-   "pm25": 0
+   "pm25": 26
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.7,
    "tmin": 2.1,
-   "pm25": 0
+   "pm25": 16
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 12.9,
-   "pm25": 0
+   "pm25": 70
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 1.2,
    "tmin": 1.4,
-   "pm25": 0
+   "pm25": 11
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.5,
-   "pm25": 0
+   "pm25": 13
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.8,
    "tmin": 10.3,
-   "pm25": 0
+   "pm25": 41
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 9.5,
-   "pm25": 0
+   "pm25": 68
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 4.6,
    "tmin": 3.4,
-   "pm25": 0
+   "pm25": 39
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 5.9,
-   "pm25": 0
+   "pm25": 32
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.1,
-   "pm25": 0
+   "pm25": 12
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.5,
    "tmin": 9.1,
-   "pm25": 0
+   "pm25": 48
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.2,
-   "pm25": 0
+   "pm25": 30
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 5.0,
-   "pm25": 0
+   "pm25": 59
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 7.9,
-   "pm25": 0
+   "pm25": 16
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 1.7,
    "tmin": 5.7,
-   "pm25": 0
+   "pm25": 17
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 4.5,
-   "pm25": 0
+   "pm25": 24
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 0.4,
    "tmin": 5.9,
-   "pm25": 0
+   "pm25": 12
   },
   "markazi": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.0,
-   "pm25": 0
+   "pm25": 15
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 19.1,
-   "pm25": 0
+   "pm25": 41
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.5,
-   "pm25": 0
+   "pm25": 12
   },
   "yazd": {
    "risk": "low",
@@ -1376,10 +1376,89 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 7.2,
-   "pm25": 0
+   "pm25": 26
   }
  },
  "news": [
+  {
+   "title": "🔴 فوووری البرز | تمامی مراکز آموزشی شامل مهدهای کودک، مراکز پیش‌دبستانی و مدارس در مقاطع ابتدایی و متوسطه اول و دوم و دا",
+   "text": "🔴 فوووری البرز | تمامی مراکز آموزشی شامل مهدهای کودک، مراکز پیش‌دبستانی و مدارس در مقاطع ابتدایی و متوسطه اول و دوم و دانشگاه ها ، مراکز سر پوشیده تا پایان هفته جاری تعطیل خواهند بود.\n\nاولین چنلی که خبر تعطیلی رو میذاره ",
+   "url": "https://t.me/Akhbare_madrs/34930",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem",
+    "middle"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-06T14:06:25+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی و استثنایی اصفهان فردا غیرحضوری شد؛ تعطیلی کودکستان‌ها",
+   "text": "مدارس ابتدایی و استثنایی اصفهان فردا غیرحضوری شد؛ تعطیلی کودکستان‌ها\n\nاصفهان-مدیرکل آموزش و پرورش استان اصفهان از غیرحضوری شدن مدارس ابتدایی و استثنایی استان و تعطیلی کودکستان‌ها برای فردا خبر دادوگفت:فعالیت آموزشی تمامی",
+   "url": "https://www.mehrnews.com/news/7034549/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-06T14:03:15+00:00"
+  },
+  {
+   "title": "🔴 # فوووری البرز | تمامی مراکز آموزشی شامل مهدهای کودک، مراکز پیش‌دبستانی و مدارس در مقاطع ابتدایی و متوسطه اول و دوم و ",
+   "text": "🔴 # فوووری البرز | تمامی مراکز آموزشی شامل مهدهای کودک، مراکز پیش‌دبستانی و مدارس در مقاطع ابتدایی و متوسطه اول و دوم و دانشگاه ها ، مراکز سر پوشیده تا پایان هفته جاری تعطیل خواهند بود.\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58636",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem",
+    "middle"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-06T14:02:56+00:00"
+  },
   {
    "title": "مدارس بم و سیرجان فردا غیرحضوری شد",
    "text": "مدارس بم و سیرجان فردا غیرحضوری شد\n\nدر پی هشدار دانشگاه علوم پزشکی درباره شیوع بیماری‌های تنفسی، آموزش در مدارس دو شهرستان بم و سیرجان فردا، دوشنبه ۱۶ آذرماه، غیرحضوری برگزار می‌شود.",
@@ -2617,88 +2696,6 @@
     "zanjan"
    ],
    "ts": "2026-12-06T12:31:49+00:00"
-  },
-  {
-   "title": "فعالیت مدارس خراسان رضوی در روز دوشنبه حضوری است",
-   "text": "فعالیت مدارس خراسان رضوی در روز دوشنبه حضوری است\n\nمشهد- ایرنا- رییس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی گفت: فعالیت آموزشی مدارس استان با توجه به پایان دوره پنج‌روزه تعطیلی مدارس که با هدف کنترل شیوع",
-   "url": "https://www.irna.ir/news/86342468/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A8%D8%A7-%D9%82%D8%B7%D8%B9-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-06T12:29:51+00:00"
-  },
-  {
-   "title": "🔴 #فوری کاظمی : دربارهٔ آنفلوآنزا جوسازی نکنید چرا همهٔ مدارس رو بیخود تعطیل میکنین ؟ اگه ۲۰ درصد دانش‌آموزان یه کلاس مر",
-   "text": "🔴 #فوری کاظمی : دربارهٔ آنفلوآنزا جوسازی نکنید چرا همهٔ مدارس رو بیخود تعطیل میکنین ؟ اگه ۲۰ درصد دانش‌آموزان یه کلاس مریض باشند و ۳۰ درصد دانش‌آموزای مدرسه مریض باشند اون وقت تعطیل کنید \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58626",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T12:29:42+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی گلستان روز دوشنبه غیرحضوری شد",
-   "text": "فعالیت مدارس ابتدایی گلستان روز دوشنبه غیرحضوری شد\n\nروابط عمومی استانداری گلستان از غیرحضوری شدن فعالیت مهدکودک‌ها، مراکز پیش‌دبستانی و مدارس دوره ابتدایی استان در روز دوشنبه ۱۶ آذرماه ۱۴۰۵ خبر داد.",
-   "url": "https://www.isna.ir/news/1405091510570/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "گلستان",
-    "لرستان"
-   ],
-   "province_keys": [
-    "golestan",
-    "lorestan"
-   ],
-   "ts": "2026-12-06T12:28:51+00:00"
   }
  ],
  "chart": [
@@ -2834,7 +2831,7 @@
   },
   {
    "name": "البرز",
-   "count": 13
+   "count": 15
   },
   {
    "name": "خراسان رضوی",
