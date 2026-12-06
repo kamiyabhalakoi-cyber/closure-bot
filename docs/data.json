@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:40:46.333672+03:30",
+ "updated": "2026-12-06T19:51:31.204399+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,10 +347,10 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 20,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,99 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 🔹 دانشگاه‌های استان کرمانشاه نیز تا پایان هفته جاری غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 🔹 دانشگاه‌های استان کرمانشاه نیز تا پایان هفته جاری غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58655",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-06T16:13:18+00:00"
+  },
+  {
+   "title": "🔴 فوری کرمانشاه | دانشگاه‌های استان کرمانشاه نیز تا پایان هفته جاری غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤",
+   "text": "🔴 فوری کرمانشاه | دانشگاه‌های استان کرمانشاه نیز تا پایان هفته جاری غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34973",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-06T16:12:15+00:00"
+  },
+  {
+   "title": "🔴 🔹 تهران | مدارس تهران دایر است ؛ عدم تشکیل کارگروه بررسی وضعیت مدارس تهران \n\n 🔹 پیگیری‌های خبرنگار فارس از اعضای کارگر",
+   "text": "🔴 🔹 تهران | مدارس تهران دایر است ؛ عدم تشکیل کارگروه بررسی وضعیت مدارس تهران \n\n 🔹 پیگیری‌های خبرنگار فارس از اعضای کارگروه کمیته استانی بررسی وضعیت بیماری‌های تنفسی و تصمیم‌گیری درباره فعالیت مدارس حاکی است که تاکنون جلس",
+   "url": "https://t.me/moallemannews/58654",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس",
+    "تهران"
+   ],
+   "province_keys": [
+    "fars",
+    "tehran"
+   ],
+   "ts": "2026-12-06T16:12:14+00:00"
+  },
+  {
+   "title": "🔴 🔹 شبکه زاگرس: مدارس کرمانشاه تا پایان هفته تعطیل شد د\n\n 🔗 @MoallemanNews",
+   "text": "🔴 🔹 شبکه زاگرس: مدارس کرمانشاه تا پایان هفته تعطیل شد د\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58653",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-06T16:12:13+00:00"
+  },
   {
    "title": "🔴 فوووری تهران | عدم تشکیل کارگروه بررسی وضعیت مدارس تهران | مدارس تهران فردا دایر است! 🔹 پیگیری‌های فارس از اعضای کارگر",
    "text": "🔴 فوووری تهران | عدم تشکیل کارگروه بررسی وضعیت مدارس تهران | مدارس تهران فردا دایر است! 🔹 پیگیری‌های فارس از اعضای کارگروه کمیته استانی بررسی وضعیت بیماری‌های تنفسی و تصمیم‌گیری درباره فعالیت مدارس حاکی است که تاکنون جلس",
@@ -2591,104 +2684,6 @@
     "alborz"
    ],
    "ts": "2026-12-06T14:27:19+00:00"
-  },
-  {
-   "title": "مدارس هرمزگان تا پایان هفته غیر حضوری شد",
-   "text": "مدارس هرمزگان تا پایان هفته غیر حضوری شد\n\nبمنظور  کنترل بیماری آنفولانزا فعالیت همه‌ی مدارس هرمزگان تا پایان هفته غیرحضوری شد.",
-   "url": "https://www.yjc.ir/fa/news/9156101/مدارس-هرمزگان-تا-پایان-هفته-غیر-حضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "هرمزگان"
-   ],
-   "province_keys": [
-    "hormozgan"
-   ],
-   "ts": "2026-12-06T14:27:15+00:00"
-  },
-  {
-   "title": "🔴 #فوری مرکزی ؛ تمامی مدارس استان مرکزی دوشنبه در روز ۱۶ آذر حضوری می باشد\n \n 🔹 مدارس استان مرکزی در ۱۶ آذر به صورت حضور",
-   "text": "🔴 #فوری مرکزی ؛ تمامی مدارس استان مرکزی دوشنبه در روز ۱۶ آذر حضوری می باشد\n \n 🔹 مدارس استان مرکزی در ۱۶ آذر به صورت حضوری برگزار می‌شود تا روند غیرحضوری شدن آموزش یک کلاس، یک مدرسه و یک منطقه به علت ابتلا به آنفلوآنزا رع",
-   "url": "https://t.me/Akhbare_madrs/34932",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-06T14:26:46+00:00"
-  },
-  {
-   "title": "🔴 فوری تهران تا دقایقی دیگر وضعیت مدارس و دانشگاه های استان تهران مشخص خواهد شد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤",
-   "text": "🔴 فوری تهران تا دقایقی دیگر وضعیت مدارس و دانشگاه های استان تهران مشخص خواهد شد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34931",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T14:26:45+00:00"
-  },
-  {
-   "title": "آنفلوآنزا مدارس البرز را تا پایان هفته تعطیل کرد",
-   "text": "آنفلوآنزا مدارس البرز را تا پایان هفته تعطیل کرد\n\nکرج _ معاون استاندار البرز از تعطیلی مدارس، مهدکودک‌ها و دانشگاه‌های استان تا پایان هفته خبر داد و گفت: آموزش‌ها در تمامی مقاطع به‌صورت مجازی برگزار می‌شود.",
-   "url": "https://www.mehrnews.com/news/7034560/%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%B1%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%DA%A9%D8%B1%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کرج"
-   ],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-06T14:25:01+00:00"
   }
  ],
  "chart": [
@@ -2810,7 +2805,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 194
+   "count": 193
   }
  ],
  "top": [
@@ -2824,7 +2819,7 @@
   },
   {
    "name": "کهگیلویه و بویراحمد",
-   "count": 20
+   "count": 18
   },
   {
    "name": "اصفهان",
