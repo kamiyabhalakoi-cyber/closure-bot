@@ -23,28 +23,28 @@ _OFF_TOPIC_RE = re.compile(
 
 # کلیدواژه‌های فناوری برای منابع عمومی/دولتی تا اطلاعیه‌های غیرفناوری وارد خط لوله نشوند
 _TECH_SIGNAL_RE = re.compile(
-    r"\b(ai|artificial intelligence|llm|gpt|openai|google|apple|microsoft|meta|nvidia|amd|intel|tsmc"
-    r"|chip|semiconductor|cyber|security|hack|malware|ransomware|privacy|data|cloud|quantum|robot"
-    r"|software|hardware|linux|windows|android|ios|iphone|galaxy|pixel|macbook|gpu|cpu|ram|ssd"
-    r"|browser|chrome|firefox|api|open[- ]?source|github|developer|code|coding|algorithm|satellite"
-    r"|nasa|spacex|tech|digital|crypto|blockchain|5g|6g|wifi|telecom|internet|app|gaming|playstation|xbox|steam)\b"
-    r"|هوش مصنوعی|تراشه|پردازنده|نرم\u200c?افزار|سخت\u200c?افزار|امنیت سایبری|هک|باگ|بدافزار|گوشی|موبایل"
+    r"\b(ai|artificial intelligence|llm|gpt|openai|anthropic|claude|gemini|deepseek|grok|copilot"
+    r"|google|apple|microsoft|meta|amazon|aws|nvidia|amd|intel|tsmc|qualcomm|arm|samsung|xiaomi|huawei|sony"
+    r"|chip|semiconductor|cyber|security|hack|breach|malware|ransomware|privacy|data|cloud|quantum|robot"
+    r"|software|hardware|linux|windows|android|ios|iphone|ipad|galaxy|pixel|macbook|gpu|cpu|npu|ram|ssd|oled"
+    r"|browser|chrome|firefox|api|sdk|open[- ]?source|github|developer|code|coding|algorithm|model|satellite"
+    r"|nasa|spacex|starlink|tesla|ev|autonomous|battery|charging|sensor|camera|wearable|fitbit|garmin|vr|ar|xr"
+    r"|tech|technology|digital|crypto|bitcoin|blockchain|5g|6g|wifi|wi-fi|bluetooth|usb|telecom|internet|app"
+    r"|gaming|game|playstation|xbox|nintendo|steam|server|datacenter|startup|biotech|neural|drone)\b"
+    r"|هوش مصنوعی|تراشه|پردازنده|نرم\u200c?افزار|سخت\u200c?افزار|امنیت سایبری|سایبری|هک|باگ|بدافزار|گوشی|موبایل"
     r"|آیفون|سامسونگ|شیائومی|اندروید|ویندوز|لینوکس|اینترنت|فناوری|تکنولوژی|ربات|کوانتوم|ماهواره|فضا"
-    r"|کارت گرافیک|لپ\u200c?تاپ|اپلیکیشن|برنامه\u200c?نویس|متن\u200c?باز|گوگل|اپل|مایکروسافت|انویدیا",
+    r"|کارت گرافیک|لپ\u200c?تاپ|تبلت|ساعت هوشمند|اپلیکیشن|برنامه\u200c?نویس|متن\u200c?باز|گوگل|اپل|مایکروسافت|انویدیا"
+    r"|استارتاپ|باتری|خودرو\s*برقی|تسلا|تلگرام|واتساپ|اینستاگرام|یوتیوب|رمزارز|بیت\u200c?کوین",
     re.I,
 )
 
-_BROAD_SOURCES = frozenset({
-    "GOV.UK", "WhiteHouse", "EU-Commission", "FTC", "NIST", "Zoomit", "Digiato",
-})
-
 
 def is_tech_relevant(title: str, text: str = "", source_name: str = "") -> bool:
-    """آیا خبر واقعاً مرتبط با فناوری/دیجیتال/علم است و جزو اخبار غیرمرتبط (هواشناسی/عمرانی/...) نیست؟"""
+    """آیا خبر واقعاً مرتبط با فناوری/دیجیتال/علم است و جزو اخبار غیرمرتبط (هواشناسی/عمرانی/سیاسی) نیست؟"""
     combined = f"{title or ''} {text or ''}"
     if _OFF_TOPIC_RE.search(combined):
         return False
-    if source_name in _BROAD_SOURCES and not _TECH_SIGNAL_RE.search(combined):
+    if not _TECH_SIGNAL_RE.search(combined):
         return False
     return True
 

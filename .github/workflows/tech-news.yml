@@ -41,21 +41,12 @@ jobs:
         run: |
           echo "$ENV_B64" | base64 -d > teknews-bot/.env
           cp teknews-bot/.env .env
-          grep -q '^TECH_BOT_TOKEN=' .env || echo "TECH_BOT_TOKEN=$(grep '^TELEGRAM_BOT_TOKEN=' .env | cut -d= -f2-)" >> .env
-          grep -q '^GEMINI_API_KEY=' .env || echo "GEMINI_API_KEY=$(grep '^LLM_API_KEY=' .env | cut -d= -f2-)" >> .env
-          mkdir -p teknews-bot/data
+          echo "TECH_NEWS_BOT_TOKEN=$(grep '^TELEGRAM_BOT_TOKEN=' .env | cut -d= -f2-)" >> .env
+          mkdir -p teknews-bot/data data
 
       - name: Run 7-Engine TekNews Pipeline (150s window)
         working-directory: teknews-bot
         run: python -m teknews.pipeline --duration 150
 
       - name: Run Interactive Bot Reply Handler (@teknews_farsi_bot)
-        run: |
-          python -c '
-          import asyncio, httpx
-          from scripts.tech_bot import reply_bot_messages
-          async def _run():
-              async with httpx.AsyncClient(timeout=20, follow_redirects=True) as cl:
-                  await reply_bot_messages(cl)
-          asyncio.run(_run())
-          '
+        run: python scripts/tech_bot.py --window 25

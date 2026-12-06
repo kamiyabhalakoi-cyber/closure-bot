@@ -145,6 +145,7 @@ class TestQualityFixes(unittest.TestCase):
         self.assertFalse(is_tech_relevant("تهران فردا بارانی؛ احتمال بارش بالا است", "", "Zoomit"))
         self.assertFalse(is_tech_relevant("5 caravan and motorhome sites in Hall Farm", "", "GOV.UK"))
         self.assertFalse(is_tech_relevant("خط‌کشی ۵ هزار کیلومتری جاده‌های خوزستان", "", "Digiato"))
+        self.assertFalse(is_tech_relevant("Seized Russian Oligarch Yachts Cost Millions in Port", "", "NewsData-Tech"))
         self.assertTrue(is_tech_relevant("اپل تراشه جدید M5 را معرفی کرد", "", "Zoomit"))
         self.assertTrue(is_tech_relevant("UK government announces new AI safety institute rules", "", "GOV.UK"))
 
