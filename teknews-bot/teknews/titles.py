@@ -14,7 +14,7 @@ import yaml
 
 from .localize import translate_fa
 from .writer import (MAX_LEN, clip_clause, colloquialize, pick_valid_title,
-                     topic_emoji, validate_title)
+                     strip_html, topic_emoji, validate_title)
 
 LLM_SYSTEM = (
     "تو سردبیر ارشد تیتر در رسانهٔ مدرن تکنولوژی «تک‌نیوز» هستی. تیترهایت تیز، "
@@ -110,14 +110,16 @@ async def generate_candidates(cluster: dict, llm=None, style: TitleStyle = None,
     """۸ کاندید: با LLM قوی، وگرنه چارچوب‌های ترکیبیِ معتبر."""
     style = style or TitleStyle()
     lead = cluster["lead"]
+    clean_title = strip_html(lead.get("title", ""))
+    clean_text = strip_html(lead.get("text", ""))
     if llm is not None and getattr(llm, "enabled", False):
         from .pure import extract_facts
-        facts = extract_facts(lead["title"] + " " + lead.get("text", ""))[:12]
+        facts = extract_facts(clean_title + " " + clean_text)[:12]
         try:
             out = await llm.complete(
                 LLM_SYSTEM,
-                LLM_PROMPT.format(facts=facts, title=lead["title"],
-                                  body=lead.get("text", "")[:500]),
+                LLM_PROMPT.format(facts=facts, title=clean_title,
+                                  body=clean_text[:500]),
                 strength="strong")
             cands = [re.sub(r"^[«\"'\s]*[*_`~]*|[*_`~]+", "", l).strip()
                      for l in (out or "").splitlines() if l.strip()]
@@ -128,12 +130,12 @@ async def generate_candidates(cluster: dict, llm=None, style: TitleStyle = None,
         except Exception:
             pass
     if fa is None:
-        fa_title = await translate_fa(lead["title"], llm)
+        fa_title = await translate_fa(clean_title, llm)
         fa_hook = await translate_fa(
-            (lead.get("text", "") or lead["title"]).split(". ")[0], llm)
+            (clean_text or clean_title).split(". ")[0], llm)
         fa = (fa_title, fa_hook)
     fa_title, fa_hook = fa
-    return build_frame_candidates(fa_title, fa_hook, lead.get("text", ""), offset)
+    return build_frame_candidates(fa_title, fa_hook, clean_text, offset)
 
 
 # ------------------------------------------------------------------ چرخهٔ اعتبارسنج
@@ -141,9 +143,9 @@ async def make_title(cluster: dict, llm=None, style: TitleStyle = None) -> str |
     """۸ کاندید → اعتبارسنج → بهترین امتیاز؛ تا ۳ بازتولید؛ وگرنه None (خبر منتشر نمی‌شود)."""
     style = style or TitleStyle()
     lead = cluster["lead"]
-    src_title = lead["title"]
-    src_text = lead["title"] + " " + (lead.get("text", "") or "")
-    fa_title = await translate_fa(lead["title"], llm)
+    src_title = strip_html(lead.get("title", ""))
+    src_text = strip_html(src_title + " " + (lead.get("text", "") or ""))
+    fa_title = await translate_fa(src_title, llm)
     fa_hook = await translate_fa(src_text.split(". ")[0], llm)
     rejects = []
     for attempt in range(1 + style.regenerations):     # تولید + ۳ بازتولید

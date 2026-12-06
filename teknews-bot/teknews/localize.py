@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 
 from .writer import (POST_MAX_CHARS, clip_clause, colloquialize, hashtags_for,
-                     strip_cliches, strip_urls, topic_emoji)
+                     strip_cliches, strip_html, strip_urls, topic_emoji)
 
 TECH_TERMS = {
     "machine learning": "یادگیری ماشین", "deep learning": "یادگیری عمیق",
@@ -27,7 +27,8 @@ WRITER_PROMPT = """این خبر را به فارسی طبیعی و روزنام
 - فارسی روان، طبیعی و محاوره‌ایِ مؤدبانه؛ حداکثر ۴۸۰ کاراکتر
 - بدون هیچ علامت مارک‌داون (ستاره ** یا * یا _) و بدون پیشوند متا («بازنویسی خبر:»)
 - بدون کلیشه‌های ترجمه («به نظر می‌رسد»، «در اینجا»، «به طور کامل») و بدون کلمات انگلیسیِ غیربرند
-- بدون هیچ لینک، URL یا نام منبع
+- بدون هیچ لینک، URL، نام منبع یا HTML؛ تگ‌ها/ویژگی‌های href را هرگز در خروجی نیاور
+- پسوندهای منبع مثل «The post … appeared first on …» را حذف کن
 - هر عدد و ادعا باید دقیقاً از خود خبر باشد (قفل واقعیت)
 
 خبر:
@@ -49,6 +50,9 @@ def _is_fa(text: str) -> bool:
 
 async def translate_fa(text: str, llm=None) -> str:
     """ترجمهٔ طبیعی فارسی — LLM قوی، سپس DeepL، سپس MyMemory، سپس متن خام."""
+    text = strip_html(text)
+    if not text:
+        return ""
     if _is_fa(text):
         return text                     # از اول فارسی است
     if llm is not None and getattr(llm, "enabled", False):
@@ -115,7 +119,7 @@ def split_sentences(text: str) -> list:
 def sanitize_body(text: str) -> str:
     """بدون URL/منبع/کلیشه/الفبای بیگانه/مارک‌داون خام/پیشوند متا — برای هر دو مسیر LLM و غیر LLM."""
     from .writer import strip_foreign
-    t = strip_cliches(strip_urls(strip_foreign(text or "")))
+    t = strip_cliches(strip_urls(strip_foreign(strip_html(text or ""))))
     # حذف پیشوندهای متای LLM مثل «بازنویسی خبر:» یا «متن نهایی:»
     t = re.sub(r"^\s*(?:بازنویسی\s*خبر|متن\s*خبر|خلاصه\s*خبر|پست\s*نهایی|متن\s*بازنویسی\u200c?شده)\s*[:：\-–—]\s*", "", t)
     # حذف ستاره‌ها و علامت‌های مارک‌داون خام (چون تلگرام در حالت HTML است و ** را خام نشان می‌دهد)
@@ -131,7 +135,7 @@ def _has_mixed_word(text: str) -> bool:
 async def enrich_with_tavily(title: str, body: str, enabled: bool = True) -> str:
     """اگر متن خبر کوتاه/یک‌خطی است (<۱۴۰ کاراکتر)، با Tavily متن کامل‌تر همان خبر را از وب می‌گیرد."""
     import os
-    raw = (body or "").strip()
+    raw = strip_html(body or "").strip()
     if not enabled or len(raw) >= 140 or not title:
         return raw
     key = os.environ.get("TAVILY_API_KEY", "").strip()
@@ -163,14 +167,17 @@ async def enrich_with_tavily(title: str, body: str, enabled: bool = True) -> str
 async def rewrite_body(job: dict, llm=None) -> str:
     """بازنویسی روزنامه‌نگارانهٔ متن پست (≤۵۰۰ کاراکتر)."""
     lead = job["lead"]
+    clean_title = strip_html(lead.get("title", ""))
+    source_body = strip_html(lead.get("text", "") or clean_title) or clean_title
     src = await enrich_with_tavily(
-        lead.get("title", ""), lead.get("text", "") or lead["title"],
+        clean_title, source_body,
         enabled=bool(llm and getattr(llm, "enabled", False)))
+    src = strip_html(src)
     if llm is not None and getattr(llm, "enabled", False):
         try:
             out = await llm.complete(
                 WRITER_SYSTEM,
-                WRITER_PROMPT.format(title=lead["title"], body=src[:900]),
+                WRITER_PROMPT.format(title=clean_title, body=src[:900]),
                 strength="strong")
             body = sanitize_body(out or "")
             if 40 <= len(body) <= POST_MAX_CHARS and not _has_mixed_word(body):

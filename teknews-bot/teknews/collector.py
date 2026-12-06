@@ -12,6 +12,7 @@ from pathlib import Path
 import yaml
 
 from .pure import NewsItem
+from .writer import strip_html
 
 
 def load_sources(path: str = "config/sources.yaml") -> list:
@@ -56,11 +57,11 @@ def _parse_feed_sync(xml_bytes: bytes, src: dict) -> list:
     items = []
     feed = feedparser.parse(xml_bytes)
     for e in feed.entries[:15]:
-        title = (e.get("title") or "").strip()
+        title = strip_html(e.get("title") or "").strip()
         link = unwrap_link((e.get("link") or "").strip())
         if not title or not link:
             continue
-        text = (e.get("summary") or "")[:1200]
+        text = strip_html(e.get("summary") or "")[:1200]
         img = ""
         if e.get("media_content"):
             img = e["media_content"][0].get("url", "")

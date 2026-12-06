@@ -41,6 +41,19 @@ class TestPublicPostClean(unittest.TestCase):
         self.assertIn("منبع", pv)              # منبع فقط در پیش‌نمایش خصوصی
         self.assertIn("https://www.engadget.com/battery-80-20", pv)
 
+    def test_caption_cleans_html_from_legacy_or_cached_summary(self):
+        job = {**JOB, "summary": (
+            '<p>خرید دوربین حرفه‌ای شدنیه.</p>'
+            '<p>The post Camera deal appeared first on <a href="https://example.com">Example</a>.</p>'
+        )}
+        cap = build_caption(job)
+        self.assertIn("خرید دوربین حرفه‌ای شدنیه.", cap)
+        self.assertNotIn("&lt;p", cap.lower())
+        self.assertNotIn("<p>", cap.lower())
+        self.assertNotIn("href", cap.lower())
+        self.assertNotIn("appeared first on", cap.lower())
+        self.assertNotIn("example.com", cap.lower())
+
 
 if __name__ == "__main__":
     unittest.main()

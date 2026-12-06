@@ -12,7 +12,9 @@
 from __future__ import annotations
 
 import difflib
+import html as _html
 import re
+from html.parser import HTMLParser
 
 # ------------------------------------------------------------------ ثابت‌ها
 MIN_LEN, MAX_LEN = 15, 70
@@ -60,6 +62,87 @@ DEFAULT_HASHTAGS = ["#تکنولوژی", "#فناوری"]
 
 
 # ------------------------------------------------------------------ ابزار
+class _VisibleHTMLText(HTMLParser):
+    """Extract visible text from feed/API HTML; discard attributes and active content."""
+
+    _BLOCKS = {
+        "address", "article", "blockquote", "div", "dl", "fieldset", "figcaption",
+        "figure", "footer", "form", "h1", "h2", "h3", "h4", "h5", "h6",
+        "header", "li", "main", "ol", "p", "section", "table", "tr", "ul",
+    }
+    _DROP_CONTENT = {"iframe", "object", "script", "style", "svg", "noscript"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self._drop_stack: list[str] = []
+
+    def _newline(self):
+        if self.parts and not self.parts[-1].endswith("\n"):
+            self.parts.append("\n")
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if self._drop_stack:
+            if tag in self._DROP_CONTENT:
+                self._drop_stack.append(tag)
+            return
+        if tag in self._DROP_CONTENT:
+            self._drop_stack.append(tag)
+            return
+        if tag in {"br", "hr"}:
+            self._newline()
+        elif tag == "li":
+            self._newline()
+            self.parts.append("• ")
+        elif tag in self._BLOCKS:
+            self._newline()
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if self._drop_stack:
+            if tag in self._drop_stack:
+                index = len(self._drop_stack) - 1 - self._drop_stack[::-1].index(tag)
+                del self._drop_stack[index:]
+            return
+        if tag in self._BLOCKS or tag in {"br", "hr"}:
+            self._newline()
+
+    def handle_data(self, data):
+        if not self._drop_stack:
+            self.parts.append(data)
+
+
+def strip_html(text: str) -> str:
+    """Remove markup/attributes, decode entities, and drop common syndicated-post footers."""
+    raw = str(text or "")
+    # Some feeds double-encode their HTML fragments (&amp;lt;p&amp;gt;...).
+    for _ in range(2):
+        decoded = _html.unescape(raw)
+        if decoded == raw:
+            break
+        raw = decoded
+
+    parser = _VisibleHTMLText()
+    try:
+        parser.feed(raw)
+        parser.close()
+        visible = "".join(parser.parts)
+    except Exception:
+        # HTMLParser is tolerant, but keep a safe text-only fallback for malformed feeds.
+        visible = re.sub(r"<[^>]{1,1000}>", " ", raw)
+
+    visible = visible.replace("\xa0", " ")
+    visible = re.sub(r"[\r\t\f\v]+", " ", visible)
+    visible = re.sub(r" *\n *", "\n", visible)
+    visible = re.sub(r"[ ]{2,}", " ", visible)
+    visible = re.sub(r"\n{3,}", "\n\n", visible)
+    # Remove syndicated footer content such as "The post ... appeared first on ...".
+    visible = re.sub(r"(?is)\bThe\s+post\b.*?\bappeared\s+first\s+on\b.*$", "", visible)
+    visible = re.sub(r"(?im)^\s*(?:continue reading|read more|full story)\s*$", "", visible)
+    return visible.strip()
+
+
 def norm_digits(s: str) -> str:
     """ارقام فارسی/عربی → لاتین برای مقایسهٔ اعداد."""
     trans = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")

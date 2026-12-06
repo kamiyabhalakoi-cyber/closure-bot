@@ -13,15 +13,16 @@ import html
 import json
 from pathlib import Path
 
-from .writer import SIGNATURE, hashtags_for, strip_urls
+from .writer import SIGNATURE, hashtags_for, strip_html, strip_urls
 
 PENDING_PATH = Path("data/review_pending.json")
 
 
 def build_caption(job: dict) -> str:
     """قالب HTML پست عمومی — هیچ URL یا نام منبعی در آن نیست."""
-    title = html.escape(job.get("post_title") or job["lead"]["title"])
-    body = html.escape(strip_urls(job.get("summary") or ""))
+    title = html.escape(strip_html(job.get("post_title") or job["lead"]["title"]))
+    # Defense in depth: legacy queue items must not render feed HTML literally in Telegram.
+    body = html.escape(strip_urls(strip_html(job.get("summary") or "")))
     tags = html.escape(" ".join(job.get("hashtags") or
                                 hashtags_for(job.get("post_title", ""))))
     return f"<b>{title}</b>\n\n{body}\n\n{tags}\n{SIGNATURE}"

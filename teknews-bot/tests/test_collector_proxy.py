@@ -1,10 +1,13 @@
 import asyncio
 import json
+import sys
+from types import SimpleNamespace
 
 import httpx
 import pytest
 
-from teknews.collector import _backoff, _safe_exception, _source_get, load_sources
+from teknews.collector import (_backoff, _parse_feed_sync, _safe_exception,
+                               _source_get, load_sources)
 
 
 def test_load_sources_filters_explicitly_disabled_sources(tmp_path):
@@ -16,6 +19,25 @@ def test_load_sources_filters_explicitly_disabled_sources(tmp_path):
         encoding="utf-8",
     )
     assert [source["name"] for source in load_sources(str(config))] == ["active"]
+
+
+def test_rss_summary_is_converted_to_visible_text_before_queueing(monkeypatch):
+    entry = {
+        "title": "Camera news",
+        "link": "https://example.org/camera",
+        "summary": (
+            '<p>بودجه برای دوربین حرفه‌ای کافی است.</p>'
+            '<p>The post Camera news appeared first on Example.</p>'
+        ),
+    }
+    fake_feedparser = SimpleNamespace(
+        parse=lambda _payload: SimpleNamespace(entries=[entry]))
+    monkeypatch.setitem(sys.modules, "feedparser", fake_feedparser)
+    items = _parse_feed_sync(b"rss", {"name": "test", "type": "rss", "lang": "en"})
+    assert len(items) == 1
+    assert "بودجه برای دوربین حرفه‌ای" in items[0].text
+    assert "<p" not in items[0].text.lower()
+    assert "appeared first on" not in items[0].text.lower()
 
 
 def test_source_get_proxy_keeps_api_url_out_of_request_path(monkeypatch):

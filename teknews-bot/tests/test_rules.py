@@ -156,6 +156,58 @@ class TestQualityFixes(unittest.TestCase):
         self.assertTrue(_has_mixed_word("کazinوهای قفل‌شده"))
         self.assertFalse(_has_mixed_word("کازینوهای قفل‌شده در GTA 6"))
 
+    def test_html_tags_attributes_and_syndicated_footer_are_removed(self):
+        from teknews.localize import sanitize_body
+        from teknews.writer import strip_html
+        raw = (
+            '<p>با همین بودجه دوربین <a href="https://example.com/camera">حرفه‌ای</a> می‌خری؟</p>'
+            '<p>The post خرید دوربین دست دوم appeared first on The Verge.</p>'
+        )
+        visible = strip_html(raw)
+        cleaned = sanitize_body(raw)
+        for text in (visible, cleaned):
+            self.assertIn("دوربین", text)
+            self.assertIn("حرفه‌ای", text)
+            self.assertNotIn("<p", text.lower())
+            self.assertNotIn("href", text.lower())
+            self.assertNotIn("example.com", text.lower())
+            self.assertNotIn("appeared first on", text.lower())
+
+    def test_rewriter_receives_plain_text_not_feed_markup(self):
+        import asyncio
+        from teknews import localize
+
+        captured = {}
+        original = localize.enrich_with_tavily
+
+        async def fake_enrich(title, body, enabled=True):
+            captured["source"] = body
+            return body
+
+        class FakeLLM:
+            enabled = True
+
+            async def complete(self, system, user, strength="small"):
+                captured["prompt"] = user
+                return "این دوربین حرفه‌ای با بودجهٔ محدود در دسترس قرار می‌گیرد و ارزش بررسی دارد."
+
+        localize.enrich_with_tavily = fake_enrich
+        try:
+            asyncio.run(localize.rewrite_body({
+                "lead": {"title": "Camera deal", "text": (
+                    '<p>دوربین حرفه‌ای با <a href="https://example.com/camera">تخفیف</a> عرضه می‌شود.</p>'
+                    '<p>The post Camera deal appeared first on Example.</p>')},
+                "post_title": "دوربین حرفه‌ای با تخفیف عرضه می‌شود؟",
+            }, FakeLLM()))
+        finally:
+            localize.enrich_with_tavily = original
+
+        for key in ("source", "prompt"):
+            self.assertNotIn("<p", captured[key].lower())
+            self.assertNotIn("https://example.com/camera", captured[key].lower())
+            self.assertNotIn("camera deal appeared first on example", captured[key].lower())
+        self.assertNotIn("href=", captured["source"].lower())
+
     def test_untranslated_en_and_facts(self):
         from teknews.pure import extract_facts
         from teknews.writer import validate_title
