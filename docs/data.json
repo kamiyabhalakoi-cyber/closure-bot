@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:19:16.692290+03:30",
+ "updated": "2026-12-06T12:29:47.137798+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 30,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 12,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 35,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,154 @@
   }
  },
  "news": [
+  {
+   "title": "موارد مثبت آنفلوآنزا در مشهد از ۳۶ درصد فراتر رفت/ضرورت تداوم تعطیلی مدارس",
+   "text": "موارد مثبت آنفلوآنزا در مشهد از ۳۶ درصد فراتر رفت/ضرورت تداوم تعطیلی مدارس\n\nرئیس سازمان نظام پزشکی مشهد با اشاره به افزایش قابل توجه موارد ابتلا به آنفلوآنزا در این شهر گفت: میزان تست‌های مثبت آنفلوآنزا از حدود سه درصد د",
+   "url": "https://www.isna.ir/news/1405091510329/%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AB%D8%A8%D8%AA-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D8%A7%D8%B2-%DB%B3%DB%B6-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%B1%D9%81%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AA%D8%AF%D8%A7%D9%88%D9%85",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-06T08:57:20+00:00"
+  },
+  {
+   "title": "مدارس ۸ شهرستان کرمان فردا غیرحضوری شد",
+   "text": "مدارس ۸ شهرستان کرمان فردا غیرحضوری شد\n\nبا اعلام وضعیت هشدار از سوی دانشگاه علوم پزشکی، آموزش در مدارس هشت شهرستان استان کرمان فردا یکشنبه ۱۵ آذرماه به‌صورت غیرحضوری برگزار می‌شود، اما مدارس شهر کرمان فعالیت حضوری خواهند",
+   "url": "https://www.yjc.ir/fa/news/9155415/مدارس-۸-شهرستان-کرمان-فردا-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T08:57:17+00:00"
+  },
+  {
+   "title": "🔴 #فوری قزوین | فعالیت آموزشی تمامی مقاطع تحصیلی مدارس استان قزوین دوشنبه به علت شیوع آنفلوآنزا غیرحضوری شد. \n\n 🔗 @Moall",
+   "text": "🔴 #فوری قزوین | فعالیت آموزشی تمامی مقاطع تحصیلی مدارس استان قزوین دوشنبه به علت شیوع آنفلوآنزا غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58597",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-06T08:57:02+00:00"
+  },
+  {
+   "title": "🔴 مدارس استان قزوین دوشنبه غیرحضوری شد \n\nاستاندار قزوین:\nمدارس استان در روز دوشنبه ۱۶ آذر غیر حضوری شد.\n 🔹 این تصمیم با ",
+   "text": "🔴 مدارس استان قزوین دوشنبه غیرحضوری شد \n\nاستاندار قزوین:\nمدارس استان در روز دوشنبه ۱۶ آذر غیر حضوری شد.\n 🔹 این تصمیم با هدف پیشگیری از گسترش ویروس آنفلوانزا و مدیریت مصرف انرژی اتخاذ شده و مدارس در هر دو نوبت صبح و عصر ب",
+   "url": "https://t.me/Akhbare_madrs/34808",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-06T08:55:59+00:00"
+  },
+  {
+   "title": "تعطیلی سراسری مدارس به دلیل بیماری‌های واگیردار آخرین راهکار آموزش و پرورش است",
+   "text": "تعطیلی سراسری مدارس به دلیل بیماری‌های واگیردار آخرین راهکار آموزش و پرورش است\n\nتهران-ایرنا- وزیر آموزش و پرورش با اشاره به اینکه تعطیلی سراسری مدارس به دلیل بیماری‌های واگیردار آخرین راهکار آموزش و پرورش است گفت: برای م",
+   "url": "https://www.irna.ir/news/86342176/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%DA%AF%DB%8C%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-06T08:52:13+00:00"
+  },
+  {
+   "title": "مدارس قزوین دوشنبه غیرحضوری شد",
+   "text": "مدارس قزوین دوشنبه غیرحضوری شد\n\nقزوین- استاندار قزوین از غیرحضوری شدن فعالیت تمامی مدارس استان در همه مقاطع تحصیلی طی روز دوشنبه به دلیل شیوع آنفلوانزا خبر داد و خواستار همراهی مدیران با مادران شاغل دارای دانش‌آموز شد.",
+   "url": "https://www.mehrnews.com/news/7034047/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-06T08:52:09+00:00"
+  },
   {
    "title": "فوری | مدارس و دانشگاه‌های این استان‌ها تا آخر هفته تعطیل هستند",
    "text": "فوری | مدارس و دانشگاه‌های این استان‌ها تا آخر هفته تعطیل هستند\n\nپس از ابلاغ دستورالعمل تعطیلی مدارس به علت آنفلوانزا  بر اساس اطلاعیه‌های مختلف صادر شده از سوی استانداری ها یا ادارات آموزش و پرورش مدارس و دانشگاه‌ها برخ",
@@ -2380,133 +2528,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-06T06:15:45+00:00"
-  },
-  {
-   "title": "تعطیلی ۵ روزه مدارس درگیر آنفلوانزا",
-   "text": "تعطیلی ۵ روزه مدارس درگیر آنفلوانزا\n\nرئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت، جزئیات پروتکل تعطیلی مدارس درگیر ویروس آنفلوانزا را تشریح کرد.",
-   "url": "https://www.mehrnews.com/news/7033726/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%DB%B5-%D8%B1%D9%88%D8%B2%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:13:47+00:00"
-  },
-  {
-   "title": "مدرسه سنگر نخست پیشگیری از بیماری‌های تنفسی؛ فرهنگ‌سازی جایگزین تعطیلی",
-   "text": "مدرسه سنگر نخست پیشگیری از بیماری‌های تنفسی؛ فرهنگ‌سازی جایگزین تعطیلی\n\nبوشهر - پیشگیری و کنترل بیماری‌های تنفسی در مدارس بوشهر بیش از هر زمان دیگری به آموزش، فرهنگ‌سازی و مشارکت معلمان، مدیران، مراقبان سلامت و خانواده‌ه",
-   "url": "https://www.mehrnews.com/news/7033681/%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B3%D9%86%DA%AF%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D9%81%D8%B3%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-06T06:13:46+00:00"
-  },
-  {
-   "title": "🔴 وضعیت آنفلوآنزا تو یزد جوری زیاد شده که دانشگاه علوم پزشکی گفته عمل های جراحی و غیرضروری ها رو لغو کنید و اعماد آماده ",
-   "text": "🔴 وضعیت آنفلوآنزا تو یزد جوری زیاد شده که دانشگاه علوم پزشکی گفته عمل های جراحی و غیرضروری ها رو لغو کنید و اعماد آماده باش تا اواسط دی ماه کرده !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34773",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 1,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-06T05:25:22+00:00"
-  },
-  {
-   "title": "آنفلوآنزا در ۲۸ استان بالاتر از آستانه هشدار/ احتمال تعطیلی ۵ روزه شهر؟",
-   "text": "آنفلوآنزا در ۲۸ استان بالاتر از آستانه هشدار/ احتمال تعطیلی ۵ روزه شهر؟\n\nزمانی که میزان ابتلا در مدارس یا سایر محیط‌های تجمعی از حد مشخصی عبور کند، احتمال شکل‌گیری خوشه یا کانون انتقال بیماری مطرح می‌شود. از جمله این شرا",
-   "url": "https://fararu.com/fa/news/1022040/%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B1%D9%88%D8%B2%D9%87-%D8%B4%D9%87%D8%B1",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T04:46:18+00:00"
-  },
-  {
-   "title": "وب آوا | خاموشی همه وسایل گرمایشی ادارات و چند خبر دیگر از خراسان رضوی",
-   "text": "وب آوا | خاموشی همه وسایل گرمایشی ادارات و چند خبر دیگر از خراسان رضوی\n\nمشهد - ایرنا - مهمترین رویدادهای خبری خراسان رضوی امروز، یکشنبه ۱۵ آذرماه در وب آوای ایرنای استان را می‌شنویم: تاکید استاندار بر خاموشی همه وسایل گر",
-   "url": "https://www.irna.ir/news/86341780/%D9%88%D8%A8-%D8%A2%D9%88%D8%A7-%D8%AE%D8%A7%D9%85%D9%88%D8%B4%DB%8C-%D9%87%D9%85%D9%87-%D9%88%D8%B3%D8%A7%DB%8C%D9%84-%DA%AF%D8%B1%D9%85%D8%A7%DB%8C%D8%B4%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%DA%86%D9%86%D8%AF-%D8%AE%D8%A8%D8%B1-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%A7%D8%B2-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "سبزوار"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-06T04:43:12+00:00"
-  },
-  {
-   "title": "فاز تازه‌ شیوع آنفلوآنزا در ایران/ بلاتکلیفی والدین دانش آموزان",
-   "text": "فاز تازه‌ شیوع آنفلوآنزا در ایران/ بلاتکلیفی والدین دانش آموزان\n\nشیوع آنفلوآنزا در ایران وارد فاز تازه‌ای شده است. از طرفی وزارت بهداشت درباره آمار ۵۰درصدی ابتلای افراد زیر ۱۸سال هشدار می‌دهد و از سوی دیگر وزارت آموزش و ",
-   "url": "https://fararu.com/fa/news/1022034/%D9%81%D8%A7%D8%B2-%D8%AA%D8%A7%D8%B2%D9%87-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%84%D8%A7%D8%AA%DA%A9%D9%84%DB%8C%D9%81%DB%8C-%D9%88%D8%A7%D9%84%D8%AF%DB%8C%D9%86-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T04:41:00+00:00"
   }
  ],
  "chart": [
@@ -2624,21 +2645,21 @@
   },
   {
    "date": "2026-12-05",
-   "count": 143
+   "count": 138
   },
   {
    "date": "2026-12-06",
-   "count": 48
+   "count": 54
   }
  ],
  "top": [
   {
    "name": "فارس",
-   "count": 35
+   "count": 34
   },
   {
    "name": "اصفهان",
-   "count": 30
+   "count": 28
   },
   {
    "name": "کرمان",
@@ -2646,23 +2667,23 @@
   },
   {
    "name": "لرستان",
-   "count": 15
+   "count": 13
   },
   {
    "name": "تهران",
-   "count": 13
+   "count": 12
   },
   {
    "name": "خوزستان",
-   "count": 13
+   "count": 12
   },
   {
-   "name": "گیلان",
-   "count": 12
+   "name": "خراسان رضوی",
+   "count": 11
   },
   {
    "name": "همدان",
-   "count": 12
+   "count": 11
   }
  ],
  "stats": {
