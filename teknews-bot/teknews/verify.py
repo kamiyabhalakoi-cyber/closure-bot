@@ -17,7 +17,10 @@ from .writer import classify_item, decide_publication
 _OFF_TOPIC_RE = re.compile(
     r"هواشناسی|احتمال بارش|رعدوبرق|بارانی|برف و باران|آلودگی هوا|شاخص کیفیت هوا"
     r"|خط\u200c?کشی.*کیلومتر|کاروان\u200c?سرا|\bcaravan\b|\bmotorhome\b|ضایعات توت\u200c?فرنگی"
-    r"|قیمت مرغ|قیمت گوشت|قیمت تخم\u200c?مرغ|\bholidaydecor\b|haunted castle",
+    r"|قیمت مرغ|قیمت گوشت|قیمت تخم\u200c?مرغ|\bholidaydecor\b|haunted castle"
+    r"|\bformula\s*1\b|\bf1\b|\bleclerc\b|\bverstappen\b|\bgrand\s*prix\b|\bpremier\s*league\b"
+    r"|\bchampions\s*league\b|\bnba\b|\bnfl\b|\bnhl\b|\bmlb\b|\byacht|\bsuperyacht"
+    r"|لیگ برتر|فرمول یک|المپیک|جام جهانی",
     re.I,
 )
 
