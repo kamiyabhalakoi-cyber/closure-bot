@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:57:48.407627+03:30",
+ "updated": "2026-12-06T17:08:42.179026+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -125,10 +125,10 @@
    "name": "بوشهر",
    "x": 3,
    "y": 4,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -193,10 +193,10 @@
    "name": "خراسان شمالی",
    "x": 7,
    "y": 0,
-   "status": "closed",
-   "count": 4,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 22,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,149 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فووووری | مدارس کهگیلویه و بویراحمد فردا دوشنبه تعطیل هستند \n\n 🔹 به گزارش روابط عمومی استانداری کهگیلویه و بویراحمد، ",
+   "text": "🔴 #فووووری | مدارس کهگیلویه و بویراحمد فردا دوشنبه تعطیل هستند \n\n 🔹 به گزارش روابط عمومی استانداری کهگیلویه و بویراحمد، ایوب رضایی مدیرکل آموزش و پرورش در جلسه اضطراری با اشاره به وضعیت بیماری آنفلونزا گفت: مدارس استان ف",
+   "url": "https://t.me/moallemannews/58633",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-06T13:34:56+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی گلستان ۱۶ آذر غیرحضوری شد",
+   "text": "مدارس ابتدایی گلستان ۱۶ آذر غیرحضوری شد\n\nگنبدکاووس- ایرنا- آموزش در مهدکودک‌ها، مراکز پیش‌دبستانی و مدارس دوره ابتدایی استان گلستان دوشنبه ۱۶ آذر باتوجه به افزایش موارد ابتلا به آنفلوآنزا به صورت غیرحضوری و مجازی برگزار ",
+   "url": "https://www.irna.ir/news/86342391/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%DB%B1%DB%B6-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گنبدکاووس",
+    "دوره"
+   ],
+   "provinces": [
+    "گلستان",
+    "لرستان"
+   ],
+   "province_keys": [
+    "golestan",
+    "lorestan"
+   ],
+   "ts": "2026-12-06T13:34:04+00:00"
+  },
+  {
+   "title": "🔴 اصفهان | آموزش و پرورش شهرستان خمینی‌شهر : تمامی مدارس شهرستان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه غیرحضوری خواه",
+   "text": "🔴 اصفهان | آموزش و پرورش شهرستان خمینی‌شهر : تمامی مدارس شهرستان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه غیرحضوری خواهد بود! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58632",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خمینی‌شهر"
+   ],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-06T13:30:39+00:00"
+  },
+  {
+   "title": "🔴 اصفهان | آموزش و پرورش شهرستان خمینی‌شهر : تمامی مدارس شهرستان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه غیرحضوری خواه",
+   "text": "🔴 اصفهان | آموزش و پرورش شهرستان خمینی‌شهر : تمامی مدارس شهرستان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه غیرحضوری خواهد بود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34920",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خمینی‌شهر"
+   ],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-06T13:29:36+00:00"
+  },
+  {
+   "title": "🔴 وضعیت فعالیت مدارس بوشهر برای فردا هنوز مشخص نیست \n\n 🔹 بر اساس پیگیری‌های رسانه آینه جنوب تاکنون هیچ اطلاعیه رسمی دربا",
+   "text": "🔴 وضعیت فعالیت مدارس بوشهر برای فردا هنوز مشخص نیست \n\n 🔹 بر اساس پیگیری‌های رسانه آینه جنوب تاکنون هیچ اطلاعیه رسمی درباره تعطیلی یا غیرحضوری شدن مدارس استان بوشهر برای فردا منتشر نشده است.\n 🔹 اخبار منتشرشده در برخی کانا",
+   "url": "https://t.me/Akhbare_madrs/34919",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "denied",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-06T13:28:32+00:00"
+  },
   {
    "title": "مدارس استان سمنان حضوری شد",
    "text": "مدارس استان سمنان حضوری شد\n\nسمنان- در پی تداوم شیوع آنفلوآنزا، مدارس استان سمنان روز دوشنبه نیز غیرحضوری شد، تصمیمی که تعطیلی مدارس را به سه روز پیاپی رسانده است.",
@@ -2546,132 +2689,6 @@
     "east_azarbaijan"
    ],
    "ts": "2026-12-06T12:13:28+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های لرستان غیرحضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های لرستان غیرحضوری شد\n\nبا مصوبه شورای سلامت لرستان، فعالیت کلیه مدارس و دانشگاه‌های استان در روزهای ۱۶ ، ۱۷ و ۱۸ آذر غیرحضوری شد.",
-   "url": "https://www.isna.ir/news/1405091510557/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B6-%DB%B1%DB%B7-%D9%88-%DB%B1%DB%B8",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "۱۸ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-06T12:13:25+00:00"
-  },
-  {
-   "title": "🔴 رسمی یزد | مدارس و دانشگاه‌های یزد فردا غیرحضوری است \n\n 🔹 استانداری یزد: کلاس‌های تمام مدارس و دانشگاه‌های استان در رو",
-   "text": "🔴 رسمی یزد | مدارس و دانشگاه‌های یزد فردا غیرحضوری است \n\n 🔹 استانداری یزد: کلاس‌های تمام مدارس و دانشگاه‌های استان در روز دوشنبه ۱۶ آذرماه غیرحضوری است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبا",
-   "url": "https://t.me/Akhbare_madrs/34882",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-06T12:13:23+00:00"
-  },
-  {
-   "title": "🔴 فوری کهگیلویه و بویراحمد/ مدارس کهگیلویه و بویراحمد فعلا تعطیل نشدند \n\n ◀️ در جلسه شورای آموزش و پرورش استان کهگیلویه ",
-   "text": "🔴 فوری کهگیلویه و بویراحمد/ مدارس کهگیلویه و بویراحمد فعلا تعطیل نشدند \n\n ◀️ در جلسه شورای آموزش و پرورش استان کهگیلویه و بویراحمد به ریاست استاندار، فعلا مقرر شد فعالیت آموزشی مدارس تا پایان هفته به‌صورت حضوری دنبال شود",
-   "url": "https://t.me/moallemannews/58621",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T12:13:22+00:00"
-  },
-  {
-   "title": "فعالیت کلیه مدارس و دانشگاه‌های استان در روزهای ۱۶ ، ۱۷ و ۱۸ آذرماه غیرحضوری شد",
-   "text": "فعالیت کلیه مدارس و دانشگاه‌های استان در روزهای ۱۶ ، ۱۷ و ۱۸ آذرماه غیرحضوری شد\n\nبا مصوبه شورای سلامت لرستان، فعالیت کلیه مدارس و دانشگاه‌های استان در روزهای ۱۶ ، ۱۷ و ۱۸ آذرماه «دوشنبه، سه شنبه و چهارشنبه» این هفته غیرح",
-   "url": "https://www.isna.ir/news/1405091510557/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B6-%DB%B1%DB%B7-%D9%88-%DB%B1%DB%B8",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-06T12:10:30+00:00"
-  },
-  {
-   "title": "🔴 فوری کهگیلویه و بویراحمد/ مدارس کهگیلویه و بویراحمد فعلا تعطیل نشدند \n\n 🔹 در جلسه شورای آموزش و پرورش استان کهگیلویه و",
-   "text": "🔴 فوری کهگیلویه و بویراحمد/ مدارس کهگیلویه و بویراحمد فعلا تعطیل نشدند \n\n 🔹 در جلسه شورای آموزش و پرورش استان کهگیلویه و بویراحمد به ریاست استاندار، فعلا مقرر شد فعالیت آموزشی مدارس تا پایان هفته به‌صورت حضوری دنبال شود ",
-   "url": "https://t.me/Akhbare_madrs/34881",
-   "source": "کانال Akhbare_madrs · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-06T12:10:11+00:00"
   }
  ],
  "chart": [
@@ -2793,21 +2810,17 @@
   },
   {
    "date": "2026-12-06",
-   "count": 195
+   "count": 197
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 22
+   "count": 23
   },
   {
    "name": "یزد",
    "count": 15
-  },
-  {
-   "name": "خوزستان",
-   "count": 13
   },
   {
    "name": "البرز",
@@ -2818,8 +2831,12 @@
    "count": 12
   },
   {
+   "name": "خوزستان",
+   "count": 12
+  },
+  {
    "name": "کهگیلویه و بویراحمد",
-   "count": 11
+   "count": 12
   },
   {
    "name": "کرمان",
