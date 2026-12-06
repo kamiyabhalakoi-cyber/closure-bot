@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:32:07.419187+03:30",
+ "updated": "2026-12-06T10:42:49.374534+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1381,6 +1381,60 @@
  },
  "news": [
   {
+   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
+   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nبا افزایش شیوع آنفلوانزا، مدارس بسیاری از استان‌ها غیرحضوری شدند؛ اما تعطیلی مدارس تا چه اندازه در مهار زنجیره انتقال بیماری مؤثر است؟",
+   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T07:12:46+00:00"
+  },
+  {
+   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
+   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nهمزمان با افزایش شیوع آنفلوانزا و غیرحضوری شدن مدارس در استان‌های مختلف، این پرسش مطرح است که چرا هر سال با موج بیماری، تعطیلی مدارس جایگزین برنامه‌های پیش",
+   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T07:08:06+00:00"
+  },
+  {
+   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
+   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nگسترش آنفلوانزا در میان دانش‌آموزان، موجی از تعطیلی و غیرحضوری شدن مدارس در استان‌های مختلف کشور را به دنبال داشته است.",
+   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T07:02:49+00:00"
+  },
+  {
    "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوآنزا چگونه مهار می‌شود؟",
    "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوآنزا چگونه مهار می‌شود؟\n\nگسترش آنفلوآنزا در میان دانش‌آموزان، موجی از تعطیلی و غیرحضوری شدن مدارس در استان‌های مختلف کشور را به دنبال داشته است.",
    "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
@@ -2468,79 +2522,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-05T18:11:17+00:00"
-  },
-  {
-   "title": "این خوراکی‌ها دشمن آنفلوآنزا هستند",
-   "text": "این خوراکی‌ها دشمن آنفلوآنزا هستند\n\nبیماری آنفلوآنزا به ویژه در میان کودکان و افراد مسن شیوع پیدا کرده، بخشی از راه‌های مقابله با آنفلوآنزا تعطیلی مدارس برای شکستن زنجیره انتقال ویروس است. یکی از راه‌ها نیز استفاده از دا",
-   "url": "https://www.hamshahrionline.ir/news/1091949/%D8%A7%DB%8C%D9%86-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-05T17:58:39+00:00"
-  },
-  {
-   "title": "🔴 تمامی مدارس شهرستان سروستان فردا یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | ا",
-   "text": "🔴 تمامی مدارس شهرستان سروستان فردا یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34752",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سروستان"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:58:29+00:00"
-  },
-  {
-   "title": "🔴 فارس | تمام مدارس و مراکز آموزشی فسا در روز یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbar",
-   "text": "🔴 فارس | تمام مدارس و مراکز آموزشی فسا در روز یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34750",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "فسا"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:53:07+00:00"
   }
  ],
  "chart": [
@@ -2658,11 +2639,11 @@
   },
   {
    "date": "2026-12-05",
-   "count": 167
+   "count": 166
   },
   {
    "date": "2026-12-06",
-   "count": 22
+   "count": 25
   }
  ],
  "top": [
