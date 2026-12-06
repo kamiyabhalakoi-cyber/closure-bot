@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:08:36.443120+03:30",
+ "updated": "2026-12-06T12:19:16.692290+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,102 @@
   }
  },
  "news": [
+  {
+   "title": "فوری | مدارس و دانشگاه‌های این استان‌ها تا آخر هفته تعطیل هستند",
+   "text": "فوری | مدارس و دانشگاه‌های این استان‌ها تا آخر هفته تعطیل هستند\n\nپس از ابلاغ دستورالعمل تعطیلی مدارس به علت آنفلوانزا  بر اساس اطلاعیه‌های مختلف صادر شده از سوی استانداری ها یا ادارات آموزش و پرورش مدارس و دانشگاه‌ها برخ",
+   "url": "https://www.hamshahrionline.ir/news/1092157/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D8%AA%D8%A7-%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "آخر هفته"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T08:41:44+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های استان زنجان از فردا تا پایان هفته غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان زنجان از فردا تا پایان هفته غیرحضوری شد\n\nزنجان- استانداری زنجان اعلام کرد:‌ به‌دلیل پیشگیری از شیوع آنفلوآنزا، مدارس و دانشگاه‌های استان از فردا تا پایان هفته به‌صورت غیرحضوری برگزار می‌شود.",
+   "url": "https://www.mehrnews.com/news/7034023/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-06T08:39:20+00:00"
+  },
+  {
+   "title": "مدارس خوزستان تا پایان هفته غیرحضوری شد",
+   "text": "مدارس خوزستان تا پایان هفته غیرحضوری شد\n\nاهواز - شورای سلامت خوزستان از غیرحضوری شدن فعالیت آموزشی مدارس همه مقاطع تحصیلی استان تا پنج‌شنبه خبر داد و اعلام کرد تصمیم‌گیری درباره نحوه فعالیت دانشگاه‌ها متعاقباً اطلاع‌رسان",
+   "url": "https://www.mehrnews.com/news/7034027/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-06T08:39:19+00:00"
+  },
+  {
+   "title": "🔴 مهم تهران | بررسی احتمال تعطیلی مدارس تهران برای دوشنبه ۱۶ آذر ۱۴۰۵ \n\n 🔹 فعالیت مدارس شهر تهران در روزهای شنبه و یکشنب",
+   "text": "🔴 مهم تهران | بررسی احتمال تعطیلی مدارس تهران برای دوشنبه ۱۶ آذر ۱۴۰۵ \n\n 🔹 فعالیت مدارس شهر تهران در روزهای شنبه و یکشنبه ۱۴ و ۱۵ آذرماه به دلیل شیوع آنفلوآنزا غیرحضوری اعلام شده بود.\n 🔹 تاکنون خبر قطعی و رسمی درباره تمد",
+   "url": "https://t.me/Akhbare_madrs/34807",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-06T08:39:14+00:00"
+  },
   {
    "title": "مدارس خوزستان تا پایان هفته جاری مجازی شد",
    "text": "مدارس خوزستان تا پایان هفته جاری مجازی شد\n\nاهواز - ایرنا - فعالیت مدارس خوزستان بر اساس تصمیم شورای سلامت خوزستان تا پایان هفته جاری به صورت غیرحضوری خواهد بود.",
@@ -2411,109 +2507,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-06T04:41:00+00:00"
-  },
-  {
-   "title": "🔴 مدارس کدام استان‌ها فردا مجازی است؟\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "🔴 مدارس کدام استان‌ها فردا مجازی است؟\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34767",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-05T20:35:01+00:00"
-  },
-  {
-   "title": "🔴 مدارس خراسان رضوی هم به جز گناباد فردا یک شنبه غیر حضوری شدند\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_m",
-   "text": "🔴 مدارس خراسان رضوی هم به جز گناباد فردا یک شنبه غیر حضوری شدند\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34766",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "گناباد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-05T20:32:52+00:00"
-  },
-  {
-   "title": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد",
-   "text": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد\n\nمدیر روابط عمومی اداره کل آموزش و پرورش خراسان رضوی گفت: فردا یکشنبه علاوه بر مدارس استان، مراکز آموزش زبان‌های خارجی، آموزشگاه‌های علمی آزاد، کودکست",
-   "url": "https://www.yjc.ir/fa/news/9155794/مراکز-آموزشی-آزاد-و-فعالیت‌های-فوق‌برنامه-خراسان-رضوی-یکشنبه-تعطیل-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-05T20:00:37+00:00"
-  },
-  {
-   "title": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد",
-   "text": "مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی یکشنبه تعطیل شد\n\nمدیر روابط عمومی اداره کل آموزش و پرورش خراسان رضوی گفت: در راستای پیشگیری از گسترش بیماری‌های حاد تنفسی فردا یکشنبه علاوه بر مدارس استان، مراکز آموز",
-   "url": "https://www.yjc.ir/fa/news/9155794/مراکز-آموزشی-آزاد-و-فعالیت‌های-فوق‌برنامه-خراسان-رضوی-یکشنبه-تعطیل-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-05T19:55:11+00:00"
   }
  ],
  "chart": [
@@ -2631,11 +2624,11 @@
   },
   {
    "date": "2026-12-05",
-   "count": 147
+   "count": 143
   },
   {
    "date": "2026-12-06",
-   "count": 44
+   "count": 48
   }
  ],
  "top": [
@@ -2648,27 +2641,27 @@
    "count": 30
   },
   {
-   "name": "لرستان",
-   "count": 16
-  },
-  {
    "name": "کرمان",
    "count": 15
   },
   {
+   "name": "لرستان",
+   "count": 15
+  },
+  {
    "name": "تهران",
-   "count": 14
+   "count": 13
   },
   {
    "name": "خوزستان",
    "count": 13
   },
   {
-   "name": "همدان",
-   "count": 13
+   "name": "گیلان",
+   "count": 12
   },
   {
-   "name": "خراسان رضوی",
+   "name": "همدان",
    "count": 12
   }
  ],
