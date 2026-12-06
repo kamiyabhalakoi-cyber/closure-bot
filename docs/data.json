@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:51:18.813207+03:30",
+ "updated": "2026-12-06T13:02:05.692292+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 23,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 35,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,168 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس قزوین برای سومین روز پیاپی غیرحضوری شد",
+   "text": "مدارس قزوین برای سومین روز پیاپی غیرحضوری شد\n\nقزوین - ایرنا - معاون هماهنگی امور عمرانی استاندار قزوین از آموزش غیرحضوری در تمامی مقاطع تحصیلی مدارس استان برای روز دوشنبه، ۱۶ آذرماه با هدف پیشگیری از گسترش شیوع آنفلوانزا",
+   "url": "https://www.irna.ir/news/86342247/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D9%BE%DB%8C%D8%A7%D9%BE%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-06T09:29:53+00:00"
+  },
+  {
+   "title": "مدارس کدام استان‌ها فردا غیرحضوری هستند؟",
+   "text": "مدارس کدام استان‌ها فردا غیرحضوری هستند؟\n\nافزایش موارد ابتلا به آنفلوانزا و تداوم برودت هوا، آموزش حضوری در مدارس برخی استان‌های کشور را لغو کرده و دانش‌آموزان آموزش‌های خود را در بستر مجازی دنبال می‌کنند.",
+   "url": "https://www.mehrnews.com/live/7034069/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%AF%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T09:29:47+00:00"
+  },
+  {
+   "title": "تعطیلی مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است",
+   "text": "تعطیلی مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است\n\nوزیر آموزش‌وپرورش با تأکید بر اینکه تعطیلی سراسری مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است، از ابلاغ پروتکل‌های بهداشتی به مدارس سراسر کشور خبر داد",
+   "url": "https://www.mehrnews.com/news/7034111/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%DA%AF%DB%8C%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T09:27:23+00:00"
+  },
+  {
+   "title": "🔴 اردبیل | حضوری شدن کلیه فعالیت آموزشی مدارس استان اردبیل در روز دوشنبه مورخ  ۱۴۰۵/۰۹/۱۶\n \n 🔹 اداره اطلاع رسانی و روابط",
+   "text": "🔴 اردبیل | حضوری شدن کلیه فعالیت آموزشی مدارس استان اردبیل در روز دوشنبه مورخ  ۱۴۰۵/۰۹/۱۶\n \n 🔹 اداره اطلاع رسانی و روابط عمومی اداره کل آموزش و پرورش استان اردبیل:\nبه اطلاع دانش‌آموزان، اولیا و فرهنگیان گرامی می‌رساند، ک",
+   "url": "https://t.me/Akhbare_madrs/34819",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اردبیل"
+   ],
+   "province_keys": [
+    "ardabil"
+   ],
+   "ts": "2026-12-06T09:26:06+00:00"
+  },
+  {
+   "title": "🔴 کلیه مدارس #البرز فردا دوشنبه بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 کلیه مدارس #البرز فردا دوشنبه بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58599",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-06T09:25:03+00:00"
+  },
+  {
+   "title": "لیست شهرهای تعطیلی مدارس ❌ 👇 \n\n https://t.me/+JelhMn9XHCg3OTRk",
+   "text": "لیست شهرهای تعطیلی مدارس ❌ 👇 \n\n https://t.me/+JelhMn9XHCg3OTRk",
+   "url": "https://t.me/Akhbare_madrs/34818",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T09:24:00+00:00"
+  },
+  {
+   "title": "🔴 #فوری | تمامی مدارس استان سیستان و بلوچستان دوشنبه ۱۶ آذر ماه تعطیل و غیر حضوری اعلام شد! \n\n 🔹️ تمامی مدارس سیستان و ب",
+   "text": "🔴 #فوری | تمامی مدارس استان سیستان و بلوچستان دوشنبه ۱۶ آذر ماه تعطیل و غیر حضوری اعلام شد! \n\n 🔹️ تمامی مدارس سیستان و بلوچستان در دو نوبت صبح و عصر، در تمامی مقاطع تحصیلی دوشنبه ۱۶ آذرماه به‌صورت تعطیل و غیرحضوری خواهد ",
+   "url": "https://t.me/moallemannews/58600",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-06T09:21:53+00:00"
+  },
   {
    "title": "فعالیت مدارس خوزستان تا پایان هفته غیرحضوری شد",
    "text": "فعالیت مدارس خوزستان تا پایان هفته غیرحضوری شد\n\nبنا بر اعلام شورای سلامت استان خوزستان فعالیت آموزشی مدارس در تمامی مقاطع تحصیلی استان تا روز پنج‌شنبه ۱۹ آذرماه، (ـپایان هفته جاری) غیرحضوری شد.",
@@ -2435,142 +2597,6 @@
     "yazd"
    ],
    "ts": "2026-12-06T07:26:05+00:00"
-  },
-  {
-   "title": "🔴 اختصاصی البرز | آموزش پرورش اعلام کرده دیگه تعطیلی نخواهیم داشت و این تعطیلی ها صرفا پیشگیری بوده و وضعیت استان البرز ",
-   "text": "🔴 اختصاصی البرز | آموزش پرورش اعلام کرده دیگه تعطیلی نخواهیم داشت و این تعطیلی ها صرفا پیشگیری بوده و وضعیت استان البرز به آستانه هشدار نرسیده و در صورتی که نیاز باشه تصمیم گیری میکنیم.\n\n 🔹 تصمیم گیری نهایی برعهده استاند",
-   "url": "https://t.me/Akhbare_madrs/34793",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-06T07:13:22+00:00"
-  },
-  {
-   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
-   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nبا افزایش شیوع آنفلوانزا، مدارس بسیاری از استان‌ها غیرحضوری شدند؛ اما تعطیلی مدارس تا چه اندازه در مهار زنجیره انتقال بیماری مؤثر است؟",
-   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T07:12:46+00:00"
-  },
-  {
-   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
-   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nهمزمان با افزایش شیوع آنفلوانزا و غیرحضوری شدن مدارس در استان‌های مختلف، این پرسش مطرح است که چرا هر سال با موج بیماری، تعطیلی مدارس جایگزین برنامه‌های پیش",
-   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T07:08:06+00:00"
-  },
-  {
-   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟",
-   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوانزا چگونه مهار می‌شود؟\n\nگسترش آنفلوانزا در میان دانش‌آموزان، موجی از تعطیلی و غیرحضوری شدن مدارس در استان‌های مختلف کشور را به دنبال داشته است.",
-   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T07:02:49+00:00"
-  },
-  {
-   "title": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوآنزا چگونه مهار می‌شود؟",
-   "text": "از کلاس درس تا خانه؛ زنجیره انتقال آنفلوآنزا چگونه مهار می‌شود؟\n\nگسترش آنفلوآنزا در میان دانش‌آموزان، موجی از تعطیلی و غیرحضوری شدن مدارس در استان‌های مختلف کشور را به دنبال داشته است.",
-   "url": "https://www.mehrnews.com/news/7032603/%D8%A7%D8%B2-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AF%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%87%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:59:39+00:00"
-  },
-  {
-   "title": "این وحشی را شوخی نگیرید",
-   "text": "این وحشی را شوخی نگیرید\n\nموج سرکش آنفلوآنزا به تمام استان‌ها رسیده است و تعطیلی‌های پراکنده مدارس پاسخگوی نگرانی خانواده‌ها در برابر موج فراگیر آنفلوآنزا نیست",
-   "url": "https://www.yjc.ir/fa/news/9155863/این-وحشی-را-شوخی-نگیرید",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:56:40+00:00"
-  },
-  {
-   "title": "کاروانسرای تاج‌آباد بهار همچنان تعطیل است/ بهره‌بردار در حال تهیه طرح احیاست",
-   "text": "کاروانسرای تاج‌آباد بهار همچنان تعطیل است/ بهره‌بردار در حال تهیه طرح احیاست\n\nمعاون میراث‌فرهنگی اداره‌کل میراث‌فرهنگی، گردشگری و صنایع‌دستی استان همدان از ضرورت اجرای طرح مرمت و احیای کاروانسرای جهانی تاج‌آباد خبر داد و",
-   "url": "https://www.isna.ir/news/1405091510193/%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86%D8%B3%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A7%D8%AC-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A8%D9%87%D8%A7%D8%B1-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2026-12-06T06:51:17+00:00"
   }
  ],
  "chart": [
@@ -2688,21 +2714,21 @@
   },
   {
    "date": "2026-12-05",
-   "count": 123
+   "count": 116
   },
   {
    "date": "2026-12-06",
-   "count": 69
+   "count": 75
   }
  ],
  "top": [
   {
    "name": "فارس",
-   "count": 35
+   "count": 34
   },
   {
    "name": "اصفهان",
-   "count": 23
+   "count": 22
   },
   {
    "name": "کرمان",
