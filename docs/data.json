@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:23:53.407184+03:30",
+ "updated": "2026-12-06T22:34:27.717044+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 17,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوری تهران | تمامی مدارس شهرستان پیشوا فردا غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس شهرستان پیشوا در روز دوشنبه ۱۶",
+   "text": "🔴 فوری تهران | تمامی مدارس شهرستان پیشوا فردا غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس شهرستان پیشوا در روز دوشنبه ۱۶ آذرماه به‌صورت غیرحضوری برگزار خواهد شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_mad",
+   "url": "https://t.me/Akhbare_madrs/35015",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-06T19:00:40+00:00"
+  },
   {
    "title": "تنها استانی که داره مدرسه به مدرسه تعطیل میکنه چهارمحال بختیاریه\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_",
    "text": "تنها استانی که داره مدرسه به مدرسه تعطیل میکنه چهارمحال بختیاریه\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2702,26 +2728,6 @@
     "isfahan"
    ],
    "ts": "2026-12-06T16:32:37+00:00"
-  },
-  {
-   "title": "🔴 مدارس پایتخت فردا تعطیل نیست! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "🔴 مدارس پایتخت فردا تعطیل نیست! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34980",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T16:32:33+00:00"
   }
  ],
  "chart": [
@@ -2849,19 +2855,19 @@
  "top": [
   {
    "name": "اصفهان",
-   "count": 26
+   "count": 25
   },
   {
    "name": "فارس",
    "count": 21
   },
   {
-   "name": "البرز",
+   "name": "تهران",
    "count": 18
   },
   {
-   "name": "تهران",
-   "count": 17
+   "name": "البرز",
+   "count": 18
   },
   {
    "name": "کهگیلویه و بویراحمد",
