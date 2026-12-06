@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:37:11.489952+03:30",
+ "updated": "2026-12-06T09:48:29.148074+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 36,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,148 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 وضعیت بوشهر به حدی خرابه که یه خبرایی هست که شاید بخوان تا آخر هفته تعطیل کنن؛ فعلا چیزی قطعی نیست !\n\n 🔹 استانداری جلس",
+   "text": "🔴 وضعیت بوشهر به حدی خرابه که یه خبرایی هست که شاید بخوان تا آخر هفته تعطیل کنن؛ فعلا چیزی قطعی نیست !\n\n 🔹 استانداری جلسه داره\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34779",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "آخر هفته"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-06T06:17:55+00:00"
+  },
+  {
+   "title": "⭕️ استاندار تهران از عدم تصمیم‌گیری برای مجازی شدن دانشگاه‌ها خبر داد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Ak",
+   "text": "⭕️ استاندار تهران از عدم تصمیم‌گیری برای مجازی شدن دانشگاه‌ها خبر داد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34778",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-06T06:17:54+00:00"
+  },
+  {
+   "title": "🔴 امروز اکثر استان‌های کشور جلسه‌ای در خصوص نحوه فعالیت مدارس و دانشگاه‌ها تا پایان هفته تشکیل خواهند داد، نتیجه نهایی ه",
+   "text": "🔴 امروز اکثر استان‌های کشور جلسه‌ای در خصوص نحوه فعالیت مدارس و دانشگاه‌ها تا پایان هفته تشکیل خواهند داد، نتیجه نهایی هر استان رو قرار میدیم براتون!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
+   "url": "https://t.me/Akhbare_madrs/34777",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T06:15:48+00:00"
+  },
+  {
+   "title": "🔴 طبق چیزی که شنیدم اکثر استان ها جلسه برگزار کردن که تا پایان هفته مدارس و دانشگاه ها تعطیل بشه. \n\n اولین چنلی که خبر ت",
+   "text": "🔴 طبق چیزی که شنیدم اکثر استان ها جلسه برگزار کردن که تا پایان هفته مدارس و دانشگاه ها تعطیل بشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34776",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T06:15:47+00:00"
+  },
+  {
+   "title": "🔴 بهبود معیشت معلمان؛ مهم‌ترین اولویت بودجه‌ای وزارتخانه \n\n 👤 علیرضا کاظمی وزیر آموزش‌ و پرورش:\n\n 🔹 سه راهبرد اصلی وزارت",
+   "text": "🔴 بهبود معیشت معلمان؛ مهم‌ترین اولویت بودجه‌ای وزارتخانه \n\n 👤 علیرضا کاظمی وزیر آموزش‌ و پرورش:\n\n 🔹 سه راهبرد اصلی وزارتخانه در بودجه سال آینده شامل جلوگیری از کاهش اعتبارات فعلی، افزایش سهم آموزش‌ و پرورش از بودجه عمومی",
+   "url": "https://t.me/Akhbare_madrs/34774",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T06:15:45+00:00"
+  },
+  {
+   "title": "تعطیلی ۵ روزه مدارس درگیر آنفلوانزا",
+   "text": "تعطیلی ۵ روزه مدارس درگیر آنفلوانزا\n\nرئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت، جزئیات پروتکل تعطیلی مدارس درگیر ویروس آنفلوانزا را تشریح کرد.",
+   "url": "https://www.mehrnews.com/news/7033726/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%DB%B5-%D8%B1%D9%88%D8%B2%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T06:13:47+00:00"
+  },
+  {
+   "title": "مدرسه سنگر نخست پیشگیری از بیماری‌های تنفسی؛ فرهنگ‌سازی جایگزین تعطیلی",
+   "text": "مدرسه سنگر نخست پیشگیری از بیماری‌های تنفسی؛ فرهنگ‌سازی جایگزین تعطیلی\n\nبوشهر - پیشگیری و کنترل بیماری‌های تنفسی در مدارس بوشهر بیش از هر زمان دیگری به آموزش، فرهنگ‌سازی و مشارکت معلمان، مدیران، مراقبان سلامت و خانواده‌ه",
+   "url": "https://www.mehrnews.com/news/7033681/%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B3%D9%86%DA%AF%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D9%81%D8%B3%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-06T06:13:46+00:00"
+  },
   {
    "title": "🔴 وضعیت آنفلوآنزا تو یزد جوری زیاد شده که دانشگاه علوم پزشکی گفته عمل های جراحی و غیرضروری ها رو لغو کنید و اعماد آماده ",
    "text": "🔴 وضعیت آنفلوآنزا تو یزد جوری زیاد شده که دانشگاه علوم پزشکی گفته عمل های جراحی و غیرضروری ها رو لغو کنید و اعماد آماده باش تا اواسط دی ماه کرده !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2445,187 +2587,6 @@
     "fars"
    ],
    "ts": "2026-12-05T17:37:10+00:00"
-  },
-  {
-   "title": "🔴 مدیرکل آموزش‌وپرورش استان اصفهان: دلیل تعطیل نکردن مدارس متوسطه اول و دوم رعایت کردن پروتکل های بهداشتی توسط دانش آموز",
-   "text": "🔴 مدیرکل آموزش‌وپرورش استان اصفهان: دلیل تعطیل نکردن مدارس متوسطه اول و دوم رعایت کردن پروتکل های بهداشتی توسط دانش آموزان است! \n\n 🔹 پایین‌تر بودن میزان ابتلا به آنفلوانزا در میان دانش‌آموزان دوره متوسطه نسبت به دورۀ ابت",
-   "url": "https://t.me/Akhbare_madrs/34749",
-   "source": "کانال Akhbare_madrs · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "اصفهان",
-    "لرستان"
-   ],
-   "province_keys": [
-    "isfahan",
-    "lorestan"
-   ],
-   "ts": "2026-12-05T17:34:20+00:00"
-  },
-  {
-   "title": "مدارس استان مرکزی یکشنبه ۱۵ آذرماه تعطیل شد",
-   "text": "مدارس استان مرکزی یکشنبه ۱۵ آذرماه تعطیل شد\n\nاراک - ایرنا - مدیرکل مدیریت بحران استانداری مرکزی از تعطیلی مدارس تمامی مقاطع تحصیلی این استان در فردا (یکشنبه) ۱۵ آذرماه به دلیل شیوع ویروس آنفلوآنزا و با هدف قطع زنجیره انت",
-   "url": "https://www.irna.ir/news/86341478/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B5-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی",
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-05T17:32:16+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی شیراز و صدرا فردا غیرحضوری شد",
-   "text": "فعالیت مدارس ابتدایی شیراز و صدرا فردا غیرحضوری شد\n\nشیراز -ایرنا- معاونت توسعه مدیریت و منابع استانداری فارس اعلام کرد: فعالیت آموزشی مدارس مقطع ابتدایی در شهرهای شیراز و صدرا در روز یکشنبه پانزدهم آذرماه به صورت مجازی پ",
-   "url": "https://www.irna.ir/news/86341633/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D8%B5%D8%AF%D8%B1%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:32:13+00:00"
-  },
-  {
-   "title": "🔴 کاظمی وزیر آموزش‌ و پرورش: همه تلاشمونو باید بکنیم که مدارس کمترین تعطیلی رو داشته باشه و بتونیم همه امتحانات نوبت اول",
-   "text": "🔴 کاظمی وزیر آموزش‌ و پرورش: همه تلاشمونو باید بکنیم که مدارس کمترین تعطیلی رو داشته باشه و بتونیم همه امتحانات نوبت اول رو طبق برنامه و بصورت حضوری برگزار کنیم!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_m",
-   "url": "https://t.me/Akhbare_madrs/34744",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-05T17:32:13+00:00"
-  },
-  {
-   "title": "🔴 اصلاحیه فارس \n\nتمام مدارس شهرستان  لار ، فسا و سپیدان در روز یکشنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤",
-   "text": "🔴 اصلاحیه فارس \n\nتمام مدارس شهرستان  لار ، فسا و سپیدان در روز یکشنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34742",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "فسا",
-    "لار",
-    "سپیدان"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:32:08+00:00"
-  },
-  {
-   "title": "پیشنهاد تعطیلی مدارس کاشان تا پایان هفته برای مهار شیوع آنفلوانزا",
-   "text": "پیشنهاد تعطیلی مدارس کاشان تا پایان هفته برای مهار شیوع آنفلوانزا\n\nاصفهان-اعضای دومین کمیته کنترل و پیشگیری از آنفلوانزا در دانشگاه علوم پزشکی کاشان، پیشنهاد تعطیلی تمامی مقاطع تحصیلی آموزش و پرورش تاپایان هفته را باهدف ",
-   "url": "https://www.mehrnews.com/news/7033460/%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D9%87%D8%A7%D8%B1-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کاشان"
-   ],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-05T17:32:08+00:00"
-  },
-  {
-   "title": "🔴 کلیه مدارس شهرستان سپیده استان فارس هم غیرحضوری شد \n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخ",
-   "text": "🔴 کلیه مدارس شهرستان سپیده استان فارس هم غیرحضوری شد \n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34740",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:32:07+00:00"
   }
  ],
  "chart": [
@@ -2743,41 +2704,41 @@
   },
   {
    "date": "2026-12-05",
-   "count": 187
+   "count": 180
   },
   {
    "date": "2026-12-06",
-   "count": 4
+   "count": 11
   }
  ],
  "top": [
-  {
-   "name": "اصفهان",
-   "count": 36
-  },
   {
    "name": "فارس",
    "count": 35
   },
   {
-   "name": "کرمان",
-   "count": 17
+   "name": "اصفهان",
+   "count": 34
   },
   {
    "name": "لرستان",
    "count": 16
   },
   {
+   "name": "کرمان",
+   "count": 15
+  },
+  {
    "name": "خراسان رضوی",
    "count": 14
   },
   {
-   "name": "گیلان",
+   "name": "تهران",
    "count": 13
   },
   {
-   "name": "تهران",
-   "count": 12
+   "name": "گیلان",
+   "count": 13
   },
   {
    "name": "قم",
