@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:38:47.267672+03:30",
+ "updated": "2026-12-06T14:49:24.897403+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -57,10 +57,10 @@
    "name": "آذربایجان غربی",
    "x": 1,
    "y": 0,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -312,10 +312,10 @@
    "name": "کردستان",
    "x": 1,
    "y": 1,
-   "status": "closed",
-   "count": 2,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 31,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,141 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوری | کلاس‌های دانشگاهی خوزستان در مقطع کارشناسی غیرحضوری شد / فعالیت آموزشی کارشناسی ارشد و دکترا طبق روال عادی ادام",
+   "text": "🔴 فوری | کلاس‌های دانشگاهی خوزستان در مقطع کارشناسی غیرحضوری شد / فعالیت آموزشی کارشناسی ارشد و دکترا طبق روال عادی ادامه دارد \n\n بر اساس تصمیم شورای سلامت استان، کلاس‌های دانشگاهی در مقطع کارشناسی تا پایان هفته جاری (پن",
+   "url": "https://t.me/Akhbare_madrs/34853",
+   "source": "کانال Akhbare_madrs · کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۹ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-06T11:17:42+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی قم فردا دوشنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی قم فردا دوشنبه غیرحضوری شد\n\nقم - ایرنا - روابط‌عمومی استانداری قم در اطلاعیه‌ای اعلام کرد: کودکستان‌ها، مدارس ابتدایی و مراکز آموزشی استثنایی در تمامی مقاطع تحصیلی در این استان، فردا دوشنبه غیرحضوری هستند، ",
+   "url": "https://www.irna.ir/news/86342382/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%82%D9%85-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-06T11:14:46+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی گلستان فردا دوشنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی گلستان فردا دوشنبه غیرحضوری شد\n\nگرگان- استانداری گلستان اعلام کرد کلاس‌های درس مدارس ابتدایی استان با هدف پیشگیری از شیوع آنفلوآنزا، فردا به‌صورت غیرحضوری برگزار می‌شود.",
+   "url": "https://www.mehrnews.com/news/7034321/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گرگان"
+   ],
+   "provinces": [
+    "گلستان"
+   ],
+   "province_keys": [
+    "golestan"
+   ],
+   "ts": "2026-12-06T11:14:41+00:00"
+  },
+  {
+   "title": "🔴 آذربایجان غربی / جزئیات نحوه فعالیت مدارس و دانشگاه‌های آذربایجان‌غربی تا پایان هفته اعلام می‌شود \n\n بر اساس اعلام انج",
+   "text": "🔴 آذربایجان غربی / جزئیات نحوه فعالیت مدارس و دانشگاه‌های آذربایجان‌غربی تا پایان هفته اعلام می‌شود \n\n بر اساس اعلام انجام‌شده، تا ساعاتی دیگر تصمیم نهایی درباره نحوه فعالیت مدارس و دانشگاه‌های استان آذربایجان‌غربی برای ",
+   "url": "https://t.me/Akhbare_madrs/34852",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-06T11:12:20+00:00"
+  },
+  {
+   "title": "فعالیت مدارس ابتدایی قم فردا دوشنبه غیرحضوری شد",
+   "text": "فعالیت مدارس ابتدایی قم فردا دوشنبه غیرحضوری شد\n\nقم - ایرنا - روابط‌عمومی استانداری قم در اطلاعیه‌ای اعلام کرد: کودکستان‌ها، مدارس ابتدایی سراسر استان و مراکز آموزشی استثنایی در تمامی مقاطع تحصیلی، غیرحضوری هستند؛ سایر پ",
+   "url": "https://www.irna.ir/news/86342382/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%82%D9%85-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-06T11:09:24+00:00"
+  },
   {
    "title": "مدارس قم دوشنبه ۱۶ آذرماه غیرحضوری شد",
    "text": "مدارس قم دوشنبه ۱۶ آذرماه غیرحضوری شد\n\nقم-فعالیت آموزشی تمامی مدارس استان قم در روز دوشنبه ۱۶ آذرماه با هدف پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی غیرحضوری شد.",
@@ -2530,121 +2665,6 @@
     "qom"
    ],
    "ts": "2026-12-06T09:33:45+00:00"
-  },
-  {
-   "title": "مدارس قزوین برای سومین روز پیاپی غیرحضوری شد",
-   "text": "مدارس قزوین برای سومین روز پیاپی غیرحضوری شد\n\nقزوین - ایرنا - معاون هماهنگی امور عمرانی استاندار قزوین از آموزش غیرحضوری در تمامی مقاطع تحصیلی مدارس استان برای روز دوشنبه، ۱۶ آذرماه با هدف پیشگیری از گسترش شیوع آنفلوانزا",
-   "url": "https://www.irna.ir/news/86342247/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D9%BE%DB%8C%D8%A7%D9%BE%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-06T09:29:53+00:00"
-  },
-  {
-   "title": "مدارس کدام استان‌ها فردا غیرحضوری هستند؟",
-   "text": "مدارس کدام استان‌ها فردا غیرحضوری هستند؟\n\nافزایش موارد ابتلا به آنفلوانزا و تداوم برودت هوا، آموزش حضوری در مدارس برخی استان‌های کشور را لغو کرده و دانش‌آموزان آموزش‌های خود را در بستر مجازی دنبال می‌کنند.",
-   "url": "https://www.mehrnews.com/live/7034069/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%AF%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T09:29:47+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است",
-   "text": "تعطیلی مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است\n\nوزیر آموزش‌وپرورش با تأکید بر اینکه تعطیلی سراسری مدارس آخرین راهکار مقابله با بیماری‌های واگیردار است، از ابلاغ پروتکل‌های بهداشتی به مدارس سراسر کشور خبر داد",
-   "url": "https://www.mehrnews.com/news/7034111/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%DA%AF%DB%8C%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T09:27:23+00:00"
-  },
-  {
-   "title": "🔴 اردبیل | حضوری شدن کلیه فعالیت آموزشی مدارس استان اردبیل در روز دوشنبه مورخ  ۱۴۰۵/۰۹/۱۶\n \n 🔹 اداره اطلاع رسانی و روابط",
-   "text": "🔴 اردبیل | حضوری شدن کلیه فعالیت آموزشی مدارس استان اردبیل در روز دوشنبه مورخ  ۱۴۰۵/۰۹/۱۶\n \n 🔹 اداره اطلاع رسانی و روابط عمومی اداره کل آموزش و پرورش استان اردبیل:\nبه اطلاع دانش‌آموزان، اولیا و فرهنگیان گرامی می‌رساند، ک",
-   "url": "https://t.me/Akhbare_madrs/34819",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اردبیل"
-   ],
-   "province_keys": [
-    "ardabil"
-   ],
-   "ts": "2026-12-06T09:26:06+00:00"
-  },
-  {
-   "title": "🔴 کلیه مدارس #البرز فردا دوشنبه بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
-   "text": "🔴 کلیه مدارس #البرز فردا دوشنبه بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58599",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-06T09:25:03+00:00"
   }
  ],
  "chart": [
@@ -2762,25 +2782,21 @@
   },
   {
    "date": "2026-12-05",
-   "count": 74
+   "count": 69
   },
   {
    "date": "2026-12-06",
-   "count": 120
+   "count": 125
   }
  ],
  "top": [
   {
    "name": "فارس",
-   "count": 31
+   "count": 29
   },
   {
    "name": "کرمان",
-   "count": 17
-  },
-  {
-   "name": "لرستان",
-   "count": 14
+   "count": 16
   },
   {
    "name": "خراسان رضوی",
@@ -2788,7 +2804,11 @@
   },
   {
    "name": "خوزستان",
-   "count": 10
+   "count": 11
+  },
+  {
+   "name": "لرستان",
+   "count": 11
   },
   {
    "name": "گیلان",
@@ -2799,7 +2819,7 @@
    "count": 8
   },
   {
-   "name": "همدان",
+   "name": "قم",
    "count": 8
   }
  ],
