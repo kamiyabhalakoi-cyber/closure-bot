@@ -1,0 +1,41 @@
+# موتور ۱ — فهرست منابع جمع‌آوری
+# type: rss | hn | reddit | github | arxiv | gdelt | newsapi | web
+# lang: زبان منبع | credibility: ۱ تا ۱۰ | interval_min: بازهٔ پایش | topic: دسته
+
+sources:
+  # ── سایت‌های خبری معتبر تکنولوژی ──
+  - { name: "The Verge",        type: rss,    url: "https://www.theverge.com/rss/index.xml",        lang: en, credibility: 9, interval_min: 20, topic: tech }
+  - { name: "Ars Technica",     type: rss,    url: "https://feeds.arstechnica.com/arstechnica/index", lang: en, credibility: 9, interval_min: 20, topic: tech }
+  - { name: "TechCrunch",       type: rss,    url: "https://techcrunch.com/feed/",                  lang: en, credibility: 8, interval_min: 20, topic: tech }
+  - { name: "Wired",            type: rss,    url: "https://www.wired.com/feed/rss",                lang: en, credibility: 8, interval_min: 30, topic: tech }
+  - { name: "MIT Tech Review",  type: rss,    url: "https://www.technologyreview.com/feed/",        lang: en, credibility: 9, interval_min: 30, topic: tech }
+  - { name: "Engadget",         type: rss,    url: "https://www.engadget.com/rss.xml",              lang: en, credibility: 7, interval_min: 30, topic: gadget }
+
+  # ── شبکه‌های اجتماعی / APIهای رسمی ──
+  - { name: "Hacker News",      type: hn,     url: "https://hacker-news.firebaseio.com",           lang: en, credibility: 6, interval_min: 25, topic: tech }
+  - { name: "Reddit-technology",type: reddit, url: "https://www.reddit.com/r/technology/new.rss",   lang: en, credibility: 5, interval_min: 25, topic: tech }
+  - { name: "Reddit-AI",        type: reddit, url: "https://www.reddit.com/r/artificial/new.rss",   lang: en, credibility: 5, interval_min: 25, topic: ai }
+  - { name: "GitHub-Trending",  type: github, url: "https://api.github.com",                       lang: en, credibility: 6, interval_min: 60, topic: dev }
+  - { name: "arXiv-AI",         type: arxiv,  url: "https://export.arxiv.org/rss/cs.AI",           lang: en, credibility: 7, interval_min: 60, topic: ai }
+  - { name: "GDELT-Tech",       type: gdelt,  url: "https://api.gdeltproject.org/api/v2/doc/doc",  lang: en, credibility: 6, interval_min: 45, topic: tech }
+  - { name: "NewsAPI",         type: newsapi, url: "https://newsapi.org/v2/top-headlines",         lang: en, credibility: 6, interval_min: 30, topic: tech }
+  - { name: "Guardian-Tech",   type: guardian, url: "https://content.guardianapis.com/search",     lang: en, credibility: 9, interval_min: 25, topic: tech }
+  - { name: "GNews-Tech",      type: gnews,   url: "https://gnews.io/api/v4/top-headlines",        lang: en, credibility: 7, interval_min: 30, topic: tech }
+  - { name: "NewsData-Tech",   type: newsdata, url: "https://newsdata.io/api/1/latest",            lang: "en,fa", credibility: 7, interval_min: 30, topic: tech }
+
+  # ── منابع دولتی و رسمی ──
+  - { name: "GOV.UK",           type: rss,    url: "https://www.gov.uk/search/news-and-communications.atom", lang: en, credibility: 9, interval_min: 60, topic: policy }
+  - { name: "EU-Commission",    type: rss,    url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", lang: en, credibility: 9, interval_min: 60, topic: policy }
+  - { name: "WhiteHouse",       type: rss,    url: "https://www.whitehouse.gov/feed/",              lang: en, credibility: 9, interval_min: 60, topic: policy }
+  - { name: "NIST",             type: rss,    url: "https://www.nist.gov/news-events/news/rss.xml", lang: en, credibility: 9, interval_min: 90, topic: policy }
+  - { name: "FTC",              type: rss,    url: "https://www.ftc.gov/feeds/press-release.xml",   lang: en, credibility: 9, interval_min: 90, topic: policy }
+
+  # ── منابع فارسی‌زبان (۳لایه: ۱. Cloudflare Edge Worker ← ۲. ScraperAPI ← ۳. Bing RSS) ──
+  - { name: "Zoomit",           type: rss,    url: "https://www.zoomit.ir/feed/", fallback_url: "https://www.bing.com/news/search?q=site%3Azoomit.ir&format=RSS",  lang: fa, credibility: 7, interval_min: 30, topic: tech, scraper: true }
+  - { name: "Digiato",          type: rss,    url: "https://digiato.com/feed",    fallback_url: "https://www.bing.com/news/search?q=site%3Adigiato.com&format=RSS", lang: fa, credibility: 7, interval_min: 30, topic: tech, scraper: true }
+
+  # ── کانال‌های رسمی یوتیوب (Data API v3 + fallback خودکار فید رسمی XML با کاور HD) ──
+  - { name: "YT-OpenAI",        type: youtube, channel_id: "UCXZCJLdBC09xxGZ6gcdrc6A", url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A", lang: en, credibility: 9, interval_min: 45, topic: ai }
+  - { name: "YT-Google",        type: youtube, channel_id: "UCK8sQmJBp8GCxrOtXWBpyEA", url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCK8sQmJBp8GCxrOtXWBpyEA", lang: en, credibility: 9, interval_min: 45, topic: tech }
+  - { name: "YT-MKBHD",         type: youtube, channel_id: "UCBJycsmduvYEL83R_U4JriQ", url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ", lang: en, credibility: 8, interval_min: 45, topic: gadget }
+

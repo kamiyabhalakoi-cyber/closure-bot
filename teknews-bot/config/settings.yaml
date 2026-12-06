@@ -1,0 +1,35 @@
+# تنظیمات عمومی سیستم (موتورهای ۳ و ۷)
+mode: AUTO                # AUTO | REVIEW
+timezone: Asia/Tehran
+
+# موتور ۷ — ریتم انسانی
+publish_gap_min: 18       # حداقل فاصلهٔ پست‌ها (دقیقه)
+publish_gap_max: 95
+publish_gap_mode: 32      # مُدِ توزیع مثلثی
+quiet_hours:              # سکوت شبانه — دقیقهٔ روز [start, end)
+  start: 90               # ۰۱:۳۰
+  end: 450                # ۰۷:۳۰
+
+# موتور ۳ — آستانه‌ها
+min_score_publish: 6.0
+breaking_score: 7.5
+breaking_max_age_min: 45
+unverified_min_score: 7.0
+
+# موتور ۲ — شباهت
+dedup_similarity: 0.86
+
+# موتور ۷ — مدیریت گروه
+moderation:
+  max_links: 2
+  warn_limit: 1
+  mute_first_hours: 6
+  mute_second_hours: 24
+  welcome_message: >
+    سلام! 👋 به گروه خوش اومدی. این‌جا خبرهای تکنولوژی با تحلیل و
+    به‌روزرسانی ۲۴ ساعته منتشر می‌شه. قوانین ساده‌ست: اسپم و تبلیغ نه 💛
+
+# موتور ۶ — انتشار
+pin_breaking: true
+source_button_label: "مشاهدهٔ منبع"
+daily_report_hour: 21     # گزارش آماری روزانه به ادمین
