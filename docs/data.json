@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:10:08.152039+03:30",
+ "updated": "2026-12-06T10:21:22.408986+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,11 +364,11 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,11 +483,11 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,121 @@
   }
  },
  "news": [
+  {
+   "title": "کاروانسرای تاج‌آباد بهار همچنان تعطیل است/ بهره‌بردار در حال تهیه طرح احیاست",
+   "text": "کاروانسرای تاج‌آباد بهار همچنان تعطیل است/ بهره‌بردار در حال تهیه طرح احیاست\n\nمعاون میراث‌فرهنگی اداره‌کل میراث‌فرهنگی، گردشگری و صنایع‌دستی استان همدان از ضرورت اجرای طرح مرمت و احیای کاروانسرای جهانی تاج‌آباد خبر داد و",
+   "url": "https://www.isna.ir/news/1405091510193/%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86%D8%B3%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A7%D8%AC-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A8%D9%87%D8%A7%D8%B1-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2026-12-06T06:51:17+00:00"
+  },
+  {
+   "title": "🔴 کرمان | تصمیم‌گیری درباره تعطیلی مدارس کرمان بر اساس شرایط هر منطقه انجام می‌شود \n\n 🔹 استاندار کرمان اعلام کرد تصمیمات",
+   "text": "🔴 کرمان | تصمیم‌گیری درباره تعطیلی مدارس کرمان بر اساس شرایط هر منطقه انجام می‌شود \n\n 🔹 استاندار کرمان اعلام کرد تصمیمات مربوط به تعطیلی مدارس باید با هماهنگی دانشگاه علوم پزشکی و متناسب با شرایط هر منطقه بررسی و اعمال ش",
+   "url": "https://t.me/Akhbare_madrs/34788",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T06:48:38+00:00"
+  },
+  {
+   "title": "آنفلوانزا در کمین خانواده‌ها؛ تعطیلی مدارس بهانه سفر و مهمانی نشود",
+   "text": "آنفلوانزا در کمین خانواده‌ها؛ تعطیلی مدارس بهانه سفر و مهمانی نشود\n\nقصرشیرین - ایرنا - در روزهایی که شیوع آنفلوانزا نگرانی‌هایی درباره سلامت عمومی ایجاد کرده و تعطیلی یا غیرحضوری شدن مدارس با هدف کاهش تماس‌ها و قطع زنجیر",
+   "url": "https://www.irna.ir/news/86341192/%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D9%86-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-%D9%87%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87%D8%A7%D9%86%D9%87-%D8%B3%D9%81%D8%B1-%D9%88-%D9%85%D9%87%D9%85%D8%A7%D9%86%DB%8C",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-06T06:46:44+00:00"
+  },
+  {
+   "title": "استاندار کرمان: تصمیم‌گیری درباره تعطیلی مدارس باید به‌ موقع باشد",
+   "text": "استاندار کرمان: تصمیم‌گیری درباره تعطیلی مدارس باید به‌ موقع باشد\n\nکرمان- استاندارکرمان گفت: تصمیم‌گیری‌ها درباره تعطیلی مدارس باید به‌موقع انجام شود تا از سردرگمی دانش‌آموزان و والدین جلوگیری و دلایل ومبنای تصمیمات نیز ",
+   "url": "https://www.mehrnews.com/news/7033820/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%85%D9%88%D9%82%D8%B9",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T06:46:39+00:00"
+  },
+  {
+   "title": "🔴 برگزاری حضوری کلاس‌های درس خراسان شمالی از روز دوشنبه مدیرکل آموزش و پرورش خراسان شمالی اعلام کرد که کلاس‌های درس در ت",
+   "text": "🔴 برگزاری حضوری کلاس‌های درس خراسان شمالی از روز دوشنبه مدیرکل آموزش و پرورش خراسان شمالی اعلام کرد که کلاس‌های درس در تمام مقاطع تحصیلی از روز دوشنبه به صورت حضوری برگزار می‌شود. تعطیلی مدارس از این پس به صورت موردی و م",
+   "url": "https://t.me/Akhbare_madrs/34784",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان شمالی"
+   ],
+   "province_keys": [
+    "khorasan_north"
+   ],
+   "ts": "2026-12-06T06:44:55+00:00"
+  },
   {
    "title": "🔴 خراسان شمالی | تمامی مدارس استان از دوشنبه حضوری شد! \n\n 🔹 مدیرکل آموزش‌وپرورش خراسان شمالی اعلام کرد کلاس‌های درس در ت",
    "text": "🔴 خراسان شمالی | تمامی مدارس استان از دوشنبه حضوری شد! \n\n 🔹 مدیرکل آموزش‌وپرورش خراسان شمالی اعلام کرد کلاس‌های درس در تمامی مقاطع تحصیلی از دوشنبه ۱۶ آذرماه حضوری برگزار می‌شود. \n 🔹 از این پس، غیرحضوری شدن مدارس به‌صورت",
@@ -2447,140 +2562,6 @@
     "markazi"
    ],
    "ts": "2026-12-05T17:47:58+00:00"
-  },
-  {
-   "title": "🔴 فارس | تمام مدارس و مراکز آموزشی لارستان در روز یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Ak",
-   "text": "🔴 فارس | تمام مدارس و مراکز آموزشی لارستان در روز یکشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34748",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:47:52+00:00"
-  },
-  {
-   "title": "مدارس کازرون فردا یکشنبه مجازی شد",
-   "text": "مدارس کازرون فردا یکشنبه مجازی شد\n\nکازرون- روابط عمومی فرمانداری ویژه شهرستان کازرون از غیرحضوری شدن فعالیت تمامی مدارس این شهرستان در روز یکشنبه ۱۵ آذرماه با هدف پیشگیری از گسترش بیماری‌های تنفسی خبر داد.",
-   "url": "https://www.mehrnews.com/news/7033492/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%A7%D8%B2%D8%B1%D9%88%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کازرون"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:44:52+00:00"
-  },
-  {
-   "title": "🔴 تمام مدارس و مراکز آموزشی شهرستان لارستان و شهرستان فسا از استان فارس در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "text": "🔴 تمام مدارس و مراکز آموزشی شهرستان لارستان و شهرستان فسا از استان فارس در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58583",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "فسا"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:44:35+00:00"
-  },
-  {
-   "title": "🔴 تمام مدارس و مراکز آموزشی شهرستان داراب در روز یکشنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akh",
-   "text": "🔴 تمام مدارس و مراکز آموزشی شهرستان داراب در روز یکشنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34746",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "داراب"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:42:31+00:00"
-  },
-  {
-   "title": "🔴 تمام مدارس و مراکز آموزشی شهرستان داراب در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "text": "🔴 تمام مدارس و مراکز آموزشی شهرستان داراب در روز یکشنبه غیرحضوری شد! 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58581",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "داراب"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-05T17:42:29+00:00"
   }
  ],
  "chart": [
@@ -2698,11 +2679,11 @@
   },
   {
    "date": "2026-12-05",
-   "count": 174
+   "count": 169
   },
   {
    "date": "2026-12-06",
-   "count": 16
+   "count": 20
   }
  ],
  "top": [
@@ -2715,27 +2696,27 @@
    "count": 33
   },
   {
+   "name": "کرمان",
+   "count": 17
+  },
+  {
    "name": "لرستان",
    "count": 16
-  },
-  {
-   "name": "کرمان",
-   "count": 15
-  },
-  {
-   "name": "خراسان رضوی",
-   "count": 14
   },
   {
    "name": "تهران",
    "count": 13
   },
   {
-   "name": "گیلان",
+   "name": "خراسان رضوی",
    "count": 13
   },
   {
-   "name": "مازندران",
+   "name": "همدان",
+   "count": 13
+  },
+  {
+   "name": "گیلان",
    "count": 12
   }
  ],
