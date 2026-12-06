@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:25:49.275425+03:30",
+ "updated": "2026-12-06T16:36:32.892351+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -244,10 +244,10 @@
    "name": "سمنان",
    "x": 6,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 3,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,141 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری  | آموزش در مدارس ۲ شهرستان بم و سیرجان در روز دوشنبه ۱۶ آذر ۱۴۰۵ به صورت غیرحضوری خواهد بود\n \n اولین چنلی که خب",
+   "text": "🔴 #فوری  | آموزش در مدارس ۲ شهرستان بم و سیرجان در روز دوشنبه ۱۶ آذر ۱۴۰۵ به صورت غیرحضوری خواهد بود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34907",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بم",
+    "سیرجان"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T13:04:53+00:00"
+  },
+  {
+   "title": "🔴 فوری کرمان | آموزش در مدارس ۲ شهرستان استان کرمان بم و سیرجان در روز دوشنبه ۱۶ آذر ۱۴۰۵ به صورت غیرحضوری خواهد بود\n\n 🔗",
+   "text": "🔴 فوری کرمان | آموزش در مدارس ۲ شهرستان استان کرمان بم و سیرجان در روز دوشنبه ۱۶ آذر ۱۴۰۵ به صورت غیرحضوری خواهد بود\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58630",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بم",
+    "سیرجان"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-06T13:02:46+00:00"
+  },
+  {
+   "title": "مدارس استان سمنان غیرحضوری شد؛ تعطیلی مدارس برای سومین روز پیاپی",
+   "text": "مدارس استان سمنان غیرحضوری شد؛ تعطیلی مدارس برای سومین روز پیاپی\n\nسمنان- در پی تداوم شیوع آنفلوآنزا، مدارس استان سمنان روز دوشنبه نیز غیرحضوری شد، تصمیمی که تعطیلی مدارس را به سه روز پیاپی رسانده است.",
+   "url": "https://www.mehrnews.com/news/7034351/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D9%BE%DB%8C%D8%A7%D9%BE%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-06T13:01:04+00:00"
+  },
+  {
+   "title": "🔴 #فووری | تمامی مدارس استان سمنان روز دوشنبه ۱۶ آذرماه ۱۴۰۵ به‌صورت حضوری و طبق روال عادی فعالیت آموزشی خواهند داشت.\n\n ",
+   "text": "🔴 #فووری | تمامی مدارس استان سمنان روز دوشنبه ۱۶ آذرماه ۱۴۰۵ به‌صورت حضوری و طبق روال عادی فعالیت آموزشی خواهند داشت.\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58629",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-06T12:59:27+00:00"
+  },
+  {
+   "title": "🔴 با توجه به تماس‌های شماری از دانش‌آموزان و اولیای گرامی، به اطلاع می‌رساند: \n\n 🔹 اطلاع‌رسانی درباره غیرحضوری‌شدن مدارس",
+   "text": "🔴 با توجه به تماس‌های شماری از دانش‌آموزان و اولیای گرامی، به اطلاع می‌رساند: \n\n 🔹 اطلاع‌رسانی درباره غیرحضوری‌شدن مدارس، صرفاً بر اساس نظر کارشناسی مراجع ذی‌ربط و از طریق اطلاعیه‌های رسمی انجام می‌شود. بنابراین، تا زمان",
+   "url": "https://t.me/Akhbare_madrs/34905",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-06T12:58:25+00:00"
+  },
   {
    "title": "مدارس اردبیل تا پایان هفته غیرحضوری شد",
    "text": "مدارس اردبیل تا پایان هفته غیرحضوری شد\n\nاردبیل- فعالیت آموزشی مدارس، کودکستان‌ها و آموزشگاه‌های استان اردبیل تا پایان هفته جاری به‌صورت غیرحضوری برگزار می‌شود؛ آموزش‌ها از شبکه شاد دنبال و مدیریت مصرف انرژی مدارس الزامی ",
@@ -2538,129 +2673,6 @@
     "east_azarbaijan"
    ],
    "ts": "2026-12-06T11:59:53+00:00"
-  },
-  {
-   "title": "فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد",
-   "text": "فعالیت تمامی مدارس هرمزگان تا پایان هفته غیرحضوری شد\n\nبندرعباس- مدیرکل مدیریت بحران استانداری هرمزگان گفت: فعالیت تمامی مدارس استان در همه مقاطع تحصیلی و نوبت‌های صبح و عصر تا پایان هفته به‌صورت غیرحضوری خواهد بود.",
-   "url": "https://www.mehrnews.com/news/7034378/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بندرعباس"
-   ],
-   "provinces": [
-    "هرمزگان"
-   ],
-   "province_keys": [
-    "hormozgan"
-   ],
-   "ts": "2026-12-06T11:57:33+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های لرستان در روزهای ۱۶ تا ۱۸ آذر غیرحضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های لرستان در روزهای ۱۶ تا ۱۸ آذر غیرحضوری شد\n\nخرم‌آباد- با مصوبه ستاد سلامت استان لرستان فعالیت آموزشی تمامی مدارس و دانشگاه‌های استان در روزهای دوشنبه، سه‌شنبه و چهارشنبه، ۱۶ تا ۱۸ آذرماه، به‌صور",
-   "url": "https://www.mehrnews.com/news/7034403/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B6-%D8%AA%D8%A7-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "خرم‌آباد"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-06T11:57:31+00:00"
-  },
-  {
-   "title": "🔴 کلیه مدارس استان یزد از دوشنبه به صورت حضوری ادامه فعالیت خواهند داد، دانشگاه یزد تا پایان هفته غیرحضوری است. \n\n اولین",
-   "text": "🔴 کلیه مدارس استان یزد از دوشنبه به صورت حضوری ادامه فعالیت خواهند داد، دانشگاه یزد تا پایان هفته غیرحضوری است. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34869",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-06T11:54:21+00:00"
-  },
-  {
-   "title": "🔴 تمامی دانشگاه یزد تا پایان هفته غیر حضوری است !\n\n 🔗 @MoallemanNews",
-   "text": "🔴 تمامی دانشگاه یزد تا پایان هفته غیر حضوری است !\n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58619",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-06T11:53:17+00:00"
-  },
-  {
-   "title": "🔴 استان البرز مقطع ابتدایی شما طبق اخباری که دستم هست تعطیلیه پیگیر متوسطه هستم\nخبر تکمیلی تعطیلی بزودی.... \n\n اولین چنل",
-   "text": "🔴 استان البرز مقطع ابتدایی شما طبق اخباری که دستم هست تعطیلیه پیگیر متوسطه هستم\nخبر تکمیلی تعطیلی بزودی.... \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34867",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-06T11:52:13+00:00"
   }
  ],
  "chart": [
@@ -2782,7 +2794,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 196
+   "count": 195
   }
  ],
  "top": [
@@ -2791,16 +2803,16 @@
    "count": 22
   },
   {
+   "name": "خوزستان",
+   "count": 13
+  },
+  {
    "name": "یزد",
-   "count": 14
+   "count": 13
   },
   {
    "name": "خراسان رضوی",
-   "count": 13
-  },
-  {
-   "name": "خوزستان",
-   "count": 13
+   "count": 12
   },
   {
    "name": "البرز",
@@ -2811,16 +2823,16 @@
    "count": 11
   },
   {
-   "name": "گیلان",
+   "name": "کرمان",
    "count": 10
   },
   {
-   "name": "زنجان",
-   "count": 9
+   "name": "گیلان",
+   "count": 10
   }
  ],
  "stats": {
-  "closed": 29,
+  "closed": 30,
   "warning": 0,
   "total_news": 200
  }
