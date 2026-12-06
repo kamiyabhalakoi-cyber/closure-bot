@@ -361,9 +361,10 @@ class SupabaseRestWriter:
         import httpx
         if self._client is None:
             self._client = httpx.AsyncClient(timeout=10)
+        # Supabase's modern sb_secret_* keys are not JWTs: send either key type
+        # only as apikey. A Bearer header with an sb_secret_* key causes Invalid JWT.
         headers = {
             "apikey": self.key,
-            "Authorization": f"Bearer {self.key}",
             "Content-Type": "application/json",
             "Prefer": prefer,
         }

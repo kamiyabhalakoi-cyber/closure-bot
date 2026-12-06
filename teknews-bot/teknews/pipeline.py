@@ -88,7 +88,9 @@ async def main():
     database_url = os.environ.get("DATABASE_URL", "").strip()
     db_transport = os.environ.get("DB_TRANSPORT", "postgres").strip().lower()
     supabase_url = os.environ.get("SUPABASE_URL", "").strip()
-    supabase_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip()
+    # Prefer the modern sb_secret_ key; retain the legacy JWT name during migration.
+    supabase_key = (os.environ.get("SUPABASE_SECRET_KEY", "").strip()
+                    or os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "").strip())
     if database_url and db_transport != "rest":
         engine = make_engine(database_url)
         await init_db(engine)

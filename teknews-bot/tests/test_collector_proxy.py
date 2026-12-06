@@ -117,3 +117,34 @@ def test_safe_exception_does_not_log_api_query_secret():
     assert "newsdata.io" in summary
     assert "provider-secret" not in summary
     assert "apikey" not in summary
+
+
+def test_supabase_rest_writer_sends_secret_as_apikey_only(monkeypatch):
+    from teknews.infra import SupabaseRestWriter
+
+    captured = {}
+
+    class FakeResponse:
+        def raise_for_status(self):
+            return None
+
+    class FakeClient:
+        def __init__(self, timeout):
+            captured["timeout"] = timeout
+
+        async def request(self, method, url, **kwargs):
+            captured["method"] = method
+            captured["url"] = url
+            captured["headers"] = kwargs["headers"]
+            return FakeResponse()
+
+    monkeypatch.setattr(httpx, "AsyncClient", FakeClient)
+
+    async def run():
+        writer = SupabaseRestWriter("https://project.supabase.co", "sb_secret_test")
+        await writer._request("GET", "news")
+
+    asyncio.run(run())
+    assert captured["method"] == "GET"
+    assert captured["headers"]["apikey"] == "sb_secret_test"
+    assert "Authorization" not in captured["headers"]
