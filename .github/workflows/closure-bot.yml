@@ -63,3 +63,24 @@ jobs:
           git add docs/data.json
           git diff --cached --quiet || git commit -m "chore: miniapp data refresh [skip ci]"
           git push origin HEAD:main || true
+
+  # 🕘 Profile clock: use GitHub-hosted egress for Telegram MTProto.
+  name-clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Telethon
+        run: pip install telethon
+
+      - name: Update profile name every minute
+        env:
+          TG_USER_SESSION: ${{ secrets.TG_USER_SESSION }}
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+        run: python scripts/tg_name_clock.py --duration 240
