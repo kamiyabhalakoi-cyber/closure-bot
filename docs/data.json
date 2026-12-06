@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:29:47.137798+03:30",
+ "updated": "2026-12-06T12:40:43.212222+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 12,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 34,
+   "count": 35,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,140 @@
   }
  },
  "news": [
+  {
+   "title": "غیرحضوری شدن مدارس خوزستان تا پایان هفته",
+   "text": "غیرحضوری شدن مدارس خوزستان تا پایان هفته\n\nمعاون سیاسی و اجتماعی استانداری خوزستان گفت: به‌منظور پیشگیری از شیوع بیماری آنفلوآنزا، تمامی مدارس استان خوزستان تا پایان هفته، ۱۹ آذر ماه، به‌صورت غیرحضوری فعالیت خواهند کرد.",
+   "url": "https://www.yjc.ir/fa/news/9155957/غیرحضوری-شدن-مدارس-خوزستان-تا-پایان-هفته",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "۱۹ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-06T09:10:34+00:00"
+  },
+  {
+   "title": "🔴 فووووری گیلان | فعالیت \n مدارس ابتدایی و استثنایی و مهدهای کودک گیلان، فردا ۱۶ آذر ۱۴۰۵ غیر حضوری شد.\n\n اولین چنلی که ",
+   "text": "🔴 فووووری گیلان | فعالیت \n مدارس ابتدایی و استثنایی و مهدهای کودک گیلان، فردا ۱۶ آذر ۱۴۰۵ غیر حضوری شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34810",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "۱۶ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-06T09:10:02+00:00"
+  },
+  {
+   "title": "«غیبت» دانش‌آموزان بیمار در ایام امتحانات موجه است/ شرط مجازی شدن کلاسهای درس",
+   "text": "«غیبت» دانش‌آموزان بیمار در ایام امتحانات موجه است/ شرط مجازی شدن کلاسهای درس\n\nوزیر آموزش‌وپرورش با اشاره به دستورالعمل مدیریت بیماری‌های واگیردار در مدارس گفت: در صورتی که غیبت دانش‌آموزان یک کلاس به ۲۰ درصد برسد، مدیر ",
+   "url": "https://www.isna.ir/news/1405091510334/%D8%BA%DB%8C%D8%A8%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%A7%D9%85-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%88%D8%AC%D9%87-%D8%A7%D8%B3%D8%AA-%D8%B4%D8%B1%D8%B7-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-06T09:08:16+00:00"
+  },
+  {
+   "title": "بچه های تهران، گیلان، اصفهان، فارس، ایلام، کرمان، چهارمحال و خراسان جنوبی \n\nمدرسه خوش گذشت؟\n\n اولین چنلی که خبر تعطیلی ر",
+   "text": "بچه های تهران، گیلان، اصفهان، فارس، ایلام، کرمان، چهارمحال و خراسان جنوبی \n\nمدرسه خوش گذشت؟\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/34809",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری",
+    "فارس",
+    "گیلان",
+    "ایلام",
+    "اصفهان",
+    "کرمان",
+    "خراسان جنوبی",
+    "تهران"
+   ],
+   "province_keys": [
+    "chaharmahal",
+    "fars",
+    "gilan",
+    "ilam",
+    "isfahan",
+    "kerman",
+    "khorasan_south",
+    "tehran"
+   ],
+   "ts": "2026-12-06T09:05:53+00:00"
+  },
+  {
+   "title": "🔴 #فوری گیلان | فعالیت غیرحضوری مدارس ابتدایی و استثنایی و مهدهای کودک گیلان، فردا ۱۶ آذر ۱۴۰۵\n \n 🔹 اداره کل آموزش و پرو",
+   "text": "🔴 #فوری گیلان | فعالیت غیرحضوری مدارس ابتدایی و استثنایی و مهدهای کودک گیلان، فردا ۱۶ آذر ۱۴۰۵\n \n 🔹 اداره کل آموزش و پرورش گیلان اعلام کرد: همه مهد‌های کودک، مدارس ابتدایی و استثنایی، فردا ۱۶ آذر تعطیل است و آموزش در بست",
+   "url": "https://t.me/moallemannews/58598",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "۱۶ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-06T09:03:45+00:00"
+  },
   {
    "title": "موارد مثبت آنفلوآنزا در مشهد از ۳۶ درصد فراتر رفت/ضرورت تداوم تعطیلی مدارس",
    "text": "موارد مثبت آنفلوآنزا در مشهد از ۳۶ درصد فراتر رفت/ضرورت تداوم تعطیلی مدارس\n\nرئیس سازمان نظام پزشکی مشهد با اشاره به افزایش قابل توجه موارد ابتلا به آنفلوآنزا در این شهر گفت: میزان تست‌های مثبت آنفلوآنزا از حدود سه درصد د",
@@ -2426,108 +2560,6 @@
     "bushehr"
    ],
    "ts": "2026-12-06T06:21:01+00:00"
-  },
-  {
-   "title": "🔴 وضعیت بوشهر به حدی خرابه که یه خبرایی هست که شاید بخوان تا آخر هفته تعطیل کنن؛ فعلا چیزی قطعی نیست !\n\n 🔹 استانداری جلس",
-   "text": "🔴 وضعیت بوشهر به حدی خرابه که یه خبرایی هست که شاید بخوان تا آخر هفته تعطیل کنن؛ فعلا چیزی قطعی نیست !\n\n 🔹 استانداری جلسه داره\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34779",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "آخر هفته"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-06T06:17:55+00:00"
-  },
-  {
-   "title": "⭕️ استاندار تهران از عدم تصمیم‌گیری برای مجازی شدن دانشگاه‌ها خبر داد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Ak",
-   "text": "⭕️ استاندار تهران از عدم تصمیم‌گیری برای مجازی شدن دانشگاه‌ها خبر داد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34778",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T06:17:54+00:00"
-  },
-  {
-   "title": "🔴 امروز اکثر استان‌های کشور جلسه‌ای در خصوص نحوه فعالیت مدارس و دانشگاه‌ها تا پایان هفته تشکیل خواهند داد، نتیجه نهایی ه",
-   "text": "🔴 امروز اکثر استان‌های کشور جلسه‌ای در خصوص نحوه فعالیت مدارس و دانشگاه‌ها تا پایان هفته تشکیل خواهند داد، نتیجه نهایی هر استان رو قرار میدیم براتون!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
-   "url": "https://t.me/Akhbare_madrs/34777",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:15:48+00:00"
-  },
-  {
-   "title": "🔴 طبق چیزی که شنیدم اکثر استان ها جلسه برگزار کردن که تا پایان هفته مدارس و دانشگاه ها تعطیل بشه. \n\n اولین چنلی که خبر ت",
-   "text": "🔴 طبق چیزی که شنیدم اکثر استان ها جلسه برگزار کردن که تا پایان هفته مدارس و دانشگاه ها تعطیل بشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/34776",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:15:47+00:00"
-  },
-  {
-   "title": "🔴 بهبود معیشت معلمان؛ مهم‌ترین اولویت بودجه‌ای وزارتخانه \n\n 👤 علیرضا کاظمی وزیر آموزش‌ و پرورش:\n\n 🔹 سه راهبرد اصلی وزارت",
-   "text": "🔴 بهبود معیشت معلمان؛ مهم‌ترین اولویت بودجه‌ای وزارتخانه \n\n 👤 علیرضا کاظمی وزیر آموزش‌ و پرورش:\n\n 🔹 سه راهبرد اصلی وزارتخانه در بودجه سال آینده شامل جلوگیری از کاهش اعتبارات فعلی، افزایش سهم آموزش‌ و پرورش از بودجه عمومی",
-   "url": "https://t.me/Akhbare_madrs/34774",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T06:15:45+00:00"
   }
  ],
  "chart": [
@@ -2645,45 +2677,45 @@
   },
   {
    "date": "2026-12-05",
-   "count": 138
+   "count": 133
   },
   {
    "date": "2026-12-06",
-   "count": 54
+   "count": 59
   }
  ],
  "top": [
   {
    "name": "فارس",
-   "count": 34
+   "count": 35
   },
   {
    "name": "اصفهان",
-   "count": 28
+   "count": 29
   },
   {
    "name": "کرمان",
-   "count": 15
-  },
-  {
-   "name": "لرستان",
-   "count": 13
+   "count": 16
   },
   {
    "name": "تهران",
    "count": 12
   },
   {
-   "name": "خوزستان",
+   "name": "لرستان",
    "count": 12
   },
   {
    "name": "خراسان رضوی",
-   "count": 11
+   "count": 10
   },
   {
-   "name": "همدان",
-   "count": 11
+   "name": "خوزستان",
+   "count": 10
+  },
+  {
+   "name": "گیلان",
+   "count": 10
   }
  ],
  "stats": {
