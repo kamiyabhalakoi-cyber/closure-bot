@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:31:40.364395+03:30",
+ "updated": "2026-12-07T11:42:27.685224+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,48 @@
   }
  },
  "news": [
+  {
+   "title": "دومینوی تعطیلی مدارس",
+   "text": "دومینوی تعطیلی مدارس\n\nگسترش آنفلوآنزا آموزش حضوری مدارس را در تمام یا بخشی از ۲۰ استان کشور متوقف کرد.",
+   "url": "https://www.hamshahrionline.ir/photo/1092452/%D8%AF%D9%88%D9%85%DB%8C%D9%86%D9%88%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T08:07:52+00:00"
+  },
+  {
+   "title": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروری است",
+   "text": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروری است\n\nمعاون بهداشتی دانشگاه علوم پزشکی قم با اشاره به ادامه فعالیت مدارس متوسطه اول و دوم، بر ضرورت رعایت جدی دستورالعمل‌های بهداشتی، استفاد",
+   "url": "https://www.isna.ir/news/1405091611082/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%D8%AA%D9%88%D8%B5%DB%8C%D9%87-%D9%87%D8%A7%DB%8C",
+   "source": "ایسنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "middle"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-07T08:02:23+00:00"
+  },
   {
    "title": "🔴 تصمیم‌گیری برای غیرحضوری شدن مدارس بر اساس آمار و ارزیابی روزانه است \n\nسخنگوی وزارت آموزش‌وپرورش اعلام کرد تصمیم‌گیری ",
    "text": "🔴 تصمیم‌گیری برای غیرحضوری شدن مدارس بر اساس آمار و ارزیابی روزانه است \n\nسخنگوی وزارت آموزش‌وپرورش اعلام کرد تصمیم‌گیری درباره غیرحضوری شدن مدارس در هر منطقه بر اساس آمار و ارزیابی‌های روزانه انجام می‌شود و ممکن است یک ر",
@@ -2528,56 +2570,6 @@
     "isfahan"
    ],
    "ts": "2026-12-06T18:24:31+00:00"
-  },
-  {
-   "title": "مدارس استان اصفهان ۱۶ و ۱۷ آذر غیرحضوری است",
-   "text": "مدارس استان اصفهان ۱۶ و ۱۷ آذر غیرحضوری است\n\nفعالیت مدارس تمام مقاطع تحصیلی استان اصفهان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذر ماه غیرحضوری شد.",
-   "url": "https://www.isna.ir/news/1405091510764/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B1%DB%B6-%D9%88%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-06T18:24:25+00:00"
-  },
-  {
-   "title": "مدارس شهر تهران فردا دایر است",
-   "text": "مدارس شهر تهران فردا دایر است\n\nتهران - ایرنا - روابط عمومی اداره کل آموزش و پرورش شهر تهران اعلام کرد که فردا تمامی مدارس شهر تهران به صورت حضوری، فعال است.",
-   "url": "https://www.irna.ir/news/86342818/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D8%A7%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA",
-   "source": "ایرنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T18:22:09+00:00"
   }
  ],
  "chart": [
@@ -2695,11 +2687,11 @@
   },
   {
    "date": "2026-12-06",
-   "count": 168
+   "count": 166
   },
   {
    "date": "2026-12-07",
-   "count": 24
+   "count": 25
   }
  ],
  "top": [
@@ -2716,12 +2708,12 @@
    "count": 21
   },
   {
-   "name": "البرز",
+   "name": "کهگیلویه و بویراحمد",
    "count": 15
   },
   {
-   "name": "کهگیلویه و بویراحمد",
-   "count": 15
+   "name": "البرز",
+   "count": 14
   },
   {
    "name": "آذربایجان غربی",
