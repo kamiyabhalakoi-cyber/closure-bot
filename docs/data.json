@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:47:12.000686+03:30",
+ "updated": "2026-12-07T15:58:15.748309+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,78 @@
   }
  },
  "news": [
+  {
+   "title": "⭕️ خانواده ایرانی وقتی منت بزرگ‌ کردنت رو روی سرت میذاره خیلی بامزه میشه. چکار کنم عزیزم؟ دستت درد نکنه که ابتدایی‌ترین ",
+   "text": "⭕️ خانواده ایرانی وقتی منت بزرگ‌ کردنت رو روی سرت میذاره خیلی بامزه میشه. چکار کنم عزیزم؟ دستت درد نکنه که ابتدایی‌ترین وظایف والدین بودنت رو انجام دادی \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخب",
+   "url": "https://t.me/Akhbare_madrs/35074",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T12:20:52+00:00"
+  },
+  {
+   "title": "دانشگاه‌های آذربایجان‌غربی تا پایان هفته غیرحضوری شد",
+   "text": "دانشگاه‌های آذربایجان‌غربی تا پایان هفته غیرحضوری شد\n\nبا تصمیم کمیته برنامه‌ریزی سلامت و بهداشت آذربایجان‌غربی، در راستای قطع زنجیره شیوع بیماری آنفلوانزا دانشگاههای آذربایجان غربی از فردا (سه شنبه ۱۷آذر) تا پایان هفته غ",
+   "url": "https://www.yjc.ir/fa/news/9156419/دانشگاه‌های-آذربایجان‌غربی-تا-پایان-هفته-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-07T12:20:06+00:00"
+  },
+  {
+   "title": "🔴 #فوری تمامی مدارس شهرستان سیرجان استان کرمان فردا در تمامی مقاطع تحصیلی غیرحضوری اعلام شد ! \n\n اولین چنلی که خبر تعطیل",
+   "text": "🔴 #فوری تمامی مدارس شهرستان سیرجان استان کرمان فردا در تمامی مقاطع تحصیلی غیرحضوری اعلام شد ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35073",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیرجان"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-07T12:19:49+00:00"
+  },
   {
    "title": "🔴 مدارس سیرجان سه شنبه ۱۷ آذرماه غیر حضوری شد! \n\n 🔗 @MoallemanNews",
    "text": "🔴 مدارس سیرجان سه شنبه ۱۷ آذرماه غیر حضوری شد! \n\n 🔗 @MoallemanNews",
@@ -2555,66 +2627,6 @@
     "qom"
    ],
    "ts": "2026-12-07T08:13:07+00:00"
-  },
-  {
-   "title": "دومینوی تعطیلی مدارس",
-   "text": "دومینوی تعطیلی مدارس\n\nگسترش آنفلوآنزا آموزش حضوری مدارس را در تمام یا بخشی از ۲۰ استان کشور متوقف کرد.",
-   "url": "https://www.hamshahrionline.ir/photo/1092452/%D8%AF%D9%88%D9%85%DB%8C%D9%86%D9%88%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T08:07:52+00:00"
-  },
-  {
-   "title": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروری است",
-   "text": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروری است\n\nمعاون بهداشتی دانشگاه علوم پزشکی قم با اشاره به ادامه فعالیت مدارس متوسطه اول و دوم، بر ضرورت رعایت جدی دستورالعمل‌های بهداشتی، استفاد",
-   "url": "https://www.isna.ir/news/1405091611082/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%D8%AA%D9%88%D8%B5%DB%8C%D9%87-%D9%87%D8%A7%DB%8C",
-   "source": "ایسنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "middle"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-07T08:02:23+00:00"
-  },
-  {
-   "title": "🔴 تصمیم‌گیری برای غیرحضوری شدن مدارس بر اساس آمار و ارزیابی روزانه است \n\nسخنگوی وزارت آموزش‌وپرورش اعلام کرد تصمیم‌گیری ",
-   "text": "🔴 تصمیم‌گیری برای غیرحضوری شدن مدارس بر اساس آمار و ارزیابی روزانه است \n\nسخنگوی وزارت آموزش‌وپرورش اعلام کرد تصمیم‌گیری درباره غیرحضوری شدن مدارس در هر منطقه بر اساس آمار و ارزیابی‌های روزانه انجام می‌شود و ممکن است یک ر",
-   "url": "https://t.me/Akhbare_madrs/35038",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T07:55:40+00:00"
   }
  ],
  "chart": [
@@ -2732,11 +2744,11 @@
   },
   {
    "date": "2026-12-06",
-   "count": 122
+   "count": 119
   },
   {
    "date": "2026-12-07",
-   "count": 70
+   "count": 73
   }
  ],
  "top": [
@@ -2754,7 +2766,7 @@
   },
   {
    "name": "آذربایجان غربی",
-   "count": 14
+   "count": 15
   },
   {
    "name": "کرمانشاه",
