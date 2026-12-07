@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:19:39.635751+03:30",
+ "updated": "2026-12-07T15:30:41.647313+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 37,
+   "count": 38,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,10 +58,10 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1134,23 +1134,23 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 2.4,
+   "precip": 2.0,
+   "tmin": 2.0,
    "pm25": 89
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.7,
-   "tmin": 3.8,
+   "precip": 3.5,
+   "tmin": 3.6,
    "pm25": 50
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.8,
+   "precip": 1.1,
    "tmin": -2.1,
    "pm25": 8
   },
@@ -1158,7 +1158,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.1,
-   "precip": 1.0,
+   "precip": 1.3,
    "tmin": -2.0,
    "pm25": 5
   },
@@ -1166,7 +1166,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
+   "precip": 0.1,
    "tmin": -0.9,
    "pm25": 11
   },
@@ -1175,14 +1175,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.8,
+   "tmin": 2.9,
    "pm25": 48
   },
   "ilam": {
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.1,
-   "precip": 10.9,
+   "precip": 11.0,
    "tmin": -1.8,
    "pm25": 26
   },
@@ -1190,7 +1190,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.6,
    "tmin": 18.1,
    "pm25": 55
   },
@@ -1207,15 +1207,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.8,
+   "tmin": 3.6,
    "pm25": 72
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 6.8,
+   "precip": 0.0,
+   "tmin": 6.1,
    "pm25": 23
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.8,
+   "tmin": 1.9,
    "pm25": 14
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 12.0,
+   "tmin": 11.7,
    "pm25": 78
   },
   "zanjan": {
@@ -1255,38 +1255,38 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 15.0,
+   "tmin": 14.5,
    "pm25": 35
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.6,
-   "tmin": 6.8,
+   "precip": 0.4,
+   "tmin": 6.6,
    "pm25": 56
   },
   "qazvin": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.8,
-   "tmin": 2.0,
+   "precip": 5.0,
+   "tmin": 1.6,
    "pm25": 18
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 4.9,
+   "precip": 0.0,
+   "tmin": 4.7,
    "pm25": 41
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.8,
-   "precip": 5.5,
+   "precip": 5.3,
    "tmin": -0.8,
    "pm25": 12
   },
@@ -1302,7 +1302,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.3,
+   "precip": 1.1,
    "tmin": -0.3,
    "pm25": 14
   },
@@ -1310,8 +1310,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 3.6,
+   "precip": 0.4,
+   "tmin": 3.1,
    "pm25": 27
   },
   "golestan": {
@@ -1319,22 +1319,22 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.6,
+   "tmin": 7.1,
    "pm25": 20
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.6,
-   "tmin": 5.3,
+   "precip": 4.2,
+   "tmin": 5.1,
    "pm25": 18
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.6,
+   "precip": 2.5,
    "tmin": 3.3,
    "pm25": 31
   },
@@ -1351,23 +1351,23 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.1,
+   "tmin": 1.0,
    "pm25": 18
   },
   "hormozgan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 22.0,
+   "precip": 0.9,
+   "tmin": 21.9,
    "pm25": 67
   },
   "hamedan": {
    "risk": "medium",
    "reason": "باد شدید / گردوخاک",
    "snow": 0.8,
-   "precip": 3.2,
-   "tmin": -0.9,
+   "precip": 3.7,
+   "tmin": -1.4,
    "pm25": 17
   },
   "yazd": {
@@ -1375,11 +1375,66 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.6,
+   "tmin": 5.3,
    "pm25": 22
   }
  },
  "news": [
+  {
+   "title": "🔴 تعطیلی های شهرستان های استان تهران برای سه شنبه ۱۷ آذر ماه \n\n-کلیه مدارس ناحیه ۱ و ۲ شهرری فردا تعطیل است.\n\n-کلیه مدار",
+   "text": "🔴 تعطیلی های شهرستان های استان تهران برای سه شنبه ۱۷ آذر ماه \n\n-کلیه مدارس ناحیه ۱ و ۲ شهرری فردا تعطیل است.\n\n-کلیه مدارس شهرستان بهارستان فردا تعطیل است.\n\n-برای تعطیلی مناطق ۲۲گانه شهر تهران هنوز تصمیمی گرفته نشده است.\n",
+   "url": "https://t.me/Akhbare_madrs/35070",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری",
+    "بهارستان"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T12:00:01+00:00"
+  },
+  {
+   "title": "دانشگاه‌های آذربایجان‌غربی تا پایان هفته غیرحضوری شد\n\n 🔸 با توجه به گزارش دانشگاه علوم پزشکی و تصمیم کمیته برنامه‌ریزی س",
+   "text": "دانشگاه‌های آذربایجان‌غربی تا پایان هفته غیرحضوری شد\n\n 🔸 با توجه به گزارش دانشگاه علوم پزشکی و تصمیم کمیته برنامه‌ریزی سلامت و بهداشت آذربایجان‌غربی، در راستای قطع زنجیره شیوع بیماری آنفلوانزا، از روز سه‌شنبه ۱۷ آذرماه ت",
+   "url": "https://t.me/moallemannews/58689",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "۱۷ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-07T11:50:32+00:00"
+  },
   {
    "title": "آنفلوآنزا در اوج؛ این اشتباه زنجیره انتقال را طولانی می‌کند | تعطیلی مدارس به‌تنهایی موج بیماری را مهار نمی‌کند",
    "text": "آنفلوآنزا در اوج؛ این اشتباه زنجیره انتقال را طولانی می‌کند | تعطیلی مدارس به‌تنهایی موج بیماری را مهار نمی‌کند\n\nعضو هیأت علمی دانشگاه علوم پزشکی تهران، با اشاره به قرار داشتن کشور در پیک آنفلوآنزا تأکید کرد رعایت اصول پ",
@@ -2525,48 +2580,6 @@
     "khorasan_south"
    ],
    "ts": "2026-12-07T07:11:04+00:00"
-  },
-  {
-   "title": "‌آنفلوآنزا در چهارمحال و بختیاری به مرز اضطرار رسید",
-   "text": "‌آنفلوآنزا در چهارمحال و بختیاری به مرز اضطرار رسید\n\nشیوع آنفلوآنزا در چهارمحال و بختیاری با روندی افزایشی همراه شده و شرایط نگران‌کننده‌ای را در استان رقم زده است، درحالیکه دانش‌آموزان بخش عمده مبتلایان را تشکیل می‌دهند",
-   "url": "https://www.isna.ir/news/1405091611006/%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D9%85%D8%B1%D8%B2-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "چهارمحال"
-   ],
-   "provinces": [
-    "چهارمحال و بختیاری"
-   ],
-   "province_keys": [
-    "chaharmahal"
-   ],
-   "ts": "2026-12-07T07:10:58+00:00"
-  },
-  {
-   "title": "🔴 شیوع آنفلوانزا در کشور از آستانه هشدار بالا عبور کرد! \n\n 👤 اطلاعیه وزارت بهداشت:\n 🔹 ۴۴.۸ درصد نمونه‌های بررسی‌شده از ن",
-   "text": "🔴 شیوع آنفلوانزا در کشور از آستانه هشدار بالا عبور کرد! \n\n 👤 اطلاعیه وزارت بهداشت:\n 🔹 ۴۴.۸ درصد نمونه‌های بررسی‌شده از نظر آنفلوانزا مثبت بوده‌اند؛ نه ۴۴ درصد جمعیت کشور.\n 🔹 کودکان و نوجوانان سهم قابل‌توجهی از مبتلایان ر",
-   "url": "https://t.me/Akhbare_madrs/35035",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T07:09:36+00:00"
   }
  ],
  "chart": [
@@ -2684,17 +2697,17 @@
   },
   {
    "date": "2026-12-06",
-   "count": 130
+   "count": 128
   },
   {
    "date": "2026-12-07",
-   "count": 62
+   "count": 64
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 37
+   "count": 38
   },
   {
    "name": "فارس",
@@ -2706,7 +2719,7 @@
   },
   {
    "name": "آذربایجان غربی",
-   "count": 11
+   "count": 12
   },
   {
    "name": "کرمانشاه",
@@ -2722,7 +2735,7 @@
   },
   {
    "name": "البرز",
-   "count": 9
+   "count": 8
   }
  ],
  "stats": {
