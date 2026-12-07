@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:05:43.662743+03:30",
+ "updated": "2026-12-07T10:16:33.205758+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,62 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 روابط عمومی آموزش‌وپرورش کهگیلویه و بویراحمد : فعالیت‌های آموزشی تمامی مدارس استان در همه دوره‌های تحصیلی در روزهای سه",
+   "text": "🔴 روابط عمومی آموزش‌وپرورش کهگیلویه و بویراحمد : فعالیت‌های آموزشی تمامی مدارس استان در همه دوره‌های تحصیلی در روزهای سه‌شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه به صورت حضوری و طبق روال معمول جریان دارد. \n\n اولین چنلی که خبر تعطی",
+   "url": "https://t.me/Akhbare_madrs/35032",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد",
+    "دوره"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد",
+    "لرستان"
+   ],
+   "province_keys": [
+    "kohgiluyeh",
+    "lorestan"
+   ],
+   "ts": "2026-12-07T06:45:53+00:00"
+  },
+  {
+   "title": "یک فعال گردشگری: بازار گردشگری کرمانشاه هر روز کوچک‌تر می‌شود",
+   "text": "یک فعال گردشگری: بازار گردشگری کرمانشاه هر روز کوچک‌تر می‌شود\n\nیک فعال گردشگری با انتقاد از تعطیلی و محدودیت دسترسی به برخی جاذبه‌های تاریخی و طبیعی استان کرمانشاه، گفت: بازار گردشگری کرمانشاه هر روز کوچک‌تر می‌شود و به ",
+   "url": "https://www.isna.ir/news/1405091610970/%DB%8C%DA%A9-%D9%81%D8%B9%D8%A7%D9%84-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D9%87%D8%B1-%D8%B1%D9%88%D8%B2-%DA%A9%D9%88%DA%86%DA%A9-%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-07T06:38:43+00:00"
+  },
   {
    "title": "🔴 اطلاعیه وزارت بهداشت درباره تداوم روند افزایشی گردش ویروس آنفلوانزا در کشور | احتمال تمدید تعطیلی مدارس برای هفته آیند",
    "text": "🔴 اطلاعیه وزارت بهداشت درباره تداوم روند افزایشی گردش ویروس آنفلوانزا در کشور | احتمال تمدید تعطیلی مدارس برای هفته آینده \n\n اطلاعیه شماره یک وزارت بهداشت: \n 🔹 روند گردش ویروس آنفلوانزا طی هفته‌های اخیر افزایشی بوده و از",
@@ -2569,54 +2625,6 @@
     "tehran"
    ],
    "ts": "2026-12-06T17:54:25+00:00"
-  },
-  {
-   "title": "🔴 درمورد دانشگاه های اصفهان صحبتی نشده و تا الان حضوری اعلام شده! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbar",
-   "text": "🔴 درمورد دانشگاه های اصفهان صحبتی نشده و تا الان حضوری اعلام شده! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35005",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-06T17:52:48+00:00"
-  },
-  {
-   "title": "🔴 فوری و مهم | غیرحضوری شدن فعالیت مدارس تمامی مقاطع تحصیلی استان اصفهان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه 🔹 ادا",
-   "text": "🔴 فوری و مهم | غیرحضوری شدن فعالیت مدارس تمامی مقاطع تحصیلی استان اصفهان در روزهای دوشنبه و سه‌شنبه ۱۶ و ۱۷ آذرماه 🔹 ادارۀ اطلاع‌رسانی و روابط عمومی اداره‌کل آموزش‌وپرورش استان اصفهان: بنابر گزارش دانشگاه علوم پزشکی اصفه",
-   "url": "https://t.me/Akhbare_madrs/35003",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-06T17:52:47+00:00"
   }
  ],
  "chart": [
@@ -2734,11 +2742,11 @@
   },
   {
    "date": "2026-12-06",
-   "count": 179
+   "count": 177
   },
   {
    "date": "2026-12-07",
-   "count": 13
+   "count": 15
   }
  ],
  "top": [
@@ -2748,7 +2756,7 @@
   },
   {
    "name": "اصفهان",
-   "count": 26
+   "count": 25
   },
   {
    "name": "فارس",
@@ -2760,7 +2768,7 @@
   },
   {
    "name": "کهگیلویه و بویراحمد",
-   "count": 15
+   "count": 16
   },
   {
    "name": "آذربایجان غربی",
@@ -2768,11 +2776,11 @@
   },
   {
    "name": "کرمانشاه",
-   "count": 10
+   "count": 11
   },
   {
-   "name": "لرستان",
-   "count": 10
+   "name": "بوشهر",
+   "count": 9
   }
  ],
  "stats": {
