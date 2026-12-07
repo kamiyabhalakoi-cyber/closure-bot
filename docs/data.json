@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:52:01.885706+03:30",
+ "updated": "2026-12-07T14:02:46.652434+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 35,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -116,8 +116,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -490,8 +490,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "باد شدید / گردوخاک"
    }
   },
   {
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 21,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,130 +1132,377 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.3,
+   "tmin": 2.4,
+   "pm25": 89
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 5.7,
+   "tmin": 3.8,
+   "pm25": 50
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.8,
+   "tmin": -2.1,
+   "pm25": 8
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.1,
+   "precip": 1.0,
+   "tmin": -2.0,
+   "pm25": 5
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": -0.9,
+   "pm25": 11
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.8,
+   "pm25": 48
   },
   "ilam": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 0.1,
+   "precip": 10.9,
+   "tmin": -1.8,
+   "pm25": 26
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.1,
+   "tmin": 18.1,
+   "pm25": 55
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.7,
+   "pm25": 13
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.8,
+   "pm25": 72
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.1,
+   "tmin": 6.8,
+   "pm25": 23
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.8,
+   "pm25": 14
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 12.0,
+   "pm25": 78
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.6,
+   "precip": 1.9,
+   "tmin": -1.4,
+   "pm25": 8
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.4,
+   "pm25": 12
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 15.0,
+   "pm25": 35
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.6,
+   "tmin": 6.8,
+   "pm25": 56
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 4.8,
+   "tmin": 2.0,
+   "pm25": 18
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": 4.9,
+   "pm25": 41
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.8,
+   "precip": 5.5,
+   "tmin": -0.8,
+   "pm25": 12
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.5,
+   "tmin": 7.1,
+   "pm25": 22
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.3,
+   "tmin": -0.3,
+   "pm25": 14
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": 3.6,
+   "pm25": 27
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.6,
+   "pm25": 20
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 4.6,
+   "tmin": 5.3,
+   "pm25": 18
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.6,
+   "tmin": 3.3,
+   "pm25": 31
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.9,
+   "pm25": 16
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.1,
+   "pm25": 18
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.3,
+   "tmin": 22.0,
+   "pm25": 67
   },
   "hamedan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "باد شدید / گردوخاک",
+   "snow": 0.8,
+   "precip": 3.2,
+   "tmin": -0.9,
+   "pm25": 17
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.6,
+   "pm25": 22
   }
  },
  "news": [
+  {
+   "title": "🔴 تصمیم‌گیری درباره تعطیلی مدارس بر اساس آمار روزانه ابتلا به آنفلوانزا \n\n 🔹 سخنگوی وزارت آموزش‌وپرورش با تأکید بر اولوی",
+   "text": "🔴 تصمیم‌گیری درباره تعطیلی مدارس بر اساس آمار روزانه ابتلا به آنفلوانزا \n\n 🔹 سخنگوی وزارت آموزش‌وپرورش با تأکید بر اولویت سلامت دانش‌آموزان اعلام کرد: وضعیت شیوع آنفلوانزا در مدارس به‌طور مستمر رصد می‌شود و تصمیم‌گیری در",
+   "url": "https://t.me/Akhbare_madrs/35059",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T10:32:08+00:00"
+  },
+  {
+   "title": "🔴 #فوررری | مدارس قم فردا تعطیل نیست \n\n بر اساس پیگیری‌ها، امروز تا این لحظه هیچ پیشنهادی برای تعطیلی مدارس از سوی مرکز ",
+   "text": "🔴 #فوررری | مدارس قم فردا تعطیل نیست \n\n بر اساس پیگیری‌ها، امروز تا این لحظه هیچ پیشنهادی برای تعطیلی مدارس از سوی مرکز بهداشت داده نشده و آمار ابتلا به آنفلوانزا هم به زیر ۲۰ درصد رسیده است.\n\n فردا تمامی مدارس استان به ",
+   "url": "https://t.me/Akhbare_madrs/35058",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-07T10:31:05+00:00"
+  },
+  {
+   "title": "🔴 # فوری خبرگزاری فارس : تعطیلی همه مدارس باقرشهر، کهریزک و شهرری در دستور کار فرمانداری ری قرار گرفت!\n\nفرماندار ویژه شه",
+   "text": "🔴 # فوری خبرگزاری فارس : تعطیلی همه مدارس باقرشهر، کهریزک و شهرری در دستور کار فرمانداری ری قرار گرفت!\n\nفرماندار ویژه شهرستان ری: در صورت تأیید ضرورت، احتمال زیاد همه مدارس شهرستان ری نیز از فردا مشمول تعطیلی شوند و این ",
+   "url": "https://t.me/Akhbare_madrs/35054",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری",
+    "باقرشهر"
+   ],
+   "provinces": [
+    "فارس",
+    "تهران"
+   ],
+   "province_keys": [
+    "fars",
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:27:58+00:00"
+  },
+  {
+   "title": "🔴 #فوری | تعطیلی همه مدارس باقرشهر، کهریزک و شهرری در دستور کار فرمانداری ری قرار گرفت! \n\n ◀️ فرماندار ویژه شهرستان ری: ",
+   "text": "🔴 #فوری | تعطیلی همه مدارس باقرشهر، کهریزک و شهرری در دستور کار فرمانداری ری قرار گرفت! \n\n ◀️ فرماندار ویژه شهرستان ری: در صورت تأیید ضرورت، احتمال زیاد همه مدارس شهرستان ری نیز از فردا مشمول تعطیلی شوند و این موضوع در ح",
+   "url": "https://t.me/moallemannews/58684",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری",
+    "باقرشهر"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:23:42+00:00"
+  },
+  {
+   "title": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n ◀️ ",
+   "text": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n ◀️ شاهد افزایش قابل توجه موارد ابتلا به آنفلوآنزا در مشهد هستیم و علائم این بیماری محدود به سرفه و آبری",
+   "url": "https://t.me/moallemannews/58683",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T10:22:38+00:00"
+  },
   {
    "title": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n 🔹 ش",
    "text": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n 🔹 شاهد افزایش قابل توجه موارد ابتلا به آنفلوآنزا در مشهد هستیم و علائم این بیماری محدود به سرفه و آبریز",
@@ -2261,145 +2508,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-07T02:29:48+00:00"
-  },
-  {
-   "title": "مدارس ۴ شهرستان استان تهران دوشنبه غیرحضوری شد",
-   "text": "مدارس ۴ شهرستان استان تهران دوشنبه غیرحضوری شد\n\nبا اعلام آموزش‌وپرورش، تمامی مدارس شهرستان‌های پیشوا، شهریار، ملارد و شهرقدس در روز دوشنبه به‌صورت غیرحضوری فعالیت خواهند کرد.",
-   "url": "https://www.hamshahrionline.ir/news/1092343/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B4-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار",
-    "ملارد"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T23:28:53+00:00"
-  },
-  {
-   "title": "فوری؛ مدارس ۴ شهرستان استان تهران دوشنبه غیرحضوری شد",
-   "text": "فوری؛ مدارس ۴ شهرستان استان تهران دوشنبه غیرحضوری شد\n\nبا اعلام آموزش‌وپرورش، تمامی مدارس شهرستان‌های پیشوا، شهریار، ملارد و شهرقدس در روز دوشنبه به‌صورت غیرحضوری فعالیت خواهند کرد.",
-   "url": "https://www.hamshahrionline.ir/news/1092343/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B4-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار",
-    "ملارد"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T23:26:03+00:00"
-  },
-  {
-   "title": "مدارس برخی از شهرستان‌های تهران غیرحضوری شد",
-   "text": "مدارس برخی از شهرستان‌های تهران غیرحضوری شد\n\nدر پی افزایش آمار ابتلای دانش‌آموزان به آنفلوانزا، مدارس برخی شهرستان‌های استان تهران روز دوشنبه ۱۶ آذر غیرحضوری شد.",
-   "url": "https://www.yjc.ir/fa/news/9156190/مدارس-برخی-از-شهرستان‌های-تهران-غیرحضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T20:30:44+00:00"
-  },
-  {
-   "title": "مدارس پیشوا ۱۶ آذر غیرحضوری است",
-   "text": "مدارس پیشوا ۱۶ آذر غیرحضوری است\n\nرئیس اداره آموزش‌وپرورش پیشوا از غیرحضوری شدن فعالیت تمامی مدارس و تعطیلی کودکستان‌های این شهرستان در روز دوشنبه ۱۶ آذر به‌دلیل شیوع آنفلوانزا خبر داد.",
-   "url": "https://www.isna.ir/news/1405091510811/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%DB%B1%DB%B6-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T19:58:41+00:00"
-  },
-  {
-   "title": "مدارس پیشوا، شهریار و ملارد دوشنبه غیرحضوری شد",
-   "text": "مدارس پیشوا، شهریار و ملارد دوشنبه غیرحضوری شد\n\nپیشوا- ایرنا- تمامی مدارس مقاطع ابتدایی، متوسطه اول و متوسطه دوم، پیشوا، شهریار و ملارد به منظور کاهش زنجیره انتقال بیماری آنفولانزا و صیانت از سلامت دانش‌آموزان و فرهنگیان",
-   "url": "https://www.irna.ir/news/86342859/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle",
-    "high"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار",
-    "ملارد"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T19:56:24+00:00"
   }
  ],
  "chart": [
@@ -2517,17 +2625,17 @@
   },
   {
    "date": "2026-12-06",
-   "count": 148
+   "count": 143
   },
   {
    "date": "2026-12-07",
-   "count": 43
+   "count": 47
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
+   "count": 35
   },
   {
    "name": "اصفهان",
@@ -2535,11 +2643,7 @@
   },
   {
    "name": "فارس",
-   "count": 21
-  },
-  {
-   "name": "کهگیلویه و بویراحمد",
-   "count": 14
+   "count": 22
   },
   {
    "name": "البرز",
@@ -2552,6 +2656,10 @@
   {
    "name": "کرمانشاه",
    "count": 11
+  },
+  {
+   "name": "کهگیلویه و بویراحمد",
+   "count": 10
   },
   {
    "name": "بوشهر",
