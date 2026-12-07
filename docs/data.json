@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:11:36.837969+03:30",
+ "updated": "2026-12-07T09:22:17.577780+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,11 +262,11 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -415,11 +415,11 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -1135,7 +1135,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 1.4,
-   "tmin": 2.7,
+   "tmin": 2.3,
    "pm25": 93
   },
   "alborz": {
@@ -1143,14 +1143,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 4.7,
-   "tmin": 4.3,
+   "tmin": 3.9,
    "pm25": 45
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
    "snow": 1.5,
-   "precip": 3.1,
+   "precip": 3.9,
    "tmin": -2.8,
    "pm25": 7
   },
@@ -1158,7 +1158,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.9,
+   "precip": 0.7,
    "tmin": -1.8,
    "pm25": 4
   },
@@ -1166,7 +1166,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.0,
    "tmin": -1.8,
    "pm25": 8
   },
@@ -1175,14 +1175,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.2,
+   "tmin": 2.7,
    "pm25": 50
   },
   "ilam": {
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.1,
-   "precip": 10.9,
+   "precip": 10.6,
    "tmin": -1.2,
    "pm25": 30
   },
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
+   "tmin": 0.7,
    "pm25": 14
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.1,
+   "tmin": 3.7,
    "pm25": 68
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.4,
+   "tmin": 6.9,
    "pm25": 25
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.6,
+   "tmin": 1.8,
    "pm25": 12
   },
   "khuzestan": {
@@ -1238,7 +1238,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.4,
-   "precip": 1.6,
+   "precip": 2.2,
    "tmin": -1.1,
    "pm25": 11
   },
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.2,
+   "tmin": 3.4,
    "pm25": 12
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 13.6,
+   "tmin": 14.1,
    "pm25": 34
   },
   "fars": {
@@ -1270,8 +1270,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.5,
-   "tmin": 2.0,
+   "precip": 5.6,
+   "tmin": 2.4,
    "pm25": 15
   },
   "qom": {
@@ -1279,14 +1279,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.4,
-   "tmin": 4.6,
+   "tmin": 4.8,
    "pm25": 38
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.6,
-   "precip": 4.5,
+   "precip": 4.3,
    "tmin": -0.3,
    "pm25": 12
   },
@@ -1295,14 +1295,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 2.7,
-   "tmin": 6.6,
+   "tmin": 6.3,
    "pm25": 24
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.8,
+   "precip": 2.5,
    "tmin": 0.7,
    "pm25": 17
   },
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.6,
-   "tmin": 3.9,
+   "tmin": 3.7,
    "pm25": 32
   },
   "golestan": {
@@ -1334,8 +1334,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.9,
-   "tmin": 3.7,
+   "precip": 4.7,
+   "tmin": 3.0,
    "pm25": 33
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.6,
+   "tmin": 4.1,
    "pm25": 17
   },
   "markazi": {
@@ -1351,23 +1351,23 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.1,
+   "tmin": 1.0,
    "pm25": 19
   },
   "hormozgan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 21.2,
+   "precip": 0.0,
+   "tmin": 21.5,
    "pm25": 59
   },
   "hamedan": {
    "risk": "medium",
    "reason": "باد شدید / گردوخاک",
    "snow": 0.3,
-   "precip": 1.9,
-   "tmin": -0.7,
+   "precip": 2.1,
+   "tmin": -0.9,
    "pm25": 19
   },
   "yazd": {
@@ -1375,11 +1375,60 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.7,
+   "tmin": 5.9,
    "pm25": 27
   }
  },
  "news": [
+  {
+   "title": "بندر چابهار روی ریل تامین گوشت قرمز",
+   "text": "بندر چابهار روی ریل تامین گوشت قرمز\n\nسرپرست معاونت اداره کل و اداره دامپزشکی شهرستان چابهار گفت: با بازگشایی مجدد کشتارگاه دام چابهار پس از یک دوره تعطیلی، زمینه ساماندهی کشتار دام، تشدید نظارت‌های بهداشتی و تأمین گوشت س",
+   "url": "https://www.isna.ir/news/1405091610908/%D8%A8%D9%86%D8%AF%D8%B1-%DA%86%D8%A7%D8%A8%D9%87%D8%A7%D8%B1-%D8%B1%D9%88%DB%8C-%D8%B1%DB%8C%D9%84-%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%DA%AF%D9%88%D8%B4%D8%AA-%D9%82%D8%B1%D9%85%D8%B2",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چابهار",
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "lorestan",
+    "sistan"
+   ],
+   "ts": "2026-12-07T05:47:31+00:00"
+  },
+  {
+   "title": "🔴 #فوری هشدار نارنجی کاهش ۱۰ درجه‌ای دما و یخبندان در کشور | احتمال تعطیلی گسترده مدارس\n\n 🔹 سازمان هواشناسی با صدور هشدا",
+   "text": "🔴 #فوری هشدار نارنجی کاهش ۱۰ درجه‌ای دما و یخبندان در کشور | احتمال تعطیلی گسترده مدارس\n\n 🔹 سازمان هواشناسی با صدور هشدار نسبت به نفوذ زبانه‌های پرفشار سرد از عرض‌های بالاتر، از کاهش محسوس دما و حاکمیت سرمای بی‌هنجار در ",
+   "url": "https://t.me/Akhbare_madrs/35026",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T05:47:28+00:00"
+  },
   {
    "title": "وب آوا | پایان تعطیلی مدارس و چند خبر دیگر از خراسان رضوی",
    "text": "وب آوا | پایان تعطیلی مدارس و چند خبر دیگر از خراسان رضوی\n\nمشهد- ایرنا - مهمترین رویدادهای خبری خراسان رضوی را امروز دوشنبه ۱۶ آذرماه در وب آوای ایرنای استان می‌شنویم:  تاکید استاندار بر ممنوعیت انسداد حساب صادرکنندگان ب",
@@ -2599,57 +2648,6 @@
     "fars"
    ],
    "ts": "2026-12-06T17:46:27+00:00"
-  },
-  {
-   "title": "🔴 #فوری خراسان شمالی | آموزش و پرورش استان : از سرگیری فعالیت حضوری مدارس از دوشنبه ۱۶ آذر / تصمیم‌گیری درباره غیرحضوری ",
-   "text": "🔴 #فوری خراسان شمالی | آموزش و پرورش استان : از سرگیری فعالیت حضوری مدارس از دوشنبه ۱۶ آذر / تصمیم‌گیری درباره غیرحضوری شدن آموزش مدارس به‌صورت نقطه‌ای انجام می‌شود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare",
-   "url": "https://t.me/Akhbare_madrs/35000",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان شمالی"
-   ],
-   "province_keys": [
-    "khorasan_north"
-   ],
-   "ts": "2026-12-06T17:36:25+00:00"
-  },
-  {
-   "title": "مدارس آذربایجان‌ غربی تا پایان هفته غیرحضوری است",
-   "text": "مدارس آذربایجان‌ غربی تا پایان هفته غیرحضوری است\n\nبراساس اطلاعیه ای تا پایان هفته جاری کلیه مهدکودک‌ها، کودکستان‌ها، مراکز پیش‌دبستانی، کلیه مدارس و مقاطع تحصیلی استان تعطیل و آموزش به‌صورت غیرحضوری و در بستر شاد خواهد ب",
-   "url": "https://www.isna.ir/news/1405091510730/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-06T17:22:41+00:00"
   }
  ],
  "chart": [
@@ -2767,11 +2765,11 @@
   },
   {
    "date": "2026-12-06",
-   "count": 186
+   "count": 184
   },
   {
    "date": "2026-12-07",
-   "count": 6
+   "count": 8
   }
  ],
  "top": [
@@ -2796,11 +2794,11 @@
    "count": 15
   },
   {
-   "name": "آذربایجان غربی",
-   "count": 12
+   "name": "لرستان",
+   "count": 13
   },
   {
-   "name": "لرستان",
+   "name": "آذربایجان غربی",
    "count": 12
   },
   {
