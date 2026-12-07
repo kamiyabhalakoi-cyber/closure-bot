@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:39:52.931724+03:30",
+ "updated": "2026-12-07T22:50:37.186053+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 57,
+   "count": 58,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -126,10 +126,10 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -517,10 +517,10 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -1380,6 +1380,30 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فردا هیچ مدرسه‌ای در شهرستان‌های تهران حضوری نیست \n\n 🔹 روابط عمومی آموزش و پرورش شهرستان‌های استان تهران: فردا مدارس ش",
+   "text": "🔴 فردا هیچ مدرسه‌ای در شهرستان‌های تهران حضوری نیست \n\n 🔹 روابط عمومی آموزش و پرورش شهرستان‌های استان تهران: فردا مدارس شهرستان‌های استان تهران، در همهٔ مقاطع تحصیلی غیرحضوری هستند.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️",
+   "url": "https://t.me/Akhbare_madrs/35177",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:11:27+00:00"
+  },
   {
    "title": "تمام مدارس تهران مجازی شد",
    "text": "تمام مدارس تهران مجازی شد\n\nبر اساس آخرین اعلام رئیس اداره روابط عمومی آموزش‌وپرورش شهر تهران، تمام مدارس پایتخت روز سه‌شنبه ۱۷ آذر به‌صورت غیرحضوری فعالیت خواهند کرد.",
@@ -2678,34 +2702,6 @@
     "tehran"
    ],
    "ts": "2026-12-07T16:21:33+00:00"
-  },
-  {
-   "title": "🔴 کلاس های درس مدارس در تمامی مقاطع شهرستان شهریار سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 کلاس های درس مدارس در تمامی مقاطع شهرستان شهریار سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58716",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:14:51+00:00"
   }
  ],
  "chart": [
@@ -2833,7 +2829,7 @@
  "top": [
   {
    "name": "تهران",
-   "count": 57
+   "count": 58
   },
   {
    "name": "گیلان",
@@ -2841,10 +2837,6 @@
   },
   {
    "name": "قزوین",
-   "count": 13
-  },
-  {
-   "name": "فارس",
    "count": 13
   },
   {
@@ -2856,11 +2848,15 @@
    "count": 12
   },
   {
-   "name": "بوشهر",
-   "count": 10
+   "name": "فارس",
+   "count": 12
   },
   {
    "name": "آذربایجان غربی",
+   "count": 9
+  },
+  {
+   "name": "بوشهر",
    "count": 9
   }
  ],
