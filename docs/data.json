@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:28:45.702029+03:30",
+ "updated": "2026-12-07T22:39:52.931724+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 53,
+   "count": 57,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1381,10 +1381,190 @@
  },
  "news": [
   {
+   "title": "تمام مدارس تهران مجازی شد",
+   "text": "تمام مدارس تهران مجازی شد\n\nبر اساس آخرین اعلام رئیس اداره روابط عمومی آموزش‌وپرورش شهر تهران، تمام مدارس پایتخت روز سه‌شنبه ۱۷ آذر به‌صورت غیرحضوری فعالیت خواهند کرد.",
+   "url": "https://fararu.com/fa/news/1022554/%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "۱۷ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:05:22+00:00"
+  },
+  {
+   "title": "🔴 🔹 مدارس شهرستان های استان تهران فردا، سه‌شنبه ۱۷ آذرماه غیرحضوری شد \n\n 🔹 به گزارش اداره اطلاع‌رسانی و روابط‌عمومی آموز",
+   "text": "🔴 🔹 مدارس شهرستان های استان تهران فردا، سه‌شنبه ۱۷ آذرماه غیرحضوری شد \n\n 🔹 به گزارش اداره اطلاع‌رسانی و روابط‌عمومی آموزش‌وپرورش شهرستان های استان تهران، فعالیت آموزشی مدارس شهرستان های استان تهران در تمامی مقاطع تحصیلی،",
+   "url": "https://t.me/moallemannews/58730",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:05:03+00:00"
+  },
+  {
+   "title": "فوری؛ وضعیت تعطیلی مدارس شهر تهران برای فردا سه‌شنبه ۱۷ آذر اعلام شد",
+   "text": "فوری؛ وضعیت تعطیلی مدارس شهر تهران برای فردا سه‌شنبه ۱۷ آذر اعلام شد\n\nروابط عمومی اداره کل آموزش و پرورش شهر تهران از غیرحضوری شدن مدارس پایتخت در تمامی مقاطع تحصیلی برای فردا خبر داد.",
+   "url": "https://www.hamshahrionline.ir/news/1092667/%D9%81%D9%88%D8%B1%DB%8C-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:02:23+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های قزوین تا پایان هفته غیرحضوری شدند",
+   "text": "مدارس و دانشگاه‌های قزوین تا پایان هفته غیرحضوری شدند\n\nمعاون هماهنگی امور عمرانی استاندار قزوین از غیرحضوری شدن فعالیت‌های آموزشی مدارس و دانشگاه‌های استان در روز‌های ۱۷ و ۱۸ آذرماه جاری با هدف پیشگیری از گسترش شیوع آنفل",
+   "url": "https://www.yjc.ir/fa/news/9156546/مدارس-و-دانشگاه‌های-قزوین-تا-پایان-هفته-غیرحضوری-شدند",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۸ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-07T19:02:13+00:00"
+  },
+  {
+   "title": "🔴 فوووری شهرستان های تهران | مدارس شهرستان های استان تهران فردا، سه‌شنبه ۱۷ آذرماه غیرحضوری شد \n\n 🔹 به گزارش اداره اطلاع",
+   "text": "🔴 فوووری شهرستان های تهران | مدارس شهرستان های استان تهران فردا، سه‌شنبه ۱۷ آذرماه غیرحضوری شد \n\n 🔹 به گزارش اداره اطلاع‌رسانی و روابط‌عمومی آموزش‌وپرورش شهرستان های استان تهران، فعالیت آموزشی مدارس شهرستان های استان تهر",
+   "url": "https://t.me/Akhbare_madrs/35176",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:01:52+00:00"
+  },
+  {
+   "title": "وضعیت تعطیلی مدارس تهران فردا سه شنبه ۱۷ آذر",
+   "text": "وضعیت تعطیلی مدارس تهران فردا سه شنبه ۱۷ آذر\n\nبر اساس آخرین اعلام رئیس اداره روابط عمومی آموزش‌وپرورش شهر تهران، تمام مدارس پایتخت روز سه‌شنبه ۱۷ آذر به‌صورت غیرحضوری فعالیت خواهند کرد.",
+   "url": "https://fararu.com/fa/news/1022554/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T19:00:08+00:00"
+  },
+  {
+   "title": "مدارس شهر تهران سه‌شنبه غیرحضوری شد",
+   "text": "مدارس شهر تهران سه‌شنبه غیرحضوری شد\n\nبا اعلام وزارت آموزش و پرورش، مدارس شهر تهران فردا، سه‌شنبه ۱۷ آذر غیرحضوری شد و آموزش در بستر پیام‌رسان شاد دنبال می‌شود.",
+   "url": "https://www.isna.ir/news/1405091611662/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T18:59:54+00:00"
+  },
+  {
    "title": "مدارس شهر تهران فردا، سه‌شنبه ۱۷ آذر غیرحضوری شد",
    "text": "مدارس شهر تهران فردا، سه‌شنبه ۱۷ آذر غیرحضوری شد\n\nبا اعلام وزارت آموزش و پرورش، مدارس شهر تهران فردا، سه‌شنبه ۱۷ آذر غیرحضوری شد و آموزش در بستر پیام‌رسان شاد دنبال می‌شود.",
    "url": "https://www.isna.ir/news/1405091611662/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
+   "source": "ایسنا · باشگاه خبرنگاران جوان",
    "kind": "closure",
    "category": "madrasa",
    "reliability": "unverified",
@@ -2526,212 +2706,6 @@
     "tehran"
    ],
    "ts": "2026-12-07T16:14:51+00:00"
-  },
-  {
-   "title": "🔴 تهران | مدارس شهرستان شهریار روزهای سه شنبه و چهارشنبه غیرحضوری شد !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Ak",
-   "text": "🔴 تهران | مدارس شهرستان شهریار روزهای سه شنبه و چهارشنبه غیرحضوری شد !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35146",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:08:07+00:00"
-  },
-  {
-   "title": "🔴 کلاس های درس مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! 🔹 به گزارش دفتر اطلاع رسانی و روا",
-   "text": "🔴 کلاس های درس مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! 🔹 به گزارش دفتر اطلاع رسانی و روابط عمومی اداره آموزش و پرورش شهرستان پاکدشت، در راستای پیشگیری از گسترش آنفلوآنزا، قطع زنجیره انتقال",
-   "url": "https://t.me/Akhbare_madrs/35144",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "پاکدشت"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:06:55+00:00"
-  },
-  {
-   "title": "🔴 مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58715",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "پاکدشت"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:05:51+00:00"
-  },
-  {
-   "title": "🔴 کلاس های درس مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! \n\n 🔹 به گزارش دفتر اطلاع رسانی و ",
-   "text": "🔴 کلاس های درس مدارس در تمامی مقاطع پاکدشت سه‌شنبه و چهارشنبه غیرحضوری برگزار می‌شود ! \n\n 🔹 به گزارش دفتر اطلاع رسانی و روابط عمومی اداره آموزش و پرورش شهرستان پاکدشت، در راستای پیشگیری از گسترش آنفلوآنزا، قطع زنجیره انت",
-   "url": "https://t.me/Akhbare_madrs/35144",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "پاکدشت"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:03:46+00:00"
-  },
-  {
-   "title": "مدارس ملارد ورامین و پیشوا تا پایان هفته غیرحضوری شد",
-   "text": "مدارس ملارد ورامین و پیشوا تا پایان هفته غیرحضوری شد\n\nتهران- روابط عمومی آموزش‌وپرورش استان تهران اعلام کرد: با هدف پیشگیری از گسترش بیماری آنفلوآنزا، تمامی کلاس‌های درس مدارس ورامین، ملارد و پیشوا تا پایان هفته غیرحضوری",
-   "url": "https://www.mehrnews.com/news/7035917/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D9%84%D8%A7%D8%B1%D8%AF-%D9%88%D8%B1%D8%A7%D9%85%DB%8C%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ملارد",
-    "ورامین"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T16:02:49+00:00"
-  },
-  {
-   "title": "مدارس ملارد ورامین اسلامشهر و پیشوا تا پایان هفته غیرحضوری شد",
-   "text": "مدارس ملارد ورامین اسلامشهر و پیشوا تا پایان هفته غیرحضوری شد\n\nروابط عمومی آموزش‌وپرورش استان تهران اعلام کرد: با هدف پیشگیری از گسترش بیماری آنفلوآنزا، تمامی کلاس‌های درس مدارس ورامین، ملارد و پیشوا تا پایان هفته غیرحضو",
-   "url": "https://www.mehrnews.com/news/7035917/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D9%84%D8%A7%D8%B1%D8%AF-%D9%88%D8%B1%D8%A7%D9%85%DB%8C%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اسلامشهر",
-    "ملارد",
-    "ورامین"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T15:57:29+00:00"
-  },
-  {
-   "title": "🔴 فردا کل مدارس کشور غیرحضوریه ، بجز : \n\nتهران،  خراسان جنوبی،  خراسان شمالی،  سمنان،  فارس،  قم،  کرمان،  کهگیلویه و بو",
-   "text": "🔴 فردا کل مدارس کشور غیرحضوریه ، بجز : \n\nتهران،  خراسان جنوبی،  خراسان شمالی،  سمنان،  فارس،  قم،  کرمان،  کهگیلویه و بویراحمد،  مرکزی،  یزد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35142",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "فارس",
-    "کرمان",
-    "خراسان شمالی",
-    "خراسان جنوبی",
-    "کهگیلویه و بویراحمد",
-    "قم",
-    "سمنان",
-    "تهران",
-    "یزد"
-   ],
-   "province_keys": [
-    "fars",
-    "kerman",
-    "khorasan_north",
-    "khorasan_south",
-    "kohgiluyeh",
-    "qom",
-    "semnan",
-    "tehran",
-    "yazd"
-   ],
-   "ts": "2026-12-07T15:51:38+00:00"
   }
  ],
  "chart": [
@@ -2853,32 +2827,32 @@
   },
   {
    "date": "2026-12-07",
-   "count": 197
+   "count": 198
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 53
+   "count": 57
   },
   {
    "name": "گیلان",
-   "count": 18
+   "count": 17
   },
   {
-   "name": "خراسان رضوی",
-   "count": 14
+   "name": "قزوین",
+   "count": 13
   },
   {
    "name": "فارس",
-   "count": 14
+   "count": 13
   },
   {
    "name": "ایلام",
    "count": 12
   },
   {
-   "name": "قزوین",
+   "name": "خراسان رضوی",
    "count": 12
   },
   {
