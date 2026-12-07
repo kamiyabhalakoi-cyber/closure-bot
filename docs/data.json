@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:15:15.672663+03:30",
+ "updated": "2026-12-07T19:26:25.990703+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 40,
+   "count": 39,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -244,10 +244,10 @@
    "name": "سمنان",
    "x": 6,
    "y": 1,
-   "status": "warning",
-   "count": 2,
+   "status": "closed",
+   "count": 3,
    "layers": {
-    "madrasa": "warning",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,103 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فردا کل مدارس کشور غیرحضوریه ، بجز : \n\nتهران،  خراسان جنوبی،  خراسان شمالی،  سمنان،  فارس،  قم،  کرمان،  کهگیلویه و بو",
+   "text": "🔴 فردا کل مدارس کشور غیرحضوریه ، بجز : \n\nتهران،  خراسان جنوبی،  خراسان شمالی،  سمنان،  فارس،  قم،  کرمان،  کهگیلویه و بویراحمد،  مرکزی،  یزد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35142",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "فارس",
+    "کرمان",
+    "خراسان شمالی",
+    "خراسان جنوبی",
+    "کهگیلویه و بویراحمد",
+    "قم",
+    "سمنان",
+    "تهران",
+    "یزد"
+   ],
+   "province_keys": [
+    "fars",
+    "kerman",
+    "khorasan_north",
+    "khorasan_south",
+    "kohgiluyeh",
+    "qom",
+    "semnan",
+    "tehran",
+    "yazd"
+   ],
+   "ts": "2026-12-07T15:51:38+00:00"
+  },
+  {
+   "title": "مدارس گلستان در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد",
+   "text": "مدارس گلستان در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد\n\nگرگان- فعالیت تمامی مدارس استان گلستان در روزهای سه‌شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه به‌دلیل افزایش ابتلا به بیماری آنفلوانزا به‌صورت غیرحضوری برگزار می‌شود.",
+   "url": "https://www.mehrnews.com/news/7035901/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "گرگان"
+   ],
+   "provinces": [
+    "گلستان"
+   ],
+   "province_keys": [
+    "golestan"
+   ],
+   "ts": "2026-12-07T15:49:23+00:00"
+  },
+  {
+   "title": "مدارس ورامین ۱۷ و ۱۸ آذر غیرحضوری شد",
+   "text": "مدارس ورامین ۱۷ و ۱۸ آذر غیرحضوری شد\n\nمعاون مدیرکل و مدیر آموزش‌وپرورش شهرستان ورامین از غیرحضوری شدن کلاس‌های درس تمامی مدارس این شهرستان در روزهای ۱۷ و ۱۸ آذرماه خبر داد و گفت: این تصمیم با هدف مهار شیوع آنفلوآنزا، قطع",
+   "url": "https://www.isna.ir/news/1405091611555/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%B1%D8%A7%D9%85%DB%8C%D9%86-%DB%B1%DB%B7-%D9%88-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۸ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ورامین"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T15:49:20+00:00"
+  },
   {
    "title": "🔴 جالبه بدونید دلیل اصلاحیه گیلان و تعطیلی همه مقاطع تا آخر هفته مدیران مدارس بوده تا ساعت ۱۷ آمار آنفلوانزا رو رصد کردن",
    "text": "🔴 جالبه بدونید دلیل اصلاحیه گیلان و تعطیلی همه مقاطع تا آخر هفته مدیران مدارس بوده تا ساعت ۱۷ آمار آنفلوانزا رو رصد کردن و به استاندار گفتند تعداد مبتلا رفته بالا و باید مدارس تعطیل بشه!!! \n\nخلاصه که برید از مدیراتون تشک",
@@ -2695,90 +2792,6 @@
     "isfahan"
    ],
    "ts": "2026-12-07T14:22:29+00:00"
-  },
-  {
-   "title": "مدارس،کودکستان‌ها و آموزشگاه‌های استان بوشهر تا پایان هفته غیرحضوری شد",
-   "text": "مدارس،کودکستان‌ها و آموزشگاه‌های استان بوشهر تا پایان هفته غیرحضوری شد\n\nبوشهر - سخنگوی آموزش و پرورش استان بوشهر از غیرحضوری شدن فعالیت آموزشی مدارس، کودکستان‌ها و آموزشگاه‌های استان در روزهای سه‌شنبه و چهارشنبه، خبر داد",
-   "url": "https://www.mehrnews.com/news/7035827/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D9%88-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-07T14:18:26+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های ایلام سه‌شنبه و چهارشنبه غیرحضوری شد/ ادارات چهارشنبه تعطیل",
-   "text": "مدارس و دانشگاه‌های ایلام سه‌شنبه و چهارشنبه غیرحضوری شد/ ادارات چهارشنبه تعطیل\n\nکارگروه شرایط اضطرار و ستاد مدیریت بحران استان ایلام با توجه به ورود سامانه بارشی سرد، کاهش محسوس دما و تداوم هوای سرد، به‌منظور حفظ سلامت ",
-   "url": "https://www.isna.ir/news/1405091611498/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "ایلام"
-   ],
-   "province_keys": [
-    "ilam"
-   ],
-   "ts": "2026-12-07T14:18:23+00:00"
-  },
-  {
-   "title": "🔴 #فوری اصلاحیه گیلان |  کلیه مدارس گیلان در همه مقاطع تا آخر هفته تعطیل شد \n\n 🔹 به اطلاع دانش‌آموزان عزیز، اولیاء محترم",
-   "text": "🔴 #فوری اصلاحیه گیلان |  کلیه مدارس گیلان در همه مقاطع تا آخر هفته تعطیل شد \n\n 🔹 به اطلاع دانش‌آموزان عزیز، اولیاء محترم و فرهنگیان گران‌قدر می‌رساند؛\nبه منظور قطع سویه آنفولانزا و حفظ سلامتی دانش‌آموزان و کودکان عزیز، ت",
-   "url": "https://t.me/Akhbare_madrs/35114",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "pre",
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "آخر هفته",
-    "شنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-07T14:18:20+00:00"
   }
  ],
  "chart": [
@@ -2896,17 +2909,17 @@
   },
   {
    "date": "2026-12-06",
-   "count": 8
+   "count": 5
   },
   {
    "date": "2026-12-07",
-   "count": 187
+   "count": 190
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 40
+   "count": 39
   },
   {
    "name": "گیلان",
@@ -2917,11 +2930,11 @@
    "count": 15
   },
   {
-   "name": "ایلام",
-   "count": 12
+   "name": "فارس",
+   "count": 13
   },
   {
-   "name": "فارس",
+   "name": "ایلام",
    "count": 12
   },
   {
@@ -2938,8 +2951,8 @@
   }
  ],
  "stats": {
-  "closed": 30,
-  "warning": 1,
+  "closed": 31,
+  "warning": 0,
   "total_news": 200
  }
 }
