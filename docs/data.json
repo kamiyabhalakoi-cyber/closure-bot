@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:58:15.748309+03:30",
+ "updated": "2026-12-07T16:09:36.980230+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 38,
+   "count": 39,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 15,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 22,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 24,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,216 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فووری مازندران | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهار",
+   "text": "🔴 فووری مازندران | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهارشنبه ۱۷ و ۱۸ آذر\n\n 🔹 عیسی قاسمی طوسی، معاون توسعه مدیریت و منابع استانداری مازندران با اعلام گزارش د",
+   "url": "https://t.me/moallemannews/58693",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-07T12:38:00+00:00"
+  },
+  {
+   "title": "🔴 وزیر بهداشت: تعطیلی همۀ مدارس به صلاح مملکت نیست؛ باید منطقه‌به‌منطقه و مدرسه‌به‌مدرسه تصمیم‌گیری شود!\n \n 🔗 @Moalleman",
+   "text": "🔴 وزیر بهداشت: تعطیلی همۀ مدارس به صلاح مملکت نیست؛ باید منطقه‌به‌منطقه و مدرسه‌به‌مدرسه تصمیم‌گیری شود!\n \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58692",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T12:37:58+00:00"
+  },
+  {
+   "title": "🔴 #فوری مشهد | فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\nمحمد رهنما، رئیس اداره اطلاع‌رسان",
+   "text": "🔴 #فوری مشهد | فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\nمحمد رهنما، رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی، اعلام کرد: با توجه به تداوم شیوع بیماری‌های حاد تنفسی و به",
+   "url": "https://t.me/Akhbare_madrs/35076",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T12:35:53+00:00"
+  },
+  {
+   "title": "🔴 فووری مشهد | فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد؛ هنرستان‌ها (فنی و کاردانش) حضوری ف",
+   "text": "🔴 فووری مشهد | فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد؛ هنرستان‌ها (فنی و کاردانش) حضوری فعالیت می‌کنند\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58691",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "high"
+   ],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T12:34:48+00:00"
+  },
+  {
+   "title": "🟥 مدارس کدام استان ها فردا تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در روز ",
+   "text": "🟥 مدارس کدام استان ها فردا تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در روز دوشنبه 17 آذر 1405 تعطیل بوده و آموزش در مقاطع اعلام شده به صورت غیرحضوری از طریق شبکه آموزشی دانش ‌",
+   "url": "https://t.me/irmadares/4051",
+   "source": "کانال irmadares",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری",
+    "بهارستان"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "آذربایجان شرقی",
+    "گیلان",
+    "همدان",
+    "هرمزگان",
+    "کرمانشاه",
+    "خوزستان",
+    "کردستان",
+    "لرستان",
+    "تهران",
+    "آذربایجان غربی",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "east_azarbaijan",
+    "gilan",
+    "hamedan",
+    "hormozgan",
+    "kermanshah",
+    "khuzestan",
+    "kurdistan",
+    "lorestan",
+    "tehran",
+    "west_azarbaijan",
+    "zanjan"
+   ],
+   "ts": "2026-12-07T12:33:00+00:00"
+  },
+  {
+   "title": "🔴 فوری مازندران غیررسمی | تعطیلی تمامی مدارس استان مازندران و غیر حضوری شدن آن‌ها در روزهای سه‌شنبه و چهارشنبه به دلیل ش",
+   "text": "🔴 فوری مازندران غیررسمی | تعطیلی تمامی مدارس استان مازندران و غیر حضوری شدن آن‌ها در روزهای سه‌شنبه و چهارشنبه به دلیل شیوع آنفلوانزا \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35075",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-07T12:31:55+00:00"
+  },
+  {
+   "title": "دانشگاه‌های آذربایجان ‌غربی تا پایان هفته غیرحضوری شد",
+   "text": "دانشگاه‌های آذربایجان ‌غربی تا پایان هفته غیرحضوری شد\n\nارومیه - بر اساس اعلام کمیته برنامه ریزی سلامت و بهداشت آذربایجان غربی دانشگاه ‌های استان تا پایان هفته غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7035704/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-07T12:28:56+00:00"
+  },
   {
    "title": "⭕️ خانواده ایرانی وقتی منت بزرگ‌ کردنت رو روی سرت میذاره خیلی بامزه میشه. چکار کنم عزیزم؟ دستت درد نکنه که ابتدایی‌ترین ",
    "text": "⭕️ خانواده ایرانی وقتی منت بزرگ‌ کردنت رو روی سرت میذاره خیلی بامزه میشه. چکار کنم عزیزم؟ دستت درد نکنه که ابتدایی‌ترین وظایف والدین بودنت رو انجام دادی \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخب",
@@ -2479,154 +2689,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-07T09:52:36+00:00"
-  },
-  {
-   "title": "🟥 نحوه فعالیت مهدهای کودک در روزهای تعطیل و میزان شهریه دریافتی \n\n 🔴 بر اساس اعلام رئیس سازمان ملی تعلیم و تربیت کودک، ک",
-   "text": "🟥 نحوه فعالیت مهدهای کودک در روزهای تعطیل و میزان شهریه دریافتی \n\n 🔴 بر اساس اعلام رئیس سازمان ملی تعلیم و تربیت کودک، کودکستان ‌های دارای فضای مستقل، با درخواست والدین و اطلاع آموزش ‌و پرورش، مجازند صرفا فرزندان شاغلین ",
-   "url": "https://t.me/irmadares/4050",
-   "source": "کانال irmadares",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T09:23:46+00:00"
-  },
-  {
-   "title": "رصد وضعیت آنفلوانزا در مدارس/ تصمیم‌گیری‌ برای غیرحضوری شدن بر پایه آمار روزانه",
-   "text": "رصد وضعیت آنفلوانزا در مدارس/ تصمیم‌گیری‌ برای غیرحضوری شدن بر پایه آمار روزانه\n\nسخنگوی وزارت آموزش‌وپرورش با تأکید بر اولویت سلامت دانش‌آموزان در کنار آموزش، گفت: تصمیم‌گیری درباره نحوه فعالیت مدارس، بر اساس پایش مستمر ",
-   "url": "https://www.yjc.ir/fa/news/9156345/رصد-وضعیت-آنفلوانزا-در-مدارس-تصمیم‌گیری‌-برای-غیرحضوری-شدن-بر-پایه-آمار-روزانه",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T09:20:34+00:00"
-  },
-  {
-   "title": "🟥 نحوه فعالیت مهدهای کودک در روزهای تعطیل و میزان شهریه دریافتی \n\n 🔴 بر اساس اعلام رئیس سازمان ملی تعلیم و تربیت کودک، ک",
-   "text": "🟥 نحوه فعالیت مهدهای کودک در روزهای تعطیل و میزان شهریه دریافتی \n\n 🔴 بر اساس اعلام رئیس سازمان ملی تعلیم و تربیت کودک، کودکستان ‌های دارای فضای مستقل، با درخواست والدین و اطلاع آموزش ‌و پرورش، مجازند صرفا فرزندان شاغلین ",
-   "url": "https://t.me/irmadares/4050",
-   "source": "کانال irmadares",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T09:20:21+00:00"
-  },
-  {
-   "title": "هدیه فوق العاده خفن روز دانشجو دانشگاه زابل :\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "هدیه فوق العاده خفن روز دانشجو دانشگاه زابل :\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35045",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "زابل"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-07T09:01:50+00:00"
-  },
-  {
-   "title": "⭕️ ثبت نام آزمون کارشناسی ارشد ۱۴۰۶ به ۳۰ آذر موکول شد \n\n 🔹 به علت همزمانی با ثبت نام کارشناسی ارشد وزارت بهداشت و دانشگ",
-   "text": "⭕️ ثبت نام آزمون کارشناسی ارشد ۱۴۰۶ به ۳۰ آذر موکول شد \n\n 🔹 به علت همزمانی با ثبت نام کارشناسی ارشد وزارت بهداشت و دانشگاه آزاد ثبت نام آزمون کارشناسی ارشد ۱۴۰۶ به ۳۰ آذر موکول شد.\n 🔹 دواطلبان از ۳۰ آذر تا ۶ دی فرصت دارن",
-   "url": "https://t.me/Akhbare_madrs/35042",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۳۰ آذر",
-    "۶ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T08:55:19+00:00"
-  },
-  {
-   "title": "🔴 اعلام نتایج مصاحبه رشته فوریت های پزشکی پیش بیمارستانی دانشگاه آزاد 1405\n \n 🔹 دعوت شدگان مصاحبه رشته فوریتهای پزشکی پی",
-   "text": "🔴 اعلام نتایج مصاحبه رشته فوریت های پزشکی پیش بیمارستانی دانشگاه آزاد 1405\n \n 🔹 دعوت شدگان مصاحبه رشته فوریتهای پزشکی پیش بیمارستانی می توانند با مراجعه به سامانه azmoon.org، با درج کد ملی و کد دسترسی نتیجه خود را مشاهده",
-   "url": "https://t.me/Akhbare_madrs/35041",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T08:40:30+00:00"
-  },
-  {
-   "title": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروریست",
-   "text": "بازگشایی مدارس به معنای پایان شیوع آنفلوانزا نیست/ رعایت توصیه‌های بهداشتی ضروریست\n\nمعاون بهداشتی دانشگاه علوم پزشکی قم با اشاره به ادامه فعالیت مدارس متوسطه اول و دوم، بر ضرورت رعایت جدی دستورالعمل‌های بهداشتی، استفاده ",
-   "url": "https://www.isna.ir/news/1405091611082/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%D8%AA%D9%88%D8%B5%DB%8C%D9%87-%D9%87%D8%A7%DB%8C",
-   "source": "ایسنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "middle"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-07T08:13:07+00:00"
   }
  ],
  "chart": [
@@ -2744,45 +2806,45 @@
   },
   {
    "date": "2026-12-06",
-   "count": 119
+   "count": 112
   },
   {
    "date": "2026-12-07",
-   "count": 73
+   "count": 80
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 38
+   "count": 39
   },
   {
    "name": "فارس",
-   "count": 24
+   "count": 23
   },
   {
    "name": "اصفهان",
-   "count": 22
+   "count": 18
   },
   {
    "name": "آذربایجان غربی",
-   "count": 15
+   "count": 17
   },
   {
    "name": "کرمانشاه",
-   "count": 11
-  },
-  {
-   "name": "بوشهر",
-   "count": 10
-  },
-  {
-   "name": "قم",
-   "count": 10
+   "count": 12
   },
   {
    "name": "گیلان",
    "count": 10
+  },
+  {
+   "name": "بوشهر",
+   "count": 9
+  },
+  {
+   "name": "قم",
+   "count": 9
   }
  ],
  "stats": {
