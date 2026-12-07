@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:41:06.533049+03:30",
+ "updated": "2026-12-07T13:52:01.885706+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 29,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 26,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -116,8 +116,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -244,10 +244,10 @@
    "name": "سمنان",
    "x": 6,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -490,8 +490,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "باد شدید / گردوخاک"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -1132,254 +1132,283 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 2.4,
-   "pm25": 89
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 5.7,
-   "tmin": 3.8,
-   "pm25": 50
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.8,
-   "tmin": -2.1,
-   "pm25": 8
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.1,
-   "precip": 1.0,
-   "tmin": -2.0,
-   "pm25": 5
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": -0.9,
-   "pm25": 11
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.8,
-   "pm25": 48
+   "reason": ""
   },
   "ilam": {
-   "risk": "medium",
-   "reason": "بارش باران",
-   "snow": 0.1,
-   "precip": 10.9,
-   "tmin": -1.8,
-   "pm25": 26
+   "risk": "low",
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 18.1,
-   "pm25": 55
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.7,
-   "pm25": 13
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.8,
-   "pm25": 72
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 6.8,
-   "pm25": 23
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.8,
-   "pm25": 14
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 12.0,
-   "pm25": 78
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.6,
-   "precip": 1.9,
-   "tmin": -1.4,
-   "pm25": 8
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.4,
-   "pm25": 12
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 15.0,
-   "pm25": 35
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.6,
-   "tmin": 6.8,
-   "pm25": 56
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 4.8,
-   "tmin": 2.0,
-   "pm25": 18
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 4.9,
-   "pm25": 41
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.8,
-   "precip": 5.5,
-   "tmin": -0.8,
-   "pm25": 12
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.5,
-   "tmin": 7.1,
-   "pm25": 22
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 3.3,
-   "tmin": -0.3,
-   "pm25": 14
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 3.6,
-   "pm25": 27
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.6,
-   "pm25": 20
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 4.6,
-   "tmin": 5.3,
-   "pm25": 18
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 3.6,
-   "tmin": 3.3,
-   "pm25": 31
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.9,
-   "pm25": 16
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.1,
-   "pm25": 18
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 22.0,
-   "pm25": 67
+   "reason": ""
   },
   "hamedan": {
-   "risk": "medium",
-   "reason": "باد شدید / گردوخاک",
-   "snow": 0.8,
-   "precip": 3.2,
-   "tmin": -0.9,
-   "pm25": 17
+   "risk": "low",
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.6,
-   "pm25": 22
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n 🔹 ش",
+   "text": "🔴 اوج‌گیری شدید آنفلوآنزا در مشهد | احتمال تشکیل جلسه کمیته سلامت برای تعطیلی مدارس \n\nرئیس سازمان نظام پزشکی مشهد: \n 🔹 شاهد افزایش قابل توجه موارد ابتلا به آنفلوآنزا در مشهد هستیم و علائم این بیماری محدود به سرفه و آبریز",
+   "url": "https://t.me/Akhbare_madrs/35053",
+   "source": "کانال Akhbare_madrs · کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T10:19:19+00:00"
+  },
+  {
+   "title": "#فوری | فعالیت تمامی مدارس ناحیه دو شهرری در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\n 🔹 به اطلاع می‌رساند با توجه به شیو",
+   "text": "#فوری | فعالیت تمامی مدارس ناحیه دو شهرری در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\n 🔹 به اطلاع می‌رساند با توجه به شیوع آنفولانزا و در راستای حفظ سلامت دانش آموزان، فرهنگیان و خانواده های محترم، فعالیت آموزشی کلیه مقاط",
+   "url": "https://t.me/moallemannews/58682",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:19:17+00:00"
+  },
+  {
+   "title": "فووری تهران | غیرحضوری شدن مدارس بهارستان از روز سه‌شنبه تا پایان هفته در پی افزایش ابتلا به آنفلوآنزا \n\n 🔹 فرماندار بها",
+   "text": "فووری تهران | غیرحضوری شدن مدارس بهارستان از روز سه‌شنبه تا پایان هفته در پی افزایش ابتلا به آنفلوآنزا \n\n 🔹 فرماندار بهارستان از غیرحضوری شدن فعالیت تمامی مدارس شهرستان در نوبت‌های صبح و عصر، از روز سه‌شنبه تا پایان هفته",
+   "url": "https://t.me/moallemannews/58681",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بهارستان"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:18:15+00:00"
+  },
+  {
+   "title": "بررسی احتمال تعطیلی مدارس ری در پی شیوع بیماری‌های حاد تنفسی",
+   "text": "بررسی احتمال تعطیلی مدارس ری در پی شیوع بیماری‌های حاد تنفسی\n\nری ـ فرماندار ویژه ری از بررسی احتمال تعطیلی مدارس در پی شیوع آنفلوآنزا و لزوم تصمیم‌گیری فوری مسئولان آموزش و پرورش برای پیشگیری از بلاتکلیفی خانواده‌ها خبر ",
+   "url": "https://www.mehrnews.com/news/7035471/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D8%AF-%D8%AA%D9%86%D9%81%D8%B3%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-07T10:17:20+00:00"
+  },
+  {
+   "title": "مدارس ناحیه دو شهرری سه‌شنبه و چهارشنبه غیرحضوری شدند",
+   "text": "مدارس ناحیه دو شهرری سه‌شنبه و چهارشنبه غیرحضوری شدند\n\nری- آموزش‌وپرورش ناحیه دو شهرری از غیرحضوری شدن فعالیت آموزشی تمامی مقاطع تحصیلی در روزهای ۱۷ و ۱۸ آذرماه با هدف پیشگیری از شیوع آنفلوآنزا خبر داد.",
+   "url": "https://www.mehrnews.com/news/7035486/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%86%D8%A7%D8%AD%DB%8C%D9%87-%D8%AF%D9%88-%D8%B4%D9%87%D8%B1%D8%B1%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:17:19+00:00"
+  },
+  {
+   "title": "🔴 فوری تهران | مدارس بهارستان تا پایان هفته غیرحضوری شد! \n\n 🔹 فرماندار بهارستان اعلام کرد با توجه به گزارش ابتلای بیش از",
+   "text": "🔴 فوری تهران | مدارس بهارستان تا پایان هفته غیرحضوری شد! \n\n 🔹 فرماندار بهارستان اعلام کرد با توجه به گزارش ابتلای بیش از ۳۰ درصد دانش‌آموزان به آنفلوانزا، تمامی مدارس شهرستان در هر دو نوبت صبح و عصر، از روز سه‌شنبه ۱۷ آذ",
+   "url": "https://t.me/Akhbare_madrs/35052",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "۱۷ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بهارستان"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:14:46+00:00"
+  },
   {
    "title": "آموزش دانش‌آموزان ابتدایی گیلان غیرحضوری؛ تعطیلی سایر مقاطع به مناطق واگذار شد",
    "text": "آموزش دانش‌آموزان ابتدایی گیلان غیرحضوری؛ تعطیلی سایر مقاطع به مناطق واگذار شد\n\nرشت- ایرنا - مدیرکل آموزش و پرورش گیلان گفت: فعالیت آموزشی کودکستان‌ها، واحدهای آموزشی ابتدایی و مدارس استثنایی استان روز سه‌شنبه به‌صورت غی",
@@ -2371,171 +2400,6 @@
     "tehran"
    ],
    "ts": "2026-12-06T19:56:24+00:00"
-  },
-  {
-   "title": "🔴   #فوری تهران | تمامی مدارس شهر قدس استان تهران به علت شیوع آنفلوانزا فردا غیرحضوری شدند.\n 🔗 @MoallemanNews",
-   "text": "🔴   #فوری تهران | تمامی مدارس شهر قدس استان تهران به علت شیوع آنفلوانزا فردا غیرحضوری شدند.\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58671",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "قدس"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T19:50:31+00:00"
-  },
-  {
-   "title": "مدارس پیشوا، شهریار و ملارد دوشنبه غیرحضوری شد",
-   "text": "مدارس پیشوا، شهریار و ملارد دوشنبه غیرحضوری شد\n\nپیشوا- ایرنا- تمامی مدارش مقاطع ابتدایی، متوسطه اول و متوسطه دوم، پیشوا، شهریار و ملارد به منظور کاهش زنجیره انتقال بیماری آنفولانزا و صیانت از سلامت دانش‌آموزان و فرهنگیان",
-   "url": "https://www.irna.ir/news/86342859/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle",
-    "high"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهریار",
-    "ملارد"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T19:45:24+00:00"
-  },
-  {
-   "title": "🔴 فوری تهران | تمامی مدارس شهرستان قدس فردا غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس شهرستان قدس در همه مقاطع تحصیلی،",
-   "text": "🔴 فوری تهران | تمامی مدارس شهرستان قدس فردا غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس شهرستان قدس در همه مقاطع تحصیلی، روز دوشنبه ۱۶ آذرماه به‌صورت غیرحضوری برگزار خواهد شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n ",
-   "url": "https://t.me/Akhbare_madrs/35020",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "قدس"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T19:43:53+00:00"
-  },
-  {
-   "title": "مدارس پیشوا دوشنبه غیرحضوری شد",
-   "text": "مدارس پیشوا دوشنبه غیرحضوری شد\n\nپیشوا- ایرنا- تمامی مدارش مقاطع ابتدایی، متوسطه اول و متوسطه دوم به منظور کاهش زنجیره انتقال بیماری آنفولانزا و صیانت از سلامت دانش‌آموزان و فرهنگیان فردا دوشنبه ۱۶ آذر غیرحضوری شد.",
-   "url": "https://www.irna.ir/news/86342859/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle",
-    "high"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T19:37:29+00:00"
-  },
-  {
-   "title": "مدارس و کودکستان‌های پیشوا دوشنبه غیرحضوری شدند",
-   "text": "مدارس و کودکستان‌های پیشوا دوشنبه غیرحضوری شدند\n\nپیشوا- رئیس شبکه بهداشت و درمان پیشوا از غیرحضوری شدن مدارس و کودکستان‌های شهرستان در روز دوشنبه ۱۶ آذرماه ۱۴۰۵ با هدف پیشگیری از شیوع آنفلوآنزا خبر داد.",
-   "url": "https://www.mehrnews.com/news/7034801/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%DA%A9%D9%88%D8%AF%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%D9%88%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-06T19:34:28+00:00"
-  },
-  {
-   "title": "فعالیت آموزشی مدارس ملارد فردا غیرحضوری شد",
-   "text": "فعالیت آموزشی مدارس ملارد فردا غیرحضوری شد\n\nملارد- رئیس آموزش‌وپرورش ملارد از غیرحضوری شدن فعالیت آموزشی تمامی مقاطع تحصیلی این شهرستان در روز دوشنبه ۱۶ آذرماه خبر داد.",
-   "url": "https://www.mehrnews.com/news/7034797/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D9%84%D8%A7%D8%B1%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ملارد"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-06T19:32:02+00:00"
   }
  ],
  "chart": [
@@ -2653,21 +2517,21 @@
   },
   {
    "date": "2026-12-06",
-   "count": 154
+   "count": 148
   },
   {
    "date": "2026-12-07",
-   "count": 37
+   "count": 43
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 29
+   "count": 33
   },
   {
    "name": "اصفهان",
-   "count": 26
+   "count": 24
   },
   {
    "name": "فارس",
@@ -2691,11 +2555,11 @@
   },
   {
    "name": "بوشهر",
-   "count": 9
+   "count": 8
   }
  ],
  "stats": {
-  "closed": 30,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
