@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:25:04.327920+03:30",
+ "updated": "2026-12-07T14:36:18.761813+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 35,
+   "count": 36,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,107 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 احتمال تعطیلی مدارس قزوین تا پایان هفته قوت گرفت | موج آنفلوانزا در قزوین شدت گرفت؛ ۴۸ درصد آزمایش‌ها مثبت شد \n\n 🔹 موج",
+   "text": "🔴 احتمال تعطیلی مدارس قزوین تا پایان هفته قوت گرفت | موج آنفلوانزا در قزوین شدت گرفت؛ ۴۸ درصد آزمایش‌ها مثبت شد \n\n 🔹 موج آنفلوانزای فصلی در استان قزوین شدت گرفته و نشانه‌های آن در افزایش موارد ابتلا، بالا رفتن آمار بیمار",
+   "url": "https://t.me/Akhbare_madrs/35065",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-07T11:04:37+00:00"
+  },
+  {
+   "title": "مدارس شهرستان جعفرآباد قم فردا غیرحضوری شد",
+   "text": "مدارس شهرستان جعفرآباد قم فردا غیرحضوری شد\n\nبا هدف پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی، فعالیت آموزشی مدارس شهرستان جعفرآباد در روز سه‌شنبه ۱۷ آذر در تمامی مقاطع تحصیلی و هر دو نوبت صبح و عصر به‌صورت غی",
+   "url": "https://www.isna.ir/news/1405091611329/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF-%D9%82%D9%85-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-07T11:01:34+00:00"
+  },
+  {
+   "title": "مدارس بهارستان از سه‌شنبه تا پایان هفته غیرحضوری شدند",
+   "text": "مدارس بهارستان از سه‌شنبه تا پایان هفته غیرحضوری شدند\n\nبهارستان- فرماندار بهارستان از غیرحضوری شدن مدارس شهرستان تا پایان هفته خبر داد و گفت این تصمیم با توجه به ابتلای بیش از ۳۰ درصد دانش‌آموزان به آنفلوآنزا اتخاذ شده ا",
+   "url": "https://www.mehrnews.com/news/7035553/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بهارستان"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-07T10:58:24+00:00"
+  },
+  {
+   "title": "🔴 خوزستانی‌ها در انتظار بارش پراکنده، مه و یخ‌زدگی باشند \n\n 🔹 اداره کل هواشناسی استان خوزستان: \n ‏ بر اساس آخرین نقشه‌ها",
+   "text": "🔴 خوزستانی‌ها در انتظار بارش پراکنده، مه و یخ‌زدگی باشند \n\n 🔹 اداره کل هواشناسی استان خوزستان: \n ‏ بر اساس آخرین نقشه‌های پیش‌یابی هواشناسی، تا روز چهارشنبه به علت عبور امواج نسبتاً ضعیف بارشی، افزایش ابر و وزش باد متوسط",
+   "url": "https://t.me/Akhbare_madrs/35064",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "پنجشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-07T10:58:02+00:00"
+  },
   {
    "title": "🔴 فوری قم | اعلام وضعیت فعالیت مدارس در روز سه‌شنبه ۱۷ آذرماه \n\n 🔹 مدارس شهرستان جعفرآباد غیرحضوری شدند.\n 🔹 مدارس شهرستا",
    "text": "🔴 فوری قم | اعلام وضعیت فعالیت مدارس در روز سه‌شنبه ۱۷ آذرماه \n\n 🔹 مدارس شهرستان جعفرآباد غیرحضوری شدند.\n 🔹 مدارس شهرستان‌های قم و کهک حضوری بوده و طبق روال عادی فعالیت خواهند داشت.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤",
@@ -2464,88 +2565,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-07T06:22:18+00:00"
-  },
-  {
-   "title": "❌ مدارس کیش تا پایان هفته غیرحضوری اعلام شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس جزیره کیش در همه مقاطع تحصیلی تا پایان هفته ",
-   "text": "❌ مدارس کیش تا پایان هفته غیرحضوری اعلام شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس جزیره کیش در همه مقاطع تحصیلی تا پایان هفته به‌صورت غیرحضوری خواهد بود.\n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58674",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T06:12:44+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس ۲۰ استان در ۱۶، ۱۷‌ و ۱۸‌ آذرماه",
-   "text": "تعطیلی مدارس ۲۰ استان در ۱۶، ۱۷‌ و ۱۸‌ آذرماه\n\nبرای قطع زنجیره آنفلوآنزا در مدارس و بین کودکان، فعالیت مدارس برخی استان‌ها از دوشنبه ۱۶ آذرماه به صورت غیرحضوری اعلام شده است.",
-   "url": "https://www.hamshahrionline.ir/news/1092381/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B2%DB%B0-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B1%DB%B6-%DB%B1%DB%B7-%D9%88-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T06:12:06+00:00"
-  },
-  {
-   "title": "۱۶ آذر روز دانشجو مبارک ❤️ ( علی الخصوص کنکوریای ۴۰۵ که بگا رفتن )\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbar",
-   "text": "۱۶ آذر روز دانشجو مبارک ❤️ ( علی الخصوص کنکوریای ۴۰۵ که بگا رفتن )\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35029",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۶ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T06:10:40+00:00"
-  },
-  {
-   "title": "🔴 هرمزگان | مدارس کیش تا پایان هفته غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس جزیره کیش در همه مقاطع تحصیلی تا پایان ه",
-   "text": "🔴 هرمزگان | مدارس کیش تا پایان هفته غیرحضوری شد! \n\n 🔹 فعالیت آموزشی تمامی مدارس جزیره کیش در همه مقاطع تحصیلی تا پایان هفته به‌صورت غیرحضوری خواهد بود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبار",
-   "url": "https://t.me/Akhbare_madrs/35027",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "هرمزگان"
-   ],
-   "province_keys": [
-    "hormozgan"
-   ],
-   "ts": "2026-12-07T05:59:34+00:00"
   }
  ],
  "chart": [
@@ -2663,17 +2682,17 @@
   },
   {
    "date": "2026-12-06",
-   "count": 136
+   "count": 133
   },
   {
    "date": "2026-12-07",
-   "count": 55
+   "count": 59
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 35
+   "count": 36
   },
   {
    "name": "اصفهان",
@@ -2684,10 +2703,6 @@
    "count": 24
   },
   {
-   "name": "البرز",
-   "count": 11
-  },
-  {
    "name": "آذربایجان غربی",
    "count": 11
   },
@@ -2696,12 +2711,16 @@
    "count": 11
   },
   {
+   "name": "البرز",
+   "count": 10
+  },
+  {
    "name": "بوشهر",
    "count": 10
   },
   {
    "name": "قم",
-   "count": 8
+   "count": 9
   }
  ],
  "stats": {
