@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:09:36.980230+03:30",
+ "updated": "2026-12-07T16:20:54.285053+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -244,10 +244,10 @@
    "name": "سمنان",
    "x": 6,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "warning",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "warning",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 23,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,192 @@
   }
  },
  "news": [
+  {
+   "title": "تداوم آموزش حضوری در مدارس استان سمنان؛ استفاده از ماسک الزامی است",
+   "text": "تداوم آموزش حضوری در مدارس استان سمنان؛ استفاده از ماسک الزامی است\n\nسمنان- فعالیت مدارس استان سمنان، سه‌شنبه ۱۷ آذرماه طبق روال عادی و با تأکید بر رعایت دستورالعمل‌های بهداشتی و استفاده از ماسک انجام می‌شود.",
+   "url": "https://www.mehrnews.com/news/7035727/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A7%D9%84%D8%B2%D8%A7%D9%85%DB%8C",
+   "source": "مهر",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "۱۷ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-07T12:48:36+00:00"
+  },
+  {
+   "title": "استاندار فارس: اعلام آموزش مجازی و دورکاری تابع ضوابط پزشکی است",
+   "text": "استاندار فارس: اعلام آموزش مجازی و دورکاری تابع ضوابط پزشکی است\n\nشیراز- ایرنا- استاندار فارس گفت: تصمیم‌گیری درباره غیرحضوری شدن مدارس و دانشگاه‌ها و همچنین اعلام دورکاری کارکنان، بر اساس ارزیابی وضعیت شیوع آنفلوآنزا از ",
+   "url": "https://www.irna.ir/news/86343521/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%88-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AA%D8%A7%D8%A8%D8%B9-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-07T12:46:15+00:00"
+  },
+  {
+   "title": "🔴 خراسان رضوی | در روزهای سه‌شنبه و چهارشنبه، علاوره بر مدارس، مراکز زیر هم تعطیل اند: \n\n 🔹 مراکز آموزش زبان‌های خارجی\n ",
+   "text": "🔴 خراسان رضوی | در روزهای سه‌شنبه و چهارشنبه، علاوره بر مدارس، مراکز زیر هم تعطیل اند: \n\n 🔹 مراکز آموزش زبان‌های خارجی\n 🔹 آموزشگاه‌های علمی آزاد\n 🔹 کودکستان‌ها\n 🔹 مدارس استثنایی\n 🔹 کلاس‌های اوقات فراغت و تقویتی\n 🔹 سالن‌ه",
+   "url": "https://t.me/Akhbare_madrs/35082",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T12:46:05+00:00"
+  },
+  {
+   "title": "فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد",
+   "text": "فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌شنبه و چهارشنبه غیرحضوری شد\n\nمشهد- رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی گفت: با توجه به شیوع بیماری های تنفسی فعالیت آموزشی مدارس خراسان رضوی روزهای سه‌ش",
+   "url": "https://www.mehrnews.com/news/7035722/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-07T12:45:22+00:00"
+  },
+  {
+   "title": "🔴 فوری کرمان | مدارس شهرستان بم استان کرمان هم فردا غیرحضوری اعلام شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akh",
+   "text": "🔴 فوری کرمان | مدارس شهرستان بم استان کرمان هم فردا غیرحضوری اعلام شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35080",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بم"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-07T12:41:45+00:00"
+  },
+  {
+   "title": "🔴 #فوری کرمان | مدارس شهرستان بم استان کرمان هم فردا غیرحضوری اعلام شد ! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری کرمان | مدارس شهرستان بم استان کرمان هم فردا غیرحضوری اعلام شد ! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58694",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بم"
+   ],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-07T12:41:43+00:00"
+  },
+  {
+   "title": "🔴 #فووری | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهارشنبه ۱۷ ",
+   "text": "🔴 #فووری | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهارشنبه ۱۷ و ۱۸ آذر\n \n 🔹 عیسی قاسمی طوسی، معاون توسعه مدیریت و منابع استانداری مازندران با اعلام گزارش دانشگاه ",
+   "url": "https://t.me/Akhbare_madrs/35077",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-07T12:40:39+00:00"
+  },
   {
    "title": "🔴 فووری مازندران | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهار",
    "text": "🔴 فووری مازندران | ادامه تعطیلی کودکستان‌ها و غیرحضوری شدن فعالیت مدارس مازندران در تمامی مقاطع در روزهای سه شنبه و چهارشنبه ۱۷ و ۱۸ آذر\n\n 🔹 عیسی قاسمی طوسی، معاون توسعه مدیریت و منابع استانداری مازندران با اعلام گزارش د",
@@ -2529,166 +2715,6 @@
     "tehran"
    ],
    "ts": "2026-12-07T10:17:19+00:00"
-  },
-  {
-   "title": "🔴 فوری تهران | مدارس بهارستان تا پایان هفته غیرحضوری شد! \n\n 🔹 فرماندار بهارستان اعلام کرد با توجه به گزارش ابتلای بیش از",
-   "text": "🔴 فوری تهران | مدارس بهارستان تا پایان هفته غیرحضوری شد! \n\n 🔹 فرماندار بهارستان اعلام کرد با توجه به گزارش ابتلای بیش از ۳۰ درصد دانش‌آموزان به آنفلوانزا، تمامی مدارس شهرستان در هر دو نوبت صبح و عصر، از روز سه‌شنبه ۱۷ آذ",
-   "url": "https://t.me/Akhbare_madrs/35052",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "۱۷ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بهارستان"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T10:14:46+00:00"
-  },
-  {
-   "title": "آموزش دانش‌آموزان ابتدایی گیلان غیرحضوری؛ تعطیلی سایر مقاطع به مناطق واگذار شد",
-   "text": "آموزش دانش‌آموزان ابتدایی گیلان غیرحضوری؛ تعطیلی سایر مقاطع به مناطق واگذار شد\n\nرشت- ایرنا - مدیرکل آموزش و پرورش گیلان گفت: فعالیت آموزشی کودکستان‌ها، واحدهای آموزشی ابتدایی و مدارس استثنایی استان روز سه‌شنبه به‌صورت غی",
-   "url": "https://www.irna.ir/news/86343411/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B3%D8%A7%DB%8C%D8%B1-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%A8%D9%87",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "رشت"
-   ],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-07T10:08:52+00:00"
-  },
-  {
-   "title": "🔴 مدارس در صورت شیوع آنفولانزا تعطیل می‌شوند؟ \n \n 🔹 ظفرقندی، وزیر بهداشت: اگه تو یه کلاس یا مدرسه میزان ابتلا از حد مجاز",
-   "text": "🔴 مدارس در صورت شیوع آنفولانزا تعطیل می‌شوند؟ \n \n 🔹 ظفرقندی، وزیر بهداشت: اگه تو یه کلاس یا مدرسه میزان ابتلا از حد مجاز بالاتر بره، اون واحد آموزشی طبق دستورالعمل تعطیل می‌شه. تعطیلی همگانی مدارس به صلاح کشور نیست و مدی",
-   "url": "https://t.me/Akhbare_madrs/35051",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T10:06:20+00:00"
-  },
-  {
-   "title": "🔴 #فوری تهران |  فعالیت تمامی مدارس ناحیه دو شهرری در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\n 🔹 به اطلاع می‌رساند با تو",
-   "text": "🔴 #فوری تهران |  فعالیت تمامی مدارس ناحیه دو شهرری در روزهای سه‌شنبه و چهارشنبه غیرحضوری شد \n\n 🔹 به اطلاع می‌رساند با توجه به شیوع آنفولانزا و در راستای حفظ سلامت دانش آموزان، فرهنگیان و خانواده های محترم، فعالیت آموزشی ",
-   "url": "https://t.me/Akhbare_madrs/35050",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهرری"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T10:06:18+00:00"
-  },
-  {
-   "title": "بز کوهی باشی، شهید بهشتی بهترین دانشگاه برای درس خوندنه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs |",
-   "text": "بز کوهی باشی، شهید بهشتی بهترین دانشگاه برای درس خوندنه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35049",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T10:01:51+00:00"
-  },
-  {
-   "title": "تعیین تکلیف شهریه مهدکودک‌های تعطیل",
-   "text": "تعیین تکلیف شهریه مهدکودک‌های تعطیل\n\nشهریه مهدکودک‌ها در روزهای تعطیلی اجباری کسر نمی‌شود، اما هزینه خدمات مثل تغذیه و سرویس باید بازگردد.",
-   "url": "https://www.hamshahrionline.ir/photo/1092508/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%B4%D9%87%D8%B1%DB%8C%D9%87-%D9%85%D9%87%D8%AF%DA%A9%D9%88%D8%AF%DA%A9-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [
-    "pre"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T09:52:45+00:00"
-  },
-  {
-   "title": "بند ویژه ارتقای معیشت معلمان در پیش‌نویس بودجه ۱۴۰۶/تعطیلی مدارس بر اساس آمار دقیق بیماری",
-   "text": "بند ویژه ارتقای معیشت معلمان در پیش‌نویس بودجه ۱۴۰۶/تعطیلی مدارس بر اساس آمار دقیق بیماری\n\nوزیر آموزش و پرورش با اشاره به طرح دغدغه‌های معیشتی از سوی دانشجو معلمان دانشگاه فرهنگیان، از پیگیری این مطالبات با کمک دولت و مج",
-   "url": "https://www.isna.ir/news/1405091611239/%D8%A8%D9%86%D8%AF-%D9%88%DB%8C%DA%98%D9%87-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%DB%8C-%D9%85%D8%B9%DB%8C%D8%B4%D8%AA-%D9%85%D8%B9%D9%84%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C%D8%B4-%D9%86%D9%88%DB%8C%D8%B3-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-07T09:52:36+00:00"
   }
  ],
  "chart": [
@@ -2806,11 +2832,11 @@
   },
   {
    "date": "2026-12-06",
-   "count": 112
+   "count": 105
   },
   {
    "date": "2026-12-07",
-   "count": 80
+   "count": 86
   }
  ],
  "top": [
@@ -2820,7 +2846,7 @@
   },
   {
    "name": "فارس",
-   "count": 23
+   "count": 22
   },
   {
    "name": "اصفهان",
@@ -2849,7 +2875,7 @@
  ],
  "stats": {
   "closed": 29,
-  "warning": 0,
+  "warning": 1,
   "total_news": 200
  }
 }
