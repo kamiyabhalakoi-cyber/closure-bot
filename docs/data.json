@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:21:18.672055+03:30",
+ "updated": "2026-12-08T15:32:26.860829+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1134,7 +1134,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.1,
+   "precip": 3.1,
    "tmin": 0.3,
    "pm25": 60
   },
@@ -1142,14 +1142,14 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.6,
+   "precip": 1.9,
    "tmin": -0.7,
    "pm25": 43
   },
   "east_azarbaijan": {
    "risk": "medium",
    "reason": "بارش برف",
-   "snow": 4.0,
+   "snow": 4.1,
    "precip": 5.9,
    "tmin": -8.5,
    "pm25": 16
@@ -1159,14 +1159,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.3,
+   "tmin": -4.1,
    "pm25": 12
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 0.7,
-   "precip": 1.0,
+   "snow": 0.3,
+   "precip": 0.7,
    "tmin": -4.9,
    "pm25": 11
   },
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.9,
+   "tmin": -4.1,
    "pm25": 84
   },
   "bushehr": {
@@ -1207,21 +1207,21 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.9,
+   "tmin": 4.0,
    "pm25": 68
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.1,
+   "precip": 1.9,
    "tmin": 5.4,
    "pm25": 16
   },
   "khorasan_north": {
    "risk": "low",
    "reason": "",
-   "snow": 0.8,
+   "snow": 0.7,
    "precip": 4.2,
    "tmin": 0.0,
    "pm25": 15
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.7,
+   "tmin": -4.6,
    "pm25": 16
   },
   "semnan": {
@@ -1254,8 +1254,8 @@
    "risk": "medium",
    "reason": "باد شدید / گردوخاک",
    "snow": 0.0,
-   "precip": 1.8,
-   "tmin": 14.8,
+   "precip": 1.6,
+   "tmin": 14.6,
    "pm25": 22
   },
   "fars": {
@@ -1270,7 +1270,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.7,
+   "precip": 1.9,
    "tmin": -2.0,
    "pm25": 27
   },
@@ -1285,8 +1285,8 @@
   "kurdistan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
+   "snow": 0.1,
+   "precip": 0.1,
    "tmin": -4.7,
    "pm25": 21
   },
@@ -1294,7 +1294,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.3,
+   "precip": 2.9,
    "tmin": 6.1,
    "pm25": 11
   },
@@ -1310,7 +1310,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.8,
+   "precip": 1.6,
    "tmin": -0.8,
    "pm25": 24
   },
@@ -1318,7 +1318,7 @@
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 18.8,
+   "precip": 17.5,
    "tmin": 5.5,
    "pm25": 15
   },
@@ -1326,7 +1326,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.7,
+   "precip": 7.1,
    "tmin": 3.6,
    "pm25": 18
   },
@@ -1342,7 +1342,7 @@
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 21.8,
+   "precip": 22.0,
    "tmin": 5.8,
    "pm25": 13
   },
@@ -1358,7 +1358,7 @@
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 12.0,
+   "precip": 9.5,
    "tmin": 20.6,
    "pm25": 57
   },
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.3,
    "precip": 0.4,
-   "tmin": -3.8,
+   "tmin": -4.0,
    "pm25": 11
   },
   "yazd": {
