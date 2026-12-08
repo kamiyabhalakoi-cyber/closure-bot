@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:23:25.235920+03:30",
+ "updated": "2026-12-08T13:33:55.760407+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -109,15 +109,15 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -245,11 +245,11 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1136,7 +1136,7 @@
    "snow": 0.0,
    "precip": 5.6,
    "tmin": 0.2,
-   "pm25": 78
+   "pm25": 60
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 1.3,
    "tmin": -0.7,
-   "pm25": 31
+   "pm25": 43
   },
   "east_azarbaijan": {
    "risk": "medium",
@@ -1152,7 +1152,7 @@
    "snow": 4.5,
    "precip": 6.5,
    "tmin": -9.1,
-   "pm25": 22
+   "pm25": 16
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.0,
-   "pm25": 20
+   "pm25": 12
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.8,
    "precip": 1.1,
    "tmin": -4.7,
-   "pm25": 12
+   "pm25": 11
   },
   "isfahan": {
    "risk": "low",
@@ -1179,12 +1179,12 @@
    "pm25": 37
   },
   "ilam": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.0,
-   "pm25": 107
+   "pm25": 84
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 12.3,
-   "pm25": 62
+   "pm25": 53
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.4,
-   "pm25": 10
+   "pm25": 11
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.6,
-   "pm25": 64
+   "pm25": 68
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 6.1,
    "tmin": 5.4,
-   "pm25": 18
+   "pm25": 16
   },
   "khorasan_north": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.6,
-   "pm25": 162
+   "pm25": 153
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.8,
-   "pm25": 21
+   "pm25": 16
   },
   "semnan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.9,
    "tmin": 14.7,
-   "pm25": 21
+   "pm25": 22
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.4,
-   "pm25": 50
+   "pm25": 47
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 1.1,
    "tmin": -2.1,
-   "pm25": 35
+   "pm25": 27
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.1,
-   "pm25": 25
+   "pm25": 26
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.7,
-   "pm25": 24
+   "pm25": 21
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 1.6,
    "tmin": 6.5,
-   "pm25": 10
+   "pm25": 11
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.2,
-   "pm25": 33
+   "pm25": 24
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 0.7,
    "tmin": -0.7,
-   "pm25": 27
+   "pm25": 24
   },
   "golestan": {
    "risk": "high",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 18.2,
    "tmin": 5.4,
-   "pm25": 14
+   "pm25": 15
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 4.3,
    "tmin": 5.2,
-   "pm25": 21
+   "pm25": 18
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 0.7,
    "tmin": -1.1,
-   "pm25": 24
+   "pm25": 23
   },
   "mazandaran": {
    "risk": "high",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 23.0,
    "tmin": 5.8,
-   "pm25": 11
+   "pm25": 13
   },
   "markazi": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.2,
-   "pm25": 13
+   "pm25": 15
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 7.4,
    "tmin": 20.2,
-   "pm25": 52
+   "pm25": 57
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 0.3,
    "precip": 0.4,
    "tmin": -4.1,
-   "pm25": 13
+   "pm25": 11
   },
   "yazd": {
    "risk": "low",
@@ -1376,10 +1376,60 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 5.8,
-   "pm25": 21
+   "pm25": 23
   }
  },
  "news": [
+  {
+   "title": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره خورده است",
+   "text": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره خورده است\n\nسمنان- همزمان با تعطیلی دستگاه‌های اجرایی و مراکز آموزشی استان سمنان، شرکت توزیع برق از تعطیلی مدیریت‌های شهرستانی در روز چهارشنبه خبر داد و بر ضرورت صرفه‌جویی انرژی ",
+   "url": "https://www.mehrnews.com/news/7036652/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%85%D8%B5%D8%B1%D9%81-%D8%A8%D8%B1%D9%82-%DA%AF%D8%B1%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-08T10:01:31+00:00"
+  },
+  {
+   "title": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره",
+   "text": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره\n\nسمنان- همزمان با تعطیلی دستگاه‌های اجرایی و مراکز آموزشی استان سمنان، شرکت توزیع برق از تعطیلی مدیریت‌های شهرستانی در روز چهارشنبه خبر داد و بر ضرورت صرفه‌جویی انرژی تأکید کرد.",
+   "url": "https://www.mehrnews.com/news/7036652/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%85%D8%B5%D8%B1%D9%81-%D8%A8%D8%B1%D9%82-%DA%AF%D8%B1%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-08T09:56:18+00:00"
+  },
   {
    "title": "آموزش مجازی در فارس قربانی اینترنت بی‌کیفیت و مدیرانی که پاسخگو نیستند",
    "text": "آموزش مجازی در فارس قربانی اینترنت بی‌کیفیت و مدیرانی که پاسخگو نیستند\n\nشیراز-اختلال اینترنت در روزهای آموزش مجازی دانش‌آموزان فارس، کلاس‌های آنلاین را با مشکل جدی مواجه کرده است؛ وضعیتی که در کنار گلایه خانواده‌ها، با س",
@@ -2541,63 +2591,6 @@
     "markazi"
    ],
    "ts": "2026-12-07T20:03:14+00:00"
-  },
-  {
-   "title": "فعالیت مدارس استان مرکزی سه‌شنبه و چهارشنبه غیرحضوری است",
-   "text": "فعالیت مدارس استان مرکزی سه‌شنبه و چهارشنبه غیرحضوری است\n\nاراک - مدیرکل مدیریت بحران استانداری مرکزی از فعالیت غیرحضوری مدارس تمامی مقاطع تحصیلی این استان طی سه‌شنبه و چهارشنبه جاری خبر داد.",
-   "url": "https://www.mehrnews.com/news/7036098/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی",
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-07T20:03:09+00:00"
-  },
-  {
-   "title": "مدارس استان مرکزی تا پایان هفته غیرحضوری شدند",
-   "text": "مدارس استان مرکزی تا پایان هفته غیرحضوری شدند\n\nمدیرکل مدیریت بحران استانداری مرکزی گفت: مدارس همه مقاطع تحصیلی استان در روز‌های سه‌شنبه و چهارشنبه به‌صورت غیرحضوری برگزار می‌شود.",
-   "url": "https://www.yjc.ir/fa/news/9156555/مدارس-استان-مرکزی-تا-پایان-هفته-غیرحضوری-شدند",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-07T20:03:02+00:00"
   }
  ],
  "chart": [
@@ -2715,11 +2708,11 @@
   },
   {
    "date": "2026-12-07",
-   "count": 152
+   "count": 150
   },
   {
    "date": "2026-12-08",
-   "count": 46
+   "count": 48
   }
  ],
  "top": [
@@ -2732,12 +2725,12 @@
    "count": 16
   },
   {
-   "name": "ایلام",
+   "name": "مرکزی",
    "count": 13
   },
   {
-   "name": "مرکزی",
-   "count": 13
+   "name": "ایلام",
+   "count": 12
   },
   {
    "name": "گیلان",
