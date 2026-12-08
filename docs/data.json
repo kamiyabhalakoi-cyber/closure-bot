@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:33:55.760407+03:30",
+ "updated": "2026-12-08T13:44:41.303368+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -269,8 +269,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "باد شدید / گردوخاک"
    }
   },
   {
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -473,8 +473,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -1134,24 +1134,24 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.6,
-   "tmin": 0.2,
+   "precip": 4.1,
+   "tmin": 0.3,
    "pm25": 60
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.3,
+   "precip": 1.6,
    "tmin": -0.7,
    "pm25": 43
   },
   "east_azarbaijan": {
    "risk": "medium",
    "reason": "بارش برف",
-   "snow": 4.5,
-   "precip": 6.5,
-   "tmin": -9.1,
+   "snow": 4.0,
+   "precip": 5.9,
+   "tmin": -8.5,
    "pm25": 16
   },
   "west_azarbaijan": {
@@ -1159,15 +1159,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.0,
+   "tmin": -4.3,
    "pm25": 12
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 0.8,
-   "precip": 1.1,
-   "tmin": -4.7,
+   "snow": 0.7,
+   "precip": 1.0,
+   "tmin": -4.9,
    "pm25": 11
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.2,
+   "tmin": 1.1,
    "pm25": 37
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.0,
+   "tmin": -3.9,
    "pm25": 84
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 12.3,
+   "tmin": 12.6,
    "pm25": 53
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.4,
+   "tmin": -2.1,
    "pm25": 11
   },
   "khorasan_razavi": {
@@ -1207,23 +1207,23 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.6,
+   "tmin": 3.9,
    "pm25": 68
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 6.1,
+   "precip": 3.1,
    "tmin": 5.4,
    "pm25": 16
   },
   "khorasan_north": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 3.7,
-   "tmin": -0.0,
+   "snow": 0.8,
+   "precip": 4.2,
+   "tmin": 0.0,
    "pm25": 15
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "آلودگی شدید هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.6,
+   "tmin": 6.5,
    "pm25": 153
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.8,
+   "tmin": -4.7,
    "pm25": 16
   },
   "semnan": {
@@ -1251,11 +1251,11 @@
    "pm25": 13
   },
   "sistan": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "باد شدید / گردوخاک",
    "snow": 0.0,
-   "precip": 0.9,
-   "tmin": 14.7,
+   "precip": 1.8,
+   "tmin": 14.8,
    "pm25": 22
   },
   "fars": {
@@ -1263,15 +1263,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.4,
+   "tmin": 3.1,
    "pm25": 47
   },
   "qazvin": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.1,
-   "tmin": -2.1,
+   "precip": 1.7,
+   "tmin": -2.0,
    "pm25": 27
   },
   "qom": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.1,
+   "tmin": 2.2,
    "pm25": 26
   },
   "kurdistan": {
@@ -1294,8 +1294,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.6,
-   "tmin": 6.5,
+   "precip": 5.3,
+   "tmin": 6.1,
    "pm25": 11
   },
   "kermanshah": {
@@ -1310,31 +1310,31 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.7,
-   "tmin": -0.7,
+   "precip": 0.8,
+   "tmin": -0.8,
    "pm25": 24
   },
   "golestan": {
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 18.2,
-   "tmin": 5.4,
+   "precip": 18.8,
+   "tmin": 5.5,
    "pm25": 15
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.3,
-   "tmin": 5.2,
+   "precip": 5.7,
+   "tmin": 3.6,
    "pm25": 18
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.7,
+   "precip": 0.6,
    "tmin": -1.1,
    "pm25": 23
   },
@@ -1342,7 +1342,7 @@
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 23.0,
+   "precip": 21.8,
    "tmin": 5.8,
    "pm25": 13
   },
@@ -1351,15 +1351,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
+   "tmin": -1.1,
    "pm25": 15
   },
   "hormozgan": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 7.4,
-   "tmin": 20.2,
+   "precip": 12.0,
+   "tmin": 20.6,
    "pm25": 57
   },
   "hamedan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.3,
    "precip": 0.4,
-   "tmin": -4.1,
+   "tmin": -3.8,
    "pm25": 11
   },
   "yazd": {
@@ -1375,11 +1375,33 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.8,
+   "tmin": 5.1,
    "pm25": 23
   }
  },
  "news": [
+  {
+   "title": "نحوه فعالیت بانک‌های دولتی و خصوصی در ۱۸ آذر ماه",
+   "text": "نحوه فعالیت بانک‌های دولتی و خصوصی در ۱۸ آذر ماه\n\nبا اعلام تعطیلی سراسری کشور در روز چهارشنبه ۱۸ آذر ماه، فعالیت حضوری بانک‌ها نیز محدود خواهد شد. بر اساس اعلام سخنگوی دولت، شعب کشیک بانک‌ها از تعطیلی مستثنی هستند و به ا",
+   "url": "https://www.isna.ir/news/1405091712087/%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D8%AF%D9%88%D9%84%D8%AA%DB%8C-%D9%88-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D8%AF%D8%B1-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1-%D9%85%D8%A7%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "۱۸ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-08T10:14:30+00:00"
+  },
   {
    "title": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره خورده است",
    "text": "تعطیلی ادارات سمنان به مدیریت مصرف برق گره خورده است\n\nسمنان- همزمان با تعطیلی دستگاه‌های اجرایی و مراکز آموزشی استان سمنان، شرکت توزیع برق از تعطیلی مدیریت‌های شهرستانی در روز چهارشنبه خبر داد و بر ضرورت صرفه‌جویی انرژی ",
@@ -2562,35 +2584,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-07T21:52:15+00:00"
-  },
-  {
-   "title": "مدارس استان مرکزی تا پایان هفته غیرحضوری شد",
-   "text": "مدارس استان مرکزی تا پایان هفته غیرحضوری شد\n\nاراک - ایرنا - مدیرکل مدیریت بحران استانداری مرکزی از غیر حضوری شدن مدارس همه شهرستان‌های استان در روزهای سه شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه ۱۴۰۵ خبر داد.",
-   "url": "https://www.irna.ir/news/86343937/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D9%85%D9%87-%D9%85%D9%82%D8%A7%D8%B7%D8%B9-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی",
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-07T20:03:14+00:00"
   }
  ],
  "chart": [
@@ -2708,11 +2701,11 @@
   },
   {
    "date": "2026-12-07",
-   "count": 150
+   "count": 149
   },
   {
    "date": "2026-12-08",
-   "count": 48
+   "count": 49
   }
  ],
  "top": [
