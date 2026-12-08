@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:12:08.506719+03:30",
+ "updated": "2026-12-08T11:22:42.362701+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 59,
+   "count": 60,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -415,10 +415,10 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "شنیدن تندی و انتقاد صریح از دانشجویان آرمان‌گرا فرصتی برای اصلاح عملکرد مسئولان است",
+   "text": "شنیدن تندی و انتقاد صریح از دانشجویان آرمان‌گرا فرصتی برای اصلاح عملکرد مسئولان است\n\nسخنگو و نایب‌رئیس شورای اسلامی شهر تهران با اشاره به برنامه‌های پرشور روز دانشجو پس از یک دوره سردی فضا به دلیل غیرحضوری بودن دانشگاه و",
+   "url": "https://www.hamshahrionline.ir/news/1092747/%D8%B4%D9%86%DB%8C%D8%AF%D9%86-%D8%AA%D9%86%D8%AF%DB%8C-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%B5%D8%B1%DB%8C%D8%AD-%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A2%D8%B1%D9%85%D8%A7%D9%86-%DA%AF%D8%B1%D8%A7-%D9%81%D8%B1%D8%B5%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "تهران"
+   ],
+   "province_keys": [
+    "lorestan",
+    "tehran"
+   ],
+   "ts": "2026-12-08T07:43:16+00:00"
+  },
   {
    "title": "🔴 تعطیلی فردا شامل تمامی دستگاه‌ها، از جمله دانشگاه‌های کشور می‌شود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akh",
    "text": "🔴 تعطیلی فردا شامل تمامی دستگاه‌ها، از جمله دانشگاه‌های کشور می‌شود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2638,32 +2664,6 @@
     "tehran"
    ],
    "ts": "2026-12-07T19:05:03+00:00"
-  },
-  {
-   "title": "فوری؛ وضعیت تعطیلی مدارس شهر تهران برای فردا سه‌شنبه ۱۷ آذر اعلام شد",
-   "text": "فوری؛ وضعیت تعطیلی مدارس شهر تهران برای فردا سه‌شنبه ۱۷ آذر اعلام شد\n\nروابط عمومی اداره کل آموزش و پرورش شهر تهران از غیرحضوری شدن مدارس پایتخت در تمامی مقاطع تحصیلی برای فردا خبر داد.",
-   "url": "https://www.hamshahrionline.ir/news/1092667/%D9%81%D9%88%D8%B1%DB%8C-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T19:02:23+00:00"
   }
  ],
  "chart": [
@@ -2781,21 +2781,21 @@
   },
   {
    "date": "2026-12-07",
-   "count": 168
+   "count": 167
   },
   {
    "date": "2026-12-08",
-   "count": 30
+   "count": 31
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 59
+   "count": 60
   },
   {
    "name": "لرستان",
-   "count": 15
+   "count": 16
   },
   {
    "name": "ایلام",
