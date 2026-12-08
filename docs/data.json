@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:23:27.081220+03:30",
+ "updated": "2026-12-08T03:34:13.928182+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1134,23 +1134,23 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.2,
+   "precip": 2.4,
    "tmin": 0.2,
    "pm25": 78
   },
   "alborz": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 2.0,
+   "snow": 0.0,
+   "precip": 2.9,
    "tmin": -0.7,
    "pm25": 31
   },
   "east_azarbaijan": {
    "risk": "medium",
    "reason": "بارش برف",
-   "snow": 4.3,
-   "precip": 6.3,
+   "snow": 4.5,
+   "precip": 6.5,
    "tmin": -9.7,
    "pm25": 22
   },
@@ -1206,7 +1206,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
+   "precip": 0.0,
    "tmin": 4.2,
    "pm25": 64
   },
@@ -1214,7 +1214,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.3,
+   "precip": 1.2,
    "tmin": 5.1,
    "pm25": 18
   },
@@ -1237,8 +1237,8 @@
   "zanjan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
-   "precip": 0.1,
+   "snow": 0.0,
+   "precip": 0.0,
    "tmin": -4.8,
    "pm25": 21
   },
@@ -1254,7 +1254,7 @@
    "risk": "medium",
    "reason": "باد شدید / گردوخاک",
    "snow": 0.0,
-   "precip": 0.2,
+   "precip": 0.1,
    "tmin": 14.6,
    "pm25": 21
   },
@@ -1270,7 +1270,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
+   "precip": 1.5,
    "tmin": -2.1,
    "pm25": 35
   },
@@ -1294,7 +1294,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.6,
+   "precip": 1.2,
    "tmin": 6.7,
    "pm25": 10
   },
@@ -1310,7 +1310,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.1,
+   "precip": 1.3,
    "tmin": -0.5,
    "pm25": 27
   },
@@ -1326,7 +1326,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.2,
+   "precip": 2.8,
    "tmin": 5.2,
    "pm25": 21
   },
@@ -1334,7 +1334,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
+   "precip": 1.4,
    "tmin": -1.1,
    "pm25": 24
   },
@@ -1342,7 +1342,7 @@
    "risk": "high",
    "reason": "بارش شدید باران",
    "snow": 0.0,
-   "precip": 24.7,
+   "precip": 24.1,
    "tmin": 5.7,
    "pm25": 11
   },
@@ -1359,14 +1359,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 4.6,
-   "tmin": 21.0,
+   "tmin": 20.7,
    "pm25": 52
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 0.4,
+   "snow": 0.6,
+   "precip": 0.8,
    "tmin": -4.0,
    "pm25": 13
   },
