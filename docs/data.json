@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:57:50.270712+03:30",
+ "updated": "2026-12-08T08:08:32.371719+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 57,
+   "count": 58,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,62 @@
   }
  },
  "news": [
+  {
+   "title": "🟥 مدارس کدام استان ها فردا تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در روز ",
+   "text": "🟥 مدارس کدام استان ها فردا تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها در روز دوشنبه 17 آذر 1405 تعطیل بوده و آموزش در مقاطع اعلام شده به صورت غیرحضوری از طریق شبکه آموزشی دانش ‌",
+   "url": "https://t.me/irmadares/4051",
+   "source": "کانال irmadares",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرری",
+    "بهارستان"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "آذربایجان شرقی",
+    "گیلان",
+    "همدان",
+    "هرمزگان",
+    "کرمانشاه",
+    "خوزستان",
+    "کردستان",
+    "لرستان",
+    "تهران",
+    "آذربایجان غربی",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "east_azarbaijan",
+    "gilan",
+    "hamedan",
+    "hormozgan",
+    "kermanshah",
+    "khuzestan",
+    "kurdistan",
+    "lorestan",
+    "tehran",
+    "west_azarbaijan",
+    "zanjan"
+   ],
+   "ts": "2026-12-08T04:36:51+00:00"
+  },
   {
    "title": "مدارس استان مرکزی ۱۷ و ۱۸ آذر غیرحضوری شدند",
    "text": "مدارس استان مرکزی ۱۷ و ۱۸ آذر غیرحضوری شدند\n\nمدارس استان مرکزی در روزهای سه‌شنبه و چهارشنبه ۱۷ و ۱۸ آذر غیرحضوری شدند.",
@@ -2674,30 +2730,6 @@
     "khorasan_south"
    ],
    "ts": "2026-12-07T17:25:04+00:00"
-  },
-  {
-   "title": "🔴 آمار آنفلوانزا زیاد شده و مدارس دماوند یکی یکی دارن خودشون تعطیل میکنن !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
-   "text": "🔴 آمار آنفلوانزا زیاد شده و مدارس دماوند یکی یکی دارن خودشون تعطیل میکنن !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35159",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دماوند"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T17:21:45+00:00"
   }
  ],
  "chart": [
@@ -2815,17 +2847,17 @@
   },
   {
    "date": "2026-12-07",
-   "count": 196
+   "count": 195
   },
   {
    "date": "2026-12-08",
-   "count": 1
+   "count": 2
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 57
+   "count": 58
   },
   {
    "name": "گیلان",
@@ -2848,12 +2880,12 @@
    "count": 12
   },
   {
-   "name": "فارس",
+   "name": "لرستان",
    "count": 11
   },
   {
-   "name": "لرستان",
-   "count": 10
+   "name": "فارس",
+   "count": 11
   }
  ],
  "stats": {
