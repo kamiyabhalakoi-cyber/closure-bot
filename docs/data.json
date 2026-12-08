@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:35:32.276765+03:30",
+ "updated": "2026-12-08T09:46:22.679899+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 59,
+   "count": 58,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -269,8 +269,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "باد شدید / گردوخاک"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.9,
+   "tmin": -4.0,
    "pm25": 20
   },
   "ardabil": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.2,
+   "tmin": 3.6,
    "pm25": 64
   },
   "khorasan_south": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.9,
+   "tmin": -4.8,
    "pm25": 21
   },
   "semnan": {
@@ -1251,8 +1251,8 @@
    "pm25": 13
   },
   "sistan": {
-   "risk": "medium",
-   "reason": "باد شدید / گردوخاک",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
    "precip": 0.5,
    "tmin": 14.7,
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.5,
    "precip": 0.7,
-   "tmin": -3.3,
+   "tmin": -4.1,
    "pm25": 13
   },
   "yazd": {
@@ -1380,6 +1380,78 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 اصفهان | فعالیت‌های آموزشی دانشگاه علوم پزشکی کاشان تعطیل شد! \n\n 🔹 تمامی فعالیت‌های آموزشی دانشگاه علوم پزشکی کاشان در",
+   "text": "🔴 اصفهان | فعالیت‌های آموزشی دانشگاه علوم پزشکی کاشان تعطیل شد! \n\n 🔹 تمامی فعالیت‌های آموزشی دانشگاه علوم پزشکی کاشان در روز چهارشنبه ۱۸ آذرماه تعطیل خواهد بود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
+   "url": "https://t.me/Akhbare_madrs/35192",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "۱۸ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کاشان"
+   ],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-08T06:14:41+00:00"
+  },
+  {
+   "title": "تصمیم مجازی شدن دانشگاه‌ها با شیوع آنفلوآنزا به استان‌ها واگذار شد",
+   "text": "تصمیم مجازی شدن دانشگاه‌ها با شیوع آنفلوآنزا به استان‌ها واگذار شد\n\nرئیس سازمان امور دانشجویان از واگذاری تصمیم‌گیری درباره تعطیلی یا مجازی شدن دانشگاه‌ها در پی شیوع آنفلوآنزا به کارگروه‌های آموزش عالی استان‌ها خبر داد.",
+   "url": "https://www.mehrnews.com/news/7035031/%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-08T06:08:32+00:00"
+  },
+  {
+   "title": "🔴 فوری | زمان‌بندی جدید برگزاری کلاس‌های غیرحضوری در شاد اعلام شد! \n\n 🔹 برنامه برگزاری کلاس‌های مجازی در روزهای سه‌شنبه ",
+   "text": "🔴 فوری | زمان‌بندی جدید برگزاری کلاس‌های غیرحضوری در شاد اعلام شد! \n\n 🔹 برنامه برگزاری کلاس‌های مجازی در روزهای سه‌شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه به شرح زیر است:\n\n 🔸 متوسطه دوم: ساعت ۷ تا ۱۰\n 🔸 متوسطه اول: ساعت ۱۰ تا ۱۳\n",
+   "url": "https://t.me/Akhbare_madrs/35190",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle",
+    "high"
+   ],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-08T06:06:02+00:00"
+  },
   {
    "title": "واگذاری تصمیم مجازی شدن دانشگاه‌ها در پی شیوع آنفلوآنزا به استان‌ها",
    "text": "واگذاری تصمیم مجازی شدن دانشگاه‌ها در پی شیوع آنفلوآنزا به استان‌ها\n\nرئیس سازمان امور دانشجویان از واگذاری تصمیم‌گیری درباره تعطیلی یا مجازی شدن دانشگاه‌ها در پی شیوع آنفلوآنزا به کارگروه‌های آموزش عالی استان‌ها خبر داد.",
@@ -2646,96 +2718,6 @@
     "markazi"
    ],
    "ts": "2026-12-07T18:10:03+00:00"
-  },
-  {
-   "title": "فعالیت مدارس خراسان جنوبی سه‌شنبه و چهارشنبه غیرحضوری شد",
-   "text": "فعالیت مدارس خراسان جنوبی سه‌شنبه و چهارشنبه غیرحضوری شد\n\nبیرجند- ایرنا- مدیرکل آموزش و پرورش خراسان جنوبی از غیرحضوری شدن فعالیت آموزشی و پرورشی تمامی مدارس استان در روزهای سه‌شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه جاری خبر داد",
-   "url": "https://www.irna.ir/news/86343867/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بیرجند"
-   ],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2026-12-07T17:55:45+00:00"
-  },
-  {
-   "title": "مدارس خراسان جنوبی ۱۷ و ۱۸ آذر غیرحضوری است",
-   "text": "مدارس خراسان جنوبی ۱۷ و ۱۸ آذر غیرحضوری است\n\nمدیرکل آموزش و پرورش خراسان جنوبی از غیرحضوری شدن فعالیت آموزشی و پرورشی کلیه مدارس استان در تمامی شهرستان‌های استان در تاریخ سه شنبه و چهارشنبه ۱۷ و ۱۸ آذرماه خبر داد و گفت: ",
-   "url": "https://www.isna.ir/news/1405091611626/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B7-%D9%88-%DB%B1%DB%B8-%D8%A2%D8%B0%D8%B1-%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بیرجند"
-   ],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2026-12-07T17:55:38+00:00"
-  },
-  {
-   "title": "🔴 تعطیلی های شهرستان های  استان تهران  برای ۳ شنبه ۱۷ آذر ماه \n\n 🔹 بروزرسانی تا ساعت 2 1:15\n\n 🔸 کلیه مدارس شهرستان #قدس ",
-   "text": "🔴 تعطیلی های شهرستان های  استان تهران  برای ۳ شنبه ۱۷ آذر ماه \n\n 🔹 بروزرسانی تا ساعت 2 1:15\n\n 🔸 کلیه مدارس شهرستان #قدس فردا تعطیل است\n\n 🔸 کلیه مدارس شهرستان #پاکدشت فردا تعطیل است \n\n 🔸 کلیه مدارس شهرستان #شهریار فردا تع",
-   "url": "https://t.me/Akhbare_madrs/35169",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهرری",
-    "شهریار",
-    "اسلامشهر",
-    "قدس"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-07T17:54:20+00:00"
   }
  ],
  "chart": [
@@ -2853,32 +2835,24 @@
   },
   {
    "date": "2026-12-07",
-   "count": 188
+   "count": 185
   },
   {
    "date": "2026-12-08",
-   "count": 9
+   "count": 12
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 59
-  },
-  {
-   "name": "لرستان",
-   "count": 14
+   "count": 58
   },
   {
    "name": "ایلام",
    "count": 13
   },
   {
-   "name": "خراسان رضوی",
-   "count": 13
-  },
-  {
-   "name": "گیلان",
+   "name": "لرستان",
    "count": 13
   },
   {
@@ -2886,7 +2860,15 @@
    "count": 13
   },
   {
+   "name": "خراسان رضوی",
+   "count": 12
+  },
+  {
    "name": "قزوین",
+   "count": 12
+  },
+  {
+   "name": "گیلان",
    "count": 12
   },
   {
