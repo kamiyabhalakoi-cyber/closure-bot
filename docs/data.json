@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:32:29.270145+03:30",
+ "updated": "2026-12-09T15:43:12.512375+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 40,
+   "count": 37,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -143,9 +143,9 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1381,6 +1381,75 @@
  },
  "news": [
   {
+   "title": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
+   "text": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35313",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۲۷ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال",
+    "شهرکرد"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری"
+   ],
+   "province_keys": [
+    "chaharmahal"
+   ],
+   "ts": "2026-12-09T12:12:36+00:00"
+  },
+  {
+   "title": "🔴 مشهد تداوم پیک آنفلوآنزا در مشهد طی دو هفته پیش رو | گروه نوجوان عمده تست مثبت را دارند \n\nمدیر پیشگیری و مبارزه با بیم",
+   "text": "🔴 مشهد تداوم پیک آنفلوآنزا در مشهد طی دو هفته پیش رو | گروه نوجوان عمده تست مثبت را دارند \n\nمدیر پیشگیری و مبارزه با بیماری‌های دانشگاه علوم پزشکی مشهد : \n\nکماکان گروه نوجوان عمده تست مثبت را دارند.\n\n اولین چنلی که خبر ت",
+   "url": "https://t.me/Akhbare_madrs/35312",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-09T12:08:24+00:00"
+  },
+  {
+   "title": "افزایش ابتلا به آنفولانزا؛ نیمی از مبتلایان کودکان هستند + فیلم",
+   "text": "افزایش ابتلا به آنفولانزا؛ نیمی از مبتلایان کودکان هستند + فیلم\n\nبا ادامه روند افزایشی ابتلا به آنفولانزا، وزارت بهداشت بر رعایت نکات بهداشتی تأکید کرده و از تعطیلی مدارس با نرخ بالای ابتلا برای قطع زنجیره انتقال بیماری ",
+   "url": "https://www.yjc.ir/fa/news/9157100/افزایش-ابتلا-به-آنفولانزا-نیمی-از-مبتلایان-کودکان-هستند-فیلم",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-09T12:03:01+00:00"
+  },
+  {
    "title": "🔴 کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
    "text": "🔴 کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
    "url": "https://t.me/moallemannews/58787",
@@ -2468,72 +2537,6 @@
     "semnan"
    ],
    "ts": "2026-12-09T07:15:47+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های سمنان تا پایان آذر تعطیل شد",
-   "text": "مدارس و دانشگاه‌های سمنان تا پایان آذر تعطیل شد\n\nمشاور و مدیرکل حوزه استاندار سمنان اعلام کرد که مدارس و دانشگاه‌های سمنان تا پایان آذر تعطیل شد.",
-   "url": "https://fararu.com/fa/news/1022881/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:12:28+00:00"
-  },
-  {
-   "title": "آموزش غیرحضوری تمامی مدارس . دانشگاه‌های استان سمنان تا پایان آذر/ خوابگاه‌ها تعطیل شدند",
-   "text": "آموزش غیرحضوری تمامی مدارس . دانشگاه‌های استان سمنان تا پایان آذر/ خوابگاه‌ها تعطیل شدند\n\nمشاور و مدیرکل حوزه استاندار سمنان از تعطیلی تمامی مدارس، دانشگاه‌ها، مراکز آموزش عالی و خوابگاه‌های دانشجویی سراسر استان سمنان تا",
-   "url": "https://www.isna.ir/news/1405091812630/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:09:58+00:00"
-  },
-  {
-   "title": "تعطیلی سراسری مراکز آموزشی استان سمنان تا پایان آذر",
-   "text": "تعطیلی سراسری مراکز آموزشی استان سمنان تا پایان آذر\n\nسمنان- تمام مدارس، دانشگاه‌ها و مراکز آموزشی استان سمنان تا پایان آذرماه تعطیل شدند، این تصمیم در نشست اضطراری کارگروه مدیریت انرژی و به دلیل کمبود شدید گاز و سوخت اتخ",
-   "url": "https://www.mehrnews.com/news/7037532/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:08:52+00:00"
   }
  ],
  "chart": [
@@ -2647,7 +2650,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 61
+   "count": 58
   },
   {
    "date": "2026-12-08",
@@ -2655,17 +2658,17 @@
   },
   {
    "date": "2026-12-09",
-   "count": 61
+   "count": 64
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 40
+   "count": 37
   },
   {
    "name": "سمنان",
-   "count": 19
+   "count": 18
   },
   {
    "name": "مرکزی",
