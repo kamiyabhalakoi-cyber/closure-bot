@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:43:12.512375+03:30",
+ "updated": "2026-12-09T15:54:04.077829+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 37,
+   "count": 36,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,10 +296,10 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -1381,6 +1381,96 @@
  },
  "news": [
   {
+   "title": "🔴 #فوری قزوین | کلاس‌های آموزشی دانشگاه فنی و مهندسی بوئین زهرا تا پایان آذرماه ۱۴۰۵ غیرحضوری شد\n \n 🔹 به اطلاع دانشگاهیا",
+   "text": "🔴 #فوری قزوین | کلاس‌های آموزشی دانشگاه فنی و مهندسی بوئین زهرا تا پایان آذرماه ۱۴۰۵ غیرحضوری شد\n \n 🔹 به اطلاع دانشگاهیان عزیز می‌رساند؛ بنا بر اعلام دفتر معاونت آموزش، پژوهش و امور دانشجویی و پیرو مصوبه ستاد مدیریت بحرا",
+   "url": "https://t.me/Akhbare_madrs/35315",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-09T12:20:19+00:00"
+  },
+  {
+   "title": "🔴 کلاس‌های آموزشی دانشگاه فنی و مهندسی بوئین زهرا قزوین تا پایان آذرماه غیرحضوری شد \n\n 🔗 @MoallemanNews",
+   "text": "🔴 کلاس‌های آموزشی دانشگاه فنی و مهندسی بوئین زهرا قزوین تا پایان آذرماه غیرحضوری شد \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58789",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-09T12:19:15+00:00"
+  },
+  {
+   "title": "🔴 #فوری قم | کلیه فعالیت کلاس های آموزشی دانشگاه حضرت معصومه استان قم تا پایان آذرماه مجازی اعلام شد !\n\n اولین چنلی که خ",
+   "text": "🔴 #فوری قم | کلیه فعالیت کلاس های آموزشی دانشگاه حضرت معصومه استان قم تا پایان آذرماه مجازی اعلام شد !\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35314",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-09T12:13:57+00:00"
+  },
+  {
+   "title": "🔴 فعالیت آموزشی دانشگاه حضرت معصومه قم تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 فعالیت آموزشی دانشگاه حضرت معصومه قم تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58788",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-09T12:13:55+00:00"
+  },
+  {
    "title": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
    "text": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "url": "https://t.me/Akhbare_madrs/35313",
@@ -2447,96 +2537,6 @@
     "semnan"
    ],
    "ts": "2026-12-09T07:28:28+00:00"
-  },
-  {
-   "title": "🔴 اختصاصی #نشر_واجب | تعطیلی مدارس #تهران عسگری دبیر کمیته انرژی کشور دستور تعطیلی حداقل سه روزه را برای استان تهران صاد",
-   "text": "🔴 اختصاصی #نشر_واجب | تعطیلی مدارس #تهران عسگری دبیر کمیته انرژی کشور دستور تعطیلی حداقل سه روزه را برای استان تهران صادر کرد. +روز جمعه ساعت ۱۵ منتظر تایید نهایی و ابلاغ کتبی استاندار هستیم. اولین چنلی که خبر تعطیلی رو ",
-   "url": "https://t.me/Akhbare_madrs/35267",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "جمعه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-09T07:27:05+00:00"
-  },
-  {
-   "title": "تمامی مراکز آموزشی و خوابگاه‌های دانشجویی استان سمنان تا پایان آذر ماه تعطیل است",
-   "text": "تمامی مراکز آموزشی و خوابگاه‌های دانشجویی استان سمنان تا پایان آذر ماه تعطیل است\n\nسمنان - ایرنا - مشاور و مدیرکل حوزه استاندار سمنان گفت: طبق تصمیم کارگروه مدیریت مصرف انرژی استان و با هدف مدیریت بهینه مصرف انرژی، تمامی ",
-   "url": "https://www.irna.ir/news/86345269/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%88-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:23:14+00:00"
-  },
-  {
-   "title": "تعطیلی سراسری مراکز آموزشی استان سمنان تا پایان آذر",
-   "text": "تعطیلی سراسری مراکز آموزشی استان سمنان تا پایان آذر\n\nسمنان- تمام مدارس، دانشگاه‌ها و مراکز آموزشی استان سمنان تا پایان آذرماه تعطیل شدند، این تصمیم در نشست اضطراری کارگروه مدیریت انرژی و به دلیل کمبود انرژی اتخاذ شده است",
-   "url": "https://www.mehrnews.com/news/7037532/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:15:51+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس، دانشگاه‌ها و خوابگاه‌های استان سمنان و آموزش غیرحضوری تا پایان آذر",
-   "text": "تعطیلی مدارس، دانشگاه‌ها و خوابگاه‌های استان سمنان و آموزش غیرحضوری تا پایان آذر\n\nمشاور و مدیرکل حوزه استاندار سمنان از تعطیلی تمامی مدارس، دانشگاه‌ها، مراکز آموزش عالی و خوابگاه‌های دانشجویی سراسر استان سمنان تا پایان آ",
-   "url": "https://www.isna.ir/news/1405091812630/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2026-12-09T07:15:47+00:00"
   }
  ],
  "chart": [
@@ -2650,7 +2650,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 58
+   "count": 54
   },
   {
    "date": "2026-12-08",
@@ -2658,13 +2658,13 @@
   },
   {
    "date": "2026-12-09",
-   "count": 64
+   "count": 68
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 37
+   "count": 36
   },
   {
    "name": "سمنان",
@@ -2675,16 +2675,12 @@
    "count": 14
   },
   {
+   "name": "قزوین",
+   "count": 13
+  },
+  {
    "name": "لرستان",
    "count": 12
-  },
-  {
-   "name": "قزوین",
-   "count": 11
-  },
-  {
-   "name": "اصفهان",
-   "count": 9
   },
   {
    "name": "خراسان جنوبی",
@@ -2692,6 +2688,10 @@
   },
   {
    "name": "البرز",
+   "count": 7
+  },
+  {
+   "name": "خراسان رضوی",
    "count": 7
   }
  ],
