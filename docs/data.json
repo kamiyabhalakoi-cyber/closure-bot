@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:44:05.418165+03:30",
+ "updated": "2026-12-09T21:55:04.143860+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 22,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,72 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوری زنجان | مدارس و دانشگاه‌های استان تا پایان هفته آینده غیرحضوری شدند! \n\n 🔹 فعالیت‌های آموزشی تمامی مدارس در همه مق",
+   "text": "🔴 فوری زنجان | مدارس و دانشگاه‌های استان تا پایان هفته آینده غیرحضوری شدند! \n\n 🔹 فعالیت‌های آموزشی تمامی مدارس در همه مقاطع تحصیلی و دانشگاه‌های استان زنجان، با هدف قطع زنجیره انتقال بیماری آنفلوانزا و مدیریت مصرف انرژی،",
+   "url": "https://t.me/Akhbare_madrs/35355",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-09T18:22:21+00:00"
+  },
+  {
+   "title": "🔴 #فورررری زنجان | مدارس و دانشگاه‌های استان تا پایان هفته آینده تعطیل شد! \n\n 🔹 فعالیت‌های آموزشی تمامی مدارس در همه مقا",
+   "text": "🔴 #فورررری زنجان | مدارس و دانشگاه‌های استان تا پایان هفته آینده تعطیل شد! \n\n 🔹 فعالیت‌های آموزشی تمامی مدارس در همه مقاطع تحصیلی و دانشگاه‌های استان زنجان، با هدف قطع زنجیره انتقال بیماری آنفلوانزا و مدیریت مصرف انرژی، ",
+   "url": "https://t.me/moallemannews/58818",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-09T18:22:20+00:00"
+  },
+  {
+   "title": "🔴 حق شناس استاندار گیلان : تصمیم‌گیری درباره تعطیلی مدارس و دانشگاه‌ها بر مبنای نظر تخصصی دانشگاه علوم پزشکی است.\n\n 🔹 ها",
+   "text": "🔴 حق شناس استاندار گیلان : تصمیم‌گیری درباره تعطیلی مدارس و دانشگاه‌ها بر مبنای نظر تخصصی دانشگاه علوم پزشکی است.\n\n 🔹 هادی حق‌شناس، استاندار گیلان، با اشاره به تعطیلی مراکز آموزشی در پی شیوع آنفلوانزا گفت: این تصمیمات بر",
+   "url": "https://t.me/Akhbare_madrs/35354",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-09T18:20:15+00:00"
+  },
   {
    "title": "🔴 #فوری مشهد | تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر گرفته نشده \n\n 🔹️ گرایلی، سرپرست اداره کل ",
    "text": "🔴 #فوری مشهد | تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر گرفته نشده \n\n 🔹️ گرایلی، سرپرست اداره کل روابط‌عمومی استانداری خراسان رضوی : تاکنون برنامه‌ریزی مشخصی برای تعطیلی مدارس و دانشگاه‌ها تا پایان",
@@ -2455,79 +2521,6 @@
     "qom"
    ],
    "ts": "2026-12-09T12:13:57+00:00"
-  },
-  {
-   "title": "🔴 فعالیت آموزشی دانشگاه حضرت معصومه قم تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 فعالیت آموزشی دانشگاه حضرت معصومه قم تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58788",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-09T12:13:55+00:00"
-  },
-  {
-   "title": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
-   "text": "🔴 چهارمحال و بختیاری | دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35313",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "چهارمحال",
-    "شهرکرد"
-   ],
-   "provinces": [
-    "چهارمحال و بختیاری"
-   ],
-   "province_keys": [
-    "chaharmahal"
-   ],
-   "ts": "2026-12-09T12:12:36+00:00"
-  },
-  {
-   "title": "🔴 مشهد تداوم پیک آنفلوآنزا در مشهد طی دو هفته پیش رو | گروه نوجوان عمده تست مثبت را دارند \n\nمدیر پیشگیری و مبارزه با بیم",
-   "text": "🔴 مشهد تداوم پیک آنفلوآنزا در مشهد طی دو هفته پیش رو | گروه نوجوان عمده تست مثبت را دارند \n\nمدیر پیشگیری و مبارزه با بیماری‌های دانشگاه علوم پزشکی مشهد : \n\nکماکان گروه نوجوان عمده تست مثبت را دارند.\n\n اولین چنلی که خبر ت",
-   "url": "https://t.me/Akhbare_madrs/35312",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-09T12:08:24+00:00"
   }
  ],
  "chart": [
@@ -2641,7 +2634,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 11
+   "count": 8
   },
   {
    "date": "2026-12-08",
@@ -2649,13 +2642,13 @@
   },
   {
    "date": "2026-12-09",
-   "count": 112
+   "count": 115
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 22
+   "count": 20
   },
   {
    "name": "سمنان",
@@ -2667,7 +2660,7 @@
   },
   {
    "name": "لرستان",
-   "count": 13
+   "count": 12
   },
   {
    "name": "خراسان رضوی",
@@ -2678,11 +2671,11 @@
    "count": 10
   },
   {
-   "name": "مرکزی",
-   "count": 9
+   "name": "قم",
+   "count": 8
   },
   {
-   "name": "قم",
+   "name": "مرکزی",
    "count": 8
   }
  ],
