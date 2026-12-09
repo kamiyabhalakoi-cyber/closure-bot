@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:49:27.543996+03:30",
+ "updated": "2026-12-09T13:00:21.067096+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -261,10 +261,10 @@
    "name": "سیستان و بلوچستان",
    "x": 7,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,46 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 کلاس‌های دانشگاه علوم پزشکی قزوین تا پایان آذر مجازی شد \n\n 🔹 به‌منظور پیشگیری از گسترش آنفلوآنزا و مدیریت مصرف انرژی، ",
+   "text": "🔴 کلاس‌های دانشگاه علوم پزشکی قزوین تا پایان آذر مجازی شد \n\n 🔹 به‌منظور پیشگیری از گسترش آنفلوآنزا و مدیریت مصرف انرژی، فعالیت‌های آموزشی دانشگاه علوم پزشکی قزوین تا پایان آذرماه به شرح زیر اعلام شد:\n 🔹 کلیه کلاس‌های درو",
+   "url": "https://t.me/Akhbare_madrs/35283",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-09T09:24:19+00:00"
+  },
+  {
+   "title": "🔴 نماینده دانشجویان دانشگاه تربیت دبیر شهید‌رجایی خطاب به وزیر آموزش و پرورش:  آمریکا با جنگ ۴۰ روز ناخواسته تاثیر معدل ",
+   "text": "🔴 نماینده دانشجویان دانشگاه تربیت دبیر شهید‌رجایی خطاب به وزیر آموزش و پرورش:  آمریکا با جنگ ۴۰ روز ناخواسته تاثیر معدل را مثبت کرد و به عدالت آموزشی کمک کرد و بخشی از مافیای کنکور را تهدید کرد اما از مسئولین ما بخاری بل",
+   "url": "https://t.me/Akhbare_madrs/35282",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-09T09:21:04+00:00"
+  },
   {
    "title": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و",
    "text": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و مامایی، بهداشت و پیراپزشکی و مقطع علوم پایه دانشکده دندانپزشکی قزوین در آذر ماه غیرحضوری شد.\n\n اولی",
@@ -2469,63 +2509,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-08T15:53:21+00:00"
-  },
-  {
-   "title": "🔴 زمان‌بندی کلاس‌های غیرحضوری در شاد \n\n 🔹 برنامه حضور دانش‌آموزان در سامانه شاد در روز چهارشنبه 18 آذر به شرح زیر اعلام ",
-   "text": "🔴 زمان‌بندی کلاس‌های غیرحضوری در شاد \n\n 🔹 برنامه حضور دانش‌آموزان در سامانه شاد در روز چهارشنبه 18 آذر به شرح زیر اعلام شد:\n\n 🔹 متوسطه دوم: ساعت 7 تا 10\n 🔹 متوسطه اول: ساعت 10 تا 13\n 🔹 دوره دوم ابتدایی (پایه‌های چهارم تا",
-   "url": "https://t.me/Akhbare_madrs/35242",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle",
-    "high"
-   ],
-   "effect": [
-    "شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-08T15:24:00+00:00"
-  },
-  {
-   "title": "اخبار کوتاه دانشگاهی ۱۷ آذرماه",
-   "text": "اخبار کوتاه دانشگاهی ۱۷ آذرماه\n\nتهران- ایرنا- اعلام غیرحضوری شدن کلاس‌های درس ۱۸ آذرماه، تمدید مهلت شرکت در نخستین طرح سراسری نظرسنجی رضایت دانشجویان از خدمات رفاهی دانشگاه‌ها، قرار گرفتن دانشجوی صنعتی امیرکبیر در جمع بر",
-   "url": "https://www.irna.ir/news/86344330/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87%DB%8C-%DB%B1%DB%B7-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "۱۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-08T14:42:18+00:00"
   }
  ],
  "chart": [
@@ -2639,7 +2622,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 85
+   "count": 83
   },
   {
    "date": "2026-12-08",
@@ -2647,7 +2630,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 37
+   "count": 39
   }
  ],
  "top": [
@@ -2660,11 +2643,11 @@
    "count": 22
   },
   {
-   "name": "لرستان",
-   "count": 13
+   "name": "قزوین",
+   "count": 12
   },
   {
-   "name": "قزوین",
+   "name": "لرستان",
    "count": 12
   },
   {
@@ -2673,7 +2656,7 @@
   },
   {
    "name": "اصفهان",
-   "count": 10
+   "count": 9
   },
   {
    "name": "خراسان جنوبی",
@@ -2681,11 +2664,11 @@
   },
   {
    "name": "گلستان",
-   "count": 9
+   "count": 8
   }
  ],
  "stats": {
-  "closed": 31,
+  "closed": 30,
   "warning": 0,
   "total_news": 200
  }
