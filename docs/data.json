@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:51:47.094457+03:30",
+ "updated": "2026-12-09T23:02:27.493817+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1318,7 +1318,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.8,
+   "precip": 0.3,
    "tmin": 2.9,
    "pm25": 7
   },
@@ -1342,7 +1342,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.0,
    "tmin": 2.9,
    "pm25": 9
   },
