@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:29:08.021709+03:30",
+ "updated": "2026-12-09T03:39:50.980241+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1221,8 +1221,8 @@
   "khorasan_north": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
-   "precip": 0.2,
+   "snow": 0.0,
+   "precip": 0.1,
    "tmin": -1.3,
    "pm25": 4
   },
