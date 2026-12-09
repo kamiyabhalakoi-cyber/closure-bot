@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:09:50.331911+03:30",
+ "updated": "2026-12-09T17:20:30.573673+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -176,10 +176,10 @@
    "name": "خراسان جنوبی",
    "x": 7,
    "y": 2,
-   "status": "closed",
-   "count": 2,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 14,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,150 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 کلیه کلاسهای آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه تعطیل شد! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 کلیه کلاسهای آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه تعطیل شد! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58800",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-09T13:47:52+00:00"
+  },
+  {
+   "title": "🔴 مدارس استان ایلام در روز پنجشنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 مدارس استان ایلام در روز پنجشنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58799",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "پنجشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-09T13:46:49+00:00"
+  },
+  {
+   "title": "🔴 فوری ایلام / مدارس استان ایلام در روز پنجشنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs",
+   "text": "🔴 فوری ایلام / مدارس استان ایلام در روز پنجشنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35330",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "پنجشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-09T13:45:45+00:00"
+  },
+  {
+   "title": "🔴 #فوری کردستان | جلسه مدیریت انرژی و بررسی تعطیلی تا پایان آذر ماه مدارس کردستان ، جمعه برگزار خواهد شد\n\n اولین چنلی که",
+   "text": "🔴 #فوری کردستان | جلسه مدیریت انرژی و بررسی تعطیلی تا پایان آذر ماه مدارس کردستان ، جمعه برگزار خواهد شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35329",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "جمعه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-09T13:45:42+00:00"
+  },
+  {
+   "title": "🔴 پاکدشت / کلیه کلاس های درس مدارس شهرستان پاکدشت در روزپنج شنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n",
+   "text": "🔴 پاکدشت / کلیه کلاس های درس مدارس شهرستان پاکدشت در روزپنج شنبه غیرحضوری شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35328",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاکدشت"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-09T13:44:35+00:00"
+  },
+  {
+   "title": "🔴 رسانه های محلی استان لرستان : مدارس لرستان تا پایان آذر ماه مجازی خواهد شد اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 🚀 @",
+   "text": "🔴 رسانه های محلی استان لرستان : مدارس لرستان تا پایان آذر ماه مجازی خواهد شد اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35326",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-09T13:43:31+00:00"
+  },
   {
    "title": "🔴 مجازی شدن کلاس های دانشگاه مازندران تا پایان آذرماه \n\n ◀️ به اطلاع تمامی دانشجویان عزیز دانشگاه مازندران می رساند که ب",
    "text": "🔴 مجازی شدن کلاس های دانشگاه مازندران تا پایان آذرماه \n\n ◀️ به اطلاع تمامی دانشجویان عزیز دانشگاه مازندران می رساند که با توجه به تصمیمات اتخاذ شده، تمامی کلاس های آموزشی در تمامی مقاطع تحصیلی تا پایان آذر ماه به صورت مج",
@@ -2388,140 +2532,6 @@
     "kermanshah"
    ],
    "ts": "2026-12-09T09:44:19+00:00"
-  },
-  {
-   "title": "🔴 کلاس‌های دانشگاه علوم پزشکی قزوین تا پایان آذر مجازی شد \n\n 🔹 به‌منظور پیشگیری از گسترش آنفلوآنزا و مدیریت مصرف انرژی، ",
-   "text": "🔴 کلاس‌های دانشگاه علوم پزشکی قزوین تا پایان آذر مجازی شد \n\n 🔹 به‌منظور پیشگیری از گسترش آنفلوآنزا و مدیریت مصرف انرژی، فعالیت‌های آموزشی دانشگاه علوم پزشکی قزوین تا پایان آذرماه به شرح زیر اعلام شد:\n 🔹 کلیه کلاس‌های درو",
-   "url": "https://t.me/Akhbare_madrs/35283",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-09T09:24:19+00:00"
-  },
-  {
-   "title": "🔴 نماینده دانشجویان دانشگاه تربیت دبیر شهید‌رجایی خطاب به وزیر آموزش و پرورش:  آمریکا با جنگ ۴۰ روز ناخواسته تاثیر معدل ",
-   "text": "🔴 نماینده دانشجویان دانشگاه تربیت دبیر شهید‌رجایی خطاب به وزیر آموزش و پرورش:  آمریکا با جنگ ۴۰ روز ناخواسته تاثیر معدل را مثبت کرد و به عدالت آموزشی کمک کرد و بخشی از مافیای کنکور را تهدید کرد اما از مسئولین ما بخاری بل",
-   "url": "https://t.me/Akhbare_madrs/35282",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T09:21:04+00:00"
-  },
-  {
-   "title": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و",
-   "text": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و مامایی، بهداشت و پیراپزشکی و مقطع علوم پایه دانشکده دندانپزشکی قزوین در آذر ماه غیرحضوری شد.\n\n اولی",
-   "url": "https://t.me/Akhbare_madrs/35281",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-09T09:13:30+00:00"
-  },
-  {
-   "title": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و",
-   "text": "🔴 #فوری | برخی کلاسهای دانشگاه علوم پزشکی قزوین تا پایان آذرماه غیرحضوری شد! \n\n 🔹 دروس نظری دانشکده‌های پزشکی، پرستاری و مامایی، بهداشت و پیراپزشکی و مقطع علوم پایه دانشکده دندانپزشکی قزوین در آذر ماه غیرحضوری شد.\n\n 🔗 @M",
-   "url": "https://t.me/moallemannews/58778",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-09T09:05:53+00:00"
-  },
-  {
-   "title": "🔴 فوری مازندران / تعطیلی یک هفته ای مراکز آموزشی مازندران؟! \n\nبا توجه به تعطیلی یک هفته ای استان گلستان و سمنان بر اثر ن",
-   "text": "🔴 فوری مازندران / تعطیلی یک هفته ای مراکز آموزشی مازندران؟! \n\nبا توجه به تعطیلی یک هفته ای استان گلستان و سمنان بر اثر ناترازی انرژی ، به گفته برخی رسانه های محلی مازندرانی مدارس و دانشگاه های مازندران نیز یک هفته تعطیل ",
-   "url": "https://t.me/Akhbare_madrs/35280",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان",
-    "مازندران",
-    "سمنان"
-   ],
-   "province_keys": [
-    "golestan",
-    "mazandaran",
-    "semnan"
-   ],
-   "ts": "2026-12-09T09:04:51+00:00"
-  },
-  {
-   "title": "🔴 #فوری اهواز | اوج‌گیری آنفلوآنزا در اهواز ؛ احتمال تمدید تعطیلی مدارس \n\n 🔹 مدیر امور بیمارستانی دانشگاه علوم پزشکی جند",
-   "text": "🔴 #فوری اهواز | اوج‌گیری آنفلوآنزا در اهواز ؛ احتمال تمدید تعطیلی مدارس \n\n 🔹 مدیر امور بیمارستانی دانشگاه علوم پزشکی جندی‌شاپور اهواز از افزایش ابتلا به آنفلوآنزا و تکمیل ظرفیت تخت‌های بیماران تنفسی در بیمارستان‌های این ",
-   "url": "https://t.me/Akhbare_madrs/35279",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اهواز"
-   ],
-   "provinces": [
-    "خوزستان"
-   ],
-   "province_keys": [
-    "khuzestan"
-   ],
-   "ts": "2026-12-09T09:03:48+00:00"
   }
  ],
  "chart": [
@@ -2635,7 +2645,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 40
+   "count": 34
   },
   {
    "date": "2026-12-08",
@@ -2643,7 +2653,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 82
+   "count": 88
   }
  ],
  "top": [
@@ -2656,11 +2666,11 @@
    "count": 19
   },
   {
-   "name": "مرکزی",
-   "count": 14
+   "name": "لرستان",
+   "count": 13
   },
   {
-   "name": "لرستان",
+   "name": "مرکزی",
    "count": 12
   },
   {
@@ -2669,7 +2679,7 @@
   },
   {
    "name": "مازندران",
-   "count": 10
+   "count": 11
   },
   {
    "name": "خراسان رضوی",
@@ -2681,7 +2691,7 @@
   }
  ],
  "stats": {
-  "closed": 29,
+  "closed": 28,
   "warning": 0,
   "total_news": 200
  }
