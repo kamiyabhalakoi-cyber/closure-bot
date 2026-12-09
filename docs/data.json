@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:20:30.573673+03:30",
+ "updated": "2026-12-09T17:31:48.514896+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,52 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 مدارس و دانشگاه‌های استان مازندران تا پایان آذر ماه غیرحضوری شد! \n خبرگزاری فارس \n\n اولین چنلی که خبر تعطیلی رو میذاره",
+   "text": "🔴 مدارس و دانشگاه‌های استان مازندران تا پایان آذر ماه غیرحضوری شد! \n خبرگزاری فارس \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35335",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس",
+    "مازندران"
+   ],
+   "province_keys": [
+    "fars",
+    "mazandaran"
+   ],
+   "ts": "2026-12-09T13:58:01+00:00"
+  },
+  {
+   "title": "🔴 کلاس های آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
+   "text": "🔴 کلاس های آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35332",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-09T13:51:31+00:00"
+  },
   {
    "title": "🔴 کلیه کلاسهای آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه تعطیل شد! \n\n 🔗 @MoallemanNews",
    "text": "🔴 کلیه کلاسهای آموزشی دانشگاه علوم پزشکی مازندران تا پایان آذرماه تعطیل شد! \n\n 🔗 @MoallemanNews",
@@ -2485,53 +2531,6 @@
     "khorasan_north"
    ],
    "ts": "2026-12-09T09:52:32+00:00"
-  },
-  {
-   "title": "🔴 فوووووری خراسان شمالی | فعالیت مدارس و مراکز آموزش عالی خراسان شمالی تا پایان آذرماه مجازی شد\n\n 🔹 به گزارش روابط عمومی",
-   "text": "🔴 فوووووری خراسان شمالی | فعالیت مدارس و مراکز آموزش عالی خراسان شمالی تا پایان آذرماه مجازی شد\n\n 🔹 به گزارش روابط عمومی استانداری خراسان شمالی، حسین فرجی اظهار کرد: این تصمیم با هدف کمک به قطع زنجیره انتقال بیماری آنفلو",
-   "url": "https://t.me/Akhbare_madrs/35284",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان شمالی"
-   ],
-   "province_keys": [
-    "khorasan_north"
-   ],
-   "ts": "2026-12-09T09:49:18+00:00"
-  },
-  {
-   "title": "مرز سومار پس از چند هفته تعطیلی بازگشایی می‌شود",
-   "text": "مرز سومار پس از چند هفته تعطیلی بازگشایی می‌شود\n\nکرمانشاه - معاون اقتصادی استانداری کرمانشاه از آغاز دوباره فعالیت گذرگاه مرزی سومار ـ مندلی و ازسرگیری مبادلات تجاری با عراق خبر داد.",
-   "url": "https://www.mehrnews.com/news/7037706/%D9%85%D8%B1%D8%B2-%D8%B3%D9%88%D9%85%D8%A7%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%DA%86%D9%86%D8%AF-%D9%87%D9%81%D8%AA%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-09T09:44:19+00:00"
   }
  ],
  "chart": [
@@ -2645,7 +2644,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 34
+   "count": 32
   },
   {
    "date": "2026-12-08",
@@ -2653,7 +2652,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 88
+   "count": 90
   }
  ],
  "top": [
@@ -2670,15 +2669,15 @@
    "count": 13
   },
   {
+   "name": "مازندران",
+   "count": 13
+  },
+  {
    "name": "مرکزی",
    "count": 12
   },
   {
    "name": "قزوین",
-   "count": 11
-  },
-  {
-   "name": "مازندران",
    "count": 11
   },
   {
