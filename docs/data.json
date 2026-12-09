@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:26:46.741605+03:30",
+ "updated": "2026-12-09T19:38:02.689094+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس قم پنجشنبه تعطیل نیستند؛ برگزاری کلاس‌های تقویتی با تصمیم مدیران",
+   "text": "مدارس قم پنجشنبه تعطیل نیستند؛ برگزاری کلاس‌های تقویتی با تصمیم مدیران\n\nقم- مدیرکل آموزش و پرورش استان قم از اعلام نشدن تعطیلی عمومی مدارس در روز پنجشنبه ۱۹ آذر ۱۴۰۵ خبر داد.",
+   "url": "https://www.mehrnews.com/news/7038040/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D9%85-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%B5%D9%85%DB%8C%D9%85",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "پنجشنبه",
+    "۱۹ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-09T16:02:21+00:00"
+  },
   {
    "title": "🔴 لیست تعطیلی استان هایی که تا آخر آذر توسط آموزش و پرورش تعطیل اعلام شدند(از کانال دکتر محمودی) ❤️ 👇 \n\n @tahlil_mahmodi",
    "text": "🔴 لیست تعطیلی استان هایی که تا آخر آذر توسط آموزش و پرورش تعطیل اعلام شدند(از کانال دکتر محمودی) ❤️ 👇 \n\n @tahlil_mahmodi",
@@ -2501,30 +2527,6 @@
     "markazi"
    ],
    "ts": "2026-12-09T11:51:04+00:00"
-  },
-  {
-   "title": "🔴 مازندران / کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیل",
-   "text": "🔴 مازندران / کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35308",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بابل"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-09T11:46:53+00:00"
   }
  ],
  "chart": [
@@ -2638,7 +2640,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 16
+   "count": 15
   },
   {
    "date": "2026-12-08",
@@ -2646,13 +2648,13 @@
   },
   {
    "date": "2026-12-09",
-   "count": 106
+   "count": 107
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 23
+   "count": 22
   },
   {
    "name": "سمنان",
@@ -2680,7 +2682,7 @@
   },
   {
    "name": "قم",
-   "count": 8
+   "count": 9
   }
  ],
  "stats": {
