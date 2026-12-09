@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:00:27.904834+03:30",
+ "updated": "2026-12-09T21:11:30.531168+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -218,8 +218,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,130 +1132,300 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.3,
+   "pm25": 62
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.0,
+   "pm25": 35
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.6,
+   "pm25": 16
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.5,
+   "pm25": 8
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.7,
+   "pm25": 15
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.9,
+   "pm25": 54
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.0,
+   "pm25": 73
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 10.5,
+   "pm25": 60
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.8,
+   "pm25": 19
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.0,
+   "pm25": 47
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.4,
+   "pm25": 22
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.6,
+   "pm25": 6
   },
   "khuzestan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.6,
+   "pm25": 106
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.5,
+   "pm25": 29
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.6,
+   "pm25": 16
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 9.6,
+   "pm25": 22
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.3,
+   "pm25": 52
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.4,
+   "pm25": 40
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.4,
+   "pm25": 18
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.9,
+   "pm25": 21
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.5,
+   "pm25": 27
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.0,
+   "pm25": 39
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.1,
+   "pm25": 26
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.6,
+   "pm25": 7
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.0,
+   "pm25": 30
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 32
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.7,
+   "pm25": 9
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.6,
+   "pm25": 18
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 14.5,
+   "pm25": 47
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.3,
+   "pm25": 25
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.5,
+   "pm25": 20
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری مشهد | تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر گرفته نشده \n\n 🔹️ گرایلی، سرپرست اداره کل ",
+   "text": "🔴 #فوری مشهد | تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر گرفته نشده \n\n 🔹️ گرایلی، سرپرست اداره کل روابط‌عمومی استانداری خراسان رضوی : تاکنون برنامه‌ریزی مشخصی برای تعطیلی مدارس و دانشگاه‌ها تا پایان",
+   "url": "https://t.me/Akhbare_madrs/35352",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-09T17:36:44+00:00"
+  },
+  {
+   "title": "🔴 تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی گرفته نشده! \n\nگرایلی، سرپرست اداره کل روابط‌عمومی استانداری خراسان ",
+   "text": "🔴 تصمیمی برای تعطیلی مدارس و دانشگاه‌های خراسان رضوی گرفته نشده! \n\nگرایلی، سرپرست اداره کل روابط‌عمومی استانداری خراسان رضوی :\n 🔹 تاکنون برنامه‌ریزی مشخصی برای تعطیلی مدارس و دانشگاه‌ها تا پایان آذر انجام نشده و تصمیم‌گی",
+   "url": "https://t.me/moallemannews/58815",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-09T17:36:41+00:00"
+  },
   {
    "title": "🔴 🔹 تصمیم‌گیری درباره تعطیلی مدارس و دانشگاه‌های گیلام بر مبنای نظر تخصصی دانشگاه علوم پزشکی است! \n\n 🔹 هادی حق‌شناس، است",
    "text": "🔴 🔹 تصمیم‌گیری درباره تعطیلی مدارس و دانشگاه‌های گیلام بر مبنای نظر تخصصی دانشگاه علوم پزشکی است! \n\n 🔹 هادی حق‌شناس، استاندار گیلان، با اشاره به تعطیلی مراکز آموزشی در پی شیوع آنفلوانزا گفت: این تصمیمات بر اساس مصوبه دان",
@@ -2358,50 +2528,6 @@
     "khorasan_razavi"
    ],
    "ts": "2026-12-09T12:08:24+00:00"
-  },
-  {
-   "title": "افزایش ابتلا به آنفولانزا؛ نیمی از مبتلایان کودکان هستند + فیلم",
-   "text": "افزایش ابتلا به آنفولانزا؛ نیمی از مبتلایان کودکان هستند + فیلم\n\nبا ادامه روند افزایشی ابتلا به آنفولانزا، وزارت بهداشت بر رعایت نکات بهداشتی تأکید کرده و از تعطیلی مدارس با نرخ بالای ابتلا برای قطع زنجیره انتقال بیماری ",
-   "url": "https://www.yjc.ir/fa/news/9157100/افزایش-ابتلا-به-آنفولانزا-نیمی-از-مبتلایان-کودکان-هستند-فیلم",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T12:03:01+00:00"
-  },
-  {
-   "title": "🔴 کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت شهرکرد تا ۲۷ آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58787",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شهرکرد"
-   ],
-   "provinces": [
-    "چهارمحال و بختیاری"
-   ],
-   "province_keys": [
-    "chaharmahal"
-   ],
-   "ts": "2026-12-09T12:00:46+00:00"
   }
  ],
  "chart": [
@@ -2515,7 +2641,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 13
+   "count": 11
   },
   {
    "date": "2026-12-08",
@@ -2523,7 +2649,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 110
+   "count": 112
   }
  ],
  "top": [
@@ -2541,10 +2667,10 @@
   },
   {
    "name": "لرستان",
-   "count": 14
+   "count": 13
   },
   {
-   "name": "مرکزی",
+   "name": "خراسان رضوی",
    "count": 11
   },
   {
@@ -2552,7 +2678,7 @@
    "count": 10
   },
   {
-   "name": "خراسان رضوی",
+   "name": "مرکزی",
    "count": 9
   },
   {
