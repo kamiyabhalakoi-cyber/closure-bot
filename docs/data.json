@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:04:34.906387+03:30",
+ "updated": "2026-12-09T19:15:25.297974+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 18,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,94 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 لیست تعطیلی استان هایی که تا آخر آذر توسط آموزش و پرورش تعطیل اعلام شدند(از کانال دکتر محمودی) ❤️ 👇 \n\n @tahlil_mahmodi",
+   "text": "🔴 لیست تعطیلی استان هایی که تا آخر آذر توسط آموزش و پرورش تعطیل اعلام شدند(از کانال دکتر محمودی) ❤️ 👇 \n\n @tahlil_mahmodi",
+   "url": "https://t.me/Akhbare_madrs/35346",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-09T15:39:27+00:00"
+  },
+  {
+   "title": "🔴 مدارس و دانشگاه های استان هایی که تا ۳۰ آذر تعطیل شده‌‌اند :\n \nگلستان\nسمنان\nخراسان شمالی\nمازندران\n\n اولین چنلی که خبر ",
+   "text": "🔴 مدارس و دانشگاه های استان هایی که تا ۳۰ آذر تعطیل شده‌‌اند :\n \nگلستان\nسمنان\nخراسان شمالی\nمازندران\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35345",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گلستان",
+    "خراسان شمالی",
+    "مازندران",
+    "سمنان"
+   ],
+   "province_keys": [
+    "golestan",
+    "khorasan_north",
+    "mazandaran",
+    "semnan"
+   ],
+   "ts": "2026-12-09T15:37:22+00:00"
+  },
+  {
+   "title": "🔴 🔹 غیرحضوری شدن مدارس و دانشگاه‌های لرستان تا پایان آذرماه در انتظار تأیید نهایی! \n\n 🔹 با توجه به شیوع آنفلوانزا، کاهش ",
+   "text": "🔴 🔹 غیرحضوری شدن مدارس و دانشگاه‌های لرستان تا پایان آذرماه در انتظار تأیید نهایی! \n\n 🔹 با توجه به شیوع آنفلوانزا، کاهش دما و ناترازی انرژی، موضوع غیرحضوری شدن مراکز آموزشی لرستان تا پایان آذرماه مطرح شده و در انتظار تصم",
+   "url": "https://t.me/moallemannews/58809",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-09T15:36:19+00:00"
+  },
+  {
+   "title": "فوری | مدارس و دانشگاه‌های این شهرها و استان‌ها تا آخر آذرماه غیرحضوری شدند + لیست استان‌ها",
+   "text": "فوری | مدارس و دانشگاه‌های این شهرها و استان‌ها تا آخر آذرماه غیرحضوری شدند + لیست استان‌ها\n\nفعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی برخی استان‌ها تا پایان آذرماه غیرحضوری شد.",
+   "url": "https://www.hamshahrionline.ir/news/1093230/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D9%88-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D8%AA%D8%A7-%D8%A2%D8%AE%D8%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-09T15:35:28+00:00"
+  },
   {
    "title": "🔴 غیر رسمی #فوری همدان | رسانه محلی استان : کلیه مدارس و دانشگاه های استان همدان تا پایان آذر ماه به صورت غیرحضوری و مجا",
    "text": "🔴 غیر رسمی #فوری همدان | رسانه محلی استان : کلیه مدارس و دانشگاه های استان همدان تا پایان آذر ماه به صورت غیرحضوری و مجازی برگزار خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2437,90 +2525,6 @@
     "mazandaran"
    ],
    "ts": "2026-12-09T11:46:53+00:00"
-  },
-  {
-   "title": "🔴 کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره",
-   "text": "🔴 کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35308",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بابل"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-09T11:41:17+00:00"
-  },
-  {
-   "title": "🔴 کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 کلیه فعالیت‌های آموزشی دانشگاه صنعتی نوشیروانی بابل تا پایان آذرماه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58785",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بابل"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-09T11:41:15+00:00"
-  },
-  {
-   "title": "🔴 #فوری وزارت بهداشت : روند ابتلا به آنفلوانزا همچنان رو به افزایش است \n\n 🔹 وزارت بهداشت با هشدار درباره رعایت نکات بهدا",
-   "text": "🔴 #فوری وزارت بهداشت : روند ابتلا به آنفلوانزا همچنان رو به افزایش است \n\n 🔹 وزارت بهداشت با هشدار درباره رعایت نکات بهداشتی اعلام کرد: حدود نیمی از مبتلایان کودکان هستند و برای قطع زنجیره، مدارس با نرخ بالای ابتلا تعطیل ",
-   "url": "https://t.me/Akhbare_madrs/35307",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T11:38:38+00:00"
-  },
-  {
-   "title": "🔴 آزمون‌های نوبت اول مدارس به صورت حضوری برگزار می‌شود\n\n 🔹 علیرضا کربلایی عضو شورای عالی آموزش و پرورش اعلام کرد برگزاری",
-   "text": "🔴 آزمون‌های نوبت اول مدارس به صورت حضوری برگزار می‌شود\n\n 🔹 علیرضا کربلایی عضو شورای عالی آموزش و پرورش اعلام کرد برگزاری آزمون‌های مجازی تنها در شرایط بحرانی مانند جنگ امکان‌پذیر است.\n 🔹 با توجه به وضعیت فعلی و نبود تعطی",
-   "url": "https://t.me/Akhbare_madrs/35306",
-   "source": "کانال Akhbare_madrs",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T11:35:30+00:00"
   }
  ],
  "chart": [
@@ -2634,7 +2638,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 20
+   "count": 16
   },
   {
    "date": "2026-12-08",
@@ -2642,25 +2646,25 @@
   },
   {
    "date": "2026-12-09",
-   "count": 102
+   "count": 106
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 26
+   "count": 23
   },
   {
    "name": "سمنان",
-   "count": 19
+   "count": 20
   },
   {
    "name": "مازندران",
-   "count": 18
+   "count": 19
   },
   {
    "name": "لرستان",
-   "count": 13
+   "count": 14
   },
   {
    "name": "مرکزی",
@@ -2668,7 +2672,7 @@
   },
   {
    "name": "قزوین",
-   "count": 11
+   "count": 10
   },
   {
    "name": "خراسان رضوی",
