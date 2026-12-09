@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:04:39.567279+03:30",
+ "updated": "2026-12-09T10:17:41.422719+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 63,
+   "count": 62,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوووری سمنان تعطیلی مدارس و دانشگاه‌های استان سمنان تا پایان آذرماه\n \n 🔹 کارگروه مدیریت مصرف انرژی استان سمنان با هدف ",
+   "text": "🔴 فوووری سمنان تعطیلی مدارس و دانشگاه‌های استان سمنان تا پایان آذرماه\n \n 🔹 کارگروه مدیریت مصرف انرژی استان سمنان با هدف مدیریت بهینه مصرف انرژی این تصمیم را اتخاذ کرد.\n 🔹 تمامی مدارس، دانشگاه‌ها، مراکز آموزش عالی و خوابگ",
+   "url": "https://t.me/Akhbare_madrs/35263",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-09T06:44:57+00:00"
+  },
   {
    "title": "🔴 فارس | مدارس استان پنجشنبه غیرحضوری شد! \n\n 🔹 فعالیت آموزشی مدارس استان فارس در روز پنجشنبه ۱۹ آذرماه به‌صورت مجازی خوا",
    "text": "🔴 فارس | مدارس استان پنجشنبه غیرحضوری شد! \n\n 🔹 فعالیت آموزشی مدارس استان فارس در روز پنجشنبه ۱۹ آذرماه به‌صورت مجازی خواهد بود.\n 🔹 حضور مدیران و معاونان در مدارس الزامی نیست و سرایداران موظف به خاموش کردن سیستم‌های گرمای",
@@ -2505,26 +2527,6 @@
     "alborz"
    ],
    "ts": "2026-12-08T08:05:02+00:00"
-  },
-  {
-   "title": "🔴 تکمیلی سخنگوی دولت: فردا مراکز آموزشی به‌صورت مجازی برگزار می‌شود/ اماکن دولتی و ادارات به استثنای شعب کشیک بانک ها و ",
-   "text": "🔴 تکمیلی سخنگوی دولت: فردا مراکز آموزشی به‌صورت مجازی برگزار می‌شود/ اماکن دولتی و ادارات به استثنای شعب کشیک بانک ها و مراکز درمانی و انتظامی تعطیل خواهد بود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs",
-   "url": "https://t.me/Akhbare_madrs/35208",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-08T07:57:28+00:00"
   }
  ],
  "chart": [
@@ -2638,7 +2640,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 115
+   "count": 114
   },
   {
    "date": "2026-12-08",
@@ -2646,17 +2648,17 @@
   },
   {
    "date": "2026-12-09",
-   "count": 7
+   "count": 8
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 63
+   "count": 62
   },
   {
    "name": "لرستان",
-   "count": 18
+   "count": 17
   },
   {
    "name": "مرکزی",
@@ -2664,7 +2666,7 @@
   },
   {
    "name": "اصفهان",
-   "count": 10
+   "count": 9
   },
   {
    "name": "خراسان جنوبی",
@@ -2676,11 +2678,11 @@
   },
   {
    "name": "فارس",
-   "count": 9
+   "count": 8
   },
   {
    "name": "البرز",
-   "count": 8
+   "count": 7
   }
  ],
  "stats": {
