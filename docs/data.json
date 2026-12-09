@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:04:32.951308+03:30",
+ "updated": "2026-12-09T18:15:40.513093+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 34,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,50 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس، دانشگاه‌ها و مراکز آموزشی مازندران تا پایان آذر غیرحضوری است",
+   "text": "مدارس، دانشگاه‌ها و مراکز آموزشی مازندران تا پایان آذر غیرحضوری است\n\nاستاندار مازندران، از غیرحضوری شدن فعالیت آموزشی تمامی مدارس، دانشگاه‌ها و مراکز آموزشی استان، به‌استثنای بیمارستان‌های آموزشی ـ درمانی، تا پایان آذر خ",
+   "url": "https://www.isna.ir/news/1405091813025/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-09T14:40:54+00:00"
+  },
+  {
+   "title": "غیرحضوری شدن مدارس، دانشگاه‌ها و کلیه مراکز آموزشی مازندران تا پایان آذر",
+   "text": "غیرحضوری شدن مدارس، دانشگاه‌ها و کلیه مراکز آموزشی مازندران تا پایان آذر\n\nاستاندار مازندران، از غیرحضوری شدن فعالیت آموزشی تمامی مدارس، دانشگاه‌ها و مراکز آموزشی استان، به‌استثنای بیمارستان‌های آموزشی ـ درمانی، تا پایان ",
+   "url": "https://www.isna.ir/news/1405091813025/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-09T14:37:36+00:00"
+  },
   {
    "title": "دانشگاه‌های این استان‌ها تا پایان آذر تعطیل شدند",
    "text": "دانشگاه‌های این استان‌ها تا پایان آذر تعطیل شدند\n\nمدارس و دانشگاه‌های برخی مناطق به دلیل شیوع آنفلوانزا و مدیریت مصرف انرژی تا پایان آذر مجازی شدند.",
@@ -2488,42 +2532,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-09T10:14:12+00:00"
-  },
-  {
-   "title": "اعتراضات لبنان به مناطق مسیحی‌نشین کشیده شد؛ تعطیلی مدارس بیروت",
-   "text": "اعتراضات لبنان به مناطق مسیحی‌نشین کشیده شد؛ تعطیلی مدارس بیروت\n\nحامیان حزب‌الله لبنان دامنه تحرکات اعتراضی را به مناطق مختلف بیروت و حومه و مناطقی در بقاع گسترش دادند که با مسدود شدن محورهای مواصلاتی و تعطیلی مدارس و مر",
-   "url": "https://www.mehrnews.com/news/7037760/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D8%A7%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D8%B3%DB%8C%D8%AD%DB%8C-%D9%86%D8%B4%DB%8C%D9%86-%DA%A9%D8%B4%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%DB%8C%D8%B1%D9%88%D8%AA",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T09:54:57+00:00"
-  },
-  {
-   "title": "🔴 🔴 در نظر داشته باشید دوستان امتحان های نوبت اول در تمامی استان ها فقط در شرایط جنگی غیرحضوری میشود.\n \n\n اولین چنلی که ",
-   "text": "🔴 🔴 در نظر داشته باشید دوستان امتحان های نوبت اول در تمامی استان ها فقط در شرایط جنگی غیرحضوری میشود.\n \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35286",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-09T09:54:39+00:00"
   }
  ],
  "chart": [
@@ -2637,7 +2645,7 @@
   },
   {
    "date": "2026-12-07",
-   "count": 31
+   "count": 29
   },
   {
    "date": "2026-12-08",
@@ -2645,25 +2653,25 @@
   },
   {
    "date": "2026-12-09",
-   "count": 91
+   "count": 93
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 34
+   "count": 33
   },
   {
    "name": "سمنان",
    "count": 19
   },
   {
-   "name": "لرستان",
-   "count": 13
+   "name": "مازندران",
+   "count": 15
   },
   {
-   "name": "مازندران",
-   "count": 13
+   "name": "لرستان",
+   "count": 12
   },
   {
    "name": "مرکزی",
