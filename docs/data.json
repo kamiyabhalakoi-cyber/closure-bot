@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:15:51.457732+03:30",
+ "updated": "2026-12-10T19:26:57.457815+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,10 +7,10 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,146 @@
   }
  },
  "news": [
+  {
+   "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه",
+   "text": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه\n\nایلام - مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه در اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی کشور غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7038802/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D8%A7%D8%B2-%DB%B2%DB%B1-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "۳۰ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-10T15:52:15+00:00"
+  },
+  {
+   "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه",
+   "text": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه\n\nایلام - مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه غیرحضوری شد",
+   "url": "https://www.mehrnews.com/news/7038802/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D8%A7%D8%B2-%DB%B2%DB%B1-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-10T15:46:47+00:00"
+  },
+  {
+   "title": "🔴 #فوری | مدارس و دانشگاه‌های اکثر استان‌های کشور تا پایان آذرماه غیرحضوری شد؛ به‌جز استان‌های زیر: \n\n 🔹 اصفهان\n 🔹 بوشهر",
+   "text": "🔴 #فوری | مدارس و دانشگاه‌های اکثر استان‌های کشور تا پایان آذرماه غیرحضوری شد؛ به‌جز استان‌های زیر: \n\n 🔹 اصفهان\n 🔹 بوشهر\n 🔹 تهران (در انتظار اعلام خبر رسمی)\n 🔹 چهارمحال و بختیاری\n 🔹 خراسان رضوی\n 🔹 زنجان (فعلاً فقط هفته آ",
+   "url": "https://t.me/Akhbare_madrs/35448",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال"
+   ],
+   "provinces": [
+    "بوشهر",
+    "چهارمحال و بختیاری",
+    "هرمزگان",
+    "اصفهان",
+    "کرمان",
+    "خراسان رضوی",
+    "قزوین",
+    "قم",
+    "تهران",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "bushehr",
+    "chaharmahal",
+    "hormozgan",
+    "isfahan",
+    "kerman",
+    "khorasan_razavi",
+    "qazvin",
+    "qom",
+    "tehran",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-10T15:46:45+00:00"
+  },
+  {
+   "title": "🔴 🔹 دانشکده پزشکی شهید بهشتی تهران : \n 🔹 حتی اگه دانشگاه ها غیرحضوری بشه بازم امتحانات حضوریه، صرفا زمانی امتحانات غیرحض",
+   "text": "🔴 🔹 دانشکده پزشکی شهید بهشتی تهران : \n 🔹 حتی اگه دانشگاه ها غیرحضوری بشه بازم امتحانات حضوریه، صرفا زمانی امتحانات غیرحضوری میشن که ادارات هم تعطیل بشن. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58860",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T15:46:44+00:00"
+  },
+  {
+   "title": "🔴 🔹 ایلام غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام  تا پایان آذر \n\n 🔹 در اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی",
+   "text": "🔴 🔹 ایلام غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام  تا پایان آذر \n\n 🔹 در اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی کشور و مصوبه جلسه ۱۴ آذرماه ۱۴۰۵ کارگروه مدیریت بهینه مصرف انرژی استان  و با موافقت استاندار ایلام ",
+   "url": "https://t.me/moallemannews/58859",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۴ آذر",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-10T15:46:42+00:00"
+  },
   {
    "title": "🔴 #فوری | غیرحضوری شدن مدارس و دانشگاه‌ های استان ایلام تا پایان آذر \n\n 🔹 در اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی",
    "text": "🔴 #فوری | غیرحضوری شدن مدارس و دانشگاه‌ های استان ایلام تا پایان آذر \n\n 🔹 در اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی کشور و مصوبه جلسه ۱۴ آذرماه ۱۴۰۵ کارگروه مدیریت بهینه مصرف انرژی استان  و با موافقت استاندار ایلام ",
@@ -2635,133 +2775,6 @@
     "isfahan"
    ],
    "ts": "2026-12-10T14:24:41+00:00"
-  },
-  {
-   "title": "⭕️ اصفهان | جلسه ی مدیریت بحران اصفهان به دلیل وضعیت کمبود گاز و شیوع آنفولانزا دقایقی پیش شروع شده است و تا ساعاتی دیگر",
-   "text": "⭕️ اصفهان | جلسه ی مدیریت بحران اصفهان به دلیل وضعیت کمبود گاز و شیوع آنفولانزا دقایقی پیش شروع شده است و تا ساعاتی دیگر خبر مبنی بر دایر بودن و یا تعطیل بودن مدارس و یا دانشگاه های اصفهان اعلام خواهد شد \n\n اولین چنلی که",
-   "url": "https://t.me/Akhbare_madrs/35427",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-10T14:20:32+00:00"
-  },
-  {
-   "title": "🔴 دانشگاه فرهنگیان سیستان و بلوچستان تا  ۲۷ آذر مجازی شد! \n\n 🔹 احتمال زیاد مدارس کل استان تا آخر آذر تعطیل میشه \n\n اولین",
-   "text": "🔴 دانشگاه فرهنگیان سیستان و بلوچستان تا  ۲۷ آذر مجازی شد! \n\n 🔹 احتمال زیاد مدارس کل استان تا آخر آذر تعطیل میشه \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35426",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-10T14:20:31+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های خوزستان تا ۳۰ آذر غیرحضوری شدند/ تعطیلی خوابگاه‌ها تا ۱ دی‌",
-   "text": "مدارس و دانشگاه‌های خوزستان تا ۳۰ آذر غیرحضوری شدند/ تعطیلی خوابگاه‌ها تا ۱ دی‌\n\nبر اساس مصوبه کارگروه مدیریت بهینه مصرف انرژی استان خوزستان، تمام مراکز آموزشی استان در همه مقاطع، اعم از مدارس و دانشگاه‌ها، از روز شنبه ۲",
-   "url": "https://www.isna.ir/news/1405091913502/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7",
-   "source": "ایسنا · مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۳۰ آذر",
-    "۱ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خوزستان"
-   ],
-   "province_keys": [
-    "khuzestan"
-   ],
-   "ts": "2026-12-10T14:19:31+00:00"
-  },
-  {
-   "title": "🔴 دانشگاه فرهنگیان سیستان و بلوچستان تا ۲۷ آذر مجازی شد !\n\n ◀️ احتمال زیاد مدارس کل استان تا آخر آذر تعطیل میشه \n\n 🔗 @Mo",
-   "text": "🔴 دانشگاه فرهنگیان سیستان و بلوچستان تا ۲۷ آذر مجازی شد !\n\n ◀️ احتمال زیاد مدارس کل استان تا آخر آذر تعطیل میشه \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58850",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-10T14:19:27+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های همدان شنبه و یکشنبه غیرحضوری است",
-   "text": "مدارس و دانشگاه‌های همدان شنبه و یکشنبه غیرحضوری است\n\nاستانداری همدان  با صدور اطلاعیه‌ای نحوه فعالیت مراکز آموزشی و دستگاه‌های اجرایی استان در روزهای شنبه و یکشنبه هفته آینده را اعلام کرد.",
-   "url": "https://www.isna.ir/news/1405091913508/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2026-12-10T14:18:36+00:00"
   }
  ],
  "chart": [
@@ -2879,11 +2892,11 @@
   },
   {
    "date": "2026-12-09",
-   "count": 45
+   "count": 40
   },
   {
    "date": "2026-12-10",
-   "count": 155
+   "count": 160
   }
  ],
  "top": [
@@ -2892,15 +2905,15 @@
    "count": 19
   },
   {
+   "name": "زنجان",
+   "count": 17
+  },
+  {
    "name": "گیلان",
    "count": 17
   },
   {
    "name": "مازندران",
-   "count": 17
-  },
-  {
-   "name": "زنجان",
    "count": 16
   },
   {
@@ -2916,7 +2929,7 @@
    "count": 14
   },
   {
-   "name": "کردستان",
+   "name": "کرمانشاه",
    "count": 13
   }
  ],
