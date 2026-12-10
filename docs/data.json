@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:31:56.665599+03:30",
+ "updated": "2026-12-10T18:42:35.205546+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,10 +143,10 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,148 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس و دانشگاه‌های خراسان‌جنوبی تا پایان آذر غیرحضوری شد",
+   "text": "فعالیت مدارس و دانشگاه‌های خراسان‌جنوبی تا پایان آذر غیرحضوری شد\n\nمعاون هماهنگی امور عمرانی استاندار خراسان‌جنوبی از غیرحضوری شدن فعالیت تمامی مدارس و دانشگاه‌های استان از ۲۱ تا ۳۰ آذرماه با توجه به پیش‌بینی کاهش دمای هو",
+   "url": "https://www.isna.ir/news/1405091913530/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2026-12-10T15:12:29+00:00"
+  },
+  {
+   "title": "غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌شرقی تا پایان آذرماه",
+   "text": "غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌شرقی تا پایان آذرماه\n\nمعاون هماهنگی امور عمرانی استاندار آذربایجان شرقی از تصویب مجموعه‌ای از تمهیدات برای مدیریت بهینه مصرف انرژی در استان خبر داد",
+   "url": "https://www.yjc.ir/fa/news/9157385/غیرحضوری-شدن-مدارس-و-دانشگاه‌های-آذربایجان‌شرقی-تا-پایان-آذرماه",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-10T15:10:07+00:00"
+  },
+  {
+   "title": "🔴 #فوری مدارس و دانشگاه‌های کهگیلویه و بویراحمد تا پایان آذرماه غیرحضوری شد \n\n 🔹 مدیرکل مدیریت بحران استانداری کهگیلویه ",
+   "text": "🔴 #فوری مدارس و دانشگاه‌های کهگیلویه و بویراحمد تا پایان آذرماه غیرحضوری شد \n\n 🔹 مدیرکل مدیریت بحران استانداری کهگیلویه و بویراحمد از غیرحضوری شدن فعالیت تمامی مدارس و دانشگاه‌های استان از روز شنبه ۲۱ تا ۳۰ آذرماه ۱۴۰۵ خ",
+   "url": "https://t.me/Akhbare_madrs/35444",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۳۰ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-10T15:07:46+00:00"
+  },
+  {
+   "title": "🔴 🔹 مدارس و مراکز آموزشی کهگیلویه وبویراحمد  تا پایان آذرماه غیرحضوری شدند\n \n 🔗 @MoallemanNews",
+   "text": "🔴 🔹 مدارس و مراکز آموزشی کهگیلویه وبویراحمد  تا پایان آذرماه غیرحضوری شدند\n \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58855",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-10T15:06:34+00:00"
+  },
+  {
+   "title": "#فوووری | تمام مدارس و دانشگاه‌های استان البرز تا پایان آذر غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @",
+   "text": "#فوووری | تمام مدارس و دانشگاه‌های استان البرز تا پایان آذر غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35441",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-10T15:03:28+00:00"
+  },
+  {
+   "title": "فعالیت مدارس و دانشگاه‌های اردبیل غیرحضوری شد",
+   "text": "فعالیت مدارس و دانشگاه‌های اردبیل غیرحضوری شد\n\nاردبیل- ایرنا- فعالیت دانشگاه‌ها و مدارس  استان اردبیل در راستای مدیریت مصرف انرژی تا پایان آذرماه به صورت غیرحضوری خواهد بود.",
+   "url": "https://www.irna.ir/news/86346379/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اردبیل"
+   ],
+   "province_keys": [
+    "ardabil"
+   ],
+   "ts": "2026-12-10T15:02:35+00:00"
+  },
   {
    "title": "فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است",
    "text": "فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است\n\nاراک- بر اساس اعلام مدیریت بحران استانداری مرکزی، فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است.",
@@ -2592,176 +2734,6 @@
     "kurdistan"
    ],
    "ts": "2026-12-10T13:45:41+00:00"
-  },
-  {
-   "title": "تمامی فعالیت‌های آموزشی دانشگاه‌ها و مدارس گیلان غیرحضوری شد",
-   "text": "تمامی فعالیت‌های آموزشی دانشگاه‌ها و مدارس گیلان غیرحضوری شد\n\nرشت- ایرنا- دانشگاه گیلان و آموزش و پرورش استان با صدور اطلاعیه‌هایی جداگانه اعلام کردند که فعالیت تمامی دانشگاه‌ها و مدارس استان تا پایان آذرماه به صورت غیرح",
-   "url": "https://www.irna.ir/news/86346306/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "رشت"
-   ],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-10T13:30:53+00:00"
-  },
-  {
-   "title": "تمامی فعالیت‌های آموزشی دانشگاه‌ها و مدارس گیلان غیرحضوری شد",
-   "text": "تمامی فعالیت‌های آموزشی دانشگاه‌ها و مدارس گیلان غیرحضوری شد\n\nرشت- ایرنا- دانشگاه گیلان و آموزش و پرورش گیلان با صدور اطلاعیه‌هایی جداگانه اعلام کردند که فعالیت تمامی دانشگاه‌ها و مدارس استان تا پایان آذرماه جاری به صورت",
-   "url": "https://www.irna.ir/news/86346306/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "رشت"
-   ],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2026-12-10T13:27:56+00:00"
-  },
-  {
-   "title": "تعطیلی یک روزه ادارات و غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌شرقی تا پایان آذرماه",
-   "text": "تعطیلی یک روزه ادارات و غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌شرقی تا پایان آذرماه\n\nتبریز - ایرنا - معاون هماهنگی امور عمرانی استاندار آذربایجان شرقی از تصویب مجموعه‌ای از تمهیدات برای مدیریت بهینه مصرف انرژی در است",
-   "url": "https://www.irna.ir/news/86346315/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2%D9%87-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "تبریز"
-   ],
-   "provinces": [
-    "آذربایجان شرقی"
-   ],
-   "province_keys": [
-    "east_azarbaijan"
-   ],
-   "ts": "2026-12-10T13:27:54+00:00"
-  },
-  {
-   "title": "دانشگاه یزد از شنبه ۲۱ آذرماه تا اطلاع ثانوی غیرحضوری شد",
-   "text": "دانشگاه یزد از شنبه ۲۱ آذرماه تا اطلاع ثانوی غیرحضوری شد\n\nیزد - تمامی کلاس‌های آموزشی دانشگاه یزد در همه مقاطع از شنبه ۲۱ آذرماه تا اطلاعیه بعدی به‌صورت غیرحضوری برگزار می‌شود.",
-   "url": "https://www.mehrnews.com/news/7038713/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%DB%8C%D8%B2%D8%AF-%D8%A7%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B1-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-10T13:24:42+00:00"
-  },
-  {
-   "title": "🔴 لیست استان هایی که مدارس و دانشگاه هایشان تا پایان آذر ماه تعطیل است \n\n 🔹 آذربایجان شرقی(تبریز) \n\n 🔹 کرمانشاه \n\n 🔹 کهگ",
-   "text": "🔴 لیست استان هایی که مدارس و دانشگاه هایشان تا پایان آذر ماه تعطیل است \n\n 🔹 آذربایجان شرقی(تبریز) \n\n 🔹 کرمانشاه \n\n 🔹 کهگیلویه و بویر احمد \n\n 🔹 گیلان \n\n 🔹 فارس \n\n 🔹 آذربایجان غربی(ارومیه) \n\n 🔹 زنجان \n\n 🔹 سمنان \n\n 🔹 گلستان",
-   "url": "https://t.me/Akhbare_madrs/35419",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "تبریز",
-    "ارومیه",
-    "کهگیلویه"
-   ],
-   "provinces": [
-    "آذربایجان شرقی",
-    "فارس",
-    "گیلان",
-    "گلستان",
-    "کرمانشاه",
-    "خراسان شمالی",
-    "کهگیلویه و بویراحمد",
-    "مازندران",
-    "سمنان",
-    "آذربایجان غربی",
-    "زنجان"
-   ],
-   "province_keys": [
-    "east_azarbaijan",
-    "fars",
-    "gilan",
-    "golestan",
-    "kermanshah",
-    "khorasan_north",
-    "kohgiluyeh",
-    "mazandaran",
-    "semnan",
-    "west_azarbaijan",
-    "zanjan"
-   ],
-   "ts": "2026-12-10T13:18:30+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه های فارس تا پایان آذر غیرحضوری شد",
-   "text": "مدارس و دانشگاه های فارس تا پایان آذر غیرحضوری شد\n\nشیراز- ایرنا- معاون توسعه مدیریت و منابع استانداری فارس گفت: فعالیت همه مقاطع تحصیلی مدارس و دانشگاه‌های فارس تا پایان آذر ماه به صورت غیرحضوری خواهد بود.",
-   "url": "https://www.irna.ir/news/86346311/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-10T13:14:34+00:00"
   }
  ],
  "chart": [
@@ -2879,11 +2851,11 @@
   },
   {
    "date": "2026-12-09",
-   "count": 69
+   "count": 63
   },
   {
    "date": "2026-12-10",
-   "count": 131
+   "count": 137
   }
  ],
  "top": [
