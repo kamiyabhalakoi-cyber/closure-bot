@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:28:45.170251+03:30",
+ "updated": "2026-12-10T15:39:25.074521+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1382,6 +1382,76 @@
  "news": [
   {
    "title": "مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری شد\n\nخرم‌آباد- مدارس و دانشگاه‌های لرستان با هدف شکستن چرخه شیوع آنفلوانزا و مدیریت مصرف سوخت، تا پایان آذرماه غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7038665/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خرم‌آباد"
+   ],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-10T12:04:42+00:00"
+  },
+  {
+   "title": "🔴 #فوری تبریز | مدارس و دانشگاه های تبریز و استان آذربایجان شرقی تا آخر آذر تعطیل شد.\n\n اولین چنلی که خبر تعطیلی رو میذا",
+   "text": "🔴 #فوری تبریز | مدارس و دانشگاه های تبریز و استان آذربایجان شرقی تا آخر آذر تعطیل شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35402",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-10T12:04:38+00:00"
+  },
+  {
+   "title": "🔴 #فوری | مدارس و دانشگاه های استان آذربایجان شرقی تا آخر آذر غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری | مدارس و دانشگاه های استان آذربایجان شرقی تا آخر آذر غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58835",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-10T12:04:36+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری شد",
    "text": "مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری شد\n\nخرم‌آباد- مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری شد.",
    "url": "https://www.mehrnews.com/news/7038665/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
    "source": "مهر",
@@ -2485,68 +2555,6 @@
     "hamedan"
    ],
    "ts": "2026-12-10T07:51:20+00:00"
-  },
-  {
-   "title": "🔴 #فوری | تمامی مدارس و دانشگاه‌های استان آذربایجان غربی به علت قطع زنجیره انتقال بیماری آنفلوآنزا و مدیریت مصرف انرژی ت",
-   "text": "🔴 #فوری | تمامی مدارس و دانشگاه‌های استان آذربایجان غربی به علت قطع زنجیره انتقال بیماری آنفلوآنزا و مدیریت مصرف انرژی تا آخر آذر ماه تعطیل و غیرحضوری شد. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58824",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-10T07:51:19+00:00"
-  },
-  {
-   "title": "⭕️ تصمیمی برای تعطیلی مدارس و دانشگاه‌های آذربایجان غربی اتخاذ نشده است تاکنون برنامه‌ریزی مشخصی برای تعطیلی مدارس و دان",
-   "text": "⭕️ تصمیمی برای تعطیلی مدارس و دانشگاه‌های آذربایجان غربی اتخاذ نشده است تاکنون برنامه‌ریزی مشخصی برای تعطیلی مدارس و دانشگاه‌ها تا پایان آذر انجام نشده و تصمیم‌گیری در این زمینه به شرایط روزهای آینده بستگی دارد. وضعیت شی",
-   "url": "https://t.me/Akhbare_madrs/35374",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-10T07:47:42+00:00"
-  },
-  {
-   "title": "🔴 #فوری | تمامی مدارس و دانشگاه‌های استان آإبایجان غربی به علت قطع زنجیره انتقال بیماری آنفلوآنزا و مدیریت مصرف انرژی تا",
-   "text": "🔴 #فوری | تمامی مدارس و دانشگاه‌های استان آإبایجان غربی به علت قطع زنجیره انتقال بیماری آنفلوآنزا و مدیریت مصرف انرژی تا آخر آذر ماه تعطیل و غیرحضوری شد. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58824",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-10T07:47:40+00:00"
   }
  ],
  "chart": [
@@ -2660,7 +2668,7 @@
   },
   {
    "date": "2026-12-08",
-   "count": 13
+   "count": 10
   },
   {
    "date": "2026-12-09",
@@ -2668,7 +2676,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 60
+   "count": 63
   }
  ],
  "top": [
@@ -2686,7 +2694,7 @@
   },
   {
    "name": "تهران",
-   "count": 13
+   "count": 12
   },
   {
    "name": "خراسان رضوی",
