@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:21:15.406782+03:30",
+ "updated": "2026-12-10T18:31:56.665599+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -176,10 +176,10 @@
    "name": "خراسان جنوبی",
    "x": 7,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 22,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,126 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است",
+   "text": "فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است\n\nاراک- بر اساس اعلام مدیریت بحران استانداری مرکزی، فعالیت مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری است.",
+   "url": "https://www.mehrnews.com/news/7038772/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی",
+    "اراک"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-10T14:59:38+00:00"
+  },
+  {
+   "title": "🔴 #فوری |  فعالیت مدارس و دانشگاه‌های استان خراسان جنوبی از ۲۱ تا ۳۰ آذرماه غیرحضوری شد\n \n 🔹 به گزارش روابط عمومی استاند",
+   "text": "🔴 #فوری |  فعالیت مدارس و دانشگاه‌های استان خراسان جنوبی از ۲۱ تا ۳۰ آذرماه غیرحضوری شد\n \n 🔹 به گزارش روابط عمومی استانداری خراسان جنوبی، محمد فرهادی عصر پنجشنبه در ستاد مدیریت مصرف انرژی استان با اشاره به پیش‌بینی برودت",
+   "url": "https://t.me/Akhbare_madrs/35440",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "پنجشنبه",
+    "۳۰ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2026-12-10T14:58:12+00:00"
+  },
+  {
+   "title": "🔴 #فوری |  فعالیت مدارس و دانشگاه‌های استان خراسان جنوبی از ۲۱ تا ۳۰ آذرماه غیرحضوری شد\n \n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری |  فعالیت مدارس و دانشگاه‌های استان خراسان جنوبی از ۲۱ تا ۳۰ آذرماه غیرحضوری شد\n \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58853",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2026-12-10T14:52:43+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های 17 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر",
+   "text": "مدارس و دانشگاه‌های 17 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر\n\nبا تصمیم استانداری‌ها و ستادهای مدیریت بحران، فعالیت حضوری مدارس و دانشگاه‌ها در چند استان کشور از شنبه ۲۱ آذرماه متوقف می‌شود. مدیریت مصرف انرژی",
+   "url": "https://fararu.com/fa/news/1023178/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-17-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-10T14:52:06+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه های استان مرکزی تا پایان آذرماه غیرحضوری شد\n\nمرکزی-ایرنا- با تصمیم ستاد مدیریت بحران و موافقت استاندار مرکزی، در اجرای مصوبات کارگروه مصرف بهینه انرژی و به منظور قطع زنجیره آنفولانزا، فعالیت مدارس و دانشگ",
+   "url": "https://www.irna.ir/news/86346396/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-10T14:51:51+00:00"
+  },
   {
    "title": "مدارس و دانشگاه‌های خوزستان از ۲۱ تا ۳۰ آذر غیرحضوری می‌شوند/ تعطیلی خوابگاه‌ها تا ۱ دی‌ماه",
    "text": "مدارس و دانشگاه‌های خوزستان از ۲۱ تا ۳۰ آذر غیرحضوری می‌شوند/ تعطیلی خوابگاه‌ها تا ۱ دی‌ماه\n\nبراساس مصوبه کارگروه مدیریت بهینه مصرف انرژی استان خوزستان، تمام مراکز آموزشی استان در همه مقاطع، اعم از مدارس و دانشگاه‌ها، از",
@@ -2642,124 +2762,6 @@
     "fars"
    ],
    "ts": "2026-12-10T13:14:34+00:00"
-  },
-  {
-   "title": "🔴 دانشگاه علوم پزشکی اراک: نیازی به تعطیلی دانشگاه‌ها و مدارس بدلیل آنفولانزا نیست/ هم‌اکنون شاخص آنفولانزا ۳ برابر آستا",
-   "text": "🔴 دانشگاه علوم پزشکی اراک: نیازی به تعطیلی دانشگاه‌ها و مدارس بدلیل آنفولانزا نیست/ هم‌اکنون شاخص آنفولانزا ۳ برابر آستانه هشدار است و وقتی اقدام به تعطیلی مدارس و دانشگاه‌ها می کنیم که شاخص به بالای ۶ برابر هشدار برسد! ",
-   "url": "https://t.me/Akhbare_madrs/35418",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-10T13:10:09+00:00"
-  },
-  {
-   "title": "🔴 # فوری | تمامی کلاس‌های آموزشی دانشگاه یزد در همه مقاطع تحصیلی، از شنبه ۲۱ آذرماه تا اطلاعیه بعدی غیرحضوری شد!! \n\n 🔗 @",
-   "text": "🔴 # فوری | تمامی کلاس‌های آموزشی دانشگاه یزد در همه مقاطع تحصیلی، از شنبه ۲۱ آذرماه تا اطلاعیه بعدی غیرحضوری شد!! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58843",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-10T13:06:59+00:00"
-  },
-  {
-   "title": "🔴 دانشگاه یزد از شنبه ۲۱ آذرماه تا اطلاع ثانوی غیرحضوری شد. در صورت تصمیم به بازگشت آموزش حضوری، زمان آغاز کلاس‌ها حداقل",
-   "text": "🔴 دانشگاه یزد از شنبه ۲۱ آذرماه تا اطلاع ثانوی غیرحضوری شد. در صورت تصمیم به بازگشت آموزش حضوری، زمان آغاز کلاس‌ها حداقل ۴۸ ساعت قبل به دانشجویان اعلام خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_ma",
-   "url": "https://t.me/Akhbare_madrs/35416",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-10T13:05:56+00:00"
-  },
-  {
-   "title": "🔴 #فوری | مدارس و مراکز آموزش عالی در گلستان تا پایان آذرماه مجازی شد!\n\nاولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akh",
-   "text": "🔴 #فوری | مدارس و مراکز آموزش عالی در گلستان تا پایان آذرماه مجازی شد!\n\nاولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35415",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2026-12-10T13:00:37+00:00"
-  },
-  {
-   "title": "🔴 فوووووری استانداری لرستان خبر تعطیلی منتشر شده از خبرگزاری های لرستان رو تکذیب میکنیم فعلا در حال بررسی تعطیلی هستیم!\n",
-   "text": "🔴 فوووووری استانداری لرستان خبر تعطیلی منتشر شده از خبرگزاری های لرستان رو تکذیب میکنیم فعلا در حال بررسی تعطیلی هستیم!\n\nاولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35414",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "denied",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-10T13:00:35+00:00"
   }
  ],
  "chart": [
@@ -2877,21 +2879,21 @@
   },
   {
    "date": "2026-12-09",
-   "count": 73
+   "count": 69
   },
   {
    "date": "2026-12-10",
-   "count": 126
+   "count": 131
   }
  ],
  "top": [
   {
-   "name": "مازندران",
-   "count": 22
-  },
-  {
    "name": "فارس",
    "count": 21
+  },
+  {
+   "name": "مازندران",
+   "count": 19
   },
   {
    "name": "آذربایجان غربی",
@@ -2919,7 +2921,7 @@
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
