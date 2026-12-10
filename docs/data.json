@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:35:14.062938+03:30",
+ "updated": "2026-12-10T14:45:49.843456+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1135,7 +1135,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.0,
+   "tmin": -3.2,
    "pm25": 92
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.5,
+   "tmin": -1.4,
    "pm25": 62
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.0,
+   "tmin": -7.1,
    "pm25": 13
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.4,
+   "tmin": -5.3,
    "pm25": 7
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.8,
+   "tmin": -4.3,
    "pm25": 11
   },
   "isfahan": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.9,
+   "tmin": -0.4,
    "pm25": 32
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.5,
+   "tmin": 9.6,
    "pm25": 56
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.5,
+   "tmin": -4.8,
    "pm25": 20
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -1.0,
    "pm25": 91
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.0,
+   "tmin": -2.2,
    "pm25": 18
   },
   "khorasan_north": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.9,
+   "tmin": -5.8,
    "pm25": 29
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.2,
+   "tmin": -3.3,
    "pm25": 22
   },
   "sistan": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.4,
+   "tmin": -1.7,
    "pm25": 68
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.8,
+   "tmin": -3.7,
    "pm25": 36
   },
   "qom": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.1,
+   "tmin": -5.2,
    "pm25": 13
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.2,
+   "tmin": -0.4,
    "pm25": 44
   },
   "kermanshah": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.6,
+   "tmin": -3.9,
    "pm25": 23
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.9,
+   "tmin": 3.0,
    "pm25": 20
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.4,
+   "tmin": -0.8,
    "pm25": 30
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.8,
+   "tmin": -2.9,
    "pm25": 31
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.8,
+   "tmin": 1.9,
    "pm25": 18
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -3.2,
    "pm25": 23
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 8.6,
+   "tmin": 9.6,
    "pm25": 38
   },
   "hamedan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.5,
+   "tmin": -5.1,
    "pm25": 19
   },
   "yazd": {
@@ -1375,11 +1375,96 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -1.2,
    "pm25": 20
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | مدارس و دانشگاه‌ها لرستان تا پایان آذرماه غیرحضوری شد\n\n 🔹 با موافقت استاندار لرستان، فعالیت تمامی مدارس، دانشگ",
+   "text": "🔴 #فوری | مدارس و دانشگاه‌ها لرستان تا پایان آذرماه غیرحضوری شد\n\n 🔹 با موافقت استاندار لرستان، فعالیت تمامی مدارس، دانشگاه‌ها، مهدکودک‌ها، پیش‌دبستانی‌ها و مؤسسات آموزشی استان تا پایان آذرماه ۱۴۰۵ به‌صورت غیرحضوری خواهد ",
+   "url": "https://t.me/moallemannews/58833",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-10T11:14:10+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه های گیلان تا پایان آذرماه مجازی شد",
+   "text": "مدارس و دانشگاه های گیلان تا پایان آذرماه مجازی شد\n\nرشت- در پی افزایش موارد ابتلا به بیماری آنفلوانزا و با هدف پیشگیری از گسترش این بیماری، فعالیت مدارس و دانشگاه‌های استان گیلان تا پایان آذرماه غیرحضوری خواهد بود.",
+   "url": "https://www.mehrnews.com/news/7038631/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "رشت"
+   ],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-10T11:13:24+00:00"
+  },
+  {
+   "title": "🔴 #فوری | خبرگزاری های ایمنا و مهر :  طبق گزارش ها تا ساعاتی دیگر تصمیم گیری برای غیر حضوری شدن فعالیت دانشگاه ها و مدار",
+   "text": "🔴 #فوری | خبرگزاری های ایمنا و مهر :  طبق گزارش ها تا ساعاتی دیگر تصمیم گیری برای غیر حضوری شدن فعالیت دانشگاه ها و مدارس سراسر کشور تا پایان آذر گرفته خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_ma",
+   "url": "https://t.me/Akhbare_madrs/35395",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-10T11:11:01+00:00"
+  },
+  {
+   "title": "🔴 #فوری | به گزارش خبرگزاری مهر، قرار است طی ساعات آینده درباره غیرحضوری شدن فعالیت مدارس و دانشگاه‌های سراسر کشور تا پا",
+   "text": "🔴 #فوری | به گزارش خبرگزاری مهر، قرار است طی ساعات آینده درباره غیرحضوری شدن فعالیت مدارس و دانشگاه‌های سراسر کشور تا پایان آذرماه تصمیم‌گیری شود. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58832",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-10T11:05:42+00:00"
+  },
   {
    "title": "🔴 مدارس و دانشگاه های استان هایی که تا ۳۰ آذر تعطیل شده‌‌اند : \n\n+گلستان\n+سمنان\n+خراسان شمالی\n+مازندران\n+زنجان\n+کرمانشاه",
    "text": "🔴 مدارس و دانشگاه های استان هایی که تا ۳۰ آذر تعطیل شده‌‌اند : \n\n+گلستان\n+سمنان\n+خراسان شمالی\n+مازندران\n+زنجان\n+کرمانشاه\n+آذربایجان غربی\n+ گیلان\n\nآپدیت میشود...\n\n ⁪⁪⁪⁪‌⁪ اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
@@ -2473,106 +2558,6 @@
     "semnan"
    ],
    "ts": "2026-12-10T06:21:46+00:00"
-  },
-  {
-   "title": "شناسایی ۲۴ اداره فعال در روز تعطیل و ۵۲ واحد تجاری بدمصرف در کردستان",
-   "text": "شناسایی ۲۴ اداره فعال در روز تعطیل و ۵۲ واحد تجاری بدمصرف در کردستان\n\nسنندج- مدیرعامل شرکت توزیع نیروی برق کردستان از شناسایی ۲۴ اداره فعال در روز تعطیل و ۵۲ واحد تجاری و بین‌راهی بدمصرف در مانور سراسری مدیریت مصرف برق خ",
-   "url": "https://www.mehrnews.com/news/7038317/%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%DB%B2%DB%B4-%D8%A7%D8%AF%D8%A7%D8%B1%D9%87-%D9%81%D8%B9%D8%A7%D9%84-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%88-%DB%B5%DB%B2-%D9%88%D8%A7%D8%AD%D8%AF-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A8%D8%AF%D9%85%D8%B5%D8%B1%D9%81-%D8%AF%D8%B1",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سنندج"
-   ],
-   "provinces": [
-    "کردستان"
-   ],
-   "province_keys": [
-    "kurdistan"
-   ],
-   "ts": "2026-12-10T05:35:37+00:00"
-  },
-  {
-   "title": "🔴 #فوری | کلاسهای تئوری دانشگاه علوم پزشکی کهگیلویه و بویراحمد تا ۲۷ آذر مجازی شد! \n\n 🔹 با هدف پیشگیری از بیماری‌های تنف",
-   "text": "🔴 #فوری | کلاسهای تئوری دانشگاه علوم پزشکی کهگیلویه و بویراحمد تا ۲۷ آذر مجازی شد! \n\n 🔹 با هدف پیشگیری از بیماری‌های تنفسی و  کنترل شیوع آنفلوانزا و جلوگیری از گسترش ابتلا در میان دانشجویان عزیز هیات رئیسه و با تصمیم شور",
-   "url": "https://t.me/moallemannews/58821",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-10T05:31:54+00:00"
-  },
-  {
-   "title": "🔴 کلاسهای تئوری دانشگاه علوم پزشکی کهگیلویه و بویراحمد تا ۲۷ آذر مجازی شد! \n\n 🔹 با هدف پیشگیری از بیماری‌های تنفسی و  کن",
-   "text": "🔴 کلاسهای تئوری دانشگاه علوم پزشکی کهگیلویه و بویراحمد تا ۲۷ آذر مجازی شد! \n\n 🔹 با هدف پیشگیری از بیماری‌های تنفسی و  کنترل شیوع آنفلوانزا و جلوگیری از گسترش ابتلا در میان دانشجویان عزیز هیات رئیسه و با تصمیم شورای آموزش",
-   "url": "https://t.me/Akhbare_madrs/35369",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۷ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-10T04:37:23+00:00"
-  },
-  {
-   "title": "🔴 طبق گزارشات تمامی مدارس و دانشگاه های تهران حداقل برای سه روز قراره تعطیل بشن. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤",
-   "text": "🔴 طبق گزارشات تمامی مدارس و دانشگاه های تهران حداقل برای سه روز قراره تعطیل بشن. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35364",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-09T22:40:45+00:00"
   }
  ],
  "chart": [
@@ -2686,7 +2671,7 @@
   },
   {
    "date": "2026-12-08",
-   "count": 24
+   "count": 20
   },
   {
    "date": "2026-12-09",
@@ -2694,7 +2679,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 49
+   "count": 53
   }
  ],
  "top": [
