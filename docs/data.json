@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:00:52.460520+03:30",
+ "updated": "2026-12-10T16:11:29.056944+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,106 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس و دانشگاه‌های 11 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر",
+   "text": "مدارس و دانشگاه‌های 11 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر\n\nبا تصمیم استانداری‌ها و ستادهای مدیریت بحران، فعالیت حضوری مدارس و دانشگاه‌ها در چند استان کشور از شنبه ۲۱ آذرماه متوقف می‌شود. مدیریت مصرف انرژی",
+   "url": "https://fararu.com/fa/news/1023178/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-11-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-10T12:39:20+00:00"
+  },
+  {
+   "title": "🔴 #فوری خراسان رضوی | کلیه کلاس‌های آموزشی دانشگاه صنعتی قوچان از روز شنبه ۲۱ آذر ۱۴۰۵ تا پایان آذرماه به‌صورت مجازی برگ",
+   "text": "🔴 #فوری خراسان رضوی | کلیه کلاس‌های آموزشی دانشگاه صنعتی قوچان از روز شنبه ۲۱ آذر ۱۴۰۵ تا پایان آذرماه به‌صورت مجازی برگزار خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35408",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "قوچان"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-10T12:35:34+00:00"
+  },
+  {
+   "title": "🔴 # فوری خراسان رضوی | کلیه کلاس‌های آموزشی دانشگاه صنعتی قوچان از روز شنبه ۲۱ آذر ۱۴۰۵ تا پایان آذرماه به‌صورت مجازی بر",
+   "text": "🔴 # فوری خراسان رضوی | کلیه کلاس‌های آموزشی دانشگاه صنعتی قوچان از روز شنبه ۲۱ آذر ۱۴۰۵ تا پایان آذرماه به‌صورت مجازی برگزار خواهد شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58841",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "قوچان"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-10T12:35:33+00:00"
+  },
+  {
+   "title": "🔴 فوری فارس | مدارس و دانشگاه‌ها تا پایان آذرماه غیرحضوری شد \n\n 🔹 معاون توسعه مدیریت و منابع استانداری فارس اعلام کرد: ف",
+   "text": "🔴 فوری فارس | مدارس و دانشگاه‌ها تا پایان آذرماه غیرحضوری شد \n\n 🔹 معاون توسعه مدیریت و منابع استانداری فارس اعلام کرد: فعالیت تمامی مدارس، مهدکودک‌ها، پیش‌دبستانی‌ها، دانشگاه‌ها و مؤسسات آموزشی استان فارس تا پایان آذرماه",
+   "url": "https://t.me/Akhbare_madrs/35407",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-10T12:31:24+00:00"
+  },
   {
    "title": "🔴 #فوری فارس | کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت استان فارس تا پایان آذرماه مجازی خواهد بود. \n\n اولین چنلی که خبر",
    "text": "🔴 #فوری فارس | کلیه فعالیت‌های آموزشی دانشگاه ملی مهارت استان فارس تا پایان آذرماه مجازی خواهد بود. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2468,96 +2568,6 @@
     "fars"
    ],
    "ts": "2026-12-10T09:11:43+00:00"
-  },
-  {
-   "title": "🔴 #تکمیلی | تمامی مدارس و دانشگاه‌های استان کرمانشاه تا پایان آذر ماه غیرحضوری شد \n\n 🔹 معاون توسعه مدیریت و منابع استاند",
-   "text": "🔴 #تکمیلی | تمامی مدارس و دانشگاه‌های استان کرمانشاه تا پایان آذر ماه غیرحضوری شد \n\n 🔹 معاون توسعه مدیریت و منابع استانداری کرمانشاه گفت: با تصمیم ستاد مدیریت بهینه مصرف انرژی و موافقت استاندار کرمانشاه، فعالیت تمامی مدا",
-   "url": "https://t.me/Akhbare_madrs/35383",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-10T09:11:13+00:00"
-  },
-  {
-   "title": "🔴 #فووری | تمامی مدارس و دانشگاه‌های استان کرمانشاه تا پایان آذر ماه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ",
-   "text": "🔴 #فووری | تمامی مدارس و دانشگاه‌های استان کرمانشاه تا پایان آذر ماه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35381",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-10T09:10:09+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس و دانشگاه‌های یک استان دیگر تا پایان آذرماه",
-   "text": "تعطیلی مدارس و دانشگاه‌های یک استان دیگر تا پایان آذرماه\n\nستاد مدیریت بحران یکی از استان‌های کشور، با موافقت استاندار و در راستای اجرای مصوبات کارگروه مصرف بهینه انرژی، از روز شنبه ۲۱ تا ۳۰ آذرماه مدارس و دانشگاه‌های این",
-   "url": "https://www.hamshahrionline.ir/news/1093315/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۳۰ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-10T09:01:45+00:00"
-  },
-  {
-   "title": "🔴 مدیرکل آموزش و پرورش استان قزوین: تعطیلی مدارس باید آخرین گزینه در مدیریت مصرف انرژی باشد! \n\n اولین چنلی که خبر تعطیلی",
-   "text": "🔴 مدیرکل آموزش و پرورش استان قزوین: تعطیلی مدارس باید آخرین گزینه در مدیریت مصرف انرژی باشد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35380",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-10T08:56:01+00:00"
   }
  ],
  "chart": [
@@ -2671,15 +2681,15 @@
   },
   {
    "date": "2026-12-08",
-   "count": 3
+   "count": 0
   },
   {
    "date": "2026-12-09",
-   "count": 126
+   "count": 125
   },
   {
    "date": "2026-12-10",
-   "count": 70
+   "count": 74
   }
  ],
  "top": [
@@ -2693,14 +2703,14 @@
   },
   {
    "name": "فارس",
-   "count": 15
-  },
-  {
-   "name": "تهران",
-   "count": 14
+   "count": 16
   },
   {
    "name": "خراسان رضوی",
+   "count": 14
+  },
+  {
+   "name": "تهران",
    "count": 12
   },
   {
