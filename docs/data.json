@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:56:52.784167+03:30",
+ "updated": "2026-12-10T23:08:19.341610+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 20,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس و دانشگاه‌های استان اصفهان تا پایان آذر غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان اصفهان تا پایان آذر غیرحضوری شد\n\nاصفهان- مدیرکل مدیریت بحران استانداری اصفهان از غیر حضوری شدن مدارس و دانشگاه‌های استان اصفهان تا پایان آذر ماه خبر داد.",
+   "url": "https://www.mehrnews.com/news/7038894/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-10T19:30:08+00:00"
+  },
   {
    "title": "فعالیت مدارس و دانشگاه‌های قم تا ۳۰ آذرماه غیر حضوری شد",
    "text": "فعالیت مدارس و دانشگاه‌های قم تا ۳۰ آذرماه غیر حضوری شد\n\nقم- ایرنا- معاون توسعه مدیریت و منابع استانداری قم گفت:فعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی این استان از روز شنبه ۲۱ آذرماه تا پایان ماه جاری به‌صورت غیرح",
@@ -2565,31 +2587,6 @@
     "kerman"
    ],
    "ts": "2026-12-10T17:03:25+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های استان بوشهر تا پایان آذرماه غیرحضوری شد",
-   "text": "مدارس و دانشگاه‌های استان بوشهر تا پایان آذرماه غیرحضوری شد\n\nبوشهر- ایرنا- فعالیت مدارس و دانشگاه‌های استان بوشهر با تصمیم کارگروه مدیریت بهینه مصرف انرژی و موافقت استاندار، از روز شنبه ۲۱ آذرماه تا پایان ماه جاری به‌صور",
-   "url": "https://www.irna.ir/news/86346477/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-10T17:00:16+00:00"
   }
  ],
  "chart": [
@@ -2725,11 +2722,11 @@
   },
   {
    "name": "اصفهان",
-   "count": 20
+   "count": 21
   },
   {
    "name": "زنجان",
-   "count": 19
+   "count": 18
   },
   {
    "name": "قم",
