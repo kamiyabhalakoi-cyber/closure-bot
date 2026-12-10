@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:50:10.636070+03:30",
+ "updated": "2026-12-10T21:00:28.149618+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 18,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,164 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد\n\nمحمدصادق معتمدیان، استاندار تهران گفت: مدارس و دانشگاه‌های استان تهران تا پایان اذرماه به صورت غیر حضوری به فعالیت خود ادامه می‌دهند.",
+   "url": "https://fararu.com/fa/news/1023235/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T17:26:14+00:00"
+  },
+  {
+   "title": "فوری | دانشگاه‌ها و مدارس تهران غیرحضوری شد",
+   "text": "فوری | دانشگاه‌ها و مدارس تهران غیرحضوری شد\n\nاستانداری تهران:مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد",
+   "url": "https://www.hamshahrionline.ir/news/1093393/%D9%81%D9%88%D8%B1%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T17:25:59+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های استان تهران تا پایان آذر غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان تهران تا پایان آذر غیرحضوری شد\n\nتهران- ایرنا- استاندار تهران خبر داد:  مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد",
+   "url": "https://www.irna.ir/news/86346507/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T17:25:53+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد\n\nاستاندار تهران از غیرحضوری شدن مدارس و دانشگاه‌های استان تهران تا پایان آذرماه خبر داد.",
+   "url": "https://www.isna.ir/news/1405091913583/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا · مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T17:25:43+00:00"
+  },
+  {
+   "title": "🔴 #فوری خراسان رضوی| مدارس و دانشگاه‌ها سراسر استان خراسان رضوی تا آخر آذرماه به علت قطع زنجیره انتقال بیماری آنفلوآنزا ",
+   "text": "🔴 #فوری خراسان رضوی| مدارس و دانشگاه‌ها سراسر استان خراسان رضوی تا آخر آذرماه به علت قطع زنجیره انتقال بیماری آنفلوآنزا و مدیریت مصرف انرژی غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخب",
+   "url": "https://t.me/Akhbare_madrs/35505",
+   "source": "کانال Akhbare_madrs · کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-10T17:25:43+00:00"
+  },
+  {
+   "title": "🔴 🔹 استاندار تهران: مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد .\n\n 🔗 @MoallemanNews",
+   "text": "🔴 🔹 استاندار تهران: مدارس و دانشگاه‌های استان تهران تا پایان آذرماه غیرحضوری شد .\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58876",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-10T17:25:41+00:00"
+  },
+  {
+   "title": "🔴 کل مدارس و دانشگاه‌های کشور تا پایان آذر غیرحضوری شد؛ بجز : \n\n 🔹 اصفهان\n 🔹 خراسان رضوی\n 🔹 قم\n\n 🔗 @MoallemanNews",
+   "text": "🔴 کل مدارس و دانشگاه‌های کشور تا پایان آذر غیرحضوری شد؛ بجز : \n\n 🔹 اصفهان\n 🔹 خراسان رضوی\n 🔹 قم\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58875",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان",
+    "خراسان رضوی",
+    "قم"
+   ],
+   "province_keys": [
+    "isfahan",
+    "khorasan_razavi",
+    "qom"
+   ],
+   "ts": "2026-12-10T17:25:39+00:00"
+  },
   {
    "title": "🔴 #فوری | مدارس و دانشگاه‌های اکثر استان‌های کشور تا پایان آذرماه غیرحضوری شد؛ به‌جز استان‌های زیر: 🔹 اصفهان 🔹 خراسان رض",
    "text": "🔴 #فوری | مدارس و دانشگاه‌های اکثر استان‌های کشور تا پایان آذرماه غیرحضوری شد؛ به‌جز استان‌های زیر: 🔹 اصفهان 🔹 خراسان رضوی 🔹 زنجان (فعلاً فقط هفته آینده) 🔹 قم 🔹 هرمزگان( تا دوشنبه) 🔹 این فهرست با اعلام تصمیمات جدید استان",
@@ -2509,178 +2667,6 @@
     "zanjan"
    ],
    "ts": "2026-12-10T16:09:16+00:00"
-  },
-  {
-   "title": "🔴 #فوری کرمان | غیرحضوری شدن مدارس و دانشگاه‌های استان کرمان تا پایان آذرماه \n\nبه گزارش روابط عمومی استانداری کرمان، است",
-   "text": "🔴 #فوری کرمان | غیرحضوری شدن مدارس و دانشگاه‌های استان کرمان تا پایان آذرماه \n\nبه گزارش روابط عمومی استانداری کرمان، استاندار کرمان در پیامی در شبکه اجتماعی Xنوشت:\n\n 🔹 در پی هماهنگی‌های انجام‌شده در سطح ملی و با هدف قطع ",
-   "url": "https://t.me/Akhbare_madrs/35459",
-   "source": "کانال Akhbare_madrs · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-10T16:08:12+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های سیستان و بلوچستان تا پایان آذر غیرحضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های سیستان و بلوچستان تا پایان آذر غیرحضوری شد\n\nزاهدان- فعالیت تمامی مدارس، دانشگاه‌ها و مراکز علمی سیستان و بلوچستان از ۲۱ تا ۳۰ آذرماه با هدف پیشگیری از شیوع آنفلوآنزا و مدیریت مصرف انرژی غیرحضور",
-   "url": "https://www.mehrnews.com/news/7038811/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۳۰ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان",
-    "زاهدان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-10T16:07:40+00:00"
-  },
-  {
-   "title": "مدارس هرمزگان به مدت سه روز مجازی شد؛ فعالیت ادارات عادی خواهد بود",
-   "text": "مدارس هرمزگان به مدت سه روز مجازی شد؛ فعالیت ادارات عادی خواهد بود\n\nبندرعباس-مدیرکل مدیریت بحران استانداری هرمزگان گفت: فعالیت مدارس و دانشگاه‌های استان از روز شنبه به مدت ۳روز مجازی خواهد بود و فعالیت ادارات و دستگاه‌ها",
-   "url": "https://www.mehrnews.com/news/7038807/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%AF%D8%AA-%D8%B3%D9%87-%D8%B1%D9%88%D8%B2-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AF%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-   "source": "مهر",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بندرعباس"
-   ],
-   "provinces": [
-    "هرمزگان"
-   ],
-   "province_keys": [
-    "hormozgan"
-   ],
-   "ts": "2026-12-10T16:07:40+00:00"
-  },
-  {
-   "title": "🔴 آموزش و پرورش لرستان : اعلام نحوه فعالیت مدارس تا دقایق دیگر \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_m",
-   "text": "🔴 آموزش و پرورش لرستان : اعلام نحوه فعالیت مدارس تا دقایق دیگر \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35457",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-10T16:06:03+00:00"
-  },
-  {
-   "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه ۱۴۰۵",
-   "text": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام از ۲۱ تا ۳۰ آذرماه ۱۴۰۵\n\nدر اجرای مصوبه کارگروه مدیریت بهینه مصرف انرژی کشور و مصوبه جلسه ۱۴ آذرماه ۱۴۰۵ کارگروه مدیریت بهینه مصرف انرژی استان و با موافقت استاندار ایلام و با ",
-   "url": "https://www.isna.ir/news/1405091913557/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D8%A7%D8%B2-%DB%B2%DB%B1-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۳۰ آذر",
-    "۱۴ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "ایلام"
-   ],
-   "province_keys": [
-    "ilam"
-   ],
-   "ts": "2026-12-10T16:05:18+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های البرز تا پایان آذر تعطیل شد",
-   "text": "مدارس و دانشگاه‌های البرز تا پایان آذر تعطیل شد\n\nکرج _ استانداری البرز از تعطیلی تمامی مقاطع تحصیلی، مهدهای کودک و مراکز آموزشی استان تا پایان آذرماه جاری خبر داد.",
-   "url": "https://www.mehrnews.com/news/7038806/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کرج"
-   ],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-10T16:00:11+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های 20 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر",
-   "text": "مدارس و دانشگاه‌های 20 استان غیرحضوری شدند؛ جزئیات تعطیلی‌ها تا پایان آذر\n\nبا تصمیم استانداری‌ها و ستادهای مدیریت بحران، فعالیت حضوری مدارس و دانشگاه‌ها در چند استان کشور از شنبه ۲۱ آذرماه متوقف می‌شود. مدیریت مصرف انرژی",
-   "url": "https://fararu.com/fa/news/1023178/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-20-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-10T15:58:02+00:00"
   }
  ],
  "chart": [
@@ -2808,7 +2794,7 @@
  "top": [
   {
    "name": "تهران",
-   "count": 18
+   "count": 22
   },
   {
    "name": "زنجان",
@@ -2820,6 +2806,10 @@
   },
   {
    "name": "اصفهان",
+   "count": 17
+  },
+  {
+   "name": "خراسان رضوی",
    "count": 16
   },
   {
@@ -2833,10 +2823,6 @@
   {
    "name": "یزد",
    "count": 15
-  },
-  {
-   "name": "آذربایجان غربی",
-   "count": 14
   }
  ],
  "stats": {
