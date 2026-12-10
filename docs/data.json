@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:40:01.362380+03:30",
+ "updated": "2026-12-10T07:50:41.499091+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.4,
+   "tmin": -1.2,
    "pm25": 61
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.8,
+   "tmin": -6.7,
    "pm25": 14
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.6,
+   "tmin": -5.1,
    "pm25": 7
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.7,
+   "tmin": -4.6,
    "pm25": 11
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.7,
+   "tmin": -2.8,
    "pm25": 81
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.8,
+   "tmin": -0.4,
    "pm25": 54
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.8,
+   "tmin": 9.5,
    "pm25": 55
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.1,
+   "tmin": -4.5,
    "pm25": 23
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -1.3,
    "pm25": 80
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.8,
+   "tmin": -1.9,
    "pm25": 20
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.5,
+   "tmin": -2.2,
    "pm25": 11
   },
   "khuzestan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.7,
+   "tmin": -5.8,
    "pm25": 29
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.7,
+   "tmin": -2.9,
    "pm25": 22
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.9,
+   "tmin": 4.3,
    "pm25": 17
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.5,
+   "tmin": -1.0,
    "pm25": 64
   },
   "qazvin": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.5,
+   "tmin": 2.0,
    "pm25": 37
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.7,
+   "tmin": -5.2,
    "pm25": 17
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.0,
+   "tmin": -0.2,
    "pm25": 40
   },
   "kermanshah": {
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.9,
+   "tmin": -4.0,
    "pm25": 24
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -3.5,
    "pm25": 20
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.2,
+   "tmin": 3.0,
    "pm25": 18
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.6,
+   "tmin": -0.2,
    "pm25": 27
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -2.9,
    "pm25": 32
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.4,
+   "tmin": 1.9,
    "pm25": 17
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.2,
+   "tmin": -3.4,
    "pm25": 21
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.5,
+   "tmin": 8.7,
    "pm25": 41
   },
   "hamedan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.0,
+   "tmin": -5.4,
    "pm25": 23
   },
   "yazd": {
@@ -1375,7 +1375,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -0.9,
    "pm25": 20
   }
  },
