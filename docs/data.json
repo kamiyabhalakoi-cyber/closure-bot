@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:33:43.823621+03:30",
+ "updated": "2026-12-10T21:47:28.540533+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 18,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 17,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,101 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس و دانشگاه‌های استان کرمان تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های استان کرمان تا پایان آذرماه غیرحضوری شد\n\nبه دنبال افزایش همه‌گیری بیماری آنفلوآنزا و ضرورت مدیریت بهینه مصرف انرژی، استانداری کرمان از غیرحضوری شدن تمامی مدارس و دانشگاه‌های این استان از روز شنبه، ۲۱ ",
+   "url": "https://www.yjc.ir/fa/news/9157439/مدارس-و-دانشگاه‌های-استان-کرمان-تا-پایان-آذرماه-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-10T18:15:00+00:00"
+  },
+  {
+   "title": "🔴 # فوری مشهد هنوز تصمیم نهایی درباره تعطیلی مدارس استان و مشهد گرفته نشده است!! \n\n 🔹 گرایلی، مدیرکل روابط‌عمومی استاندا",
+   "text": "🔴 # فوری مشهد هنوز تصمیم نهایی درباره تعطیلی مدارس استان و مشهد گرفته نشده است!! \n\n 🔹 گرایلی، مدیرکل روابط‌عمومی استانداری خراسان رضوی: جلسه ستاد بحران استان تا قبل از ظهر فردا نتیجه قطعی درباره احتمال تعطیلی مدارس و دان",
+   "url": "https://t.me/Akhbare_madrs/35534",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-10T18:12:41+00:00"
+  },
+  {
+   "title": "🔴 🔹 رهنما: خبر تعطیلی مدارس خراسان رضوی صحت ندارد 🔹 محمد رهنما، رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان",
+   "text": "🔴 🔹 رهنما: خبر تعطیلی مدارس خراسان رضوی صحت ندارد 🔹 محمد رهنما، رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی، اعلام کرد: تاکنون هیچ تصمیمی درباره تعطیلی مدارس استان اتخاذ نشده است. 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58883",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "denied",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-10T18:12:39+00:00"
+  },
+  {
+   "title": "🔴 🔹 مدارس و دانشگاه های استان اصفهان تا پایان آذر ماه غیر حضوری شد. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 🔹 مدارس و دانشگاه های استان اصفهان تا پایان آذر ماه غیر حضوری شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58882",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-10T18:04:52+00:00"
+  },
   {
    "title": "🔴 #فوری | مدارس و دانشگاه های استان اصفهان تا پایان آذر ماه غیر حضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
    "text": "🔴 #فوری | مدارس و دانشگاه های استان اصفهان تا پایان آذر ماه غیر حضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2515,99 +2610,6 @@
     "yazd"
    ],
    "ts": "2026-12-10T16:37:59+00:00"
-  },
-  {
-   "title": "🔴 🔹 بوشهر مدارس و دانشگاه های استان بوشهر تا پایان آذر غیرحضوری شد \n\n 🔹 فعالیت تمامی مدارس، مهدکودک‌ها و پیش دبستانی‌ها،",
-   "text": "🔴 🔹 بوشهر مدارس و دانشگاه های استان بوشهر تا پایان آذر غیرحضوری شد \n\n 🔹 فعالیت تمامی مدارس، مهدکودک‌ها و پیش دبستانی‌ها، دانشگاه‌ها، مراکز و مؤسسات آموزشی تا پایان آذر ماه ۱۴۰۵ تعطیل و به صورت غیرحضوری خواهد بود.\n\n 🔗 @Mo",
-   "url": "https://t.me/moallemannews/58868",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-10T16:37:58+00:00"
-  },
-  {
-   "title": "🔴 🔹 یزد مدارس و مراکز آموزشی استان یزد تا پایان آذرماه غیر حضوری شد. \n\n 🔗 @MoallemanNews",
-   "text": "🔴 🔹 یزد مدارس و مراکز آموزشی استان یزد تا پایان آذرماه غیر حضوری شد. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58867",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2026-12-10T16:37:57+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری است",
-   "text": "فعالیت مدارس و دانشگاه‌های لرستان تا پایان آذرماه غیرحضوری است\n\nخرم‌آباد - ایرنا - اعلام کرد: فعالیت تمامی مدارس و دانشگاه‌های استان در تمام مقاطع تا پایان آذرماه به صورت غیرحضوری و از طریق شبکه شاد و بسترهای فضای مجازی ",
-   "url": "https://www.irna.ir/news/86346446/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "خرم‌آباد"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-10T16:37:26+00:00"
-  },
-  {
-   "title": "🔴 # فوری رسمی لرستان | با تصمیم کمیته سلامت و مدیریت مصرف انرژی؛ \nفعالیت تمام مدارس و دانشگاه‌های استان تا پایان آذرماه،",
-   "text": "🔴 # فوری رسمی لرستان | با تصمیم کمیته سلامت و مدیریت مصرف انرژی؛ \nفعالیت تمام مدارس و دانشگاه‌های استان تا پایان آذرماه، غیر حضوری شد\n\nفعالیت کلیه مدارس و دانشگاه‌های استان در تمامی مقاطع تحصیلی، تا پایان آذرماه غیرحضوری",
-   "url": "https://t.me/Akhbare_madrs/35479",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-10T16:36:54+00:00"
   }
  ],
  "chart": [
@@ -2739,15 +2741,15 @@
   },
   {
    "name": "اصفهان",
-   "count": 18
+   "count": 19
+  },
+  {
+   "name": "خراسان رضوی",
+   "count": 19
   },
   {
    "name": "زنجان",
    "count": 18
-  },
-  {
-   "name": "خراسان رضوی",
-   "count": 17
   },
   {
    "name": "لرستان",
