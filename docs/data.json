@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:04:30.177664+03:30",
+ "updated": "2026-12-11T15:15:03.586264+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,48 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 افزایش شدید مصرف گاز در پی سرمای هوا ؛ احتمال تداوم تعطیلی مدارس با هدف مدیریت انرژی \n\n 🔹️ مدیرعامل شرکت ملی گاز ایران",
+   "text": "🔴 افزایش شدید مصرف گاز در پی سرمای هوا ؛ احتمال تداوم تعطیلی مدارس با هدف مدیریت انرژی \n\n 🔹️ مدیرعامل شرکت ملی گاز ایران اعلام کرد امروز مصرف گاز در بخش خانگی و تجاری کشور به ۶۰۰ میلیون مترمکعب رسیده که معادل ۸۴ درصد گاز",
+   "url": "https://t.me/Akhbare_madrs/35609",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T11:44:21+00:00"
+  },
+  {
+   "title": "فردا مدارس تعطیل است یا غیرحضوری؟",
+   "text": "فردا مدارس تعطیل است یا غیرحضوری؟\n\nسخنگوی آموزش‌وپرورش اعلام کرد فعالیت مدارس در روز شنبه ۲۱ آذر مجازی خواهد بود و سیستم‌های گرمایشی مدارس و ادارات آموزش‌وپرورش خاموش می‌شود.",
+   "url": "https://fararu.com/fa/news/1023339/%D9%81%D8%B1%D8%AF%D8%A7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%DB%8C%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T11:42:53+00:00"
+  },
   {
    "title": "خبر مهم؛ فردا مدارس تعطیل نیست ادارات تعطیل است | آخرین توضیحات آموزش و پرورش",
    "text": "خبر مهم؛ فردا مدارس تعطیل نیست ادارات تعطیل است | آخرین توضیحات آموزش و پرورش\n\nسخنگوی وزارت آموزش‌وپرورش اعلام کرد: فردا (۲۱ آذر) فعالیت مدارس به‌صورت غیرحضوری است. مدیران و معلمان نباید در مدارس حاضر شوند زیرا سیستم‌های",
@@ -2493,46 +2535,6 @@
     "fars"
    ],
    "ts": "2026-12-11T07:46:51+00:00"
-  },
-  {
-   "title": "🔴 #فوری احتمال غیرحضوری شدن امتحانات به دلیل ناترازی گاز مطرح شد \n\n 🔹 خبر احتمال غیرحضوری شدن امتحانات مدارس و دانشگاه ه",
-   "text": "🔴 #فوری احتمال غیرحضوری شدن امتحانات به دلیل ناترازی گاز مطرح شد \n\n 🔹 خبر احتمال غیرحضوری شدن امتحانات مدارس و دانشگاه ها به دلیل ناترازی گاز مطرح شده است و اطلاع رسانی های بعدی انجام خواهد شد.\n\n اولین چنلی که خبر تعطیلی",
-   "url": "https://t.me/Akhbare_madrs/35583",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T07:41:29+00:00"
-  },
-  {
-   "title": "نحوه تداوم فعالیت‌های دانشگاه علوم پزشکی تهران اعلام شد",
-   "text": "نحوه تداوم فعالیت‌های دانشگاه علوم پزشکی تهران اعلام شد\n\nدر پی اعلام تعطیلی دانشگاه‌ها و خوابگاه‌های شهر تهران توسط استانداری، دانشگاه علوم پزشکی تهران در اطلاعیه‌ای نحوه فعالیت‌های آموزشی این دانشگاه را اعلام کرد.",
-   "url": "https://www.isna.ir/news/1405092013732/%D9%86%D8%AD%D9%88%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%88%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-11T07:38:20+00:00"
   }
  ],
  "chart": [
@@ -2650,11 +2652,11 @@
   },
   {
    "date": "2026-12-10",
-   "count": 144
+   "count": 142
   },
   {
    "date": "2026-12-11",
-   "count": 55
+   "count": 57
   }
  ],
  "top": [
@@ -2683,11 +2685,11 @@
    "count": 17
   },
   {
-   "name": "زنجان",
-   "count": 15
+   "name": "چهارمحال و بختیاری",
+   "count": 14
   },
   {
-   "name": "چهارمحال و بختیاری",
+   "name": "زنجان",
    "count": 14
   }
  ],
