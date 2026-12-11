@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:20:06.047664+03:30",
+ "updated": "2026-12-11T13:31:01.088200+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 25,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 32,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,108 @@
   }
  },
  "news": [
+  {
+   "title": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
+   "text": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58898",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T10:00:20+00:00"
+  },
+  {
+   "title": "🔴 #فوری | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n ✔️ طبق اعلام یکی از مدارس تهران امتحا",
+   "text": "🔴 #فوری | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n ✔️ طبق اعلام یکی از مدارس تهران امتحانات هماهنگ مجازی برگزار خواهد شد!\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/58896",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-11T09:59:17+00:00"
+  },
+  {
+   "title": "🔴 #رسمییی | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n 🔹 طبق اعلام یکی از مدارس تهران امتح",
+   "text": "🔴 #رسمییی | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n 🔹 طبق اعلام یکی از مدارس تهران امتحانات هماهنگ مجازی برگزار خواهد شد!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخ",
+   "url": "https://t.me/Akhbare_madrs/35599",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-11T09:58:14+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد\n\nفعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل بیماری آنفلوانزا تا پایان آذرماه به‌صورت غیرحضوری برگزار می‌ش",
+   "url": "https://www.yjc.ir/fa/news/9157549/مدارس-و-دانشگاه‌های-خراسان-رضوی-تا-پایان-آذرماه-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-11T09:55:11+00:00"
+  },
+  {
+   "title": "🔴 دانشگاه آزاد اسلامی هم تا پایان آذر تعطیل شد \n\n 🔹 دانشگاه آزاد در اطلاعیه ای اعلام کرد: با توجه به تعطیلی مدارس و دانش",
+   "text": "🔴 دانشگاه آزاد اسلامی هم تا پایان آذر تعطیل شد \n\n 🔹 دانشگاه آزاد در اطلاعیه ای اعلام کرد: با توجه به تعطیلی مدارس و دانشگاه‌ها در برخی از استان‌های کشور به منظور جلوگیری از ناترازی انرژی و قطع چرخه شیوع آنفلونزا، به اطلا",
+   "url": "https://t.me/Akhbare_madrs/35598",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T09:54:41+00:00"
+  },
   {
    "title": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد",
    "text": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد\n\nمشهد  - ایرنا - فعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل بیماری آنفلوانزا تا پایان آذرماه به‌صورت غیرح",
@@ -2400,137 +2502,6 @@
     "isfahan"
    ],
    "ts": "2026-12-10T19:30:08+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های قم تا ۳۰ آذرماه غیر حضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های قم تا ۳۰ آذرماه غیر حضوری شد\n\nقم- ایرنا- معاون توسعه مدیریت و منابع استانداری قم گفت:فعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی این استان از روز شنبه ۲۱ آذرماه تا پایان ماه جاری به‌صورت غیرح",
-   "url": "https://www.irna.ir/news/86346559/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%82%D9%85-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۳۰ آذر",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-10T19:24:36+00:00"
-  },
-  {
-   "title": "🔴 کل مدارس و دانشگاه‌های کشور تا آخر آذرماه غیرحضوری شدن، بجز : \n\n 🔹 زنجان (تا پایان هفته بعد)\n 🔹 هرمزگان (تا دوشنبه)\n 🔹",
-   "text": "🔴 کل مدارس و دانشگاه‌های کشور تا آخر آذرماه غیرحضوری شدن، بجز : \n\n 🔹 زنجان (تا پایان هفته بعد)\n 🔹 هرمزگان (تا دوشنبه)\n 🔹 خراسان رضوی (در انتظار تاییدیه نهایی)\n 🔹 اصفهان (رسمی، ولی درانتظار تاییدیه نهایی)\n\n اولین چنلی که ",
-   "url": "https://t.me/Akhbare_madrs/35560",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "هرمزگان",
-    "اصفهان",
-    "خراسان رضوی",
-    "زنجان"
-   ],
-   "province_keys": [
-    "hormozgan",
-    "isfahan",
-    "khorasan_razavi",
-    "zanjan"
-   ],
-   "ts": "2026-12-10T19:15:16+00:00"
-  },
-  {
-   "title": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های قم تا پایان آذر",
-   "text": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های قم تا پایان آذر\n\nفعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی استان قم از روز شنبه ۲۱ آذر تا پایان ماه جاری به‌صورت غیرحضوری و مجازی خواهد بود.",
-   "url": "https://www.isna.ir/news/1405091913620/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%82%D9%85-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-10T19:08:05+00:00"
-  },
-  {
-   "title": "🔴 مدیرکل روابط‌عمومی استانداری خراسان رضوی: \n\n 🔹 جلسه ستاد بحران استان تا قبل از ظهر فردا نتیجه قطعی درباره احتمال تعطیل",
-   "text": "🔴 مدیرکل روابط‌عمومی استانداری خراسان رضوی: \n\n 🔹 جلسه ستاد بحران استان تا قبل از ظهر فردا نتیجه قطعی درباره احتمال تعطیلی مدارس و دانشگاه‌های استان را اعلام خواهد کرد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
-   "url": "https://t.me/Akhbare_madrs/35558",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-10T19:03:21+00:00"
-  },
-  {
-   "title": "🔴 #فوری | کلاس های دانشگاه ایلام تا ۲۳ دی پایان نیم سال اول غیرحضوری شد \n\n 🔹 اطلاعیه آموزشی دانشگاه ایلام : برگزاری غیرح",
-   "text": "🔴 #فوری | کلاس های دانشگاه ایلام تا ۲۳ دی پایان نیم سال اول غیرحضوری شد \n\n 🔹 اطلاعیه آموزشی دانشگاه ایلام : برگزاری غیرحضوری کلاس‌های آموزشی دانشگاه ایلام تا پایان نیمسال اول \n\n 🔹 به اطلاع دانشگاهیان عزیز می‌رساند؛ تمامی",
-   "url": "https://t.me/Akhbare_madrs/35557",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۳ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "ایلام"
-   ],
-   "province_keys": [
-    "ilam"
-   ],
-   "ts": "2026-12-10T19:03:20+00:00"
   }
  ],
  "chart": [
@@ -2648,25 +2619,25 @@
   },
   {
    "date": "2026-12-10",
-   "count": 167
+   "count": 162
   },
   {
    "date": "2026-12-11",
-   "count": 32
+   "count": 37
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 32
+   "count": 33
+  },
+  {
+   "name": "تهران",
+   "count": 27
   },
   {
    "name": "اصفهان",
    "count": 27
-  },
-  {
-   "name": "تهران",
-   "count": 25
   },
   {
    "name": "قم",
