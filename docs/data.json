@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:49:20.630119+03:30",
+ "updated": "2026-12-11T21:00:23.531093+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 31,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 26,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -482,10 +482,10 @@
    "name": "همدان",
    "x": 2,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -1132,130 +1132,323 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.1,
+   "pm25": 0
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.6,
+   "pm25": 0
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.1,
+   "pm25": 0
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.2,
+   "pm25": 0
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.1,
+   "pm25": 0
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 0
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.6,
+   "pm25": 0
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 11.4,
+   "pm25": 0
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 0
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.5,
+   "pm25": 0
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.5,
+   "pm25": 0
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.4,
+   "pm25": 0
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.8,
+   "pm25": 0
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.1,
+   "pm25": 0
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 0
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.2,
+   "pm25": 0
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.2,
+   "pm25": 0
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.2,
+   "pm25": 0
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.9,
+   "pm25": 0
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 0
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.7,
+   "pm25": 0
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.3,
+   "pm25": 0
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.4,
+   "pm25": 0
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.7,
+   "pm25": 0
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.6,
+   "pm25": 0
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.8,
+   "pm25": 0
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.1,
+   "pm25": 0
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.1,
+   "pm25": 0
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 9.0,
+   "pm25": 0
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.6,
+   "pm25": 0
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.1,
+   "pm25": 0
   }
  },
  "news": [
+  {
+   "title": "امکان دورکاری مادران دارای فرزند خردسال در ادارات اصفهان فراهم شد",
+   "text": "امکان دورکاری مادران دارای فرزند خردسال در ادارات اصفهان فراهم شد\n\nاصفهان - مدیرکل مدیریت بحران استانداری اصفهان از ایجاد امکان دورکاری مادران دارای کودک و فرزند دارای معلولیت خبر داد.",
+   "url": "https://www.mehrnews.com/news/7039560/%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%AE%D8%B1%D8%AF%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%81%D8%B1%D8%A7%D9%87%D9%85",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-11T17:25:21+00:00"
+  },
+  {
+   "title": "دانشجویان تحصیلات تکمیلی دانشگاه تهران در خوابگاه‌ها می‌مانند",
+   "text": "دانشجویان تحصیلات تکمیلی دانشگاه تهران در خوابگاه‌ها می‌مانند\n\nتهران- ایرنا- معاونت فرهنگی و دانشجویی دانشگاه تهران با اعلام فراهم‌شدن امکان اسکان دانشجویان کارشناسی ارشد و دکتری در خوابگاه‌ها با وجود غیرحضوری‌شدن دانشگا",
+   "url": "https://www.irna.ir/news/86347150/%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D8%AA-%D8%AA%DA%A9%D9%85%DB%8C%D9%84%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D9%86%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-11T17:22:24+00:00"
+  },
+  {
+   "title": "وضعیت فعالیت بازار طلای تهران در روزهای شنبه و یکشنبه",
+   "text": "وضعیت فعالیت بازار طلای تهران در روزهای شنبه و یکشنبه\n\nرئیس اتحادیه سازندگان و فروشندگان طلا و جواهر تهران، وضعیت فعالیت بازار طلای پایتخت در روزهای شنبه و یکشنبه را تشریح کرد و از ادامه فعالیت بازار در روز شنبه و تعطیلی",
+   "url": "https://www.hamshahrionline.ir/news/1093608/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B7%D9%84%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-11T17:20:04+00:00"
+  },
   {
    "title": "🔴 وزارت علوم : امتحانات پایان ترم حضوریست. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "text": "🔴 وزارت علوم : امتحانات پایان ترم حضوریست. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2314,68 +2507,6 @@
     "chaharmahal"
    ],
    "ts": "2026-12-11T10:34:42+00:00"
-  },
-  {
-   "title": "نحوه حضور اساتید و دانشجویان ‌الزهرا(س) در کلاس‌های مجازی اعلام شد",
-   "text": "نحوه حضور اساتید و دانشجویان ‌الزهرا(س) در کلاس‌های مجازی اعلام شد\n\nدر پی ابلاغ استانداری تهران و با هدف کنترل شیوع بیماری کاهش ترددهای غیرضروری و مدیریت مصرف انرژی، فعالیت آموزشی تمامی دانشگاه‌های استان تهران تا چهارم د",
-   "url": "https://www.mehrnews.com/news/7039192/%D9%86%D8%AD%D9%88%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D8%B3%D8%A7%D8%AA%DB%8C%D8%AF-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-11T10:29:24+00:00"
-  },
-  {
-   "title": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
-   "text": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58898",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T10:00:20+00:00"
-  },
-  {
-   "title": "🔴 #فوری | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n ✔️ طبق اعلام یکی از مدارس تهران امتحا",
-   "text": "🔴 #فوری | امتحانات هماهنگ مدارس سمپاد و نمونه دولتی شهرستان های تهران مجازی شد! \n\n ✔️ طبق اعلام یکی از مدارس تهران امتحانات هماهنگ مجازی برگزار خواهد شد!\n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/58896",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-11T09:59:17+00:00"
   }
  ],
  "chart": [
@@ -2493,25 +2624,25 @@
   },
   {
    "date": "2026-12-10",
-   "count": 114
+   "count": 111
   },
   {
    "date": "2026-12-11",
-   "count": 85
+   "count": 88
   }
  ],
  "top": [
+  {
+   "name": "تهران",
+   "count": 33
+  },
   {
    "name": "خراسان رضوی",
    "count": 33
   },
   {
-   "name": "تهران",
-   "count": 31
-  },
-  {
    "name": "اصفهان",
-   "count": 26
+   "count": 27
   },
   {
    "name": "قزوین",
@@ -2535,7 +2666,7 @@
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 27,
   "warning": 0,
   "total_news": 200
  }
