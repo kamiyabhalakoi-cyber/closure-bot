@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:09:35.102852+03:30",
+ "updated": "2026-12-11T16:20:11.861760+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 34,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -312,10 +312,10 @@
    "name": "کردستان",
    "x": 1,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,10 +346,10 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,49 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 گویا مدارس و دانشگاه های کل کشور در واقع تا ۵ دی تعطیل شد نه پایان آذر !\n\nچون ۱ دی که سه شنبه ست و روز بعد از شب یلداس",
+   "text": "🔴 گویا مدارس و دانشگاه های کل کشور در واقع تا ۵ دی تعطیل شد نه پایان آذر !\n\nچون ۱ دی که سه شنبه ست و روز بعد از شب یلداست که اکثرا نمیرن؛ \n۲ دی هم که تعطیل رسمیه؛ \n 🔹 ۳ و ۴ دی هم که پنجشنبه و جمعه ست خودبه‌خود تعطیله!\n م",
+   "url": "https://t.me/moallemannews/58905",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "سه‌شنبه",
+    "پنجشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T12:46:25+00:00"
+  },
+  {
+   "title": "مرکز مبادله ایران و شعب کشیک بانک‌ها روز شنبه ۲۱ آذرماه فعال هستند",
+   "text": "مرکز مبادله ایران و شعب کشیک بانک‌ها روز شنبه ۲۱ آذرماه فعال هستند\n\nبا وجود تعطیلی روز شنبه ۲۱ آذر، معاملات بازار ارز تجاری بدون وقفه ادامه پیدا می‌کند و سامانه‌های بانکی نیز در دسترس خواهند بود.",
+   "url": "https://fararu.com/fa/news/1023351/%D9%85%D8%B1%DA%A9%D8%B2-%D9%85%D8%A8%D8%A7%D8%AF%D9%84%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B4%D8%B9%D8%A8-%DA%A9%D8%B4%DB%8C%DA%A9-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D9%81%D8%B9%D8%A7%D9%84-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۲۱ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T12:45:42+00:00"
+  },
   {
    "title": "🔴 مدارس و دانشگاه ها در اصل تا ۴ دی تعطیلن نه تا پایان آذر \n+پایان آذر که میشه روز دوشنبه ٬ اون وسط یه سه شنبه میمونه که",
    "text": "🔴 مدارس و دانشگاه ها در اصل تا ۴ دی تعطیلن نه تا پایان آذر \n+پایان آذر که میشه روز دوشنبه ٬ اون وسط یه سه شنبه میمونه که تعطیل نیست (کسی هم نمیره) و چهارشنبه که تعطیل رسمیه. پنجشنبه و جمعه هم که تعطیل دیگه\n\n اولین چنلی ک",
@@ -2501,50 +2544,6 @@
     "isfahan"
    ],
    "ts": "2026-12-11T08:42:49+00:00"
-  },
-  {
-   "title": "مرحله استانی مسابقات ملی مناظره دانشجویان در فارس به تعویق افتاد",
-   "text": "مرحله استانی مسابقات ملی مناظره دانشجویان در فارس به تعویق افتاد\n\nمدیر اجرایی سازمان دانشجویان جهاددانشگاهی استان فارس از تعویق برگزاری مرحله استانی پانزدهمین دوره مسابقات ملی مناظره دانشجویان ایران به دلیل مجازی شدن فعا",
-   "url": "https://www.isna.ir/news/1405092013757/%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D9%86%D8%A7%D8%B8%D8%B1%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D8%AA%D8%B9%D9%88%DB%8C%D9%82-%D8%A7%D9%81%D8%AA%D8%A7%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "فارس",
-    "لرستان"
-   ],
-   "province_keys": [
-    "fars",
-    "lorestan"
-   ],
-   "ts": "2026-12-11T08:34:37+00:00"
-  },
-  {
-   "title": "⭕️ امتحانات پایان‌ترم دانشگاه‌ها حتی با وجود کلاس‌های مجازی باید حضوری برگزار شوند \n\nمعاون آموزشی وزارت علوم اعلام کرد ک",
-   "text": "⭕️ امتحانات پایان‌ترم دانشگاه‌ها حتی با وجود کلاس‌های مجازی باید حضوری برگزار شوند \n\nمعاون آموزشی وزارت علوم اعلام کرد که امتحانات پایان‌ترم دانشجویان باید به‌صورت حضوری برگزار شود.\nاین قانون حتی برای دانشگاه‌هایی که کلا",
-   "url": "https://t.me/Akhbare_madrs/35588",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T08:24:31+00:00"
   }
  ],
  "chart": [
@@ -2662,17 +2661,17 @@
   },
   {
    "date": "2026-12-10",
-   "count": 137
+   "count": 135
   },
   {
    "date": "2026-12-11",
-   "count": 62
+   "count": 64
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 34
+   "count": 33
   },
   {
    "name": "تهران",
@@ -2684,10 +2683,6 @@
   },
   {
    "name": "قم",
-   "count": 19
-  },
-  {
-   "name": "قزوین",
    "count": 18
   },
   {
@@ -2695,16 +2690,20 @@
    "count": 18
   },
   {
-   "name": "چهارمحال و بختیاری",
-   "count": 14
+   "name": "قزوین",
+   "count": 17
   },
   {
-   "name": "زنجان",
-   "count": 14
+   "name": "بوشهر",
+   "count": 13
+  },
+  {
+   "name": "چهارمحال و بختیاری",
+   "count": 13
   }
  ],
  "stats": {
-  "closed": 31,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
