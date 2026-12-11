@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:09:12.977748+03:30",
+ "updated": "2026-12-11T13:20:06.047664+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 30,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1135,7 +1135,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.3,
+   "tmin": -0.1,
    "pm25": 90
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.3,
+   "tmin": 1.5,
    "pm25": 52
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.8,
+   "tmin": -3.5,
    "pm25": 28
   },
   "west_azarbaijan": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.1,
+   "tmin": 1.0,
    "pm25": 19
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.7,
+   "tmin": -2.9,
    "pm25": 85
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.6,
+   "tmin": 1.4,
    "pm25": 30
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 11.0,
+   "tmin": 10.9,
    "pm25": 35
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.2,
+   "tmin": -3.3,
    "pm25": 19
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.4,
+   "tmin": -1.3,
    "pm25": 60
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.4,
+   "tmin": -4.5,
    "pm25": 14
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.0,
+   "tmin": -2.2,
    "pm25": 16
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.7,
+   "tmin": 5.8,
    "pm25": 57
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.3,
+   "tmin": -2.2,
    "pm25": 29
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.0,
+   "tmin": -3.2,
    "pm25": 18
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.1,
+   "tmin": 1.6,
    "pm25": 20
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.3,
+   "tmin": -0.0,
    "pm25": 70
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.0,
+   "tmin": -1.3,
    "pm25": 47
   },
   "qom": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.2,
+   "tmin": 2.0,
    "pm25": 38
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.0,
+   "tmin": -2.8,
    "pm25": 21
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.4,
+   "tmin": -3.3,
    "pm25": 36
   },
   "kermanshah": {
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.5,
+   "tmin": -3.4,
    "pm25": 22
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.5,
+   "tmin": -1.3,
    "pm25": 17
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.2,
+   "tmin": 5.4,
    "pm25": 20
   },
   "gilan": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.5,
+   "tmin": 3.0,
    "pm25": 19
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.1,
+   "tmin": -2.2,
    "pm25": 22
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 8.5,
+   "tmin": 9.0,
    "pm25": 33
   },
   "hamedan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.3,
+   "tmin": -3.4,
    "pm25": 20
   },
   "yazd": {
@@ -1375,11 +1375,57 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
+   "tmin": 0.2,
    "pm25": 25
   }
  },
  "news": [
+  {
+   "title": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد\n\nمشهد  - ایرنا - فعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل بیماری آنفلوانزا تا پایان آذرماه به‌صورت غیرح",
+   "url": "https://www.irna.ir/news/86346675/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-11T09:40:05+00:00"
+  },
+  {
+   "title": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر ماه غیرحضوری شد",
+   "text": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذر ماه غیرحضوری شد\n\nفعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های استان خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل آنفلوانزا تا پایان آذرماه به‌صورت غیرحضوری برگزار می‌ش",
+   "url": "https://www.isna.ir/news/1405092013787/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-11T09:39:59+00:00"
+  },
   {
    "title": "🔴 #فوری | مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد \n\n ◀️ فعالیت تمامی مراکز آموزشی اعم از مدارس و دان",
    "text": "🔴 #فوری | مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد \n\n ◀️ فعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های استان خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل آنفلوانزا تا پایان آذرماه به‌صورت غیرحضو",
@@ -2485,57 +2531,6 @@
     "ilam"
    ],
    "ts": "2026-12-10T19:03:20+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های قم تا پایان آذرماه غیرحضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های قم تا پایان آذرماه غیرحضوری شد\n\nقم- معاون استاندار قم از غیرحضوری شدن فعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی استان از شنبه ۲۱ آذر تا پایان ماه خبر داد.",
-   "url": "https://www.mehrnews.com/news/7038920/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D9%82%D9%85-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-10T19:00:49+00:00"
-  },
-  {
-   "title": "⭕️ #فوری قم | غیرحضوری شدن فعالیت مدارس و دانشگاه‌های استان قم از ۲۱ تا ۳۰ آذرماه \n\n 🔹 فعالیت تمامی مدارس، دانشگاه‌ها و ",
-   "text": "⭕️ #فوری قم | غیرحضوری شدن فعالیت مدارس و دانشگاه‌های استان قم از ۲۱ تا ۳۰ آذرماه \n\n 🔹 فعالیت تمامی مدارس، دانشگاه‌ها و مراکز آموزشی استان قم از روز شنبه ۲۱ آذرماه تا پایان ماه جاری به‌صورت غیرحضوری و مجازی خواهد بود.\n\n ",
-   "url": "https://t.me/Akhbare_madrs/35551",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۳۰ آذر",
-    "۲۱ آذر"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-10T18:44:08+00:00"
   }
  ],
  "chart": [
@@ -2653,17 +2648,17 @@
   },
   {
    "date": "2026-12-10",
-   "count": 169
+   "count": 167
   },
   {
    "date": "2026-12-11",
-   "count": 30
+   "count": 32
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 30
+   "count": 32
   },
   {
    "name": "اصفهان",
