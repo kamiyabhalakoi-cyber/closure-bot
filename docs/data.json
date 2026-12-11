@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:50:08.819976+03:30",
+ "updated": "2026-12-11T20:01:14.748349+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,254 +1132,148 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.1,
-   "pm25": 89
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.6,
-   "pm25": 53
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.1,
-   "pm25": 28
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 8
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.1,
-   "pm25": 18
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.5,
-   "pm25": 86
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.6,
-   "pm25": 30
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 11.4,
-   "pm25": 36
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 18
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.5,
-   "pm25": 75
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.5,
-   "pm25": 14
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 16
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.8,
-   "pm25": 68
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.1,
-   "pm25": 29
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 17
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.2,
-   "pm25": 22
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.2,
-   "pm25": 73
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 46
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.9,
-   "pm25": 38
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 21
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.7,
-   "pm25": 35
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.3,
-   "pm25": 21
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.4,
-   "pm25": 17
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.7,
-   "pm25": 21
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.6,
-   "pm25": 28
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.8,
-   "pm25": 23
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.1,
-   "pm25": 18
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.1,
-   "pm25": 20
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 9.0,
-   "pm25": 32
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.6,
-   "pm25": 18
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.1,
-   "pm25": 24
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "خوابگاه‌های دانشجویی تخلیه می‌شوند؟",
+   "text": "خوابگاه‌های دانشجویی تخلیه می‌شوند؟\n\nهمزمان با تعطیلی دانشگاه‌ها و مجازی تا پایان آذرماه اعلام شد که خوابگاه‌های دانشجویی نیز باید تخلیه شود. با این حساب، بسیاری از دانشجویان خوابگاه‌ها مانده‌اند که اکنون چه باید بکنند. ",
+   "url": "https://www.hamshahrionline.ir/news/1093595/%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T16:23:26+00:00"
+  },
   {
    "title": "استمرار خدمت‌رسانی و پایداری خدمات درمانی بیمه سلامت در ایام تعطیل",
    "text": "استمرار خدمت‌رسانی و پایداری خدمات درمانی بیمه سلامت در ایام تعطیل\n\nمدیرکل بیمه سلامت استان سیستان و بلوچستان با تأکید بر ضرورت تداوم خدمات‌رسانی به بیمه‌شدگان در ایام تعطیلات اظهار داشت: صیانت از حقوق بیمه‌شدگان، تضمین ",
@@ -2491,30 +2385,6 @@
     "khorasan_razavi"
    ],
    "ts": "2026-12-11T09:34:24+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد",
-   "text": "مدارس و دانشگاه‌های خراسان رضوی تا پایان آذرماه غیرحضوری شد\n\nمشهد- فعالیت تمامی مراکز آموزشی اعم از مدارس و دانشگاه‌های استان خراسان رضوی با هدف مدیریت مصرف انرژی و کنترل آنفلوانزا تا پایان آذرماه به‌صورت غیرحضوری برگزار",
-   "url": "https://www.mehrnews.com/news/7038873/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر · ایسنا · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-11T09:29:12+00:00"
   }
  ],
  "chart": [
@@ -2632,11 +2502,11 @@
   },
   {
    "date": "2026-12-10",
-   "count": 121
+   "count": 120
   },
   {
    "date": "2026-12-11",
-   "count": 78
+   "count": 79
   }
  ],
  "top": [
