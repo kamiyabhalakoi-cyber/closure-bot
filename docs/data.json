@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:58:20.608531+03:30",
+ "updated": "2026-12-11T14:09:26.007735+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 27,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 27,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,122 @@
   }
  },
  "news": [
+  {
+   "title": "🟥 مدارس کدام استان ها از تاریخ 21 الی 30 آذر ماه تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس",
+   "text": "🟥 مدارس کدام استان ها از تاریخ 21 الی 30 آذر ماه تعطیل می باشد؟ \n\n 🔴 با توجه به شیوع بیماری آنفلوآنزا و شرایط جوی، مدارس برخی استان ها از تاریخ ۲۱ آذر تا ۳۰ آذرماه 1405 تعطیل بوده و آموزش در مقاطع اعلام شده به صورت غیرحض",
+   "url": "https://t.me/irmadares/4060",
+   "source": "کانال irmadares",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۲۱ آذر",
+    "۳۰ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان",
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "البرز",
+    "اردبیل",
+    "آذربایجان شرقی",
+    "فارس",
+    "ایلام",
+    "اصفهان",
+    "کرمان",
+    "خراسان شمالی",
+    "خراسان رضوی",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "سمنان",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "یزد",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "ardabil",
+    "east_azarbaijan",
+    "fars",
+    "ilam",
+    "isfahan",
+    "kerman",
+    "khorasan_north",
+    "khorasan_razavi",
+    "khuzestan",
+    "kohgiluyeh",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "semnan",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "yazd",
+    "zanjan"
+   ],
+   "ts": "2026-12-11T10:36:42+00:00"
+  },
+  {
+   "title": "تعطیلی مدارس باید به حداقل برسد",
+   "text": "تعطیلی مدارس باید به حداقل برسد\n\nشهرکرد-امام جمعه شهرکرد با انتقاد از تعطیلی مدارس، آموزش حضوری را در تربیت اخلاقی و معنوی دانش‌آموزان مؤثر دانست و خواستار استمرار فعالیت مدارس با رعایت ملاحظات بهداشتی شد.",
+   "url": "https://www.mehrnews.com/news/7039241/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%A8%D8%B1%D8%B3%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "جمعه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شهرکرد"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری"
+   ],
+   "province_keys": [
+    "chaharmahal"
+   ],
+   "ts": "2026-12-11T10:34:42+00:00"
+  },
+  {
+   "title": "نحوه حضور اساتید و دانشجویان ‌الزهرا(س) در کلاس‌های مجازی اعلام شد",
+   "text": "نحوه حضور اساتید و دانشجویان ‌الزهرا(س) در کلاس‌های مجازی اعلام شد\n\nدر پی ابلاغ استانداری تهران و با هدف کنترل شیوع بیماری کاهش ترددهای غیرضروری و مدیریت مصرف انرژی، فعالیت آموزشی تمامی دانشگاه‌های استان تهران تا چهارم د",
+   "url": "https://www.mehrnews.com/news/7039192/%D9%86%D8%AD%D9%88%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D8%B3%D8%A7%D8%AA%DB%8C%D8%AF-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3-%D8%AF%D8%B1-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-11T10:29:24+00:00"
+  },
   {
    "title": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
    "text": "📌 دانشگاه‌های آزاد اسلامی سراسر کشور رسما تا پایان آذر تعطیل شد \n\n 🔗 @MoallemanNews",
@@ -2434,74 +2550,6 @@
     "isfahan"
    ],
    "ts": "2026-12-10T19:49:39+00:00"
-  },
-  {
-   "title": "🔴 #فووری | مدیرکل مدیریت بحران استانداری اصفهان از غیر حضوری شدن مدارس و دانشگاه‌های استان اصفهان تا پایان آذر ماه خبر د",
-   "text": "🔴 #فووری | مدیرکل مدیریت بحران استانداری اصفهان از غیر حضوری شدن مدارس و دانشگاه‌های استان اصفهان تا پایان آذر ماه خبر داد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35570",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-10T19:48:19+00:00"
-  },
-  {
-   "title": "غیرحضوری شدن تمام مدارس استان اصفهان تا ۳۰ آذرماه",
-   "text": "غیرحضوری شدن تمام مدارس استان اصفهان تا ۳۰ آذرماه\n\nتمام مدارس استان اصفهان تا پایان آذر ماه غیرحضوری شد.",
-   "url": "https://www.isna.ir/news/1405091913626/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۳۰ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-10T19:42:12+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های استان اصفهان تا پایان آذر غیرحضوری شد",
-   "text": "مدارس و دانشگاه‌های استان اصفهان تا پایان آذر غیرحضوری شد\n\nاصفهان- مدیرکل مدیریت بحران استانداری اصفهان از غیر حضوری شدن مدارس و دانشگاه‌های استان اصفهان تا پایان آذر ماه خبر داد.",
-   "url": "https://www.mehrnews.com/news/7038894/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-10T19:30:08+00:00"
   }
  ],
  "chart": [
@@ -2619,25 +2667,25 @@
   },
   {
    "date": "2026-12-10",
-   "count": 162
+   "count": 159
   },
   {
    "date": "2026-12-11",
-   "count": 37
+   "count": 40
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 33
+   "count": 34
   },
   {
    "name": "تهران",
-   "count": 27
+   "count": 29
   },
   {
    "name": "اصفهان",
-   "count": 27
+   "count": 28
   },
   {
    "name": "قم",
@@ -2645,6 +2693,10 @@
   },
   {
    "name": "قزوین",
+   "count": 17
+  },
+  {
+   "name": "زنجان",
    "count": 16
   },
   {
@@ -2652,12 +2704,8 @@
    "count": 16
   },
   {
-   "name": "زنجان",
-   "count": 15
-  },
-  {
-   "name": "بوشهر",
-   "count": 13
+   "name": "یزد",
+   "count": 14
   }
  ],
  "stats": {
