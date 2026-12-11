@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:28:40.584458+03:30",
+ "updated": "2026-12-11T22:39:24.374595+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 25,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 31,
+   "count": 30,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "آموزش غیرحضوری باید در هر شرایطی تداوم داشته باشد",
+   "text": "آموزش غیرحضوری باید در هر شرایطی تداوم داشته باشد\n\nمدیرکل آموزش و پرورش لرستان با تأکید بر ضرورت استمرار آموزش در شرایط غیرحضوری، سه اولویت اصلی این مجموعه را تشکیل کلاس‌های درس، ارتقای کیفیت آموزش و سنجش میزان یادگیری د",
+   "url": "https://www.isna.ir/news/1405092014013/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%B1-%D9%87%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7%DB%8C-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AF%D8%A7%D8%B4%D8%AA%D9%87-%D8%A8%D8%A7%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-11T19:01:40+00:00"
+  },
   {
    "title": "جزئیات فعالیت آموزشی دانشگاه‌های بزرگ تهران تا پایان آذر",
    "text": "جزئیات فعالیت آموزشی دانشگاه‌های بزرگ تهران تا پایان آذر\n\nتهران- ایرنا- با اعلام غیر حضوری‌شدن فعالیت آموزشی دانشگاه‌های استان تهران تا پایان آذرماه به‌دلیل مدیریت مصرف انرژی، دانشگاه‌های صنعتی شریف، شهید بهشتی، صنعتی خو",
@@ -2418,28 +2440,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-11T11:13:33+00:00"
-  },
-  {
-   "title": "بانک‌ها روز شنبه ۲۱ آذر تعطیل هستند/ شعب کشیک فعال",
-   "text": "بانک‌ها روز شنبه ۲۱ آذر تعطیل هستند/ شعب کشیک فعال\n\nسخنگوی بانک‌های دولتی و نیمه‌دولتی گفت: بانک‌ها شنبه نیز همانند روز چهارشنبه تعطیل خواهند بود و صرفاً شعب کشیک از ساعت ۸ تا ۱۲ به مشتریان خدمات‌رسانی می‌کنند.",
-   "url": "https://www.yjc.ir/fa/news/9157581/بانک‌ها-روز-شنبه-۲۱-آذر-تعطیل-هستند-شعب-کشیک-فعال",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T11:10:00+00:00"
   }
  ],
  "chart": [
@@ -2557,45 +2557,45 @@
   },
   {
    "date": "2026-12-10",
-   "count": 103
+   "count": 102
   },
   {
    "date": "2026-12-11",
-   "count": 96
+   "count": 97
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
+   "count": 32
   },
   {
    "name": "خراسان رضوی",
-   "count": 31
+   "count": 30
   },
   {
    "name": "اصفهان",
-   "count": 25
+   "count": 24
   },
   {
    "name": "قزوین",
-   "count": 16
+   "count": 15
   },
   {
    "name": "قم",
-   "count": 16
+   "count": 15
   },
   {
    "name": "هرمزگان",
-   "count": 16
+   "count": 15
+  },
+  {
+   "name": "لرستان",
+   "count": 11
   },
   {
    "name": "بوشهر",
-   "count": 11
-  },
-  {
-   "name": "چهارمحال و بختیاری",
-   "count": 11
+   "count": 10
   }
  ],
  "stats": {
