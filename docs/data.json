@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:54:06.632913+03:30",
+ "updated": "2026-12-11T12:04:41.414762+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -194,7 +194,7 @@
    "x": 7,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -418,7 +418,7 @@
    "count": 11,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -520,7 +520,7 @@
    "count": 8,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -1380,6 +1380,50 @@
   }
  },
  "news": [
+  {
+   "title": "مرحله استانی مسابقات ملی مناظره دانشجویان در فارس به تعویق افتاد",
+   "text": "مرحله استانی مسابقات ملی مناظره دانشجویان در فارس به تعویق افتاد\n\nمدیر اجرایی سازمان دانشجویان جهاددانشگاهی استان فارس از تعویق برگزاری مرحله استانی پانزدهمین دوره مسابقات ملی مناظره دانشجویان ایران به دلیل مجازی شدن فعا",
+   "url": "https://www.isna.ir/news/1405092013757/%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D9%86%D8%A7%D8%B8%D8%B1%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A8%D9%87-%D8%AA%D8%B9%D9%88%DB%8C%D9%82-%D8%A7%D9%81%D8%AA%D8%A7%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "فارس",
+    "لرستان"
+   ],
+   "province_keys": [
+    "fars",
+    "lorestan"
+   ],
+   "ts": "2026-12-11T08:34:37+00:00"
+  },
+  {
+   "title": "⭕️ امتحانات پایان‌ترم دانشگاه‌ها حتی با وجود کلاس‌های مجازی باید حضوری برگزار شوند \n\nمعاون آموزشی وزارت علوم اعلام کرد ک",
+   "text": "⭕️ امتحانات پایان‌ترم دانشگاه‌ها حتی با وجود کلاس‌های مجازی باید حضوری برگزار شوند \n\nمعاون آموزشی وزارت علوم اعلام کرد که امتحانات پایان‌ترم دانشجویان باید به‌صورت حضوری برگزار شود.\nاین قانون حتی برای دانشگاه‌هایی که کلا",
+   "url": "https://t.me/Akhbare_madrs/35588",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-11T08:24:31+00:00"
+  },
   {
    "title": "تعطیلی مدارس و ادارات به اندازه «کاپشن پوشیدن» کسری گاز را جبران می‌کند / مسئله ما با صرفه‌جویی حل نمی‌شود",
    "text": "تعطیلی مدارس و ادارات به اندازه «کاپشن پوشیدن» کسری گاز را جبران می‌کند / مسئله ما با صرفه‌جویی حل نمی‌شود\n\nهاشم اورعی با اشاره به شرایط ناترازی و کمبود گاز در کشور، کارایی سیاست‌های مقطعی همچون تعطیلی ادارات و مدارس را ",
@@ -2505,55 +2549,6 @@
     "chaharmahal"
    ],
    "ts": "2026-12-10T17:36:25+00:00"
-  },
-  {
-   "title": "فعالیت مدارس و دانشگاه‌های سیستان و بلوچستان تا پایان آذر غیرحضوری شد",
-   "text": "فعالیت مدارس و دانشگاه‌های سیستان و بلوچستان تا پایان آذر غیرحضوری شد\n\nفعالیت تمامی مدارس، دانشگاه‌ها و مراکز علمی سیستان و بلوچستان از ۲۱ تا ۳۰ آذرماه با هدف پیشگیری از شیوع آنفلوآنزا و مدیریت مصرف انرژی غیرحضوری شد.",
-   "url": "https://www.yjc.ir/fa/news/9157418/فعالیت-مدارس-و-دانشگاه‌های-سیستان-و-بلوچستان-تا-پایان-آذر-غیرحضوری-شد",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۳۰ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-10T17:36:23+00:00"
-  },
-  {
-   "title": "مدارس و دانشگاه‌های استان بوشهر تا پایان آذرماه غیرحضوری شد",
-   "text": "مدارس و دانشگاه‌های استان بوشهر تا پایان آذرماه غیرحضوری شد\n\nبوشهر - در راستای پیشگیری از شیوع بیماری آنفلوآنزا و قطع زنجیره انتقال این بیماری، فعالیت مدارس و دانشگاه‌های استان بوشهر تا پایان آذرماه به‌صورت غیرحضوری خواه",
-   "url": "https://www.mehrnews.com/news/7038810/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-10T17:34:54+00:00"
   }
  ],
  "chart": [
@@ -2671,11 +2666,11 @@
   },
   {
    "date": "2026-12-10",
-   "count": 187
+   "count": 185
   },
   {
    "date": "2026-12-11",
-   "count": 12
+   "count": 14
   }
  ],
  "top": [
@@ -2697,7 +2692,7 @@
   },
   {
    "name": "زنجان",
-   "count": 18
+   "count": 17
   },
   {
    "name": "قزوین",
