@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:27:09.420692+03:30",
+ "updated": "2026-12-12T15:37:50.933623+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 29,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -482,10 +482,10 @@
    "name": "همدان",
    "x": 2,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -1380,6 +1380,46 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 تعطیلی و قطع گاز بخش‌های اداری، مدارس و دانشگاه ها در دستور کار قرار گرفته است \n\n 🔹 سخنگوی کمیسیون انرژی مجلس: تعطیلی ",
+   "text": "🔴 تعطیلی و قطع گاز بخش‌های اداری، مدارس و دانشگاه ها در دستور کار قرار گرفته است \n\n 🔹 سخنگوی کمیسیون انرژی مجلس: تعطیلی و قطع گاز بخش‌های اداری، مدارس و دانشگاهی در دستور کار قرار گرفته است و تعطیلی دانشگاه‌ها و مجازی کر",
+   "url": "https://t.me/Akhbare_madrs/35652",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-12T12:07:09+00:00"
+  },
+  {
+   "title": "برخورد با سهل‌انگاری در مصرف گاز/ گزارش بدمصرفی از طریق شماره‌ ۱۹۴",
+   "text": "برخورد با سهل‌انگاری در مصرف گاز/ گزارش بدمصرفی از طریق شماره‌ ۱۹۴\n\nمدیرکل بازرسی، مدیریت عملکرد و امور حقوقی استانداری همدان گفت: در روزهایی که آموزش به‌صورت غیرحضوری برگزار می‌شود، روشن ماندن غیرضروری سامانه‌های گرمایش",
+   "url": "https://www.isna.ir/news/1405092114437/%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%D8%A8%D8%A7-%D8%B3%D9%87%D9%84-%D8%A7%D9%86%DA%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B5%D8%B1%D9%81-%DA%AF%D8%A7%D8%B2-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A8%D8%AF%D9%85%D8%B5%D8%B1%D9%81%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D8%B4%D9%85%D8%A7%D8%B1%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2026-12-12T12:02:26+00:00"
+  },
   {
    "title": "اهدای خون در چهارمحال و بختیاری کاهش یافت",
    "text": "اهدای خون در چهارمحال و بختیاری کاهش یافت\n\nشهرکرد- ایرنا- مدیرکل انتقال خون چهارمحال و بختیاری با بیان این که اهدای خون کاهش یافته است گفت: با وجود تعطیلی ادارات استان به دلیل سرما و شیوع آنفلوانزا، پایگاه‌های انتقال خون",
@@ -2426,48 +2466,6 @@
     "tehran"
    ],
    "ts": "2026-12-11T18:56:23+00:00"
-  },
-  {
-   "title": "فعال شدن اینترنت رایگان کلاس‌های مجازی شبکه شاد",
-   "text": "فعال شدن اینترنت رایگان کلاس‌های مجازی شبکه شاد\n\nتیم پشتیبانی شاد اعلام کرد: کلاس مجازی در شبکه آموزشی شاد کاملا رایگان برای تمام مدارس کشور فعال شد.",
-   "url": "https://www.isna.ir/news/1405092014004/%D9%81%D8%B9%D8%A7%D9%84-%D8%B4%D8%AF%D9%86-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%A8%DA%A9%D9%87-%D8%B4%D8%A7%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T18:53:55+00:00"
-  },
-  {
-   "title": "وزیر علوم: دانشجویان کارشناسی هم در خوابگاه می‌مانند",
-   "text": "وزیر علوم: دانشجویان کارشناسی هم در خوابگاه می‌مانند\n\nتهران- ایرنا- وزیر علوم، تحقیقات و فناوری در پی تجمع صنفی دانشجویان ساکن کوی دانشگاه تهران در اعتراض به تصمیم تعطیلی خوابگاه‌ها، در جمع دانشجویان حضور یافت و با اعلام",
-   "url": "https://www.irna.ir/news/86347185/%D9%88%D8%B2%DB%8C%D8%B1-%D8%B9%D9%84%D9%88%D9%85-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D9%87%D9%85-%D8%AF%D8%B1-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D9%86%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-11T18:40:24+00:00"
   }
  ],
  "chart": [
@@ -2581,7 +2579,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 57
+   "count": 55
   },
   {
    "date": "2026-12-11",
@@ -2589,32 +2587,32 @@
   },
   {
    "date": "2026-12-12",
-   "count": 40
+   "count": 42
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
+   "count": 32
   },
   {
    "name": "خراسان رضوی",
-   "count": 29
+   "count": 28
   },
   {
    "name": "اصفهان",
-   "count": 16
+   "count": 15
   },
   {
    "name": "قزوین",
-   "count": 10
-  },
-  {
-   "name": "قم",
    "count": 9
   },
   {
    "name": "چهارمحال و بختیاری",
+   "count": 8
+  },
+  {
+   "name": "قم",
    "count": 8
   },
   {
@@ -2627,7 +2625,7 @@
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
