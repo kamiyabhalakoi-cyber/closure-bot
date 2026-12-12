@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:36:56.476188+03:30",
+ "updated": "2026-12-12T10:47:33.209595+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 21,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 29,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,26 @@
   }
  },
  "news": [
+  {
+   "title": "⭕️ سخنگوی آموزش‌وپرورش(فرهادی): \n\nفعالیت مدارس از فردا به‌صورت کاملاً غیرحضوری خواهد بود و حتی مدیران و معلمان نیز نباید",
+   "text": "⭕️ سخنگوی آموزش‌وپرورش(فرهادی): \n\nفعالیت مدارس از فردا به‌صورت کاملاً غیرحضوری خواهد بود و حتی مدیران و معلمان نیز نباید در مدرسه حضور پیدا کنند.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35635",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-12T07:16:50+00:00"
+  },
   {
    "title": "عدم تعطیلی واحدهای بهداشتی و درمانی در استان ایلام",
    "text": "عدم تعطیلی واحدهای بهداشتی و درمانی در استان ایلام\n\nایلام - رئیس دانشگاه علوم پزشکی استان ایلام از عدم تعطیلی واحدهای بهداشتی و درمانی در استان ایلام  خبر داد.",
@@ -2430,24 +2450,6 @@
     "tehran"
    ],
    "ts": "2026-12-11T13:34:05+00:00"
-  },
-  {
-   "title": "🔴 تعطیلی‌ مدارس در آینده وابسته به وضعیت مصرف انرژی است. \n\n 🔹 رئیس سازمان بهینه‌سازی انرژی: ادامه تعطیلی‌ها به شرایط روز",
-   "text": "🔴 تعطیلی‌ مدارس در آینده وابسته به وضعیت مصرف انرژی است. \n\n 🔹 رئیس سازمان بهینه‌سازی انرژی: ادامه تعطیلی‌ها به شرایط روزهای آینده و میزان مصرف انرژی بستگی دارد.\n\n 🔹 امیدواریم شرایط به حالت عادی برگردد و تعطیلی‌ها ادامه پ",
-   "url": "https://t.me/Akhbare_madrs/35614",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T13:01:39+00:00"
   }
  ],
  "chart": [
@@ -2561,7 +2563,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 85
+   "count": 84
   },
   {
    "date": "2026-12-11",
@@ -2569,29 +2571,29 @@
   },
   {
    "date": "2026-12-12",
-   "count": 12
+   "count": 13
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
+   "count": 32
   },
   {
    "name": "خراسان رضوی",
-   "count": 29
+   "count": 28
   },
   {
    "name": "اصفهان",
-   "count": 21
+   "count": 20
   },
   {
    "name": "قزوین",
-   "count": 14
+   "count": 13
   },
   {
    "name": "قم",
-   "count": 13
+   "count": 12
   },
   {
    "name": "لرستان",
@@ -2603,7 +2605,7 @@
   },
   {
    "name": "هرمزگان",
-   "count": 10
+   "count": 9
   }
  ],
  "stats": {
