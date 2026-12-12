@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:54:38.875814+03:30",
+ "updated": "2026-12-12T09:05:14.224457+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 35,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 24,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 30,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,48 @@
   }
  },
  "news": [
+  {
+   "title": "🟥 اینترنت شاد رایگان شد \n\n 🔴 بر اساس اعلام وزارت آموزش و پرورش، کلاس ‌های مجازی شبکه آموزشی دانش ‌آموز (شاد) با هدف تسهی",
+   "text": "🟥 اینترنت شاد رایگان شد \n\n 🔴 بر اساس اعلام وزارت آموزش و پرورش، کلاس ‌های مجازی شبکه آموزشی دانش ‌آموز (شاد) با هدف تسهیل دسترسی معلمان و دانش ‌آموزان به آموزش مجازی، به ‌صورت رایگان و بدون محدودیت زمانی تا پایان آذرماه ",
+   "url": "https://t.me/irmadares/4062",
+   "source": "کانال irmadares",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-12T05:32:30+00:00"
+  },
+  {
+   "title": "اثرات تعطیلی مدارس و دانشگاه‌ها در کاهش شیوع آنفلوآنزا حداقل تا دو هفته آینده نمایان خواهد",
+   "text": "اثرات تعطیلی مدارس و دانشگاه‌ها در کاهش شیوع آنفلوآنزا حداقل تا دو هفته آینده نمایان خواهد\n\nمدیر پیشگیری و مبارزه با بیماری‌های مرکز بهداشت چهارمحال و بختیاری گفت: البته اثرات تعطیلی مراکز آموزشی در استان بعد از حدود دو ",
+   "url": "https://www.isna.ir/news/1405092114097/%D8%A7%D8%AB%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%87%D8%B4-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7-%D8%AD%D8%AF%D8%A7%D9%82%D9%84",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری"
+   ],
+   "province_keys": [
+    "chaharmahal"
+   ],
+   "ts": "2026-12-12T05:27:32+00:00"
+  },
   {
    "title": "گردنه سخت کسری گاز/ تعطیلی؛ نسخه آماده",
    "text": "گردنه سخت کسری گاز/ تعطیلی؛ نسخه آماده\n\nبا تمدید تعطیلی مدارس و دانشگاه‌ها تا پایان آذرماه، به دلیل موج جدید آنفلوانزا و ناترازی انرژی نگرانی‌ها نسبت به عملکرد سیستم آموزشی در مجازی‌شدن کلاس‌ها شدت گرفته است. بر اساس اعل",
@@ -2405,48 +2447,6 @@
     "qazvin"
    ],
    "ts": "2026-12-11T11:48:03+00:00"
-  },
-  {
-   "title": "🔴 افزایش شدید مصرف گاز در پی سرمای هوا ؛ احتمال تداوم تعطیلی مدارس با هدف مدیریت انرژی \n\n 🔹️ مدیرعامل شرکت ملی گاز ایران",
-   "text": "🔴 افزایش شدید مصرف گاز در پی سرمای هوا ؛ احتمال تداوم تعطیلی مدارس با هدف مدیریت انرژی \n\n 🔹️ مدیرعامل شرکت ملی گاز ایران اعلام کرد امروز مصرف گاز در بخش خانگی و تجاری کشور به ۶۰۰ میلیون مترمکعب رسیده که معادل ۸۴ درصد گاز",
-   "url": "https://t.me/Akhbare_madrs/35609",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T11:44:21+00:00"
-  },
-  {
-   "title": "فردا مدارس تعطیل است یا غیرحضوری؟",
-   "text": "فردا مدارس تعطیل است یا غیرحضوری؟\n\nسخنگوی آموزش‌وپرورش اعلام کرد فعالیت مدارس در روز شنبه ۲۱ آذر مجازی خواهد بود و سیستم‌های گرمایشی مدارس و ادارات آموزش‌وپرورش خاموش می‌شود.",
-   "url": "https://fararu.com/fa/news/1023339/%D9%81%D8%B1%D8%AF%D8%A7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%DB%8C%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-11T11:42:53+00:00"
   }
  ],
  "chart": [
@@ -2560,7 +2560,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 95
+   "count": 93
   },
   {
    "date": "2026-12-11",
@@ -2568,40 +2568,40 @@
   },
   {
    "date": "2026-12-12",
-   "count": 2
+   "count": 4
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 35
+   "count": 34
   },
   {
    "name": "خراسان رضوی",
-   "count": 30
+   "count": 29
   },
   {
    "name": "اصفهان",
-   "count": 24
+   "count": 23
   },
   {
    "name": "قزوین",
-   "count": 15
+   "count": 14
   },
   {
    "name": "قم",
-   "count": 15
+   "count": 14
   },
   {
    "name": "هرمزگان",
-   "count": 14
+   "count": 13
   },
   {
    "name": "لرستان",
    "count": 11
   },
   {
-   "name": "بوشهر",
+   "name": "چهارمحال و بختیاری",
    "count": 10
   }
  ],
