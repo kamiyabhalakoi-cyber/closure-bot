@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:20:22.085904+03:30",
+ "updated": "2026-12-13T20:31:34.453056+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,9 +75,9 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -193,10 +193,10 @@
    "name": "خراسان شمالی",
    "x": 7,
    "y": 0,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -210,10 +210,10 @@
    "name": "خوزستان",
    "x": 2,
    "y": 4,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -227,10 +227,10 @@
    "name": "زنجان",
    "x": 2,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,9 +262,9 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -330,9 +330,9 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -364,9 +364,9 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -431,10 +431,10 @@
    "name": "مازندران",
    "x": 5,
    "y": 0,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -500,9 +500,9 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "closed",
     "edari": "closed"
    },
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1256,6 +1256,64 @@
   }
  },
  "news": [
+  {
+   "title": "تا ۵ دی کل مدارس کشور تعطیله اصلا \n۱ دی میفته سه شنبه که فرداش چهارشنبه ۲ دی تعطیل رسمیه، پنجشنبه جمعه هم که تعطیل، عملا",
+   "text": "تا ۵ دی کل مدارس کشور تعطیله اصلا \n۱ دی میفته سه شنبه که فرداش چهارشنبه ۲ دی تعطیل رسمیه، پنجشنبه جمعه هم که تعطیل، عملا تا ۵ دی تعطیلین 😂 ❤️ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35706",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "سه‌شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-13T17:00:34+00:00"
+  },
+  {
+   "title": "آموزش مجازی جای آموزش حضوری را نمی گیرد + ویدئو",
+   "text": "آموزش مجازی جای آموزش حضوری را نمی گیرد + ویدئو\n\nکارشناس آموزش و پرورش در پاسخ به این پرسش که آیا آموزش مجازی جای آموزش حضوری را می گیرد، عنوان کرد که چاره ای نیست. به دلایلی که پیش آمده نمی توان آموزش را تعطیل کرد.",
+   "url": "https://www.hamshahrionline.ir/news/1094263/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AC%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-13T16:57:08+00:00"
+  },
+  {
+   "title": "مدارس غیردولتی نیز مشمول مصوبات تعطیلی بوده و با متخلفان برخورد می‌شود",
+   "text": "مدارس غیردولتی نیز مشمول مصوبات تعطیلی بوده و با متخلفان برخورد می‌شود\n\nسخنگوی وزارت آموزش‌وپرورش با تأکید بر الزام مدارس غیردولتی به رعایت مصوبات مربوط به غیرحضوری شدن مدارس، گفت: با مدارسی که برخلاف مصوبات، کلاس‌های حض",
+   "url": "https://www.isna.ir/news/1405092215340/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%BA%DB%8C%D8%B1%D8%AF%D9%88%D9%84%D8%AA%DB%8C-%D9%86%DB%8C%D8%B2-%D9%85%D8%B4%D9%85%D9%88%D9%84-%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A8%D9%88%D8%AF%D9%87-%D9%88-%D8%A8%D8%A7-%D9%85%D8%AA%D8%AE%D9%84%D9%81%D8%A7%D9%86-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-13T16:56:57+00:00"
+  },
   {
    "title": "مدارس و دانشگاه‌های آذربایجان‌غربی تا پنجم دی‌ماه مجازی شد",
    "text": "مدارس و دانشگاه‌های آذربایجان‌غربی تا پنجم دی‌ماه مجازی شد\n\nستاد مدیریت بحران آذربایجان‌غربی در اطلاعیه‌ای از تمدید آموزش غیرحضوری مدارس و دانشگاه‌های استان تا پنجم دی‌ماه خبر داد.",
@@ -2288,66 +2346,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-13T08:17:37+00:00"
-  },
-  {
-   "title": "کسر هزینه روزهای تعطیلی از شهریه سرویس مدارس شیراز",
-   "text": "کسر هزینه روزهای تعطیلی از شهریه سرویس مدارس شیراز\n\nشیراز-ایرنا- رئیس سازمان مدیریت حمل‌ونقل مسافر شهرداری شیراز با تاکید بر صیانت از حقوق خانواده‌ها و رانندگان سرویس مدارس اعلام کرد: بر اساس مصوبه شورای اسلامی شهر، در ص",
-   "url": "https://www.irna.ir/news/86348332/%DA%A9%D8%B3%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B4%D9%87%D8%B1%DB%8C%D9%87-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-13T08:17:32+00:00"
-  },
-  {
-   "title": "🔴 تداوم کلاس‌های مجازی دانشگاه‌ها و امکان اسکان دانشجویان در خوابگاه‌ها \n\n 🔹 وزارت علوم اعلام کرد کلاس‌های دانشگاه‌ها هم",
-   "text": "🔴 تداوم کلاس‌های مجازی دانشگاه‌ها و امکان اسکان دانشجویان در خوابگاه‌ها \n\n 🔹 وزارت علوم اعلام کرد کلاس‌های دانشگاه‌ها همچنان به‌صورت مجازی برگزار شده و نیمسال تحصیلی تا تکمیل تمامی ساعات آموزشی ادامه خواهد داشت.\n 🔹 دانشگ",
-   "url": "https://t.me/Akhbare_madrs/35683",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T08:02:56+00:00"
-  },
-  {
-   "title": "🔴 خبر تعطیلی مدارس تا اسفندماه تکذیب شد 🔹 رحیمی دشتلویی، عضو هیئت‌رئیسه کمیسیون آموزش مجلس: اخبار غیرحضوری شدن مدارس تا ",
-   "text": "🔴 خبر تعطیلی مدارس تا اسفندماه تکذیب شد 🔹 رحیمی دشتلویی، عضو هیئت‌رئیسه کمیسیون آموزش مجلس: اخبار غیرحضوری شدن مدارس تا اسفندماه کذب است و تصمیم‌گیری درباره تعطیلی مدارس به شرایط آب‌وهوایی، ناترازی انرژی و وضعیت شیوع آنف",
-   "url": "https://t.me/Akhbare_madrs/35678",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "denied",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T07:44:50+00:00"
   }
  ],
  "chart": [
@@ -2461,7 +2459,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 66
+   "count": 63
   },
   {
    "date": "2026-12-12",
@@ -2469,45 +2467,45 @@
   },
   {
    "date": "2026-12-13",
-   "count": 56
+   "count": 59
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 26
+   "count": 24
   },
   {
    "name": "خراسان رضوی",
-   "count": 14
+   "count": 13
   },
   {
    "name": "لرستان",
-   "count": 11
+   "count": 10
   },
   {
    "name": "چهارمحال و بختیاری",
-   "count": 7
+   "count": 6
   },
   {
    "name": "آذربایجان غربی",
-   "count": 6
-  },
-  {
-   "name": "یزد",
-   "count": 6
-  },
-  {
-   "name": "اصفهان",
    "count": 5
   },
   {
-   "name": "البرز",
+   "name": "یزد",
+   "count": 5
+  },
+  {
+   "name": "اصفهان",
+   "count": 4
+  },
+  {
+   "name": "قم",
    "count": 4
   }
  ],
  "stats": {
-  "closed": 29,
+  "closed": 25,
   "warning": 0,
   "total_news": 200
  }
