@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:18:08.657584+03:30",
+ "updated": "2026-12-13T15:28:46.940040+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -415,10 +415,10 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "closed"
    },
    "weather": {
@@ -517,10 +517,10 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -1380,6 +1380,24 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 تعطیلی مدارس تنها ۱.۵ درصد در کاهش ناترازی انرژی تأثیر دارد \n\n ◀️ محبی، رئیس پژوهشگاه مطالعات آموزش‌وپرورش، اعلام کرد ",
+   "text": "🔴 تعطیلی مدارس تنها ۱.۵ درصد در کاهش ناترازی انرژی تأثیر دارد \n\n ◀️ محبی، رئیس پژوهشگاه مطالعات آموزش‌وپرورش، اعلام کرد سهم تعطیلی مدارس و مراکز آموزشی در اصلاح ناترازی انرژی حدود ۱.۵ درصد است ؛ درحالی‌که بیش از ۳۰ درصد ",
+   "url": "https://t.me/moallemannews/58952",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-13T11:51:45+00:00"
+  },
   {
    "title": "اعتصاب کارکنان، گذرگاه‌های مرزی فلسطین اشغالی با اردن و مصر را تعطیل کرد",
    "text": "اعتصاب کارکنان، گذرگاه‌های مرزی فلسطین اشغالی با اردن و مصر را تعطیل کرد\n\nتهران- ایرنا- اعتصاب ناگهانی کارکنان گمرک اداره مالیات رژیم صهیونیستی از صبح یکشنبه به بسته شدن گذرگاه‌های مرزی با اردن و مصر و توقف تردد مسافران ",
@@ -2384,24 +2402,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-12T15:29:31+00:00"
-  },
-  {
-   "title": "⭕️ سامی بیگی در دوران دانشگاه \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "⭕️ سامی بیگی در دوران دانشگاه \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35661",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-12T15:09:32+00:00"
   }
  ],
  "chart": [
@@ -2515,7 +2515,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 90
+   "count": 89
   },
   {
    "date": "2026-12-12",
@@ -2523,7 +2523,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 32
+   "count": 33
   }
  ],
  "top": [
@@ -2537,7 +2537,7 @@
   },
   {
    "name": "لرستان",
-   "count": 10
+   "count": 9
   },
   {
    "name": "اصفهان",
