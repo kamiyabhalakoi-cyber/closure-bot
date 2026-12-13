@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:25:00.054387+03:30",
+ "updated": "2026-12-13T21:36:08.396976+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -303,8 +303,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -524,8 +524,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   }
  ],
@@ -1134,16 +1134,16 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 2.5,
+   "precip": 0.0,
+   "tmin": 3.6,
    "pm25": 94
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.9,
+   "precip": 0.3,
+   "tmin": 3.6,
    "pm25": 66
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.6,
+   "tmin": -1.7,
    "pm25": 39
   },
   "west_azarbaijan": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.5,
+   "tmin": -2.0,
    "pm25": 17
   },
   "isfahan": {
@@ -1182,24 +1182,24 @@
    "risk": "medium",
    "reason": "آلودگی هوا",
    "snow": 0.0,
-   "precip": 1.5,
-   "tmin": 4.8,
+   "precip": 2.1,
+   "tmin": 4.6,
    "pm25": 110
   },
   "bushehr": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.7,
-   "tmin": 14.0,
+   "precip": 0.6,
+   "tmin": 13.1,
    "pm25": 27
   },
   "chaharmahal": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.8,
-   "tmin": 0.5,
+   "precip": 1.1,
+   "tmin": 1.5,
    "pm25": 14
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.1,
+   "tmin": -0.3,
    "pm25": 85
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.5,
+   "tmin": 1.7,
    "pm25": 19
   },
   "khorasan_north": {
@@ -1223,15 +1223,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
+   "tmin": -0.0,
    "pm25": 16
   },
   "khuzestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 12.0,
+   "precip": 0.4,
+   "tmin": 12.1,
    "pm25": 57
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
+   "tmin": 0.4,
    "pm25": 21
   },
   "semnan": {
@@ -1255,38 +1255,38 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.2,
+   "tmin": 3.4,
    "pm25": 17
   },
   "fars": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 5.9,
-   "tmin": 4.3,
+   "precip": 11.0,
+   "tmin": 4.2,
    "pm25": 43
   },
   "qazvin": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.0,
+   "precip": 1.9,
    "tmin": 1.1,
    "pm25": 51
   },
   "qom": {
-   "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 7.9,
-   "tmin": 3.6,
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 1.1,
+   "precip": 14.8,
+   "tmin": 0.8,
    "pm25": 36
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 2.4,
+   "snow": 0.6,
+   "precip": 5.2,
    "tmin": 0.4,
    "pm25": 12
   },
@@ -1294,32 +1294,32 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 2.4,
+   "precip": 0.4,
+   "tmin": 2.5,
    "pm25": 31
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.3,
-   "tmin": 2.8,
+   "precip": 5.2,
+   "tmin": 2.7,
    "pm25": 57
   },
   "kohgiluyeh": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.9,
-   "tmin": 4.2,
+   "precip": 1.4,
+   "tmin": 4.8,
    "pm25": 36
   },
   "golestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.9,
+   "precip": 0.1,
+   "tmin": 7.5,
    "pm25": 18
   },
   "gilan": {
@@ -1327,14 +1327,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.5,
+   "tmin": 6.3,
    "pm25": 27
   },
   "lorestan": {
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 10.0,
+   "precip": 12.1,
    "tmin": 5.0,
    "pm25": 61
   },
@@ -1342,16 +1342,16 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 2.3,
+   "precip": 0.0,
+   "tmin": 2.0,
    "pm25": 22
   },
   "markazi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 6.6,
-   "tmin": 2.1,
+   "precip": 5.7,
+   "tmin": 1.7,
    "pm25": 32
   },
   "hormozgan": {
@@ -1359,15 +1359,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 10.4,
+   "tmin": 10.2,
    "pm25": 39
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
    "snow": 0.1,
-   "precip": 3.1,
-   "tmin": -0.8,
+   "precip": 4.4,
+   "tmin": -0.7,
    "pm25": 15
   },
   "yazd": {
@@ -1375,11 +1375,33 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.0,
+   "tmin": 6.0,
    "pm25": 27
   }
  },
  "news": [
+  {
+   "title": "آموزش غیرحضوری مدارس و دانشگاه‌های آذربایجان‌غربی تا پنجم دی‌ماه تمدید شد",
+   "text": "آموزش غیرحضوری مدارس و دانشگاه‌های آذربایجان‌غربی تا پنجم دی‌ماه تمدید شد\n\nستاد مدیریت بحران آذربایجان‌غربی در اطلاعیه‌ای از تمدید آموزش غیرحضوری مدارس و دانشگاه‌های استان تا پنجم دی‌ماه خبر داد.",
+   "url": "https://www.yjc.ir/fa/news/9158333/آموزش-غیرحضوری-مدارس-و-دانشگاه‌های-آذربایجان‌غربی-تا-پنجم-دی‌ماه-تمدید-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-13T17:55:59+00:00"
+  },
   {
    "title": "تا ۵ دی کل مدارس کشور تعطیله اصلا \n۱ دی میفته سه شنبه که فرداش چهارشنبه ۲ دی تعطیل رسمیه، پنجشنبه جمعه هم که تعطیل، عملا",
    "text": "تا ۵ دی کل مدارس کشور تعطیله اصلا \n۱ دی میفته سه شنبه که فرداش چهارشنبه ۲ دی تعطیل رسمیه، پنجشنبه جمعه هم که تعطیل، عملا تا ۵ دی تعطیلین 😂 ❤️ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2452,24 +2474,6 @@
     "lorestan"
    ],
    "ts": "2026-12-13T08:24:54+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس نباید به تعطیلی تحرک دانش‌آموزان منجر شود",
-   "text": "تعطیلی مدارس نباید به تعطیلی تحرک دانش‌آموزان منجر شود\n\nیک فیزیوتراپیست با اشاره به شیوع ناهنجاری‌های قامتی، انحراف ستون فقرات و دردهای اسکلتی‌عضلانی در کودکان و نوجوانان، تعطیلی مدارس را فرصتی برای ارزیابی و پیگیری درما",
-   "url": "https://www.hamshahrionline.ir/news/1094079/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D8%AD%D8%B1%DA%A9-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D9%85%D9%86%D8%AC%D8%B1-%D8%B4%D9%88%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T08:17:37+00:00"
   }
  ],
  "chart": [
@@ -2583,7 +2587,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 63
+   "count": 62
   },
   {
    "date": "2026-12-12",
@@ -2591,7 +2595,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 59
+   "count": 60
   }
  ],
  "top": [
@@ -2608,12 +2612,12 @@
    "count": 10
   },
   {
-   "name": "چهارمحال و بختیاری",
+   "name": "آذربایجان غربی",
    "count": 6
   },
   {
-   "name": "آذربایجان غربی",
-   "count": 5
+   "name": "چهارمحال و بختیاری",
+   "count": 6
   },
   {
    "name": "یزد",
