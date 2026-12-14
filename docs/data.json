@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:34:28.233502+03:30",
+ "updated": "2026-12-14T14:45:12.412586+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -211,10 +211,10 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -262,11 +262,11 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -1381,6 +1381,32 @@
  },
  "news": [
   {
+   "title": "دانشگاه شهید چمران اهواز تا ۲۶ دی‌ مجازی است",
+   "text": "دانشگاه شهید چمران اهواز تا ۲۶ دی‌ مجازی است\n\nدانشگاه شهید چمران اهواز طی اطلاعیه‌ای اعلام کرد: با توجه به تعویق امتحانات و لزوم تکمیل ساعات آموزشی، کلاس‌های نیم‌سال اول تحصیلی دی‌ماه به‌صورت مجازی ادامه خواهد داشت.",
+   "url": "https://www.isna.ir/news/1405092315907/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%DA%86%D9%85%D8%B1%D8%A7%D9%86-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AA%D8%A7-%DB%B2%DB%B6-%D8%AF%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "۲۶ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-14T11:13:48+00:00"
+  },
+  {
    "title": "کاظمی: مدارس از اول دی حضوری می‌شوند",
    "text": "کاظمی: مدارس از اول دی حضوری می‌شوند\n\nوزیر آموزش و پرورش گفت: مدارس از اول دی و پس از دوره کوتاه غیرحضوری به دلیل شرایط اپیدمی و جوی، به فعالیت عادی خود بازخواهند گشت.",
    "url": "https://www.mehrnews.com/news/7042281/%DA%A9%D8%A7%D8%B8%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
@@ -2428,32 +2454,6 @@
     "west_azarbaijan"
    ],
    "ts": "2026-12-13T15:35:13+00:00"
-  },
-  {
-   "title": "🔴 🔹 مدارس و دانشگاه های آذربایجان غربی تا ۵ دی ماه تعطیل شد!\n \n حامد صفاری مدیر کل مدیریت بحران استانداری آذربایجان غربی",
-   "text": "🔴 🔹 مدارس و دانشگاه های آذربایجان غربی تا ۵ دی ماه تعطیل شد!\n \n حامد صفاری مدیر کل مدیریت بحران استانداری آذربایجان غربی:\n 🔹 با توجه به اطلاعیه قبلی مبنی بر غیرحضوری شدن فعالیت‌های آموزشی از روز شنبه ۲۱ آذرماه تا ۳۰ آذرم",
-   "url": "https://t.me/moallemannews/58964",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی",
-    "۲۱ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-13T15:29:58+00:00"
   }
  ],
  "chart": [
@@ -2563,7 +2563,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 26
+   "count": 25
   },
   {
    "date": "2026-12-12",
@@ -2575,7 +2575,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 29
+   "count": 30
   }
  ],
  "top": [
