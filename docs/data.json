@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:30:07.875145+03:30",
+ "updated": "2026-12-14T09:41:07.776234+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 25,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1135,7 +1135,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.1,
+   "tmin": 2.4,
    "pm25": 137
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.9,
+   "tmin": 2.8,
    "pm25": 53
   },
   "east_azarbaijan": {
@@ -1167,14 +1167,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.7,
+   "tmin": -2.1,
    "pm25": 9
   },
   "isfahan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 6.2,
+   "precip": 2.0,
    "tmin": 3.7,
    "pm25": 75
   },
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.0,
+   "tmin": 3.4,
    "pm25": 66
   },
   "bushehr": {
@@ -1197,16 +1197,16 @@
   "chaharmahal": {
    "risk": "low",
    "reason": "",
-   "snow": 1.3,
-   "precip": 5.4,
-   "tmin": 0.3,
+   "snow": 0.3,
+   "precip": 2.6,
+   "tmin": 0.4,
    "pm25": 18
   },
   "khorasan_razavi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.0,
    "tmin": 3.2,
    "pm25": 68
   },
@@ -1214,7 +1214,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.0,
    "tmin": 2.9,
    "pm25": 26
   },
@@ -1223,15 +1223,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.5,
+   "tmin": -0.4,
    "pm25": 23
   },
   "khuzestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 12.9,
+   "precip": 0.0,
+   "tmin": 13.1,
    "pm25": 91
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.4,
+   "tmin": -0.3,
    "pm25": 16
   },
   "semnan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.7,
+   "tmin": 4.9,
    "pm25": 17
   },
   "fars": {
@@ -1271,15 +1271,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.9,
+   "tmin": 0.6,
    "pm25": 42
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.4,
-   "tmin": 4.6,
+   "precip": 0.3,
+   "tmin": 4.4,
    "pm25": 38
   },
   "kurdistan": {
@@ -1295,15 +1295,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.9,
+   "tmin": 3.8,
    "pm25": 28
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 1.1,
+   "precip": 0.0,
+   "tmin": 0.9,
    "pm25": 24
   },
   "kohgiluyeh": {
@@ -1318,7 +1318,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
+   "precip": 0.3,
    "tmin": 6.8,
    "pm25": 18
   },
@@ -1326,7 +1326,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.9,
+   "precip": 0.2,
    "tmin": 8.2,
    "pm25": 16
   },
@@ -1334,15 +1334,15 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.2,
-   "tmin": 4.2,
+   "precip": 0.7,
+   "tmin": 4.4,
    "pm25": 25
   },
   "mazandaran": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.2,
+   "precip": 4.7,
    "tmin": 7.7,
    "pm25": 19
   },
@@ -1350,7 +1350,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
+   "precip": 0.7,
    "tmin": 1.7,
    "pm25": 14
   },
@@ -1359,15 +1359,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 13.2,
+   "tmin": 13.4,
    "pm25": 39
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.2,
-   "tmin": 1.0,
+   "precip": 0.8,
+   "tmin": 0.8,
    "pm25": 26
   },
   "yazd": {
@@ -1375,11 +1375,67 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.1,
-   "tmin": 3.8,
+   "tmin": 3.9,
    "pm25": 16
   }
  },
  "news": [
+  {
+   "title": "امکان ارائه خدمات مشاوره آنلاین در دانشگاه علامه طباطبائی فراهم شد",
+   "text": "امکان ارائه خدمات مشاوره آنلاین در دانشگاه علامه طباطبائی فراهم شد\n\nبا توجه به غیرحضوری شدن فعالیت‌های دانشگاه علامه طباطبائی، مرکز مشاوره و سبک زندگی این دانشگاه  امکان دریافت مشاوره به‌صورت آنلاین را فراهم کرد.",
+   "url": "https://www.mehrnews.com/news/7041803/%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D8%A7%D8%B1%D8%A7%D8%A6%D9%87-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D8%A7%D9%85%D9%87-%D8%B7%D8%A8%D8%A7%D8%B7%D8%A8%D8%A7%D8%A6%DB%8C-%D9%81%D8%B1%D8%A7%D9%87%D9%85",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-14T06:08:43+00:00"
+  },
+  {
+   "title": "🔴 آمار ابتلا به آنفولانزا پس از تعطیلی مدارس نزولی شد !\n\n ‼️ رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت:\nبا تعطیلی‌ه",
+   "text": "🔴 آمار ابتلا به آنفولانزا پس از تعطیلی مدارس نزولی شد !\n\n ‼️ رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت:\nبا تعطیلی‌ها در هفته گذشته میزان مثبت شدن شاخص‌ها میان افرادی که علائم عفونت‌های تنفسی داشتند بیش از ۴۴ درصد بو",
+   "url": "https://t.me/Akhbare_madrs/35713",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-14T06:01:31+00:00"
+  },
+  {
+   "title": "شرایط اسکان دانشجویان تحصیلات تکمیلی شریف در خوابگاه‌ها اعلام شد",
+   "text": "شرایط اسکان دانشجویان تحصیلات تکمیلی شریف در خوابگاه‌ها اعلام شد\n\nدانشگاه صنعتی شریف با صدور اطلاعیه‌ای، شرایط و نحوه ثبت درخواست اسکان دانشجویان مقطع دکتری ورودی ۱۴۰۴ و ماقبل و کارشناسی ارشد ورودی ۱۴۰۳ و ماقبل را در باز",
+   "url": "https://www.mehrnews.com/news/7041831/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%A7%D8%B3%DA%A9%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%D8%A7%D8%AA-%D8%AA%DA%A9%D9%85%DB%8C%D9%84%DB%8C-%D8%B4%D8%B1%DB%8C%D9%81-%D8%AF%D8%B1-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-14T06:01:03+00:00"
+  },
   {
    "title": "مدیر آموزش و پرورش خاش: الزام دانش‌آموزان به حضور در مدارس غیرحضوری تخلف است",
    "text": "مدیر آموزش و پرورش خاش: الزام دانش‌آموزان به حضور در مدارس غیرحضوری تخلف است\n\nمدیر آموزش و پرورش شهرستان خاش با تأکید بر ضرورت اجرای دقیق دستورالعمل‌های ابلاغی درباره غیرحضوری شدن مدارس گفت: هیچ مدیری مجاز نیست برخلاف تص",
@@ -2424,71 +2480,6 @@
     "khorasan_razavi"
    ],
    "ts": "2026-12-13T09:29:55+00:00"
-  },
-  {
-   "title": "احتمال تدوام آموزش مجازی دانشگاه‌ها تا آخر ترم + توضیح وزیر",
-   "text": "احتمال تدوام آموزش مجازی دانشگاه‌ها تا آخر ترم + توضیح وزیر\n\nوزیر علوم با اشاره به تداوم ناترازی انرژی درباره احتمال مجازی شدن کلاس‌های دانشگاه‌ها تا پایان ترم و نیز امتحانات توضیح داد.",
-   "url": "https://www.hamshahrionline.ir/news/1094118/%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D8%AF%D9%88%D8%A7%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%AA%D8%A7-%D8%A2%D8%AE%D8%B1-%D8%AA%D8%B1%D9%85-%D8%AA%D9%88%D8%B6%DB%8C%D8%AD-%D9%88%D8%B2%DB%8C%D8%B1",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T09:26:41+00:00"
-  },
-  {
-   "title": "تعطیلی اصناف غیرضروری تربت‌جام از ساعت ۲۰",
-   "text": "تعطیلی اصناف غیرضروری تربت‌جام از ساعت ۲۰\n\nمشهد- رئیس اداره صنعت، معدن و تجارت تربت جام گفت: از روز یکشنبه ۲۲ آذرماه، تمامی واحدهای صنفی غیرضروری شهرستان تربت‌جام موظف‌ هستند فعالیت خود را از ساعت ۲۰ متوقف کنند.",
-   "url": "https://www.mehrnews.com/news/7041040/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%B5%D9%86%D8%A7%D9%81-%D8%BA%DB%8C%D8%B1%D8%B6%D8%B1%D9%88%D8%B1%DB%8C-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B2-%D8%B3%D8%A7%D8%B9%D8%AA-%DB%B2%DB%B0",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۲۲ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "تربت جام"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-13T09:26:34+00:00"
-  },
-  {
-   "title": "🔴 احتمال مجازی ماندن دانشگاه‌ها تا پایان ترم\n\nوزیر علوم، تحقیقات و فناوری: \n 🔹 با توجه به شرایط موجود، احتمال تداوم آموز",
-   "text": "🔴 احتمال مجازی ماندن دانشگاه‌ها تا پایان ترم\n\nوزیر علوم، تحقیقات و فناوری: \n 🔹 با توجه به شرایط موجود، احتمال تداوم آموزش مجازی دانشگاه‌ها تا پایان ترم مطرح است، اما تلاش ما این است که دانشگاه و نهاد علم، آخرین مراکزی با",
-   "url": "https://t.me/Akhbare_madrs/35685",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T09:16:16+00:00"
   }
  ],
  "chart": [
@@ -2598,7 +2589,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 51
+   "count": 48
   },
   {
    "date": "2026-12-12",
@@ -2610,13 +2601,13 @@
   },
   {
    "date": "2026-12-14",
-   "count": 6
+   "count": 9
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 25
+   "count": 24
   },
   {
    "name": "خراسان رضوی",
