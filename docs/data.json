@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:35:16.115721+03:30",
+ "updated": "2026-12-14T18:46:01.281560+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,10 +364,10 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "none",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,56 @@
   }
  },
  "news": [
+  {
+   "title": "مطالبات دانشجویان یاسوج از استاندار؛از تعطیلی ها تاوعده های بی سرانجام",
+   "text": "مطالبات دانشجویان یاسوج از استاندار؛از تعطیلی ها تاوعده های بی سرانجام\n\nیاسوج- دانشجویان دانشگاه‌های کهگیلویه و بویراحمد در دیدار با استاندار، مطالبات و دغدغه‌های خود را بخش زیرساخت‌های دانشگاهی، خوابگاه‌ها، تغذیه، مشکلا",
+   "url": "https://www.mehrnews.com/news/7042587/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7-%D8%AA%D8%A7%D9%88%D8%B9%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کهگیلویه",
+    "بویراحمد",
+    "یاسوج"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-14T15:15:08+00:00"
+  },
+  {
+   "title": "توجه به مطالبات معلمان در بودجه ۱۴۰۶/ امتحانات به‌صورت حضوری برگزار می‌شود",
+   "text": "توجه به مطالبات معلمان در بودجه ۱۴۰۶/ امتحانات به‌صورت حضوری برگزار می‌شود\n\nسخنگوی وزارت آموزش‌وپرورش، ضمن تشریح آخرین وضعیت برگزاری امتحانات دانش‌آموزان و دوره رزم مقدماتی دانشجومعلمان، درباره توجه به مطالبات معلمان در ",
+   "url": "https://www.isna.ir/news/1405092316058/%D8%AA%D9%88%D8%AC%D9%87-%D8%A8%D9%87-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D9%85%D8%B9%D9%84%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "ایسنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2026-12-14T15:15:04+00:00"
+  },
   {
    "title": "🔴 دانشگاه مازندران تا پایان دی‌ماه مجازی شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "text": "🔴 دانشگاه مازندران تا پایان دی‌ماه مجازی شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2402,42 +2452,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-13T21:49:01+00:00"
-  },
-  {
-   "title": "برگزاری کلاس حضوری در روزهای تعطیلی تخلف است",
-   "text": "برگزاری کلاس حضوری در روزهای تعطیلی تخلف است\n\nسخنگوی وزارت آموزش و پرورش گفت: هیچ مدرسه غیردولتی مجاز نیست برخلاف مصوبات، شرایط متفاوتی برای دانش‌آموزان خود فراهم کند.",
-   "url": "https://fararu.com/fa/news/1023977/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D8%AE%D9%84%D9%81-%D8%A7%D8%B3%D8%AA",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T20:18:45+00:00"
-  },
-  {
-   "title": "کاظمی: آموزش مجازی مدارس تا اول دی ادامه دارد",
-   "text": "کاظمی: آموزش مجازی مدارس تا اول دی ادامه دارد\n\nوزیر آموزش و پرورش با بیان اینکه مدارس تا اول دی‌ماه به‌صورت مجازی فعالیت می‌کنند و تعطیل نشده‌اند، گفت: پیش‌بینی ما این است که پس از این تاریخ شرایط به‌گونه‌ای پیش برود که ",
-   "url": "https://www.isna.ir/news/1405092215395/%DA%A9%D8%A7%D8%B8%D9%85%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%A7-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-13T19:30:06+00:00"
   }
  ],
  "chart": [
@@ -2547,7 +2561,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 11
+   "count": 9
   },
   {
    "date": "2026-12-12",
@@ -2559,13 +2573,13 @@
   },
   {
    "date": "2026-12-14",
-   "count": 43
+   "count": 44
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 23
+   "count": 22
   },
   {
    "name": "خراسان رضوی",
@@ -2573,7 +2587,7 @@
   },
   {
    "name": "لرستان",
-   "count": 11
+   "count": 12
   },
   {
    "name": "آذربایجان غربی",
