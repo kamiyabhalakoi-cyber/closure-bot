@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:01:02.334984+03:30",
+ "updated": "2026-12-15T14:11:51.234754+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 22,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1381,6 +1381,103 @@
  },
  "news": [
   {
+   "title": "🔴 زمان ثبت‌نام و برگزاری آزمون ورودی مدارس سمپاد و نمونه دولتی اعلام شد! \n\n 🔹 رئیس مرکز ارزشیابی نظام آموزش‌وپرورش:\n 🔹 ز",
+   "text": "🔴 زمان ثبت‌نام و برگزاری آزمون ورودی مدارس سمپاد و نمونه دولتی اعلام شد! \n\n 🔹 رئیس مرکز ارزشیابی نظام آموزش‌وپرورش:\n 🔹 زمان ثبت‌نام: اواخر بهمن‌ماه یا اوایل اسفندماه ۱۴۰۵\n 🔹 زمان برگزاری آزمون: از اواخر اردیبهشت‌ماه ۱۴۰۶",
+   "url": "https://t.me/Akhbare_madrs/35769",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-15T10:41:11+00:00"
+  },
+  {
+   "title": "امتحانات نوبت اول مدارس خراسان رضوی از ۷ تا ۳۰ دی‌ماه حضوری برگزار می‌شود",
+   "text": "امتحانات نوبت اول مدارس خراسان رضوی از ۷ تا ۳۰ دی‌ماه حضوری برگزار می‌شود\n\nمشهد- ایرنا - مدیرکل آموزش‌وپرورش خراسان رضوی با بیان اینکه بازه زمانی ارزشیابی نوبت اول در تمامی دوره‌های تحصیلی از هفتم تا سی‌ام دی‌ماه تعیین ش",
+   "url": "https://www.irna.ir/news/86350571/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D8%A8%D8%AA-%D8%A7%D9%88%D9%84-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A7%D8%B2-%DB%B7-%D8%AA%D8%A7-%DB%B3%DB%B0-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "دوره"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "lorestan"
+   ],
+   "ts": "2026-12-15T10:34:01+00:00"
+  },
+  {
+   "title": "🔴 مهر: احتمال تعطیلی ادارات تهران در شنبه بیشتر از چهارشنبه است\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_",
+   "text": "🔴 مهر: احتمال تعطیلی ادارات تهران در شنبه بیشتر از چهارشنبه است\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35768",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T10:33:41+00:00"
+  },
+  {
+   "title": "🔴 احتمال تعطیلی ادارات و مراکز کشور و تهران در روز شنبه بیشتر از چهارشنبه است / خبرگزاری مهر \n\n 🔗 @MoallemanNews",
+   "text": "🔴 احتمال تعطیلی ادارات و مراکز کشور و تهران در روز شنبه بیشتر از چهارشنبه است / خبرگزاری مهر \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59024",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T10:31:35+00:00"
+  },
+  {
    "title": "استمرار آموزش مجازی در البرز با رصد روزانه کلاس‌های درس",
    "text": "استمرار آموزش مجازی در البرز با رصد روزانه کلاس‌های درس\n\nکرج _ معاون آموزش ابتدایی وزارت آموزش و پرورش گفت: راهبران آموزشی در شناسایی و جبران کاستی‌های یادگیری و ارائه برنامه‌های متناسب با نیاز دانش‌آموزان نقش مؤثری دارن",
    "url": "https://www.mehrnews.com/news/7043412/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%A8%D8%A7-%D8%B1%D8%B5%D8%AF-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%B3",
@@ -2411,82 +2508,6 @@
     "tehran"
    ],
    "ts": "2026-12-14T13:35:22+00:00"
-  },
-  {
-   "title": "🔴 مدارس تهران مصوبهٔ غیرحضوری‌شدن را دور زدند؟ \n\n 🔹 با وجود ابلاغ غیرحضوری‌شدن مدارس با هدف کاهش مصرف انرژی، گزارش‌های م",
-   "text": "🔴 مدارس تهران مصوبهٔ غیرحضوری‌شدن را دور زدند؟ \n\n 🔹 با وجود ابلاغ غیرحضوری‌شدن مدارس با هدف کاهش مصرف انرژی، گزارش‌های مردمی از ادامهٔ برگزاری کلاس‌ها و حتی آزمون‌های حضوری در برخی مدارس تهران حکایت دارد. \n 🔹 خانواده‌ها ",
-   "url": "https://t.me/Akhbare_madrs/35738",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-14T13:31:26+00:00"
-  },
-  {
-   "title": "مدارس از ابتدای دی حضوری می شوند",
-   "text": "مدارس از ابتدای دی حضوری می شوند\n\nکاظمی وزیر آموزش و پرورش گفت: کلاس های درس به علت شیوع آنفولانزا و ناترازی انرژی غیرحضوری شده اند که بزودی حضوری خواهند شد.",
-   "url": "https://www.mehrnews.com/news/7042509/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C-%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-14T13:20:58+00:00"
-  },
-  {
-   "title": "توکلی: افزایش ۳۰ تا ۳۵ درصدی ابتلا به آنفلوآنزا",
-   "text": "توکلی: افزایش ۳۰ تا ۳۵ درصدی ابتلا به آنفلوآنزا\n\nتوکلی، رئیس دانشگاه علوم پزشکی ایران، گفت: مراجعات بیمارستانی افزایش یافته و غیرحضوری شدن مدارس به کنترل شیوع آنفلوآنزا کمک می‌کند.",
-   "url": "https://www.mehrnews.com/news/7042430/%D8%AA%D9%88%DA%A9%D9%84%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B3%DB%B0-%D8%AA%D8%A7-%DB%B3%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A7%D8%A8%D8%AA%D9%84%D8%A7-%D8%A8%D9%87-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A2%D9%86%D8%B2%D8%A7",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-14T13:02:29+00:00"
-  },
-  {
-   "title": "مدارس تا کی تعطیل اند؟ + اینفوگرافیک",
-   "text": "مدارس تا کی تعطیل اند؟ + اینفوگرافیک\n\nوزیر آموزش‌وپرورش گفت تعطیلی یا آموزش مجازی احتمالاً حداکثر دو هفته ادامه دارد و کلاس‌ جبرانی برگزار می‌شود.",
-   "url": "https://www.hamshahrionline.ir/photo/1094547/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%A7-%DA%A9%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D9%86%D8%AF-%D8%A7%DB%8C%D9%86%D9%81%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-14T12:15:42+00:00"
   }
  ],
  "chart": [
@@ -2596,7 +2617,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 47
+   "count": 43
   },
   {
    "date": "2026-12-13",
@@ -2608,13 +2629,13 @@
   },
   {
    "date": "2026-12-15",
-   "count": 18
+   "count": 21
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 22
+   "count": 23
   },
   {
    "name": "خراسان رضوی",
