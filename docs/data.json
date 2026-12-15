@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:35:15.699689+03:30",
+ "updated": "2026-12-15T12:45:58.265916+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 21,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1132,130 +1132,280 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": 0.8,
+   "pm25": 98
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.1,
+   "tmin": 2.7,
+   "pm25": 56
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.1,
+   "pm25": 32
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.1,
+   "tmin": 0.2,
+   "pm25": 19
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 12
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.7,
+   "tmin": 0.7,
+   "pm25": 65
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.8,
+   "tmin": 4.3,
+   "pm25": 56
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 14.9,
+   "pm25": 56
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 5.2,
+   "tmin": -1.4,
+   "pm25": 17
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 83
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.8,
+   "pm25": 19
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.8,
+   "pm25": 15
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.1,
+   "tmin": 12.5,
+   "pm25": 88
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.1,
+   "precip": 2.2,
+   "tmin": 0.7,
+   "pm25": 12
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.1,
+   "pm25": 12
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.8,
+   "pm25": 26
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.7,
+   "pm25": 77
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.5,
+   "tmin": 0.9,
+   "pm25": 30
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": 2.6,
+   "pm25": 41
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.5,
+   "tmin": 0.4,
+   "pm25": 18
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.2,
+   "pm25": 44
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.3,
+   "tmin": 0.3,
+   "pm25": 26
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.4,
+   "tmin": 2.0,
+   "pm25": 25
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 4.7,
+   "pm25": 18
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.7,
+   "pm25": 30
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.2,
+   "tmin": 3.7,
+   "pm25": 21
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.7,
+   "pm25": 20
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.5,
+   "tmin": 0.1,
+   "pm25": 24
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 16.2,
+   "pm25": 48
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.3,
+   "precip": 3.6,
+   "tmin": -2.7,
+   "pm25": 22
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.8,
+   "pm25": 21
   }
  },
  "news": [
+  {
+   "title": "تهران چهارشنبه ۲۵ آذر و شنبه ۲۸ آذر تعطیل می‌شود؟",
+   "text": "تهران چهارشنبه ۲۵ آذر و شنبه ۲۸ آذر تعطیل می‌شود؟\n\nهم‌زمان با تداوم موج آنفلوآنزا، افزایش نگرانی‌ها درباره تأمین انرژی و افت محسوس دما به استان تهران، احتمال تعطیلی ادارات در روزهای آتی بار دیگر مورد توجه شهروندان قرار گ",
+   "url": "https://www.mehrnews.com/news/7043134/%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B5-%D8%A2%D8%B0%D8%B1-%D9%88-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "۲۵ آذر"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T09:15:48+00:00"
+  },
   {
    "title": "🔴 ارزشیابی نوبت اول مدارس خراسان رضوی از ۷ تا ۳۰ دی‌ماه به‌صورت حضوری برگزار می‌شود! \n\n 🔹 به گزارش اداره اطلاع‌رسانی و ر",
    "text": "🔴 ارزشیابی نوبت اول مدارس خراسان رضوی از ۷ تا ۳۰ دی‌ماه به‌صورت حضوری برگزار می‌شود! \n\n 🔹 به گزارش اداره اطلاع‌رسانی و روابط عمومی آموزش‌وپرورش خراسان رضوی؛ سلطانی با بیان اینکه بازه زمانی ارزشیابی نوبت اول در تمامی دوره",
@@ -2322,30 +2472,6 @@
     "lorestan"
    ],
    "ts": "2026-12-14T11:00:14+00:00"
-  },
-  {
-   "title": "کاظمی: مدارس از اول دی حضوری می شوند",
-   "text": "کاظمی: مدارس از اول دی حضوری می شوند\n\nوزیر آموزش و پرورش گفت: مدارس از اول دی و پس از دوره کوتاه غیرحضوری به دلیل شرایط اپیدمی و جوی، به فعالیت عادی خود بازخواهند گشت.",
-   "url": "https://www.mehrnews.com/news/7042281/%DA%A9%D8%A7%D8%B8%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-14T10:43:53+00:00"
   }
  ],
  "chart": [
@@ -2455,7 +2581,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 54
+   "count": 53
   },
   {
    "date": "2026-12-13",
@@ -2467,13 +2593,13 @@
   },
   {
    "date": "2026-12-15",
-   "count": 11
+   "count": 12
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 21
+   "count": 22
   },
   {
    "name": "خراسان رضوی",
