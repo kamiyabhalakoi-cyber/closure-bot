@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:29:50.565164+03:30",
+ "updated": "2026-12-15T11:40:52.087910+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 21,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -227,11 +227,11 @@
    "name": "زنجان",
    "x": 2,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
     "madrasa": "none",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,54 @@
   }
  },
  "news": [
+  {
+   "title": "مناظرات دانشجویی؛ فراتر از رقابت، تمرین گفت‌وگو و اندیشه‌ورزی",
+   "text": "مناظرات دانشجویی؛ فراتر از رقابت، تمرین گفت‌وگو و اندیشه‌ورزی\n\nدر روزگاری که اختلاف‌نظرها گاه به تقابل و برچسب‌زنی تبدیل می‌شوند، مناظرات دانشجویی فرصتی برای تمرین گفت‌وگو، شنیدن صدای مخالف و دفاع منطقی از دیدگاه‌ها فراه",
+   "url": "https://www.isna.ir/news/1405092416523/%D9%85%D9%86%D8%A7%D8%B8%D8%B1%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88-%D9%88-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-%D9%88%D8%B1%D8%B2%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "زنجان"
+   ],
+   "province_keys": [
+    "lorestan",
+    "zanjan"
+   ],
+   "ts": "2026-12-15T08:08:23+00:00"
+  },
+  {
+   "title": "امتحانات نیمسال اول دانش‌آموزان با اولویت حضوری برگزار می‌شود",
+   "text": "امتحانات نیمسال اول دانش‌آموزان با اولویت حضوری برگزار می‌شود\n\nتهران- ایرنا- رئیس مرکز ارزشیابی و تضمین کیفیت نظام آموزش و پرورش اعلام کرد: امتحانات نیمسال اول دانش‌آموزان در تمامی پایه‌های تحصیلی با اولویت حضوری در سطح ",
+   "url": "https://www.irna.ir/news/86350417/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%DB%8C%D9%85%D8%B3%D8%A7%D9%84-%D8%A7%D9%88%D9%84-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T08:02:45+00:00"
+  },
   {
    "title": "وضعیت دانش آموز و دانشجوی ایرانی: \n\nدرس خوندن ❌ \nمنتظر موندن برای تعطیلی ✅ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n ",
    "text": "وضعیت دانش آموز و دانشجوی ایرانی: \n\nدرس خوندن ❌ \nمنتظر موندن برای تعطیلی ✅ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2406,56 +2454,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-14T10:06:47+00:00"
-  },
-  {
-   "title": "🔴 کلیه کلاس های دانشگاه شهید چمران اهواز تا ۲۶ دی ماه مجازی شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_",
-   "text": "🔴 کلیه کلاس های دانشگاه شهید چمران اهواز تا ۲۶ دی ماه مجازی شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35724",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۶ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اهواز"
-   ],
-   "provinces": [
-    "خوزستان"
-   ],
-   "province_keys": [
-    "khuzestan"
-   ],
-   "ts": "2026-12-14T09:57:17+00:00"
-  },
-  {
-   "title": "🔴 کلیه کلاس های دانشگاه شيراز تا پایان ترم مجازی شد! \n\n 🔹 کلاس‌هاي تمامي مقاطع تحصيلي دانشگاه شیراز از 21 آذر تا 15 دي 1",
-   "text": "🔴 کلیه کلاس های دانشگاه شيراز تا پایان ترم مجازی شد! \n\n 🔹 کلاس‌هاي تمامي مقاطع تحصيلي دانشگاه شیراز از 21 آذر تا 15 دي 1405 به‌صورت مجازي برگزار مي‌شود.\n 🔹 کلاس‌هاي دانشجويان ورودي 1405 کارشناسي و کارشناسي ارشد تا 7 بهمن",
-   "url": "https://t.me/Akhbare_madrs/35723",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-14T09:57:16+00:00"
   }
  ],
  "chart": [
@@ -2565,7 +2563,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 60
+   "count": 58
   },
   {
    "date": "2026-12-13",
@@ -2577,21 +2575,21 @@
   },
   {
    "date": "2026-12-15",
-   "count": 9
+   "count": 10
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 21
+   "count": 22
   },
   {
    "name": "خراسان رضوی",
-   "count": 13
+   "count": 12
   },
   {
    "name": "لرستان",
-   "count": 11
+   "count": 12
   },
   {
    "name": "آذربایجان غربی",
@@ -2615,7 +2613,7 @@
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
