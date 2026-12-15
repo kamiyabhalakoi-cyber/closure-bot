@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:49:01.328787+03:30",
+ "updated": "2026-12-15T15:59:54.528833+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "none",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,58 @@
   }
  },
  "news": [
+  {
+   "title": "آخرین جزئیات دورکاری در استانها |  ادارات شیراز فردا دورکار شدند",
+   "text": "آخرین جزئیات دورکاری در استانها |  ادارات شیراز فردا دورکار شدند\n\nاستانداری فارس اعلام کرد:  به‌منظور کاهش مصرف سوخت، تمامی ادارات شیراز فردا دورکار هستند؛ بانک‌ها نیز به‌صورت کشیک فعالیت خواهند کرد.",
+   "url": "https://www.hamshahrionline.ir/news/1094921/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D9%87%D8%A7-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-15T12:25:20+00:00"
+  },
+  {
+   "title": "ادارات شیراز فردا دورکار شدند",
+   "text": "ادارات شیراز فردا دورکار شدند\n\nاستانداری فارس اعلام کرد:  به‌منظور کاهش مصرف سوخت، تمامی ادارات شیراز فردا دورکار هستند؛ بانک‌ها نیز به‌صورت کشیک فعالیت خواهند کرد.",
+   "url": "https://www.hamshahrionline.ir/news/1094921/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-15T12:19:47+00:00"
+  },
   {
    "title": "نحوه فعالیت اداری دانشگاه الزهرا(س) از فردا تغییر می‌کند",
    "text": "نحوه فعالیت اداری دانشگاه الزهرا(س) از فردا تغییر می‌کند\n\nبا تصمیم هیئت‌رئیسه دانشگاه الزهرا(س) و با هدف مدیریت مصرف انرژی، فعالیت اداری دانشگاه از ۲۵ آذرماه تا اطلاع ثانوی در روزهای شنبه و چهارشنبه به‌صورت دورکاری انجام",
@@ -2482,48 +2534,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-14T17:56:05+00:00"
-  },
-  {
-   "title": "مدیران متخلف از مصوبه غیرحضوری شدن مدارس در نوشهر برخورد می‌شوند",
-   "text": "مدیران متخلف از مصوبه غیرحضوری شدن مدارس در نوشهر برخورد می‌شوند\n\nنوشهر -مدیر آموزش و پرورش شهرستان نوشهر با تأکید بر ضرورت اجرای مصوبه هیئت دولت درباره غیرحضوری شدن فعالیت مدارس، گفت:با مدیرانی که از دستورالعمل‌های ابلا",
-   "url": "https://www.mehrnews.com/news/7042721/%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%A7%D8%B2-%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D9%86%D9%88%D8%B4%D9%87%D8%B1-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "نوشهر"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-14T17:52:07+00:00"
-  },
-  {
-   "title": "دانشگاه ها تا پایان ترم مجازی می مانند؟",
-   "text": "دانشگاه ها تا پایان ترم مجازی می مانند؟\n\nوزیر علوم از احتمال تداوم آموزش مجازی دانشگاه‌ها تا پایان نیمسال تحصیلی خبر داد.",
-   "url": "https://www.hamshahrionline.ir/photo/1094662/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AA%D8%B1%D9%85-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D9%86%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-14T17:33:20+00:00"
   }
  ],
  "chart": [
@@ -2633,7 +2643,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 27
+   "count": 25
   },
   {
    "date": "2026-12-13",
@@ -2645,7 +2655,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 36
+   "count": 38
   }
  ],
  "top": [
@@ -2658,12 +2668,12 @@
    "count": 15
   },
   {
-   "name": "لرستان",
+   "name": "فارس",
    "count": 15
   },
   {
-   "name": "فارس",
-   "count": 13
+   "name": "لرستان",
+   "count": 14
   },
   {
    "name": "آذربایجان غربی",
