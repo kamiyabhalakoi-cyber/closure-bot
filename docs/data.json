@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:22:19.139957+03:30",
+ "updated": "2026-12-15T14:33:05.441653+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -398,11 +398,11 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,50 @@
   }
  },
  "news": [
+  {
+   "title": "بازداشت گسترده مهاجران در آمریکا؛ درخواست کودکان برای تعطیلی مرکز تگزاس",
+   "text": "بازداشت گسترده مهاجران در آمریکا؛ درخواست کودکان برای تعطیلی مرکز تگزاس\n\nتهران- ایرنا- گروهی از کودکان و نوجوانانی که به همراه خانواده‌های خود در بازداشتگاه اداره مهاجرت و گمرک آمریکا (ICE) در شهر دیلی ایالت تگزاس نگهدار",
+   "url": "https://www.irna.ir/news/86350535/%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B4%D8%AA-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T10:58:24+00:00"
+  },
+  {
+   "title": "تکذیب تعطیلی طولانی مدارس",
+   "text": "تکذیب تعطیلی طولانی مدارس\n\nسازمان بهینه‌سازی انرژی خبر درخواست تعطیلی مدارس و دانشگاه‌های تهران تا هشتم بهمن را تکذیب کرد.",
+   "url": "https://www.hamshahrionline.ir/photo/1094891/%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B7%D9%88%D9%84%D8%A7%D9%86%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "denied",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-15T10:55:27+00:00"
+  },
   {
    "title": "دورکاری کارکنان ادارات شیراز و مادران شاغل دارای فرزند مهدکودکی و دبستانی در فارس",
    "text": "دورکاری کارکنان ادارات شیراز و مادران شاغل دارای فرزند مهدکودکی و دبستانی در فارس\n\nشیراز-ایرنا- معاون توسعه مدیریت و منابع استاندار فارس در بخشنامه‌ای اعلام کرد: فعالیت تمام کارکنان دستگاه‌های اجرایی شیراز روز چهارشنبه ۲",
@@ -2474,52 +2518,6 @@
     "lorestan"
    ],
    "ts": "2026-12-14T15:15:04+00:00"
-  },
-  {
-   "title": "🔴 دانشگاه مازندران تا پایان دی‌ماه مجازی شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "🔴 دانشگاه مازندران تا پایان دی‌ماه مجازی شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35745",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-14T15:02:36+00:00"
-  },
-  {
-   "title": "🔴 تهران | دانشگاه شهید بهشتی تا ۵ دی‌ماه مجازی شد! \n\n 🔹 طبق اطلاعیه دانشگاه شهید بهشتی، کلاس‌های تمامی مقاطع تحصیلی تا ۵",
-   "text": "🔴 تهران | دانشگاه شهید بهشتی تا ۵ دی‌ماه مجازی شد! \n\n 🔹 طبق اطلاعیه دانشگاه شهید بهشتی، کلاس‌های تمامی مقاطع تحصیلی تا ۵ دی‌ماه به‌صورت مجازی برگزار خواهد شد.\n 🔹 جلسات دفاع همچنان به‌صورت حضوری برگزار می‌شود.\n\n اولین چنل",
-   "url": "https://t.me/Akhbare_madrs/35744",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-14T15:01:30+00:00"
   }
  ],
  "chart": [
@@ -2629,7 +2627,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 39
+   "count": 37
   },
   {
    "date": "2026-12-13",
@@ -2641,13 +2639,13 @@
   },
   {
    "date": "2026-12-15",
-   "count": 24
+   "count": 26
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 23
+   "count": 25
   },
   {
    "name": "خراسان رضوی",
