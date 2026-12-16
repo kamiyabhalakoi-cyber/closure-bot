@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:25:29.690605+03:30",
+ "updated": "2026-12-16T21:36:10.711115+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -31,8 +31,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش برف"
    }
   },
   {
@@ -65,8 +65,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -235,8 +235,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "high",
+    "reason": "بارش شدید برف"
    }
   },
   {
@@ -320,8 +320,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش برف"
    }
   },
   {
@@ -1135,39 +1135,39 @@
    "reason": "بارش باران",
    "snow": 0.0,
    "precip": 10.1,
-   "tmin": 2.5,
+   "tmin": 2.3,
    "pm25": 123
   },
   "alborz": {
-   "risk": "low",
-   "reason": "",
-   "snow": 0.6,
+   "risk": "medium",
+   "reason": "بارش برف",
+   "snow": 2.5,
    "precip": 6.5,
-   "tmin": -0.3,
+   "tmin": 0.2,
    "pm25": 45
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
+   "snow": 0.4,
    "precip": 0.5,
-   "tmin": -1.0,
+   "tmin": -1.2,
    "pm25": 28
   },
   "west_azarbaijan": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 2.9,
+   "risk": "low",
+   "reason": "",
+   "snow": 0.2,
    "precip": 5.9,
-   "tmin": 0.2,
+   "tmin": 0.6,
    "pm25": 10
   },
   "ardabil": {
    "risk": "high",
    "reason": "بارش شدید برف",
-   "snow": 6.6,
+   "snow": 7.0,
    "precip": 10.7,
-   "tmin": -3.3,
+   "tmin": -4.3,
    "pm25": 6
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 1.4,
-   "tmin": 1.7,
+   "tmin": 2.0,
    "pm25": 48
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 5.6,
-   "tmin": 1.2,
+   "tmin": 1.4,
    "pm25": 48
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 2.9,
-   "tmin": 18.3,
+   "tmin": 18.5,
    "pm25": 93
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "بارش باران",
    "snow": 0.0,
    "precip": 14.1,
-   "tmin": 1.7,
+   "tmin": 1.9,
    "pm25": 6
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 1.1,
-   "tmin": 0.3,
+   "tmin": 0.0,
    "pm25": 93
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 1.0,
-   "tmin": 0.0,
+   "tmin": -0.0,
    "pm25": 16
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 1.6,
-   "tmin": -0.2,
+   "tmin": -0.5,
    "pm25": 19
   },
   "khuzestan": {
@@ -1231,15 +1231,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 3.9,
-   "tmin": 11.7,
+   "tmin": 11.8,
    "pm25": 64
   },
   "zanjan": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 3.9,
+   "risk": "high",
+   "reason": "بارش شدید برف",
+   "snow": 7.3,
    "precip": 11.1,
-   "tmin": -1.6,
+   "tmin": -2.1,
    "pm25": 13
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 7.0,
-   "tmin": 2.0,
+   "tmin": 1.5,
    "pm25": 12
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.3,
+   "tmin": 2.6,
    "pm25": 24
   },
   "fars": {
@@ -1263,15 +1263,15 @@
    "reason": "بارش باران",
    "snow": 0.0,
    "precip": 12.6,
-   "tmin": 6.1,
+   "tmin": 7.5,
    "pm25": 59
   },
   "qazvin": {
    "risk": "medium",
    "reason": "بارش برف",
-   "snow": 2.9,
+   "snow": 3.3,
    "precip": 13.6,
-   "tmin": 0.1,
+   "tmin": 0.0,
    "pm25": 26
   },
   "qom": {
@@ -1279,15 +1279,15 @@
    "reason": "بارش باران",
    "snow": 0.0,
    "precip": 14.3,
-   "tmin": 4.8,
+   "tmin": 4.4,
    "pm25": 29
   },
   "kurdistan": {
-   "risk": "low",
-   "reason": "",
-   "snow": 1.8,
+   "risk": "medium",
+   "reason": "بارش برف",
+   "snow": 3.6,
    "precip": 7.6,
-   "tmin": 0.5,
+   "tmin": 0.3,
    "pm25": 11
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.6,
+   "tmin": 1.5,
    "pm25": 28
   },
   "kermanshah": {
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 4.3,
-   "tmin": 2.0,
+   "tmin": 1.8,
    "pm25": 17
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "بارش شدید باران",
    "snow": 0.0,
    "precip": 55.2,
-   "tmin": 5.6,
+   "tmin": 6.0,
    "pm25": 30
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 3.1,
-   "tmin": 5.2,
+   "tmin": 5.3,
    "pm25": 15
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "بارش شدید باران",
    "snow": 0.0,
    "precip": 49.2,
-   "tmin": 5.5,
+   "tmin": 5.6,
    "pm25": 13
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 6.1,
-   "tmin": 3.1,
+   "tmin": 3.3,
    "pm25": 24
   },
   "mazandaran": {
@@ -1343,15 +1343,15 @@
    "reason": "بارش باران",
    "snow": 0.0,
    "precip": 9.2,
-   "tmin": 4.0,
+   "tmin": 3.7,
    "pm25": 13
   },
   "markazi": {
    "risk": "medium",
    "reason": "بارش باران",
-   "snow": 0.6,
+   "snow": 1.0,
    "precip": 10.1,
-   "tmin": 0.2,
+   "tmin": 0.3,
    "pm25": 18
   },
   "hormozgan": {
@@ -1359,13 +1359,13 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 14.3,
+   "tmin": 14.4,
    "pm25": 46
   },
   "hamedan": {
    "risk": "high",
    "reason": "بارش شدید برف",
-   "snow": 10.3,
+   "snow": 5.7,
    "precip": 17.9,
    "tmin": -0.2,
    "pm25": 12
@@ -1375,11 +1375,33 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.4,
+   "tmin": 6.6,
    "pm25": 32
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | کلاسهای دانشگاه تهران تا پایان نیمسال اول بصورت مجازی برگزار خواهد شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️",
+   "text": "🔴 #فوری | کلاسهای دانشگاه تهران تا پایان نیمسال اول بصورت مجازی برگزار خواهد شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35824",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-16T18:02:29+00:00"
+  },
   {
    "title": "🔴 🔹 کلاسهای دانشگاه تهران تا پایان نیمسال اول بصورت مجازی برگزار خواهد شد\n \n 🔗 @MoallemanNews",
    "text": "🔴 🔹 کلاسهای دانشگاه تهران تا پایان نیمسال اول بصورت مجازی برگزار خواهد شد\n \n 🔗 @MoallemanNews",
@@ -2450,32 +2472,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-15T13:10:31+00:00"
-  },
-  {
-   "title": "امتحانات نوبت اول مدارس خراسان رضوی حضوری است",
-   "text": "امتحانات نوبت اول مدارس خراسان رضوی حضوری است\n\nمشهد- مدیرکل آموزش‌ و پرورش خراسان رضوی از برگزاری امتحانات نوبت اول مدارس از ۷ تا ۲۱ دی‌ماه به صورت حضوری و بدون تعطیلی کلاس‌های درس خبر داد.",
-   "url": "https://www.mehrnews.com/news/7043663/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D8%A8%D8%AA-%D8%A7%D9%88%D9%84-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۱ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-15T12:49:09+00:00"
   }
  ],
  "chart": [
@@ -2585,7 +2581,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 40
+   "count": 39
   },
   {
    "date": "2026-12-14",
@@ -2597,13 +2593,13 @@
   },
   {
    "date": "2026-12-16",
-   "count": 33
+   "count": 34
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 28
+   "count": 29
   },
   {
    "name": "فارس",
