@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:48:42.644236+03:30",
+ "updated": "2026-12-16T14:59:54.497031+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 27,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -330,9 +330,9 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,76 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 موج شیوع آنفلوانزا حداقل تا نیمه دی‌ماه همچنان ادامه دارد ! \n\n 🔹 معاون بهداشت دانشگاه علوم پزشکی تهران با اشاره به تدا",
+   "text": "🔴 موج شیوع آنفلوانزا حداقل تا نیمه دی‌ماه همچنان ادامه دارد ! \n\n 🔹 معاون بهداشت دانشگاه علوم پزشکی تهران با اشاره به تداوم موج بیماری آنفلوانزا در کشور اعلام کرد که روند شیوع این بیماری احتمالاً تا نیمه دی‌ماه ادامه خواه",
+   "url": "https://t.me/Akhbare_madrs/35805",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-16T11:24:08+00:00"
+  },
+  {
+   "title": "🔴 #فوری بوشهر | دانشگاه خلیج فارس بوشهر تا پایان دی ماه غیرحضوری شد ؛ امتحانات از اول بهمن ماه حضوری برگزار خواهند شد. \n",
+   "text": "🔴 #فوری بوشهر | دانشگاه خلیج فارس بوشهر تا پایان دی ماه غیرحضوری شد ؛ امتحانات از اول بهمن ماه حضوری برگزار خواهند شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35804",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر",
+    "فارس"
+   ],
+   "province_keys": [
+    "bushehr",
+    "fars"
+   ],
+   "ts": "2026-12-16T11:23:00+00:00"
+  },
+  {
+   "title": "🔴 #فوری کرمان | تمامی فعالیت های کلاس های دانشگاه باهنر کرمان تا دی ماه غیرحضوری شد ! امتحانات از تاریخ ۲۶ دی‌ ماه حضوری",
+   "text": "🔴 #فوری کرمان | تمامی فعالیت های کلاس های دانشگاه باهنر کرمان تا دی ماه غیرحضوری شد ! امتحانات از تاریخ ۲۶ دی‌ ماه حضوری برگزار خواهند شد ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35803",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۲۶ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-16T11:20:52+00:00"
+  },
   {
    "title": "🔴 آزمون اختصاصی تربیت معلم و کنکور سراسری در سال‌های آینده همزمان برگزار می‌شوند \n\n 🔹 طبق اعلام بصیرنیا، دبیر شورای معین",
    "text": "🔴 آزمون اختصاصی تربیت معلم و کنکور سراسری در سال‌های آینده همزمان برگزار می‌شوند \n\n 🔹 طبق اعلام بصیرنیا، دبیر شورای معین شورای عالی انقلاب فرهنگی، آزمون اختصاصی تربیت معلم در سال ۱۴۰۵ همزمان با کنکور سراسری برگزار خواهد ",
@@ -2436,74 +2506,6 @@
     "fars"
    ],
    "ts": "2026-12-15T11:16:39+00:00"
-  },
-  {
-   "title": "هیچ پروژه عمرانی در مازندران تعطیل نشده است؛ تحویل ۲۵۲ مسکن ملی",
-   "text": "هیچ پروژه عمرانی در مازندران تعطیل نشده است؛ تحویل ۲۵۲ مسکن ملی\n\nنوشهر -مدیرکل راه و شهرسازی مازندران با تأکید بر تداوم اجرای طرح‌های عمرانی استان با وجود شرایط ویژه کشور و محدودیت‌های تأمین منابع مالی گفت: پروژه‌های فعا",
-   "url": "https://www.mehrnews.com/news/7043544/%D9%87%DB%8C%DA%86-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%86%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%AD%D9%88%DB%8C%D9%84-%DB%B2%DB%B5%DB%B2-%D9%85%D8%B3%DA%A9%D9%86-%D9%85%D9%84%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "نوشهر"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-15T11:11:14+00:00"
-  },
-  {
-   "title": "بازداشت گسترده مهاجران در آمریکا؛ درخواست کودکان برای تعطیلی مرکز تگزاس",
-   "text": "بازداشت گسترده مهاجران در آمریکا؛ درخواست کودکان برای تعطیلی مرکز تگزاس\n\nتهران- ایرنا- گروهی از کودکان و نوجوانانی که به همراه خانواده‌های خود در بازداشتگاه اداره مهاجرت و گمرک آمریکا (ICE) در شهر دیلی ایالت تگزاس نگهدار",
-   "url": "https://www.irna.ir/news/86350535/%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B4%D8%AA-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-15T10:58:24+00:00"
-  },
-  {
-   "title": "تکذیب تعطیلی طولانی مدارس",
-   "text": "تکذیب تعطیلی طولانی مدارس\n\nسازمان بهینه‌سازی انرژی خبر درخواست تعطیلی مدارس و دانشگاه‌های تهران تا هشتم بهمن را تکذیب کرد.",
-   "url": "https://www.hamshahrionline.ir/photo/1094891/%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B7%D9%88%D9%84%D8%A7%D9%86%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "denied",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-15T10:55:27+00:00"
   }
  ],
  "chart": [
@@ -2613,7 +2615,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 55
+   "count": 52
   },
   {
    "date": "2026-12-14",
@@ -2625,17 +2627,17 @@
   },
   {
    "date": "2026-12-16",
-   "count": 18
+   "count": 21
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 27
+   "count": 28
   },
   {
    "name": "فارس",
-   "count": 18
+   "count": 19
   },
   {
    "name": "خراسان رضوی",
@@ -2643,7 +2645,7 @@
   },
   {
    "name": "لرستان",
-   "count": 14
+   "count": 13
   },
   {
    "name": "آذربایجان غربی",
