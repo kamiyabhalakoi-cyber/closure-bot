@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:44:30.149762+03:30",
+ "updated": "2026-12-16T11:55:11.911315+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1381,6 +1381,28 @@
  },
  "news": [
   {
+   "title": "🔴 #فوری زنجان | تمامی فعالیت های کلاس‌های دانشگاه زنجان تا پایان نیمسال جاری مجازی و غیرحضوری شد ! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری زنجان | تمامی فعالیت های کلاس‌های دانشگاه زنجان تا پایان نیمسال جاری مجازی و غیرحضوری شد ! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59052",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-16T08:19:13+00:00"
+  },
+  {
    "title": "🔴 کلیه کلاس‌ها دانشگاه زنجان تا پایان نیمسال جاری به‌صورت مجازی برگزار خواهند شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ",
    "text": "🔴 کلیه کلاس‌ها دانشگاه زنجان تا پایان نیمسال جاری به‌صورت مجازی برگزار خواهند شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "url": "https://t.me/Akhbare_madrs/35798",
@@ -2516,31 +2538,6 @@
     "tehran"
    ],
    "ts": "2026-12-15T10:33:41+00:00"
-  },
-  {
-   "title": "🔴 احتمال تعطیلی ادارات و مراکز کشور و تهران در روز شنبه بیشتر از چهارشنبه است / خبرگزاری مهر \n\n 🔗 @MoallemanNews",
-   "text": "🔴 احتمال تعطیلی ادارات و مراکز کشور و تهران در روز شنبه بیشتر از چهارشنبه است / خبرگزاری مهر \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59024",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-15T10:31:35+00:00"
   }
  ],
  "chart": [
@@ -2650,7 +2647,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 63
+   "count": 62
   },
   {
    "date": "2026-12-14",
@@ -2662,7 +2659,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 10
+   "count": 11
   }
  ],
  "top": [
