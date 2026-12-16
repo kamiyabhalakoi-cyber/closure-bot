@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:15:03.768388+03:30",
+ "updated": "2026-12-16T16:25:38.579822+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 29,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,9 +500,9 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 4,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
@@ -1380,6 +1380,68 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 کلاس‌های دانشگاه یزد تا پایان ترم مجازی شد؛ امتحانات میان‌ترم به صورت مجازی برگزار میشود! \n\n اولین چنلی که خبر تعطیلی ",
+   "text": "🔴 کلاس‌های دانشگاه یزد تا پایان ترم مجازی شد؛ امتحانات میان‌ترم به صورت مجازی برگزار میشود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35809",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "یزد"
+   ],
+   "province_keys": [
+    "yazd"
+   ],
+   "ts": "2026-12-16T12:55:04+00:00"
+  },
+  {
+   "title": "🔴 #فوری یزد | کلاس‌های دانشگاه یزد تا پایان ترم مجازی شد | امتحانات میان‌ترم به صورت مجازی برگزار میشود. \n\n 🔗 @Moalleman",
+   "text": "🔴 #فوری یزد | کلاس‌های دانشگاه یزد تا پایان ترم مجازی شد | امتحانات میان‌ترم به صورت مجازی برگزار میشود. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59060",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "یزد"
+   ],
+   "province_keys": [
+    "yazd"
+   ],
+   "ts": "2026-12-16T12:52:56+00:00"
+  },
+  {
+   "title": "🔴 امتحانات دانشگاه‌ها حضوری خواهد بود! \n\nسیمایی صراف، وزیر علوم:\n 🔹 اصل بر حضوری بودن امتحانات دانشگاه‌هاست، زمان و نحوه",
+   "text": "🔴 امتحانات دانشگاه‌ها حضوری خواهد بود! \n\nسیمایی صراف، وزیر علوم:\n 🔹 اصل بر حضوری بودن امتحانات دانشگاه‌هاست، زمان و نحوه برگزاری امتحانات به‌صورت متمرکز از سوی وزارت علوم اعلام می‌شود\n 🔹 دانشگاه‌ها در زمان غیر حضوری بودن",
+   "url": "https://t.me/Akhbare_madrs/35808",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-16T12:47:36+00:00"
+  },
   {
    "title": "🔴 امتحانات دانشگاه‌ها حضوری خواهد بود! \n\nسیمایی صراف، وزیر علوم:\n 🔹 اصل بر حضوری بودن امتحانات دانشگاه‌هاست، زمان و نحوه",
    "text": "🔴 امتحانات دانشگاه‌ها حضوری خواهد بود! \n\nسیمایی صراف، وزیر علوم:\n 🔹 اصل بر حضوری بودن امتحانات دانشگاه‌هاست، زمان و نحوه برگزاری امتحانات به‌صورت متمرکز از سوی وزارت علوم اعلام می‌شود\n 🔹 دانشگاه‌ها در زمان غیر حضوری بودن",
@@ -2418,76 +2480,6 @@
     "fars"
    ],
    "ts": "2026-12-15T12:05:33+00:00"
-  },
-  {
-   "title": "🔴 ادارات و بانکهای شیراز فردا تعطیل شد.\n\n 🔗 @MoallemanNews",
-   "text": "🔴 ادارات و بانکهای شیراز فردا تعطیل شد.\n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59027",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شیراز"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-15T12:01:59+00:00"
-  },
-  {
-   "title": "🔴 کرمانشاه | دانشگاه رازی تا پایان ترم جاری مجازی شد! \n\n 🔹 تمامی کلاس‌های آموزشی دانشگاه رازی کرمانشاه در کلیه مقاطع تحص",
-   "text": "🔴 کرمانشاه | دانشگاه رازی تا پایان ترم جاری مجازی شد! \n\n 🔹 تمامی کلاس‌های آموزشی دانشگاه رازی کرمانشاه در کلیه مقاطع تحصیلی تا پایان نیمسال جاری به‌صورت مجازی برگزار خواهد شد.\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59025",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-15T12:00:54+00:00"
-  },
-  {
-   "title": "🔴 #فوری | دانشگاه رازی کرمانشاه تا پایان نیمسال جاری مجازی شد!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_m",
-   "text": "🔴 #فوری | دانشگاه رازی کرمانشاه تا پایان نیمسال جاری مجازی شد!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35773",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-15T11:57:43+00:00"
   }
  ],
  "chart": [
@@ -2597,7 +2589,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 49
+   "count": 47
   },
   {
    "date": "2026-12-14",
@@ -2609,13 +2601,13 @@
   },
   {
    "date": "2026-12-16",
-   "count": 23
+   "count": 26
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 29
+   "count": 28
   },
   {
    "name": "فارس",
