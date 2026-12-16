@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:55:11.911315+03:30",
+ "updated": "2026-12-16T12:06:15.768410+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1381,6 +1381,26 @@
  },
  "news": [
   {
+   "title": "ادارات و مدارس در  ۱ دی تعطیل است؟",
+   "text": "ادارات و مدارس در  ۱ دی تعطیل است؟\n\nفعالیت ادارات و مدارس در روز ۱ دی با دو ساعت تاخیر، آغاز خواهد شد.",
+   "url": "https://fararu.com/fa/news/1024554/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-16T08:30:15+00:00"
+  },
+  {
    "title": "🔴 #فوری زنجان | تمامی فعالیت های کلاس‌های دانشگاه زنجان تا پایان نیمسال جاری مجازی و غیرحضوری شد ! \n\n 🔗 @MoallemanNews",
    "text": "🔴 #فوری زنجان | تمامی فعالیت های کلاس‌های دانشگاه زنجان تا پایان نیمسال جاری مجازی و غیرحضوری شد ! \n\n 🔗 @MoallemanNews",
    "url": "https://t.me/moallemannews/59052",
@@ -2513,31 +2533,6 @@
     "lorestan"
    ],
    "ts": "2026-12-15T10:34:01+00:00"
-  },
-  {
-   "title": "🔴 مهر: احتمال تعطیلی ادارات تهران در شنبه بیشتر از چهارشنبه است\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_",
-   "text": "🔴 مهر: احتمال تعطیلی ادارات تهران در شنبه بیشتر از چهارشنبه است\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35768",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-15T10:33:41+00:00"
   }
  ],
  "chart": [
@@ -2647,7 +2642,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 62
+   "count": 61
   },
   {
    "date": "2026-12-14",
@@ -2659,7 +2654,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 11
+   "count": 12
   }
  ],
  "top": [
