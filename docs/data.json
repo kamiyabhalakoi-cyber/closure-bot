@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:39:13.396965+03:30",
+ "updated": "2026-12-17T11:50:18.686252+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,86 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری تشکیل جلسه مدیریت و صرفه جویی انرژی کشور \n\n 🔹 امروز جلسه مدیریت و صرفه جویی انرژی در محل وزارت کشور با موضوع صرف",
+   "text": "🔴 #فوری تشکیل جلسه مدیریت و صرفه جویی انرژی کشور \n\n 🔹 امروز جلسه مدیریت و صرفه جویی انرژی در محل وزارت کشور با موضوع صرفه جویی و مدیریت راهبردی انرژی و تعطیلی ادارات، مدارس و دانشگاه‌ها برگزار خواهد شد\n\n اولین چنلی که خب",
+   "url": "https://t.me/Akhbare_madrs/35835",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-17T08:18:44+00:00"
+  },
+  {
+   "title": "🔴 فرهادی سخنگوی وزارت آموزش‌ وپرورش: در صورت بروز ناترازی انرژی، مجبور به غیرحضوری کردن مدارس هستیم \n‌\n اولین چنلی که خب",
+   "text": "🔴 فرهادی سخنگوی وزارت آموزش‌ وپرورش: در صورت بروز ناترازی انرژی، مجبور به غیرحضوری کردن مدارس هستیم \n‌\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35834",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-17T08:15:32+00:00"
+  },
+  {
+   "title": "🔴 با تعطیلی مدارس به‌علت کمبود برق و گاز مخالفیم \n\n 🔹️ موسوی‌زاده عضو کمیسیون آموزش مجلس : وی با اشاره به آسیب‌های آموزش",
+   "text": "🔴 با تعطیلی مدارس به‌علت کمبود برق و گاز مخالفیم \n\n 🔹️ موسوی‌زاده عضو کمیسیون آموزش مجلس : وی با اشاره به آسیب‌های آموزشی سال گذشته، تأکید کرد که امسال نباید آموزش دانش‌آموزان قربانی تعطیلی‌های مکرر شود.\n\n 🔹️ همچنین اعلا",
+   "url": "https://t.me/Akhbare_madrs/35833",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-17T08:15:30+00:00"
+  },
+  {
+   "title": "تعطیلی۲۳خوابگاه دانشگاه یاسوج؛ضرورت تصمیم‌گیری درباره فعالیت دانشگاهها",
+   "text": "تعطیلی۲۳خوابگاه دانشگاه یاسوج؛ضرورت تصمیم‌گیری درباره فعالیت دانشگاهها\n\nیاسوج- رئیس دانشگاه دولتی یاسوج گفت: با توجه به تعطیلی ۲۳ خوابگاه، باید میان ضرورت صرفه‌جویی در مصرف انرژی و امکان حضور دانشجویان در خوابگاه‌ها، تصم",
+   "url": "https://www.mehrnews.com/news/7045504/%DB%B2%DB%B3%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "یاسوج"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-17T08:12:32+00:00"
+  },
   {
    "title": "۲۳خوابگاه دانشگاه تعطیل است؛ضرورت تصمیم‌گیری درباره فعالیت دانشگاه ها",
    "text": "۲۳خوابگاه دانشگاه تعطیل است؛ضرورت تصمیم‌گیری درباره فعالیت دانشگاه ها\n\nیاسوج- رئیس دانشگاه دولتی یاسوج گفت: با توجه به تعطیلی ۲۳ خوابگاه، باید میان ضرورت صرفه‌جویی در مصرف انرژی و امکان حضور دانشجویان در خوابگاه‌ها، تصمی",
@@ -2387,84 +2467,6 @@
     "gilan"
    ],
    "ts": "2026-12-15T17:29:33+00:00"
-  },
-  {
-   "title": "🔴 برگزاری امتحانات نوبت اول بصورت هماهنگ ممنوع است! \n\n 🔹 طبق اطلاعیه آموزش‌وپرورش، هیچ استان یا منطقه آموزشی مجاز به برگ",
-   "text": "🔴 برگزاری امتحانات نوبت اول بصورت هماهنگ ممنوع است! \n\n 🔹 طبق اطلاعیه آموزش‌وپرورش، هیچ استان یا منطقه آموزشی مجاز به برگزاری امتحانات نوبت اول دانش‌آموزان به‌صورت هماهنگ استانی یا منطقه‌ای نیست!\n\n اولین چنلی که خبر تعطیل",
-   "url": "https://t.me/Akhbare_madrs/35784",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-15T16:55:23+00:00"
-  },
-  {
-   "title": "مدرسه مجازی، دانش‌آموز بی‌مهارت",
-   "text": "مدرسه مجازی، دانش‌آموز بی‌مهارت\n\nتعطیلی مدارس در شرایط اضطراری شاید اجتناب‌ناپذیر باشد، اما ادامه آموزش در فضای مجازی تا چه اندازه می‌تواند جای خالی کلاس درس را پر کند؟",
-   "url": "https://www.hamshahrionline.ir/news/1095012/%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2-%D8%A8%DB%8C-%D9%85%D9%87%D8%A7%D8%B1%D8%AA",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-15T16:48:01+00:00"
-  },
-  {
-   "title": "ولی ریدم تو این مدرسه و دانشگاه رفتنمون. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "ولی ریدم تو این مدرسه و دانشگاه رفتنمون. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35782",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-15T16:05:07+00:00"
-  },
-  {
-   "title": "🔴 اصفهان | کلاس‌های دانشگاه اصفهان تا پایان ترم غیرحضوری شد! \n\n 🔹 معاونت آموزشی دانشگاه اصفهان اعلام کرد کلاس‌های درسی ت",
-   "text": "🔴 اصفهان | کلاس‌های دانشگاه اصفهان تا پایان ترم غیرحضوری شد! \n\n 🔹 معاونت آموزشی دانشگاه اصفهان اعلام کرد کلاس‌های درسی تا پایان نیمسال جاری به‌صورت مجازی برگزار خواهد شد.\n 🔹 آزمون‌های جامع باقی‌مانده نیز از ۲۶ تا ۳۰ دی‌م",
-   "url": "https://t.me/Akhbare_madrs/35780",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۳۰ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اصفهان"
-   ],
-   "province_keys": [
-    "isfahan"
-   ],
-   "ts": "2026-12-15T15:23:28+00:00"
   }
  ],
  "chart": [
@@ -2570,7 +2572,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 31
+   "count": 27
   },
   {
    "date": "2026-12-14",
@@ -2586,7 +2588,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 6
+   "count": 10
   }
  ],
  "top": [
@@ -2596,22 +2598,22 @@
   },
   {
    "name": "فارس",
-   "count": 18
-  },
-  {
-   "name": "خراسان رضوی",
    "count": 17
   },
   {
-   "name": "لرستان",
-   "count": 13
+   "name": "خراسان رضوی",
+   "count": 16
   },
   {
-   "name": "آذربایجان غربی",
-   "count": 7
+   "name": "لرستان",
+   "count": 12
   },
   {
    "name": "کهگیلویه و بویراحمد",
+   "count": 8
+  },
+  {
+   "name": "آذربایجان غربی",
    "count": 7
   },
   {
