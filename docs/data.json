@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:02:11.679133+03:30",
+ "updated": "2026-12-17T07:13:06.489830+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -65,8 +65,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش برف"
    }
   },
   {
@@ -116,8 +116,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش برف"
    }
   },
   {
@@ -167,8 +167,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -201,8 +201,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -269,8 +269,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "باد شدید / گردوخاک"
    }
   },
   {
@@ -388,8 +388,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "بارش شدید باران"
    }
   },
   {
@@ -405,8 +405,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "بارش شدید باران"
    }
   },
   {
@@ -439,8 +439,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "بارش شدید باران"
    }
   },
   {
@@ -490,8 +490,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش برف"
    }
   },
   {
@@ -1132,127 +1132,251 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.1,
+   "tmin": 1.9,
+   "pm25": 64
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.0,
+   "pm25": 28
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.0,
+   "pm25": 10
   },
   "west_azarbaijan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش برف",
+   "snow": 2.1,
+   "precip": 3.0,
+   "tmin": -0.5,
+   "pm25": 3
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.7,
+   "precip": 1.0,
+   "tmin": -6.4,
+   "pm25": 2
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.0,
+   "pm25": 65
   },
   "ilam": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش برف",
+   "snow": 2.8,
+   "precip": 6.7,
+   "tmin": -0.1,
+   "pm25": 33
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 14.5,
+   "pm25": 52
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.3,
+   "pm25": 13
   },
   "khorasan_razavi": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 0.1,
+   "precip": 10.7,
+   "tmin": 1.2,
+   "pm25": 47
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 7.5,
+   "tmin": 1.8,
+   "pm25": 20
   },
   "khorasan_north": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 2.0,
+   "precip": 12.6,
+   "tmin": -0.5,
+   "pm25": 12
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.0,
+   "tmin": 9.5,
+   "pm25": 56
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.6,
+   "pm25": 4
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.9,
+   "tmin": 1.6,
+   "pm25": 2
   },
   "sistan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "باد شدید / گردوخاک",
+   "snow": 0.0,
+   "precip": 2.1,
+   "tmin": 12.9,
+   "pm25": 20
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.5,
+   "pm25": 47
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.2,
+   "pm25": 15
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.4,
+   "tmin": 3.2,
+   "pm25": 20
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.1,
+   "precip": 0.1,
+   "tmin": -0.2,
+   "pm25": 4
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.2,
+   "tmin": 3.3,
+   "pm25": 17
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 4.2,
+   "tmin": 1.0,
+   "pm25": 17
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.5,
+   "tmin": -0.1,
+   "pm25": 23
   },
   "golestan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "high",
+   "reason": "بارش شدید باران",
+   "snow": 0.0,
+   "precip": 19.8,
+   "tmin": 5.6,
+   "pm25": 4
   },
   "gilan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "high",
+   "reason": "بارش شدید باران",
+   "snow": 0.0,
+   "precip": 35.5,
+   "tmin": 4.4,
+   "pm25": 4
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.2,
+   "tmin": 1.0,
+   "pm25": 10
   },
   "mazandaran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "high",
+   "reason": "بارش شدید باران",
+   "snow": 0.0,
+   "precip": 53.5,
+   "tmin": 7.2,
+   "pm25": 4
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 1.7,
+   "precip": 2.9,
+   "tmin": -0.6,
+   "pm25": 12
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 6.4,
+   "tmin": 18.1,
+   "pm25": 57
   },
   "hamedan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش برف",
+   "snow": 2.7,
+   "precip": 3.9,
+   "tmin": -2.3,
+   "pm25": 10
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.4,
+   "tmin": 4.4,
+   "pm25": 18
   }
  },
  "news": [
