@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:47:36.272617+03:30",
+ "updated": "2026-12-17T15:58:22.667816+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,55 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 دانشگاه یاسوج تا پایان نیمسال اول غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمد",
+   "text": "🔴 دانشگاه یاسوج تا پایان نیمسال اول غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35851",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "یاسوج"
+   ],
+   "provinces": [
+    "کهگیلویه و بویراحمد"
+   ],
+   "province_keys": [
+    "kohgiluyeh"
+   ],
+   "ts": "2026-12-17T12:20:23+00:00"
+  },
+  {
+   "title": "🔴 البرز | دانشگاه فرهنگیان تا پایان ترم مجازی شد! \n\n 🔹 تمامی کلاس‌های دانشگاه فرهنگیان البرز تا ۱۵ دی‌ماه به‌صورت مجازی ",
+   "text": "🔴 البرز | دانشگاه فرهنگیان تا پایان ترم مجازی شد! \n\n 🔹 تمامی کلاس‌های دانشگاه فرهنگیان البرز تا ۱۵ دی‌ماه به‌صورت مجازی در سامانه LMS برگزار می‌شود.\n 🔹 امتحانات پایان ترم به‌جز ورودی‌های ۱۴۰۵، از ۱۹ دی‌ماه به‌صورت حضوری ",
+   "url": "https://t.me/Akhbare_madrs/35850",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۵ دی",
+    "۱۹ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-17T12:18:12+00:00"
+  },
   {
    "title": "🔴 تمامی کلاس‌های درسی دانشگاه یاسوج تا پایان نیمسال جاری به‌صورت مجازی برگزار می‌شود. \n\n 🔗 @MoallemanNews",
    "text": "🔴 تمامی کلاس‌های درسی دانشگاه یاسوج تا پایان نیمسال جاری به‌صورت مجازی برگزار می‌شود. \n\n 🔗 @MoallemanNews",
@@ -2420,47 +2469,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-16T09:06:20+00:00"
-  },
-  {
-   "title": "🟥 آغاز فعالیت مدارس در اول دی با ۲ ساعت تاخیر به مناسبت شب یلدا \n\n 🔴 بر اساس اعلام هیات دولت، در راستای پاسداشت ارزش ‌ها",
-   "text": "🟥 آغاز فعالیت مدارس در اول دی با ۲ ساعت تاخیر به مناسبت شب یلدا \n\n 🔴 بر اساس اعلام هیات دولت، در راستای پاسداشت ارزش ‌های خانواده و آیین ‌های کهن ایرانی و فراهم کردن فرصت بیشتر برای حضور خانواده ‌ها در کنار یکدیگر در شب ",
-   "url": "https://t.me/irmadares/4079",
-   "source": "کانال irmadares",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-16T08:50:24+00:00"
-  },
-  {
-   "title": "ادارات و مدارس در  ۱ دی تعطیل است؟",
-   "text": "ادارات و مدارس در  ۱ دی تعطیل است؟\n\nفعالیت ادارات و مدارس در روز ۱ دی با دو ساعت تاخیر، آغاز خواهد شد.",
-   "url": "https://fararu.com/fa/news/1024554/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-16T08:30:15+00:00"
   }
  ],
  "chart": [
@@ -2566,7 +2574,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 13
+   "count": 11
   },
   {
    "date": "2026-12-14",
@@ -2582,7 +2590,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 24
+   "count": 26
   }
  ],
  "top": [
@@ -2604,18 +2612,18 @@
   },
   {
    "name": "کهگیلویه و بویراحمد",
-   "count": 9
+   "count": 10
   },
   {
    "name": "هرمزگان",
    "count": 5
   },
   {
-   "name": "آذربایجان غربی",
+   "name": "زنجان",
    "count": 4
   },
   {
-   "name": "زنجان",
+   "name": "مازندران",
    "count": 4
   }
  ],
