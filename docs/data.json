@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:00:08.526675+03:30",
+ "updated": "2026-12-18T21:11:04.811410+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1136,7 +1136,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.1,
-   "pm25": 0
+   "pm25": 65
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.8,
-   "pm25": 0
+   "pm25": 38
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.8,
-   "pm25": 0
+   "pm25": 39
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.6,
-   "pm25": 0
+   "pm25": 14
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -9.4,
-   "pm25": 0
+   "pm25": 23
   },
   "isfahan": {
    "risk": "low",
@@ -1176,7 +1176,7 @@
    "snow": 0.5,
    "precip": 7.0,
    "tmin": -0.4,
-   "pm25": 0
+   "pm25": 45
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.2,
-   "pm25": 0
+   "pm25": 34
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 11.9,
-   "pm25": 0
+   "pm25": 48
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.7,
    "precip": 0.9,
    "tmin": -2.2,
-   "pm25": 0
+   "pm25": 9
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.1,
-   "pm25": 0
+   "pm25": 51
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 1.2,
    "tmin": 1.3,
-   "pm25": 0
+   "pm25": 18
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.3,
    "precip": 0.5,
    "tmin": -1.2,
-   "pm25": 0
+   "pm25": 2
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 3.0,
    "tmin": 8.4,
-   "pm25": 0
+   "pm25": 56
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -7.4,
-   "pm25": 0
+   "pm25": 18
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.0,
-   "pm25": 0
+   "pm25": 6
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 2.3,
    "tmin": 7.1,
-   "pm25": 0
+   "pm25": 35
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.5,
-   "pm25": 0
+   "pm25": 38
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.4,
-   "pm25": 0
+   "pm25": 27
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 2.3,
    "tmin": 1.7,
-   "pm25": 0
+   "pm25": 16
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.6,
-   "pm25": 0
+   "pm25": 12
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.1,
    "tmin": 0.6,
-   "pm25": 0
+   "pm25": 9
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.1,
    "precip": 0.2,
    "tmin": -0.7,
-   "pm25": 0
+   "pm25": 19
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 1.1,
    "precip": 1.9,
    "tmin": -1.9,
-   "pm25": 0
+   "pm25": 19
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 1.5,
    "tmin": 4.6,
-   "pm25": 0
+   "pm25": 5
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 1.7,
    "tmin": 2.2,
-   "pm25": 0
+   "pm25": 17
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 2.0,
    "tmin": 1.3,
-   "pm25": 0
+   "pm25": 21
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 2.5,
    "tmin": 3.7,
-   "pm25": 0
+   "pm25": 8
   },
   "markazi": {
    "risk": "high",
@@ -1352,7 +1352,7 @@
    "snow": 5.5,
    "precip": 7.9,
    "tmin": -4.0,
-   "pm25": 0
+   "pm25": 6
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.2,
    "tmin": 17.2,
-   "pm25": 0
+   "pm25": 36
   },
   "hamedan": {
    "risk": "medium",
@@ -1368,7 +1368,7 @@
    "snow": 2.9,
    "precip": 4.2,
    "tmin": -7.1,
-   "pm25": 0
+   "pm25": 14
   },
   "yazd": {
    "risk": "medium",
@@ -1376,10 +1376,46 @@
    "snow": 3.1,
    "precip": 9.9,
    "tmin": 0.8,
-   "pm25": 0
+   "pm25": 10
   }
  },
  "news": [
+  {
+   "title": "🔴 ورود سامانه بارشی جدید و کاهش شدید دما در کشور ؛ احتمال تداوم تعطیلی مدارس \n\n 🔹 رئیس مرکز ملی پیش‌بینی هواشناسی از ورو",
+   "text": "🔴 ورود سامانه بارشی جدید و کاهش شدید دما در کشور ؛ احتمال تداوم تعطیلی مدارس \n\n 🔹 رئیس مرکز ملی پیش‌بینی هواشناسی از ورود سامانه بارشی فعال به کشور خبر داد؛ سامانه‌ای که موجب بارش برف و باران، وزش باد و کاهش محسوس دما در",
+   "url": "https://t.me/Akhbare_madrs/35913",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-18T17:40:43+00:00"
+  },
+  {
+   "title": "🔴 صداوسیما به نقل از سخنگوی آموزش‌و‌پرورش: نحوهٔ برگزاری کلاس‌ها از اول دی، پس از بررسی اوضاع ناترازی انرژی اعلام می‌شود",
+   "text": "🔴 صداوسیما به نقل از سخنگوی آموزش‌و‌پرورش: نحوهٔ برگزاری کلاس‌ها از اول دی، پس از بررسی اوضاع ناترازی انرژی اعلام می‌شود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35912",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-18T17:38:26+00:00"
+  },
   {
    "title": "فعالیت مجازی مدارس گلستان تا پایان هفته آینده تمدید شد",
    "text": "فعالیت مجازی مدارس گلستان تا پایان هفته آینده تمدید شد\n\nمعاون استانداری گلستان از ادامه آموزش مجازی در تمام مقاطع تحصیلی از شنبه ۲۸ آذر خبر داد",
@@ -2449,44 +2485,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-18T02:42:30+00:00"
-  },
-  {
-   "title": "⭕️ فوری عسگری : میتونیم امتحانات رو از ۲۶ دی ماه بصورت حضوری تو یه بازه فشرده ۱۰ روزه برگزار کنیم جمع بشه بره در غیر این",
-   "text": "⭕️ فوری عسگری : میتونیم امتحانات رو از ۲۶ دی ماه بصورت حضوری تو یه بازه فشرده ۱۰ روزه برگزار کنیم جمع بشه بره در غیر این صورت چاره ای جز مجازی کردن نداریم!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | ا",
-   "url": "https://t.me/Akhbare_madrs/35886",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۶ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-18T02:40:25+00:00"
-  },
-  {
-   "title": "🔴 فوری وزارت آموزش و پرورش :\n\n 🔹 دقایقی قبل با دستور دکتر عسگری دبیر کمیته انرژی کشور و تاکید رییس جمهور، موضوع تداوم آم",
-   "text": "🔴 فوری وزارت آموزش و پرورش :\n\n 🔹 دقایقی قبل با دستور دکتر عسگری دبیر کمیته انرژی کشور و تاکید رییس جمهور، موضوع تداوم آموزش غیرحضوری و برگزاری امتحانات به صورت انلاین در دستور کار شورای اموزش و پرورش قرار گرفت تا زیر ساخ",
-   "url": "https://t.me/Akhbare_madrs/35885",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-17T23:08:25+00:00"
   }
  ],
  "chart": [
@@ -2596,7 +2594,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 49
+   "count": 48
   },
   {
    "date": "2026-12-16",
@@ -2608,7 +2606,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 43
+   "count": 45
   }
  ],
  "top": [
