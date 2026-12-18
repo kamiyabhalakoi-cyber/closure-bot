@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:15:17.032470+03:30",
+ "updated": "2026-12-19T03:25:59.876408+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.9,
+   "tmin": -3.8,
    "pm25": 25
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.7,
+   "tmin": -3.6,
    "pm25": 66
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.2,
+   "tmin": 2.3,
    "pm25": 26
   },
   "bushehr": {
@@ -1211,18 +1211,18 @@
    "pm25": 62
   },
   "khorasan_south": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 2.0,
-   "precip": 8.5,
+   "risk": "low",
+   "reason": "",
+   "snow": 1.5,
+   "precip": 7.8,
    "tmin": -1.0,
    "pm25": 12
   },
   "khorasan_north": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
-   "precip": 0.2,
+   "snow": 0.2,
+   "precip": 0.3,
    "tmin": -0.9,
    "pm25": 2
   },
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.7,
+   "tmin": 6.8,
    "pm25": 46
   },
   "zanjan": {
@@ -1293,8 +1293,8 @@
   "kerman": {
    "risk": "low",
    "reason": "",
-   "snow": 0.5,
-   "precip": 1.3,
+   "snow": 0.4,
+   "precip": 1.1,
    "tmin": -1.9,
    "pm25": 14
   },
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.6,
+   "tmin": 2.7,
    "pm25": 13
   },
   "gilan": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.9,
+   "tmin": 1.0,
    "pm25": 13
   },
   "markazi": {
@@ -1367,13 +1367,13 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.6,
+   "tmin": -7.5,
    "pm25": 21
   },
   "yazd": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
+   "snow": 0.0,
    "precip": 0.4,
    "tmin": 0.2,
    "pm25": 19
