@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:18:56.234154+03:30",
+ "updated": "2026-12-18T19:29:58.148654+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1381,6 +1381,50 @@
  },
  "news": [
   {
+   "title": "⭕️ روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
+   "text": "⭕️ روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/35907",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-18T15:51:57+00:00"
+  },
+  {
+   "title": "🔴 #فوری : روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری : روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59126",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-18T15:49:45+00:00"
+  },
+  {
    "title": "🔴 فوری: روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد.",
    "text": "🔴 فوری: روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد.",
    "url": "https://t.me/moallemannews/59126",
@@ -2436,46 +2480,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-17T18:31:15+00:00"
-  },
-  {
-   "title": "🔴 در صورت تمدید آموزش مجازی، امکان برگزاری غیرحضوری امتحانات نوبت اول در تمامی مقاطع فراهم است!\n\n 🔹 طبق بخشنامه امتحانات",
-   "text": "🔴 در صورت تمدید آموزش مجازی، امکان برگزاری غیرحضوری امتحانات نوبت اول در تمامی مقاطع فراهم است!\n\n 🔹 طبق بخشنامه امتحانات نهایی دی‌ماه بزرگسالان پایه دوازدهم، در صورت تداوم آموزش مجازی، مدارس مجاز به برگزاری غیرحضوری امتح",
-   "url": "https://t.me/Akhbare_madrs/35873",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-17T16:55:11+00:00"
-  },
-  {
-   "title": "🔴 آموزش‌وپرورش لرستان: امتحانات نوبت اول دانش‌آموزان پایه‌های هفتم تا دوازدهم در بازه زمانی هفتم تا سی‌ام دی‌ماه برگزار ",
-   "text": "🔴 آموزش‌وپرورش لرستان: امتحانات نوبت اول دانش‌آموزان پایه‌های هفتم تا دوازدهم در بازه زمانی هفتم تا سی‌ام دی‌ماه برگزار خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35872",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-17T16:49:10+00:00"
   }
  ],
  "chart": [
@@ -2585,7 +2589,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 52
+   "count": 50
   },
   {
    "date": "2026-12-16",
@@ -2597,7 +2601,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 40
+   "count": 42
   }
  ],
  "top": [
@@ -2618,12 +2622,12 @@
    "count": 13
   },
   {
-   "name": "کهگیلویه و بویراحمد",
-   "count": 6
+   "name": "زنجان",
+   "count": 7
   },
   {
-   "name": "زنجان",
-   "count": 5
+   "name": "کهگیلویه و بویراحمد",
+   "count": 6
   },
   {
    "name": "گلستان",
