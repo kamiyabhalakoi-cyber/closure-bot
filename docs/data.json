@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:47:47.618045+03:30",
+ "updated": "2026-12-19T16:58:40.461046+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -347,9 +347,9 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "closed",
     "edari": "closed"
    },
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری بوشهر | بردستانی سرپرست آموزش و پرورش استان بوشهر : سلامت دانش‌ آموزان همواره در اولویت تصمیم‌گیری‌ها قرار دارد ",
+   "text": "🔴 #فوری بوشهر | بردستانی سرپرست آموزش و پرورش استان بوشهر : سلامت دانش‌ آموزان همواره در اولویت تصمیم‌گیری‌ها قرار دارد و در صورت اعلام ضرورت تغییر شیوه آموزش و امتحانات از سوی مراجع قانونی و ستادهای ذی‌ربط، زیرساخت‌های ",
+   "url": "https://t.me/Akhbare_madrs/35935",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-19T13:21:39+00:00"
+  },
   {
    "title": "هشدار؛ کلاس مجازی، امن نیست!",
    "text": "هشدار؛ کلاس مجازی، امن نیست!\n\nفرزندتان در حین درس کجا می‌چرخد؛ مسئله فقط محتوای نامناسب نیست؛ همین چرخش‌ها، دریچه‌ای است به دنیایی که بچه‌ها هنوز ابزار درک آن را ندارند.",
@@ -2442,26 +2464,6 @@
     "qazvin"
    ],
    "ts": "2026-12-18T12:01:39+00:00"
-  },
-  {
-   "title": "🔴 # فوری | سخنگوی دولت: فردا تعطیل نیست و ادارات و مراکز دولتی فعال هستند \n\n 🔗 @MoallemanNews",
-   "text": "🔴 # فوری | سخنگوی دولت: فردا تعطیل نیست و ادارات و مراکز دولتی فعال هستند \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59116",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-18T12:00:10+00:00"
   }
  ],
  "chart": [
@@ -2567,7 +2569,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 25
+   "count": 24
   },
   {
    "date": "2026-12-16",
@@ -2583,7 +2585,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 27
+   "count": 28
   }
  ],
  "top": [
@@ -2612,12 +2614,12 @@
    "count": 6
   },
   {
-   "name": "گلستان",
+   "name": "بوشهر",
    "count": 5
   },
   {
-   "name": "بوشهر",
-   "count": 4
+   "name": "گلستان",
+   "count": 5
   }
  ],
  "stats": {
