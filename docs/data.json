@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:37:02.331042+03:30",
+ "updated": "2026-12-19T09:48:19.694251+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.5,
+   "tmin": -1.8,
    "pm25": 60
   },
   "east_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.2,
+   "tmin": -3.3,
    "pm25": 18
   },
   "ardabil": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -3.2,
    "pm25": 66
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.0,
+   "tmin": 1.9,
    "pm25": 26
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.9,
+   "tmin": 10.0,
    "pm25": 23
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.9,
+   "tmin": -6.2,
    "pm25": 17
   },
   "khorasan_razavi": {
@@ -1207,14 +1207,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -1.2,
    "pm25": 62
   },
   "khorasan_south": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 2.4,
-   "precip": 8.3,
+   "risk": "low",
+   "reason": "",
+   "snow": 1.5,
+   "precip": 5.4,
    "tmin": -0.8,
    "pm25": 12
   },
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.7,
+   "tmin": -7.0,
    "pm25": 15
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.8,
+   "tmin": -1.0,
    "pm25": 16
   },
   "sistan": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.7,
+   "tmin": 0.9,
    "pm25": 36
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.0,
+   "tmin": -3.1,
    "pm25": 54
   },
   "qom": {
@@ -1293,8 +1293,8 @@
   "kerman": {
    "risk": "low",
    "reason": "",
-   "snow": 0.6,
-   "precip": 1.2,
+   "snow": 0.8,
+   "precip": 2.0,
    "tmin": -1.6,
    "pm25": 14
   },
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.1,
+   "tmin": -2.2,
    "pm25": 14
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.9,
+   "tmin": -2.5,
    "pm25": 17
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.8,
+   "tmin": 3.4,
    "pm25": 13
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.4,
+   "tmin": 0.1,
    "pm25": 24
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.0,
+   "tmin": 0.1,
    "pm25": 15
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.5,
+   "tmin": 1.4,
    "pm25": 13
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.9,
+   "tmin": -4.7,
    "pm25": 22
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 12.8,
+   "tmin": 13.2,
    "pm25": 28
   },
   "hamedan": {
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "جریمه ۴ میلیارد و ۲۵۰ میلیون ریالی برای نانوایی‌های متخلف در بندرانزلی",
+   "text": "جریمه ۴ میلیارد و ۲۵۰ میلیون ریالی برای نانوایی‌های متخلف در بندرانزلی\n\nرئیس اداره صنعت، معدن و تجارت شهرستان بندرانزلی از شناسایی تخلفات نانوایی‌ها در جریان ۲۱۰ مورد بازرسی از ابتدای امسال خبر داد و گفت: در این مدت، واح",
+   "url": "https://www.isna.ir/news/1405092818999/%D8%AC%D8%B1%DB%8C%D9%85%D9%87-%DB%B4-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D9%88-%DB%B2%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%B1%DB%8C%D8%A7%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%A7%D9%86%D9%88%D8%A7%DB%8C%DB%8C-%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-19T06:17:22+00:00"
+  },
   {
    "title": "🔴 جلسه کمیته مصرف انرژی همچنان برگزار نشده و تصمیم نهایی آموزش و پرورش جهت نحوه فعالیت مدارس از ۱ دی مشخص نیست.\n\n اولین ",
    "text": "🔴 جلسه کمیته مصرف انرژی همچنان برگزار نشده و تصمیم نهایی آموزش و پرورش جهت نحوه فعالیت مدارس از ۱ دی مشخص نیست.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2470,24 +2492,6 @@
     "tehran"
    ],
    "ts": "2026-12-18T07:10:36+00:00"
-  },
-  {
-   "title": "🔴 #فووری |  ادامه آموزش مجازی دانشجویان علوم پزشکی تا پایان ترم/ امتحانات قطعا حضوری است \n\n 🔹 معاون آموزشی وزارت بهداشت:",
-   "text": "🔴 #فووری |  ادامه آموزش مجازی دانشجویان علوم پزشکی تا پایان ترم/ امتحانات قطعا حضوری است \n\n 🔹 معاون آموزشی وزارت بهداشت: با توجه به شرایط فعلی و ضرورت صرفه‌جویی در مصرف انرژی، توصیه شده است دانشجویانی که بخش عمده برنامه ",
-   "url": "https://t.me/Akhbare_madrs/35890",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-18T06:23:42+00:00"
   }
  ],
  "chart": [
@@ -2609,13 +2613,13 @@
   },
   {
    "date": "2026-12-19",
-   "count": 1
+   "count": 2
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 26
+   "count": 25
   },
   {
    "name": "فارس",
