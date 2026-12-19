@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:47:04.957787+03:30",
+ "updated": "2026-12-19T14:58:22.569008+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "none",
     "daneshgah": "none",
@@ -295,10 +295,10 @@
    "name": "قم",
    "x": 4,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,54 @@
   }
  },
  "news": [
+  {
+   "title": "ملکی: مدارس علمیه قم با وجود محدودیت‌های انرژی نباید تعطیل شوند",
+   "text": "ملکی: مدارس علمیه قم با وجود محدودیت‌های انرژی نباید تعطیل شوند\n\nقم- قائم مقام حوزه‌های علمیه قم با تأکید بر ضرورت فعالیت مدارس علمیه حتی در شرایط محدودیت انرژی گفت: مدیران مدارس با صرفه‌جویی و تلاش مضاعف درصدد هستند زمی",
+   "url": "https://www.mehrnews.com/news/7047647/%D9%85%D9%84%DA%A9%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B9%D9%84%D9%85%DB%8C%D9%87-%D9%82%D9%85-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قم"
+   ],
+   "province_keys": [
+    "qom"
+   ],
+   "ts": "2026-12-19T11:21:31+00:00"
+  },
+  {
+   "title": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس کردستان \n\nاداره سنجش ،ارزشیابی و تضمین کیفیت استان:\n 🔹 با توجه به تأکیدات صورت ",
+   "text": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس کردستان \n\nاداره سنجش ،ارزشیابی و تضمین کیفیت استان:\n 🔹 با توجه به تأکیدات صورت گرفته مقرر گردید آزمون ها به صورت حضوری برگزار گردد.\n 🔹 بازه زمانی برگزاری آزمون های دوره اول متوسطه",
+   "url": "https://t.me/Akhbare_madrs/35932",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "کردستان",
+    "لرستان"
+   ],
+   "province_keys": [
+    "kurdistan",
+    "lorestan"
+   ],
+   "ts": "2026-12-19T11:20:47+00:00"
+  },
   {
    "title": "🔴 ‌‌افزایش دما و آلودگی هوا در راه تهران \n\n 🔹 اداره کل هواشناسی استان تهران از افزایش دما و آلودگی از فردا (۲۹ آذر) خبر ",
    "text": "🔴 ‌‌افزایش دما و آلودگی هوا در راه تهران \n\n 🔹 اداره کل هواشناسی استان تهران از افزایش دما و آلودگی از فردا (۲۹ آذر) خبر داد.\n\n 🔹 از عصر فردا (۲۹ آذر) با توجه به پایداری جو و عدم وزش باد قابل ملاحظه، به‌تدریج افزایش غلظت ",
@@ -2430,60 +2478,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-18T10:42:07+00:00"
-  },
-  {
-   "title": "از تعطیلی پژوهش در نمایشنامه‌نویسی تا تبارشناسی درام دهه‌های ۲۰ و ۳۰",
-   "text": "از تعطیلی پژوهش در نمایشنامه‌نویسی تا تبارشناسی درام دهه‌های ۲۰ و ۳۰\n\nتهران- ایرنا- روز نخست دومین همایش «نمایشنامه‌پژوهی» پس از وقفه‌ای پنج‌ساله، با تمرکز بر «مطالعات تئاتر ایران در دهه‌های ۱۳۲۰ و ۱۳۳۰»، با حضور مدیران ",
-   "url": "https://www.irna.ir/news/86353154/%D8%A7%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%AA%D8%A7-%D8%AA%D8%A8%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1%D8%A7%D9%85-%D8%AF%D9%87%D9%87-%D9%87%D8%A7%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-18T10:00:50+00:00"
-  },
-  {
-   "title": "جزئیات برگزاری امتحانات دی‌ماه مدارس در خراسان رضوی اعلام شد",
-   "text": "جزئیات برگزاری امتحانات دی‌ماه مدارس در خراسان رضوی اعلام شد\n\nمشهد-مدیرکل آموزش و پرورش خراسان رضوی گفت: تدبیر شده تا آزمون‌ها در دوره‌های متوسطه اول و دوم در بازه زمانی۷ تا ۳۰دی‌ماه به‌صورت حضوری برگزار شود، اما در مقطع",
-   "url": "https://www.mehrnews.com/news/7046452/%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "۳۰ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-18T10:00:45+00:00"
   }
  ],
  "chart": [
@@ -2589,7 +2583,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 33
+   "count": 31
   },
   {
    "date": "2026-12-16",
@@ -2605,7 +2599,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 19
+   "count": 21
   }
  ],
  "top": [
@@ -2615,7 +2609,7 @@
   },
   {
    "name": "فارس",
-   "count": 14
+   "count": 13
   },
   {
    "name": "خراسان رضوی",
@@ -2623,7 +2617,7 @@
   },
   {
    "name": "لرستان",
-   "count": 8
+   "count": 9
   },
   {
    "name": "زنجان",
@@ -2643,7 +2637,7 @@
   }
  ],
  "stats": {
-  "closed": 27,
+  "closed": 28,
   "warning": 0,
   "total_news": 200
  }
