@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:45:55.905359+03:30",
+ "updated": "2026-12-20T09:57:15.215021+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -210,11 +210,11 @@
    "name": "خوزستان",
    "x": 2,
    "y": 4,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
     "madrasa": "none",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,58 @@
   }
  },
  "news": [
+  {
+   "title": "مرکز غیرمجاز جراحی و زیبایی در آبادان تعطیل شد",
+   "text": "مرکز غیرمجاز جراحی و زیبایی در آبادان تعطیل شد\n\nآبادان - معاون درمان دانشگاه علوم پزشکی آبادان گفت: یک مرکز غیرمجاز ارائه‌دهنده خدمات جراحی و زیبایی پس از دریافت گزارش مردمی و احراز تخلف، شناسایی و پلمب شد.",
+   "url": "https://www.mehrnews.com/news/7048354/%D9%85%D8%B1%DA%A9%D8%B2-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%AC%D8%B1%D8%A7%D8%AD%DB%8C-%D9%88-%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "آبادان"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-20T06:19:26+00:00"
+  },
+  {
+   "title": "طرح جامعه سالم و پویا در مدارس استان اجرا می‌شود/ استان یزد در تداوم آموزش مجازی تابع تصمیمات کشوری است",
+   "text": "طرح جامعه سالم و پویا در مدارس استان اجرا می‌شود/ استان یزد در تداوم آموزش مجازی تابع تصمیمات کشوری است\n\nبابایی از رتبه اول دانش آموزان استان در کنکور سراسری برای سی و سومین سال متوالی خبر داد و گفت: برنامه‌های تحولی دور",
+   "url": "https://www.yjc.ir/fa/news/9160530/طرح-جامعه-سالم-و-پویا-در-مدارس-استان-اجرا-می‌شود-استان-یزد-در-تداوم-آموزش-مجازی-تابع-تصمیمات-کشوری-است",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "یزد"
+   ],
+   "province_keys": [
+    "lorestan",
+    "yazd"
+   ],
+   "ts": "2026-12-20T06:17:01+00:00"
+  },
   {
    "title": "🔴 ثبت نام آزمون کارشناسی ارشد ۱۴۰۶ از فردا آغاز می‌شود\n\n 🔹 ثبت‌نام در آزمون کارشناسی ارشد ۱۴۰۶ برای تمامی رشته‌های پزشکی",
    "text": "🔴 ثبت نام آزمون کارشناسی ارشد ۱۴۰۶ از فردا آغاز می‌شود\n\n 🔹 ثبت‌نام در آزمون کارشناسی ارشد ۱۴۰۶ برای تمامی رشته‌های پزشکی و غیرپزشکی وزارت بهداشت، علوم و دانشگاه آزاد اسلامی از فردا دوشنبه ۳۰ آذر آغاز می‌شود.\n\n اولین چنلی",
@@ -2393,50 +2445,6 @@
     "zanjan"
    ],
    "ts": "2026-12-18T15:51:57+00:00"
-  },
-  {
-   "title": "🔴 #فوری : روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n 🔗 @MoallemanNews",
-   "text": "🔴 #فوری : روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد. \n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59126",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "زنجان"
-   ],
-   "province_keys": [
-    "zanjan"
-   ],
-   "ts": "2026-12-18T15:49:45+00:00"
-  },
-  {
-   "title": "🔴 فوری: روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد.",
-   "text": "🔴 فوری: روند آموزش مجازی در مدارس استان زنجان تا پایان آذرماه تمدید شد.",
-   "url": "https://t.me/moallemannews/59126",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "زنجان"
-   ],
-   "province_keys": [
-    "zanjan"
-   ],
-   "ts": "2026-12-18T15:47:26+00:00"
   }
  ],
  "chart": [
@@ -2538,7 +2546,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 12
+   "count": 10
   },
   {
    "date": "2026-12-16",
@@ -2558,21 +2566,21 @@
   },
   {
    "date": "2026-12-20",
-   "count": 4
+   "count": 6
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 19
-  },
-  {
-   "name": "خراسان رضوی",
-   "count": 9
+   "count": 18
   },
   {
    "name": "لرستان",
-   "count": 9
+   "count": 10
+  },
+  {
+   "name": "خراسان رضوی",
+   "count": 8
   },
   {
    "name": "زنجان",
@@ -2596,7 +2604,7 @@
   }
  ],
  "stats": {
-  "closed": 27,
+  "closed": 28,
   "warning": 0,
   "total_news": 200
  }
