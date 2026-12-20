@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:26:23.330964+03:30",
+ "updated": "2026-12-20T15:37:16.560495+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.9,
+   "tmin": -3.0,
    "pm25": 25
   },
   "ardabil": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.6,
+   "tmin": 1.8,
    "pm25": 37
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 10.1,
+   "tmin": 9.7,
    "pm25": 27
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "سرمای شدید / یخبندان",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -13.3,
+   "tmin": -13.7,
    "pm25": 35
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.6,
+   "tmin": -2.7,
    "pm25": 72
   },
   "khorasan_south": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.3,
+   "tmin": 6.4,
    "pm25": 47
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.1,
+   "tmin": -5.3,
    "pm25": 37
   },
   "semnan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.6,
+   "tmin": -0.8,
    "pm25": 15
   },
   "fars": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.9,
+   "tmin": -2.8,
    "pm25": 29
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.6,
+   "tmin": 4.5,
    "pm25": 17
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.7,
+   "tmin": 1.5,
    "pm25": 36
   },
   "lorestan": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -0.8,
    "pm25": 16
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.3,
+   "tmin": -6.9,
    "pm25": 41
   },
   "hormozgan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.9,
+   "tmin": -7.8,
    "pm25": 36
   },
   "yazd": {
@@ -1375,7 +1375,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
+   "tmin": -1.4,
    "pm25": 32
   }
  },
