@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:00:48.638236+03:30",
+ "updated": "2026-12-20T20:12:13.046677+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -41,9 +41,9 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -150,8 +150,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "سرمای شدید / یخبندان"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,255 +1131,156 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.7,
-   "pm25": 144
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.9,
-   "pm25": 97
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.0,
-   "pm25": 45
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.0,
-   "pm25": 25
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 30
+   "reason": ""
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.1,
-   "pm25": 123
+   "risk": "low",
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.8,
-   "pm25": 37
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 9.7,
-   "pm25": 27
+   "reason": ""
   },
   "chaharmahal": {
-   "risk": "medium",
-   "reason": "سرمای شدید / یخبندان",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -13.7,
-   "pm25": 35
+   "risk": "low",
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 72
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.9,
-   "pm25": 38
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.8,
-   "pm25": 4
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.4,
-   "pm25": 47
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.3,
-   "pm25": 37
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 23
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 15
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.3,
-   "pm25": 64
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.3,
-   "pm25": 67
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.0,
-   "pm25": 42
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.1,
-   "pm25": 18
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.9,
-   "pm25": 40
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.4,
-   "pm25": 26
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.8,
-   "pm25": 29
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.5,
-   "pm25": 17
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.5,
-   "pm25": 36
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.6,
-   "pm25": 40
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 16
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.9,
-   "pm25": 41
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 11.8,
-   "pm25": 21
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -7.8,
-   "pm25": 36
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.4,
-   "pm25": 32
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "⭕️ مدارس آذربایجان شرقی آماده فعالیت حضوری از روز شنبه! \n\nمعاون عمرانی استاندار آذربایجان شرقی:\n 🔹 از ساعات پایانی جمعه ",
+   "text": "⭕️ مدارس آذربایجان شرقی آماده فعالیت حضوری از روز شنبه! \n\nمعاون عمرانی استاندار آذربایجان شرقی:\n 🔹 از ساعات پایانی جمعه به‌تدریج برای راه‌اندازی موتورخانه‌ها و تجهیزات گرمایشی اقدام شود تا دانش‌آموزان از روز شنبه بتوانند",
+   "url": "https://t.me/Akhbare_madrs/35983",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "جمعه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-20T16:32:22+00:00"
+  },
   {
    "title": "🔴 کاکائو عملکرد مغز را سی سال جوانتر میکند! \n\n 🔹 پژوهشی در دانشگاه کلمبیا نشان داد که فلوانول‌های کاکائو ممکن است به تقو",
    "text": "🔴 کاکائو عملکرد مغز را سی سال جوانتر میکند! \n\n 🔹 پژوهشی در دانشگاه کلمبیا نشان داد که فلوانول‌های کاکائو ممکن است به تقویت عملکرد هیپوکامپ و بهبود حافظه افراد ۵۰ تا ۶۹ ساله کمک کنند!\n\n اولین چنلی که خبر تعطیلی رو میذاره ",
@@ -2526,24 +2427,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-19T16:52:06+00:00"
-  },
-  {
-   "title": "🔴 کارزار حضوری شدن مدارس و امتحانات \n\n 🔹 بعضی از والدین که از خونه موندن بچه‌هاشون خسته شدن و میخوان هرچه سریع بچه ها بر",
-   "text": "🔴 کارزار حضوری شدن مدارس و امتحانات \n\n 🔹 بعضی از والدین که از خونه موندن بچه‌هاشون خسته شدن و میخوان هرچه سریع بچه ها برن مدرسه کارزار حضوری شدن مدارس رو راه انداختن!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbar",
-   "url": "https://t.me/Akhbare_madrs/35943",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-19T16:40:28+00:00"
   }
  ],
  "chart": [
@@ -2649,7 +2532,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 10
+   "count": 9
   },
   {
    "date": "2026-12-17",
@@ -2665,7 +2548,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 38
+   "count": 39
   }
  ],
  "top": [
@@ -2694,12 +2577,12 @@
    "count": 5
   },
   {
-   "name": "زنجان",
+   "name": "همدان",
    "count": 5
   },
   {
-   "name": "همدان",
-   "count": 5
+   "name": "بوشهر",
+   "count": 4
   }
  ],
  "stats": {
