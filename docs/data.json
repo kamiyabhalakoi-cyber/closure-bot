@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:10:09.947816+03:30",
+ "updated": "2026-12-20T14:20:56.543291+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "high",
-    "reason": "آلودگی شدید هوا"
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -261,10 +261,10 @@
    "name": "سیستان و بلوچستان",
    "x": 7,
    "y": 3,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "high",
-   "reason": "آلودگی شدید هوا",
+   "risk": "medium",
+   "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.7,
-   "pm25": 155
+   "pm25": 144
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.9,
-   "pm25": 96
+   "pm25": 97
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.0,
-   "pm25": 46
+   "pm25": 45
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.9,
-   "pm25": 26
+   "pm25": 25
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.7,
-   "pm25": 32
+   "pm25": 30
   },
   "isfahan": {
    "risk": "medium",
@@ -1176,7 +1176,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.1,
-   "pm25": 111
+   "pm25": 123
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.6,
-   "pm25": 35
+   "pm25": 37
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 10.1,
-   "pm25": 25
+   "pm25": 27
   },
   "chaharmahal": {
    "risk": "medium",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -13.3,
-   "pm25": 30
+   "pm25": 35
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.6,
-   "pm25": 73
+   "pm25": 72
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.9,
-   "pm25": 37
+   "pm25": 38
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.8,
-   "pm25": 6
+   "pm25": 4
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.3,
-   "pm25": 43
+   "pm25": 47
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.1,
-   "pm25": 38
+   "pm25": 37
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.4,
-   "pm25": 24
+   "pm25": 23
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.6,
-   "pm25": 18
+   "pm25": 15
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.3,
-   "pm25": 63
+   "pm25": 64
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.3,
-   "pm25": 69
+   "pm25": 67
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.0,
-   "pm25": 44
+   "pm25": 42
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.1,
-   "pm25": 22
+   "pm25": 18
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.9,
-   "pm25": 41
+   "pm25": 40
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.4,
-   "pm25": 28
+   "pm25": 26
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.7,
-   "pm25": 35
+   "pm25": 36
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.6,
-   "pm25": 34
+   "pm25": 40
   },
   "mazandaran": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -6.3,
-   "pm25": 42
+   "pm25": 41
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 11.8,
-   "pm25": 22
+   "pm25": 21
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -7.9,
-   "pm25": 38
+   "pm25": 36
   },
   "yazd": {
    "risk": "low",
@@ -1380,6 +1380,68 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس سیستان و بلوچستان اعلام شد! \n\n 🔹 بر اساس بخشنامه آموزش‌وپرورش استان، امتحانات ن",
+   "text": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس سیستان و بلوچستان اعلام شد! \n\n 🔹 بر اساس بخشنامه آموزش‌وپرورش استان، امتحانات نوبت اول سال تحصیلی ۱۴۰۵–۱۴۰۶ طبق برنامه زیر برگزار خواهد شد:\n 🔹 مقطع ابتدایی: ۱۲ تا ۲۷ دی‌ماه\n 🔹 متو",
+   "url": "https://t.me/Akhbare_madrs/35964",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "۲۷ دی",
+    "۳۰ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-20T10:46:09+00:00"
+  },
+  {
+   "title": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس سیستان و بلوچستان اعلام شد! \n\n ◀️ بر اساس بخشنامه آموزش‌وپرورش استان، امتحانات ",
+   "text": "🔴 جزئیات برگزاری امتحانات نوبت اول مدارس سیستان و بلوچستان اعلام شد! \n\n ◀️ بر اساس بخشنامه آموزش‌وپرورش استان، امتحانات نوبت اول سال تحصیلی ۱۴۰۵–۱۴۰۶ طبق برنامه زیر برگزار خواهد شد:\n ◀️ مقطع ابتدایی: ۱۲ تا ۲۷ دی‌ماه\n ◀️ ",
+   "url": "https://t.me/moallemannews/59181",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "۲۷ دی",
+    "۳۰ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-20T10:40:45+00:00"
+  },
   {
    "title": "🔴 تو یکی از دانشگاه‌های کشور تصمیم گرفتن یه روز رو بدون کیف و با هر وسیله‌ای که میتونن بیان سرکلاس؛\nکه همچین حماسه‌ای خل",
    "text": "🔴 تو یکی از دانشگاه‌های کشور تصمیم گرفتن یه روز رو بدون کیف و با هر وسیله‌ای که میتونن بیان سرکلاس؛\nکه همچین حماسه‌ای خلق شد.\n\n+فقط اونی که با سماور اومده\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخ",
@@ -2445,42 +2507,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-19T08:03:46+00:00"
-  },
-  {
-   "title": "🔴 سخنگوی وزارت کشور: صرفه‌جویی تا اسفند ضروری است، درمورد تعطیلی مدارس و مراکز آموزشی جلسه خواهیم داشت. \n\n اولین چنلی که",
-   "text": "🔴 سخنگوی وزارت کشور: صرفه‌جویی تا اسفند ضروری است، درمورد تعطیلی مدارس و مراکز آموزشی جلسه خواهیم داشت. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/35923",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-19T08:01:54+00:00"
-  },
-  {
-   "title": "🔴 احتمال مجازی شدن امتحانات دانشگاه‌ها وجود دارد! \n\n 🔹 سخنگوی وزارت کشور اعلام کرد امتحانات دانشگاه‌ها فعلاً به‌صورت حضو",
-   "text": "🔴 احتمال مجازی شدن امتحانات دانشگاه‌ها وجود دارد! \n\n 🔹 سخنگوی وزارت کشور اعلام کرد امتحانات دانشگاه‌ها فعلاً به‌صورت حضوری برگزار می‌شود، اما احتمال تغییر شیوه برگزاری به مجازی وجود دارد.\n\n اولین چنلی که خبر تعطیلی رو می",
-   "url": "https://t.me/Akhbare_madrs/35922",
-   "source": "کانال Akhbare_madrs",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-19T07:37:11+00:00"
   }
  ],
  "chart": [
@@ -2586,7 +2612,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 35
+   "count": 33
   },
   {
    "date": "2026-12-17",
@@ -2602,7 +2628,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 14
+   "count": 16
   }
  ],
  "top": [
@@ -2612,7 +2638,7 @@
   },
   {
    "name": "لرستان",
-   "count": 14
+   "count": 13
   },
   {
    "name": "خراسان رضوی",
@@ -2640,7 +2666,7 @@
   }
  ],
  "stats": {
-  "closed": 28,
+  "closed": 29,
   "warning": 0,
   "total_news": 200
  }
