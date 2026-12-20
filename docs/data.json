@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:19:21.015770+03:30",
+ "updated": "2026-12-20T03:30:07.135424+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.9,
+   "tmin": -2.0,
    "pm25": 73
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.6,
+   "tmin": -3.5,
    "pm25": 37
   },
   "khorasan_north": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.2,
+   "tmin": -4.9,
    "pm25": 38
   },
   "semnan": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.3,
+   "tmin": -0.2,
    "pm25": 63
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -3.0,
    "pm25": 69
   },
   "qom": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.5,
+   "tmin": -4.7,
    "pm25": 41
   },
   "kermanshah": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.6,
+   "tmin": 4.5,
    "pm25": 17
   },
   "gilan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.6,
+   "tmin": 0.7,
    "pm25": 34
   },
   "mazandaran": {
