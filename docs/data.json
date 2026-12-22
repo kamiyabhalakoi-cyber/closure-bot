@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:13:13.115606+03:30",
+ "updated": "2026-12-22T19:24:16.938783+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1135,7 +1135,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
+   "tmin": -0.9,
    "pm25": 129
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -0.8,
    "pm25": 94
   },
   "east_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.0,
+   "tmin": -4.3,
    "pm25": 45
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.8,
+   "tmin": -4.5,
    "pm25": 16
   },
   "isfahan": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 8.7,
+   "tmin": 9.2,
    "pm25": 35
   },
   "chaharmahal": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.3,
+   "tmin": -3.8,
    "pm25": 74
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.9,
+   "tmin": -3.1,
    "pm25": 30
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.7,
+   "tmin": -3.9,
    "pm25": 12
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.8,
+   "tmin": 5.7,
    "pm25": 46
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.8,
+   "tmin": -5.7,
    "pm25": 38
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.5,
+   "tmin": -2.3,
    "pm25": 18
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.5,
+   "tmin": -3.6,
    "pm25": 30
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.9,
+   "tmin": -1.0,
    "pm25": 93
   },
   "qazvin": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.8,
+   "tmin": 1.1,
    "pm25": 54
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.9,
+   "tmin": -2.8,
    "pm25": 34
   },
   "kerman": {
@@ -1311,23 +1311,23 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.9,
+   "tmin": -1.0,
    "pm25": 32
   },
   "golestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 5.1,
+   "precip": 0.8,
+   "tmin": 5.2,
    "pm25": 16
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.8,
-   "tmin": 6.4,
+   "precip": 1.2,
+   "tmin": 6.7,
    "pm25": 41
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.2,
+   "tmin": 0.3,
    "pm25": 35
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.9,
+   "tmin": 6.3,
    "pm25": 18
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.9,
+   "tmin": -4.3,
    "pm25": 40
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 7.6,
+   "tmin": 8.0,
    "pm25": 33
   },
   "hamedan": {
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.4,
+   "tmin": -7.2,
    "pm25": 42
   },
   "yazd": {
@@ -1375,11 +1375,29 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.8,
+   "tmin": -4.0,
    "pm25": 31
   }
  },
  "news": [
+  {
+   "title": "🔴 به حدی حضوری یا غیرحضوری بودن مدارس نامشخصه که حتی خود کاظمی هم هنوز جرئت نکرده بیاد قطعی بگه امتحانا حضوریه! \n\n اولین",
+   "text": "🔴 به حدی حضوری یا غیرحضوری بودن مدارس نامشخصه که حتی خود کاظمی هم هنوز جرئت نکرده بیاد قطعی بگه امتحانا حضوریه! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36074",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-22T15:49:31+00:00"
+  },
   {
    "title": "🔴 پس این جلسه ملسه برای تعطیلی مدارس چی‌شد…؟! \n\n 🔗 @MoallemanNews",
    "text": "🔴 پس این جلسه ملسه برای تعطیلی مدارس چی‌شد…؟! \n\n 🔗 @MoallemanNews",
@@ -2439,27 +2457,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-21T07:26:59+00:00"
-  },
-  {
-   "title": "جزئیات فعالیت‌های آموزشی و اداری دانشگاه آزاد در روز اول دی",
-   "text": "جزئیات فعالیت‌های آموزشی و اداری دانشگاه آزاد در روز اول دی\n\nبراساس تصویب هیأت وزیران و به‌ منظور صرفه‌جویی در مصرف انرژی، فعالیت اداری واحدهای دانشگاه آزاد اسلامی و سازمان مرکزی در روز سه‌شنبه، اول دی، تعطیل خواهند بود.",
-   "url": "https://www.mehrnews.com/news/7049586/%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%A7%D9%88%D9%84-%D8%AF%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-21T06:43:27+00:00"
   }
  ],
  "chart": [
@@ -2561,7 +2558,7 @@
   },
   {
    "date": "2026-12-17",
-   "count": 2
+   "count": 1
   },
   {
    "date": "2026-12-18",
@@ -2581,7 +2578,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 16
+   "count": 17
   }
  ],
  "top": [
