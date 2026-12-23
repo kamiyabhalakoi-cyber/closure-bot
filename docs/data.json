@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:16:23.823009+03:30",
+ "updated": "2026-12-23T11:27:27.522912+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -176,10 +176,10 @@
    "name": "خراسان جنوبی",
    "x": 7,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -279,11 +279,11 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "none",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -1132,254 +1132,152 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 90
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.0,
-   "pm25": 60
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.0,
-   "pm25": 56
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.3,
-   "pm25": 34
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.8,
-   "pm25": 23
+   "reason": ""
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.4,
-   "pm25": 120
+   "risk": "low",
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.0,
-   "pm25": 82
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 8.1,
-   "pm25": 38
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -7.6,
-   "pm25": 50
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.2,
-   "pm25": 85
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.1,
-   "pm25": 22
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.9,
-   "pm25": 6
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.0,
-   "pm25": 69
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -7.5,
-   "pm25": 33
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.3,
-   "pm25": 9
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.0,
-   "pm25": 34
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.3,
-   "pm25": 71
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.9,
-   "pm25": 40
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 51
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.5,
-   "pm25": 45
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.4,
-   "pm25": 29
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.9,
-   "pm25": 42
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 36
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.4,
-   "tmin": 4.1,
-   "pm25": 13
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 2.8,
-   "pm25": 22
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.1,
-   "pm25": 45
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.8,
-   "tmin": 2.7,
-   "pm25": 14
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.4,
-   "pm25": 41
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.1,
-   "pm25": 29
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.3,
-   "pm25": 50
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 24
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "فعالیت شبکه پستی قزوین در زمان تعطیلات نیز ادامه دارد",
+   "text": "فعالیت شبکه پستی قزوین در زمان تعطیلات نیز ادامه دارد\n\nقزوین - ایرنا - سرپرست اداره‌کل پست قزوین با اشاره به فعالیت شبانه‌روزی شبکه پستی در استان گفت: ارایه خدمات از سوی مجموعه پست قزوین با حضور ۲۱۰ نفر حتی در روزهای تعط",
+   "url": "https://www.irna.ir/news/86357262/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%B4%D8%A8%DA%A9%D9%87-%D9%BE%D8%B3%D8%AA%DB%8C-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%D9%86%DB%8C%D8%B2-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-23T07:47:41+00:00"
+  },
   {
    "title": "🔴 برگزاری هرگونه آزمون در استان کرمان تا ۷ دی‌ماه ممنوع شد\n \nرئیس اداره سنجش و پایش کیفیت آموزش‌وپرورش استان کرمان:\n 🔹 ب",
    "text": "🔴 برگزاری هرگونه آزمون در استان کرمان تا ۷ دی‌ماه ممنوع شد\n \nرئیس اداره سنجش و پایش کیفیت آموزش‌وپرورش استان کرمان:\n 🔹 برگزاری امتحانات مدارس در روزهای شنبه و یکشنبه لغو شد\n 🔹 بر اساس بخشنامه وزارت آموزش‌وپرورش و به مناس",
@@ -2434,28 +2332,6 @@
     "tehran"
    ],
    "ts": "2026-12-21T07:35:11+00:00"
-  },
-  {
-   "title": "بازار ارز تجاری سه‌شنبه فعال است؛ تسویه معاملات به پنج‌شنبه موکول شد",
-   "text": "بازار ارز تجاری سه‌شنبه فعال است؛ تسویه معاملات به پنج‌شنبه موکول شد\n\nسخنگوی مرکز مبادله از فعالیت عادی بازار ارز تجاری در روز سه‌شنبه اول دی‌ماه خبر داد و اعلام کرد تسویه ریالی معاملات این روز به دلیل تعطیلی رسمی چهارشن",
-   "url": "https://www.mehrnews.com/news/7049629/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D9%81%D8%B9%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%87-%D9%BE%D9%86%D8%AC-%D8%B4%D9%86%D8%A8%D9%87-%D9%85%D9%88%DA%A9%D9%88%D9%84",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-21T07:31:34+00:00"
   }
  ],
  "chart": [
@@ -2557,7 +2433,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 44
+   "count": 43
   },
   {
    "date": "2026-12-19",
@@ -2577,7 +2453,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 2
+   "count": 3
   }
  ],
  "top": [
@@ -2615,7 +2491,7 @@
   }
  ],
  "stats": {
-  "closed": 25,
+  "closed": 24,
   "warning": 2,
   "total_news": 200
  }
