@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:37:47.024046+03:30",
+ "updated": "2026-12-24T01:48:32.823105+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.2,
-   "pm25": 99
+   "pm25": 101
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.2,
-   "pm25": 75
+   "pm25": 72
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.6,
-   "pm25": 52
+   "pm25": 53
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.2,
-   "pm25": 37
+   "pm25": 36
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -6.0,
-   "pm25": 25
+   "pm25": 35
   },
   "isfahan": {
    "risk": "medium",
@@ -1176,7 +1176,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.8,
-   "pm25": 128
+   "pm25": 129
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 5.8,
-   "pm25": 56
+   "pm25": 60
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 9.0,
-   "pm25": 40
+   "pm25": 36
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -8.0,
-   "pm25": 32
+   "pm25": 36
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -6.1,
-   "pm25": 91
+   "pm25": 95
   },
   "khorasan_south": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.6,
-   "pm25": 11
+   "pm25": 13
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 5.1,
-   "pm25": 82
+   "pm25": 87
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.1,
-   "pm25": 38
+   "pm25": 39
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.9,
-   "pm25": 16
+   "pm25": 15
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.4,
-   "pm25": 35
+   "pm25": 37
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.0,
-   "pm25": 60
+   "pm25": 66
   },
   "qazvin": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.4,
-   "pm25": 45
+   "pm25": 47
   },
   "kurdistan": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.5,
-   "pm25": 17
+   "pm25": 19
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.5,
-   "pm25": 24
+   "pm25": 21
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.7,
-   "pm25": 26
+   "pm25": 31
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.8,
-   "pm25": 16
+   "pm25": 17
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.1,
-   "pm25": 25
+   "pm25": 24
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.7,
-   "pm25": 42
+   "pm25": 43
   },
   "mazandaran": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.5,
-   "pm25": 42
+   "pm25": 43
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 7.4,
-   "pm25": 32
+   "pm25": 35
   },
   "hamedan": {
    "risk": "low",
@@ -1376,10 +1376,31 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.4,
-   "pm25": 21
+   "pm25": 30
   }
  },
  "news": [
+  {
+   "title": "شنبه ۵ دی تعطیل است؟ آخرین وضعیت تعطیلی مدارس و ادارات",
+   "text": "شنبه ۵ دی تعطیل است؟ آخرین وضعیت تعطیلی مدارس و ادارات\n\nبا وجود انتشار گمانه‌زنی‌ها درباره تعطیلی شنبه ۵ دی، ادارات کشور طبق روال فعالیت می‌کنند و مدارس نیز با برگزاری حضوری کلاس‌ها پذیرای دانش‌آموزان خواهند بود",
+   "url": "https://fararu.com/fa/news/1026284/%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%A7%D8%B3%D8%AA-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-23T22:18:13+00:00"
+  },
   {
    "title": "🔴 #فوری | اطلاعیه یکی از مدارس؛ برنامه امتحانات آماده شده ولی حضوری یا مجازی بودنش مشخص نشده و منتظر نتیجه جلسه هستیم \n ",
    "text": "🔴 #فوری | اطلاعیه یکی از مدارس؛ برنامه امتحانات آماده شده ولی حضوری یا مجازی بودنش مشخص نشده و منتظر نتیجه جلسه هستیم \n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2452,30 +2473,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-21T14:15:54+00:00"
-  },
-  {
-   "title": "کسر هزینه سرویس مدارس ساوه در تعطیلی‌های بیش از ۱۰ روز",
-   "text": "کسر هزینه سرویس مدارس ساوه در تعطیلی‌های بیش از ۱۰ روز\n\nساوه ـ معاون هماهنگی امور عمرانی فرمانداری ویژه ساوه گفت: بر اساس تصمیم شورای ترافیک شهرستان در صورت تعطیلی متوالی مدارس به مدت بیش از ۱۰ روز، متناسب با مدت تعطیلی ",
-   "url": "https://www.irna.ir/news/86356248/%DA%A9%D8%B3%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%A7%D9%88%D9%87-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B0-%D8%B1%D9%88%D8%B2",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ساوه"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-21T13:53:10+00:00"
   }
  ],
  "chart": [
@@ -2573,7 +2570,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 28
+   "count": 27
   },
   {
    "date": "2026-12-19",
@@ -2593,7 +2590,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 15
+   "count": 16
   },
   {
    "date": "2026-12-24",
