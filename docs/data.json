@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:10:25.986699+03:30",
+ "updated": "2026-12-24T20:21:44.992937+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -108,10 +108,10 @@
    "name": "ایلام",
    "x": 1,
    "y": 3,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -397,11 +397,11 @@
    "name": "گیلان",
    "x": 4,
    "y": 0,
-   "status": "warning",
-   "count": 1,
+   "status": "closed",
+   "count": 2,
    "layers": {
-    "madrasa": "none",
-    "daneshgah": "warning",
+    "madrasa": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -431,10 +431,10 @@
    "name": "مازندران",
    "x": 5,
    "y": 0,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1256,6 +1256,120 @@
   }
  },
  "news": [
+  {
+   "title": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 شنبه تعـــطیل شـــد !!! 🔴 شنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل شده",
+   "text": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 شنبه تعـــطیل شـــد !!! 🔴 شنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل شده رو استانتون کلیک کنید 👇 خراسان رضوی  تهران  اصفهان  بوشهر  آذربایجان شرقی  فارس  خوزستان  ایلام  آذ",
+   "url": "https://t.me/Akhbare_madrs/36186",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان"
+   ],
+   "provinces": [
+    "البرز",
+    "بوشهر",
+    "آذربایجان شرقی",
+    "فارس",
+    "گیلان",
+    "ایلام",
+    "اصفهان",
+    "کرمان",
+    "خراسان رضوی",
+    "خوزستان",
+    "مازندران",
+    "سمنان",
+    "سیستان و بلوچستان",
+    "تهران",
+    "آذربایجان غربی",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "bushehr",
+    "east_azarbaijan",
+    "fars",
+    "gilan",
+    "ilam",
+    "isfahan",
+    "kerman",
+    "khorasan_razavi",
+    "khuzestan",
+    "mazandaran",
+    "semnan",
+    "sistan",
+    "tehran",
+    "west_azarbaijan",
+    "zanjan"
+   ],
+   "ts": "2026-12-24T16:50:50+00:00"
+  },
+  {
+   "title": "🔴 فوری مدارس کرمانشاه از روز شنبه به‌صورت حضوری فعالیت می‌کنند \n\nآموزش‌وپرورش استان کرمانشاه از حضوری بودن فعالیت تمامی ",
+   "text": "🔴 فوری مدارس کرمانشاه از روز شنبه به‌صورت حضوری فعالیت می‌کنند \n\nآموزش‌وپرورش استان کرمانشاه از حضوری بودن فعالیت تمامی مدارس در روز شنبه خبر داد.\n 🔹 بر اساس تصمیم اتخاذشده، مدارس در تمام مقاطع تحصیلی شامل پیش‌دبستانی، ا",
+   "url": "https://t.me/Akhbare_madrs/36184",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem",
+    "middle",
+    "high"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-24T16:49:47+00:00"
+  },
+  {
+   "title": "🔴 #فووووری | مدارس استان البرز از شنبه حضوری می‌شوند\n \n 🔹 شعبانی، مدیرکل آموزش‌وپرورش استان البرز اعلام کرد: با پایان دو",
+   "text": "🔴 #فووووری | مدارس استان البرز از شنبه حضوری می‌شوند\n \n 🔹 شعبانی، مدیرکل آموزش‌وپرورش استان البرز اعلام کرد: با پایان دوره آموزش غیرحضوری، مدارس استان از روز شنبه ۵ دی‌ماه فعالیت خود را به‌صورت حضوری از سر خواهند گرفت!\n\n",
+   "url": "https://t.me/Akhbare_madrs/36182",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "البرز",
+    "لرستان"
+   ],
+   "province_keys": [
+    "alborz",
+    "lorestan"
+   ],
+   "ts": "2026-12-24T16:40:56+00:00"
+  },
   {
    "title": "🔴 🔹 فعالیت مدارس کرمانشاه از شنبه حضوری خواهد بود! \n\n آموزش و پرورش کرمانشاه: \n 🔹 بر اساس تصمیم اتخاذشده، تمامی مدارس اس",
    "text": "🔴 🔹 فعالیت مدارس کرمانشاه از شنبه حضوری خواهد بود! \n\n آموزش و پرورش کرمانشاه: \n 🔹 بر اساس تصمیم اتخاذشده، تمامی مدارس استان کرمانشاه در روز شنبه در تمامی مقاطع تحصیلی (پیش‌دبستانی، ابتدایی، متوسطه اول و دوم) به‌صورت حضور",
@@ -2319,72 +2433,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-23T14:27:46+00:00"
-  },
-  {
-   "title": "🔴 مدارس آذربایجان غربی از پنجم دی‌ماه حضوری می‌شود \n\n 🔹 مدیر کل آموزش و پرورش آذربایجان غربی گفت: از پنجم دی ماه فعالیت ",
-   "text": "🔴 مدارس آذربایجان غربی از پنجم دی‌ماه حضوری می‌شود \n\n 🔹 مدیر کل آموزش و پرورش آذربایجان غربی گفت: از پنجم دی ماه فعالیت مدارس و روند برگزاری آزمون‌ها بصورت حضوری خواهد بود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @",
-   "url": "https://t.me/Akhbare_madrs/36109",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-23T13:56:00+00:00"
-  },
-  {
-   "title": "🔴 ممنوعیت برگزاری آزمون در سیستان‌وبلوچستان در روز ۱۳ دی‌ماه \n\n 🔹 آموزش‌وپرورش سیستان‌وبلوچستان اعلام کرد علاوه بر ایام ",
-   "text": "🔴 ممنوعیت برگزاری آزمون در سیستان‌وبلوچستان در روز ۱۳ دی‌ماه \n\n 🔹 آموزش‌وپرورش سیستان‌وبلوچستان اعلام کرد علاوه بر ایام اعتکاف، با توجه به برگزاری برنامه‌های گرامیداشت سالروز شهادت سردار شهید حاج قاسم سلیمانی، برگزاری هر",
-   "url": "https://t.me/Akhbare_madrs/36107",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-23T13:34:25+00:00"
-  },
-  {
-   "title": "🔴 هر خبر و مصاحبه‌ای از دبیر کمیته انرژی اخیرا منتشر شده فیکه و فعلا هیچ خبری از برگزاری جلسه کمیته انرژی نیومده! \n\n 🔹 ه",
-   "text": "🔴 هر خبر و مصاحبه‌ای از دبیر کمیته انرژی اخیرا منتشر شده فیکه و فعلا هیچ خبری از برگزاری جلسه کمیته انرژی نیومده! \n\n 🔹 همچنان آخرین خبر رسمی، مصاحبه سخنگوی وزارت کشور هست که گفته بود قراره تا پایان هفته جزئیات فعالیت مدا",
-   "url": "https://t.me/Akhbare_madrs/36106",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T13:08:58+00:00"
   }
  ],
  "chart": [
@@ -2486,7 +2534,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 31
+   "count": 29
   },
   {
    "date": "2026-12-20",
@@ -2506,46 +2554,46 @@
   },
   {
    "date": "2026-12-24",
-   "count": 31
+   "count": 33
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 14
+   "count": 15
   },
   {
    "name": "تهران",
-   "count": 12
-  },
-  {
-   "name": "بوشهر",
-   "count": 7
+   "count": 13
   },
   {
    "name": "البرز",
-   "count": 6
+   "count": 8
+  },
+  {
+   "name": "بوشهر",
+   "count": 8
   },
   {
    "name": "کرمان",
-   "count": 6
+   "count": 7
   },
   {
    "name": "کرمانشاه",
-   "count": 6
+   "count": 7
   },
   {
    "name": "آذربایجان غربی",
-   "count": 5
+   "count": 6
   },
   {
    "name": "سمنان",
-   "count": 5
+   "count": 6
   }
  ],
  "stats": {
-  "closed": 24,
-  "warning": 2,
+  "closed": 27,
+  "warning": 1,
   "total_news": 200
  }
 }
