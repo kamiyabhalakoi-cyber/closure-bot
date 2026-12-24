@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:33:45.654005+03:30",
+ "updated": "2026-12-24T22:44:24.580375+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,49 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | کلیه امتحانات دانشگاه فرهنگیان حضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبار",
+   "text": "🔴 #فوری | کلیه امتحانات دانشگاه فرهنگیان حضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36201",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-24T19:09:36+00:00"
+  },
+  {
+   "title": "🔴 # فوری | وضعیت فعالیت مدارس گلستان در هفته آینده تا عصر جمعه مشخص می‌شود \n\n 🔹 تصمیم‌گیری درباره حضوری یا غیرحضوری بودن",
+   "text": "🔴 # فوری | وضعیت فعالیت مدارس گلستان در هفته آینده تا عصر جمعه مشخص می‌شود \n\n 🔹 تصمیم‌گیری درباره حضوری یا غیرحضوری بودن مدارس استان گلستان در هفته آینده، تا عصر فردا (جمعه) اعلام خواهد شد.\n\n اولین چنلی که خبر تعطیلی رو ",
+   "url": "https://t.me/Akhbare_madrs/36200",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "جمعه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گلستان"
+   ],
+   "province_keys": [
+    "golestan"
+   ],
+   "ts": "2026-12-24T19:07:26+00:00"
+  },
   {
    "title": "وضعیت فعالیت مدارس در شنبه ۵ دی‌ماه",
    "text": "وضعیت فعالیت مدارس در شنبه ۵ دی‌ماه\n\nزیرتیتر: سخنگوی وزارت آموزش‌وپرورش اعلام کرد در صورت نامساعد بودن شرایط جوی، تصمیم‌گیری درباره غیرحضوری شدن مدارس به مسئولان مناطق واگذار می‌شود.",
@@ -2524,48 +2567,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-24T07:52:00+00:00"
-  },
-  {
-   "title": "🔴 در حال حاضر و باتوجه به آخرین اطلاعیه‌های رسمی، دانش‌آموزان باید خود را برای حضور در کلاس‌های درس از روز شنبه آماده کن",
-   "text": "🔴 در حال حاضر و باتوجه به آخرین اطلاعیه‌های رسمی، دانش‌آموزان باید خود را برای حضور در کلاس‌های درس از روز شنبه آماده کنند ؛ مگر اینکه باتوجه به شرایط اضطراری موجود، اطلاعیه جدیدی صادر بشه!\n\n اولین چنلی که خبر تعطیلی رو ",
-   "url": "https://t.me/Akhbare_madrs/36134",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T07:39:23+00:00"
-  },
-  {
-   "title": "🔴 خلاصه کل اخبار درمورد نحوه فعالیت مدارس از شنبه ۵ دی ماه : \n\n ◀️ سخنگوی وزارت کشور روز شنبه  ۲۸ آذر اعلام کرد که : در ",
-   "text": "🔴 خلاصه کل اخبار درمورد نحوه فعالیت مدارس از شنبه ۵ دی ماه : \n\n ◀️ سخنگوی وزارت کشور روز شنبه  ۲۸ آذر اعلام کرد که : در شرایط پیش رو این تعطیلی‌ها باید اعمال شود و در صورت لزوم باید امتحانات مجازی و اداره‌ها هم تعطیل شون",
-   "url": "https://t.me/moallemannews/59298",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی",
-    "۲۸ آذر"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T07:35:04+00:00"
   }
  ],
  "chart": [
@@ -2667,7 +2668,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 17
+   "count": 15
   },
   {
    "date": "2026-12-20",
@@ -2687,13 +2688,13 @@
   },
   {
    "date": "2026-12-24",
-   "count": 45
+   "count": 47
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 16
+   "count": 15
   },
   {
    "name": "تهران",
