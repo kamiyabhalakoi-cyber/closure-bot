@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:21:44.992937+03:30",
+ "updated": "2026-12-24T20:33:26.342792+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1131,131 +1131,277 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 105
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.3,
+   "pm25": 72
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.8,
+   "pm25": 55
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 33
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.9,
+   "pm25": 38
   },
   "isfahan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.8,
+   "pm25": 126
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.8,
+   "pm25": 57
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 10.0,
+   "pm25": 37
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -8.0,
+   "pm25": 36
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.9,
+   "pm25": 96
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.5,
+   "pm25": 18
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.0,
+   "pm25": 12
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.5,
+   "pm25": 83
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.5,
+   "pm25": 39
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.1,
+   "pm25": 16
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.8,
+   "pm25": 34
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.3,
+   "pm25": 73
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.3,
+   "pm25": 54
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.3,
+   "pm25": 45
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.9,
+   "pm25": 29
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.4,
+   "pm25": 21
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.1,
+   "pm25": 22
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.4,
+   "pm25": 33
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 4.0,
+   "pm25": 17
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.9,
+   "pm25": 26
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 42
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.4,
+   "pm25": 16
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.2,
+   "pm25": 46
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 7.5,
+   "pm25": 34
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.3,
+   "pm25": 30
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.0,
+   "pm25": 30
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری امتحانات نوبت اول استان خوزستان در بازه زمانی دو هفته ای برگزار خواهد شد! \n\nاطلاعیه آموزش و پرورش خوزستان درباره",
+   "text": "🔴 #فوری امتحانات نوبت اول استان خوزستان در بازه زمانی دو هفته ای برگزار خواهد شد! \n\nاطلاعیه آموزش و پرورش خوزستان درباره نحوه برگزاری امتحانات داخلی نوبت اول\n\n 🔹 باتوجه به مصوبه ستاد استان خوزستان و ضوابط مربوط به برگزار",
+   "url": "https://t.me/Akhbare_madrs/36187",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-24T16:58:38+00:00"
+  },
   {
    "title": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 شنبه تعـــطیل شـــد !!! 🔴 شنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل شده",
    "text": "اخبار تعطیلی مدارس 👩‍🏫 📚 pinned « 🔴 شنبه تعـــطیل شـــد !!! 🔴 شنبه تعـــطیل شـــد !!! ⭕️ برای دیدن لیست شهرهای تعطیل شده رو استانتون کلیک کنید 👇 خراسان رضوی  تهران  اصفهان  بوشهر  آذربایجان شرقی  فارس  خوزستان  ایلام  آذ",
@@ -2411,28 +2557,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-23T14:34:32+00:00"
-  },
-  {
-   "title": "🔴 تعطیلی مدارس در روز پنجشنبه 3 دی ماه ؛ اطلاع‌رسانی درباره وضعیت شنبه متعاقباً انجام می‌شود \n\n 🔹 براساس اعلام آموزش‌وپر",
-   "text": "🔴 تعطیلی مدارس در روز پنجشنبه 3 دی ماه ؛ اطلاع‌رسانی درباره وضعیت شنبه متعاقباً انجام می‌شود \n\n 🔹 براساس اعلام آموزش‌وپرورش، تمامی مدارس کشور روز پنجشنبه ۳ دی‌ماه تعطیل خواهند بود. همچنین وضعیت فعالیت مدارس از روز شنبه ۵",
-   "url": "https://t.me/moallemannews/59286",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "پنجشنبه",
-    "۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T14:27:46+00:00"
   }
  ],
  "chart": [
@@ -2534,7 +2658,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 29
+   "count": 28
   },
   {
    "date": "2026-12-20",
@@ -2554,7 +2678,7 @@
   },
   {
    "date": "2026-12-24",
-   "count": 33
+   "count": 34
   }
  ],
  "top": [
@@ -2587,7 +2711,7 @@
    "count": 6
   },
   {
-   "name": "سمنان",
+   "name": "خوزستان",
    "count": 6
   }
  ],
