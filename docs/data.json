@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:59:02.664638+03:30",
+ "updated": "2026-12-24T20:10:25.986699+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1131,255 +1131,184 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 105
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.3,
-   "pm25": 72
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.8,
-   "pm25": 55
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 33
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.9,
-   "pm25": 38
+   "reason": ""
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.8,
-   "pm25": 126
+   "risk": "low",
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.8,
-   "pm25": 57
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 10.0,
-   "pm25": 37
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -8.0,
-   "pm25": 36
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.9,
-   "pm25": 96
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.5,
-   "pm25": 18
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.0,
-   "pm25": 12
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.5,
-   "pm25": 83
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.5,
-   "pm25": 39
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.1,
-   "pm25": 16
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.8,
-   "pm25": 34
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.3,
-   "pm25": 73
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.3,
-   "pm25": 54
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.3,
-   "pm25": 45
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.9,
-   "pm25": 29
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.4,
-   "pm25": 21
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.1,
-   "pm25": 22
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.4,
-   "pm25": 33
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.0,
-   "pm25": 17
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.9,
-   "pm25": 26
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.4,
-   "pm25": 42
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.4,
-   "pm25": 16
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.2,
-   "pm25": 46
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 7.5,
-   "pm25": 34
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.3,
-   "pm25": 30
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.0,
-   "pm25": 30
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 🔹 فعالیت مدارس کرمانشاه از شنبه حضوری خواهد بود! \n\n آموزش و پرورش کرمانشاه: \n 🔹 بر اساس تصمیم اتخاذشده، تمامی مدارس اس",
+   "text": "🔴 🔹 فعالیت مدارس کرمانشاه از شنبه حضوری خواهد بود! \n\n آموزش و پرورش کرمانشاه: \n 🔹 بر اساس تصمیم اتخاذشده، تمامی مدارس استان کرمانشاه در روز شنبه در تمامی مقاطع تحصیلی (پیش‌دبستانی، ابتدایی، متوسطه اول و دوم) به‌صورت حضور",
+   "url": "https://t.me/moallemannews/59315",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2026-12-24T16:37:23+00:00"
+  },
+  {
+   "title": "🔴 #فوری سمنان | نحوه فعالیت مدارس استان سمنان از روز شنبه ۵ دی فعلا صادر نشده است. \n\n 🔹 معاون توسعه مدیریت و منابع استان",
+   "text": "🔴 #فوری سمنان | نحوه فعالیت مدارس استان سمنان از روز شنبه ۵ دی فعلا صادر نشده است. \n\n 🔹 معاون توسعه مدیریت و منابع استاندار سمنان از آغاز فعالیت دستگاه‌های اجرایی : نحوه فعاليت‌های آموزشی مدارس و دانشگاه‌ها از روز شنبه ۵",
+   "url": "https://t.me/Akhbare_madrs/36179",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "سمنان"
+   ],
+   "province_keys": [
+    "semnan"
+   ],
+   "ts": "2026-12-24T16:29:37+00:00"
+  },
   {
    "title": "🔴 🔹 البرز | مدارس استان از روز شنبه بصورت حضوری فعالیت خواهند داشت. \n \n 🔹 شعبانی مدیر کل آموزش و پرورش استان البرز گفت: ",
    "text": "🔴 🔹 البرز | مدارس استان از روز شنبه بصورت حضوری فعالیت خواهند داشت. \n \n 🔹 شعبانی مدیر کل آموزش و پرورش استان البرز گفت:  مدارس استان البرز از روز شنبه پنجم دی‌ماه با پایان دوره آموزش غیرحضوری، فعالیت خود را به‌صورت حضوری",
@@ -2456,46 +2385,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-23T13:08:58+00:00"
-  },
-  {
-   "title": "⭕️ تصمیم نهایی درباره مجازی شدن امتحانات دی‌ماه اعلام نشده \n\nجلسات مشترک کمیته انرژی کشور و وزارت آموزش‌وپرورش برای بررس",
-   "text": "⭕️ تصمیم نهایی درباره مجازی شدن امتحانات دی‌ماه اعلام نشده \n\nجلسات مشترک کمیته انرژی کشور و وزارت آموزش‌وپرورش برای بررسی فعالیت مدارس، امتحانات دی‌ماه و مدیریت مصرف انرژی طی روزهای چهارشنبه و پنجشنبه در وزارت کشور برگزا",
-   "url": "https://t.me/Akhbare_madrs/36098",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه",
-    "پنجشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T10:28:32+00:00"
-  },
-  {
-   "title": "تعطیلی‌ها می‌تواند ۱۰ درصد گاز کشور را آزاد کند / صنایع انرژی‌بر را نباید قربانی کرد / بدون گاز، تعطیلی بنگاه‌ها و تعدیل",
-   "text": "تعطیلی‌ها می‌تواند ۱۰ درصد گاز کشور را آزاد کند / صنایع انرژی‌بر را نباید قربانی کرد / بدون گاز، تعطیلی بنگاه‌ها و تعدیل نیرو در راه است / صرفه‌جویی ادارات باید به صنعت برسد\n\nیک متخصص اقتصاد انرژی معتقد است اگر بتوانیم ا",
-   "url": "https://fararu.com/fa/news/1025735/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%DB%B1%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%DA%AF%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A2%D8%B2%D8%A7%D8%AF-%DA%A9%D9%86%D8%AF-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%A8%D8%B1-%D8%B1%D8%A7-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%DA%A9%D8%B1%D8%AF-%D8%A8%D8%AF%D9%88%D9%86-%DA%AF%D8%A7%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A8%D9%86%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D9%88-%D8%AA%D8%B9%D8%AF%DB%8C%D9%84-%D9%86%DB%8C%D8%B1%D9%88-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA-%D8%B5%D8%B1%D9%81%D9%87-%D8%AC%D9%88%DB%8C%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D8%B3%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T10:06:34+00:00"
   }
  ],
  "chart": [
@@ -2597,7 +2486,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 33
+   "count": 31
   },
   {
    "date": "2026-12-20",
@@ -2617,7 +2506,7 @@
   },
   {
    "date": "2026-12-24",
-   "count": 30
+   "count": 31
   }
  ],
  "top": [
@@ -2642,16 +2531,16 @@
    "count": 6
   },
   {
+   "name": "کرمانشاه",
+   "count": 6
+  },
+  {
    "name": "آذربایجان غربی",
    "count": 5
   },
   {
-   "name": "کرمانشاه",
+   "name": "سمنان",
    "count": 5
-  },
-  {
-   "name": "اصفهان",
-   "count": 4
   }
  ],
  "stats": {
