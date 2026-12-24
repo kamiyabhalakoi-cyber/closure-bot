@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:56:19.600449+03:30",
+ "updated": "2026-12-24T21:07:04.891761+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -1131,131 +1131,367 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.4,
+   "pm25": 105
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.2,
+   "pm25": 72
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.0,
+   "pm25": 55
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.5,
+   "pm25": 33
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.1,
+   "pm25": 38
   },
   "isfahan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.8,
+   "pm25": 126
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.9,
+   "pm25": 57
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 9.8,
+   "pm25": 37
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -7.7,
+   "pm25": 36
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.0,
+   "pm25": 96
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.4,
+   "pm25": 18
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.9,
+   "pm25": 12
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.7,
+   "pm25": 83
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.5,
+   "pm25": 39
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.9,
+   "pm25": 16
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.5,
+   "pm25": 34
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.4,
+   "pm25": 73
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.2,
+   "pm25": 54
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.4,
+   "pm25": 45
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.9,
+   "pm25": 29
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.5,
+   "pm25": 21
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.9,
+   "pm25": 22
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.4,
+   "pm25": 33
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 4.4,
+   "pm25": 17
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.7,
+   "pm25": 26
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 42
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.7,
+   "pm25": 16
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.4,
+   "pm25": 46
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 8.0,
+   "pm25": 34
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.7,
+   "pm25": 30
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.2,
+   "pm25": 30
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | وزارت آموزش و پرورش: مدارس سراسر کشور شنبه ۵ دی‌ماه حضوری است \n\n 🔹 اگر شهرستان یا مناطقی درگیر شدت برودت هوا و",
+   "text": "🔴 #فوری | وزارت آموزش و پرورش: مدارس سراسر کشور شنبه ۵ دی‌ماه حضوری است \n\n 🔹 اگر شهرستان یا مناطقی درگیر شدت برودت هوا و بارندگی باشند به صورت محلی اطلاع‌رسانی می‌شود!/قدس‌آنلاین\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇",
+   "url": "https://t.me/Akhbare_madrs/36190",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "قدس"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-24T17:36:26+00:00"
+  },
+  {
+   "title": "مدارس سراسر کشور شنبه ۵ دی‌ ماه حضوری است",
+   "text": "مدارس سراسر کشور شنبه ۵ دی‌ ماه حضوری است\n\nتهران - ایرنا -سخنگوی وزارت آموزش‌وپرورش با اعلام اینکه آموزش در همه مقاطع تحصیلی روز شنبه پنجم دی‌ 1405 به‌صورت حضوری دنبال می‌شود، تأکید کرد: در صورت بروز شرایط جوی خاص در برخ",
+   "url": "https://www.irna.ir/news/86358319/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-24T17:36:09+00:00"
+  },
+  {
+   "title": "🔴 ویژه/فوری | تکذیب اختیار تعطیلی به استانداران\n \n 🔹 معاون مدیریت مصرف بهینه انرژی رییس جمهور اعلام کرده اختیارات به است",
+   "text": "🔴 ویژه/فوری | تکذیب اختیار تعطیلی به استانداران\n \n 🔹 معاون مدیریت مصرف بهینه انرژی رییس جمهور اعلام کرده اختیارات به استانداران داده شده تا تصمیمات مورد نیاز استان در مورد نیروگاه های خورشیدی و.. متناسب با شرایط استان گر",
+   "url": "https://t.me/Akhbare_madrs/36189",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "denied",
+   "levels": [],
+   "effect": [
+    "جمعه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-24T17:33:18+00:00"
+  },
+  {
+   "title": "🔴 فردا تو اکثر شهر های کشور جلسه ویژه جهت تصمیم گیری قطعی درمورد حضوری یا غیرحضوری بودن مدارس داخل استانداری هر استان بر",
+   "text": "🔴 فردا تو اکثر شهر های کشور جلسه ویژه جهت تصمیم گیری قطعی درمورد حضوری یا غیرحضوری بودن مدارس داخل استانداری هر استان برگزار میشه ! \n 🔹 هر خبری اعلام بشه سریع بتون اطلاع میدم\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
+   "url": "https://t.me/Akhbare_madrs/36188",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-24T17:26:59+00:00"
+  },
+  {
+   "title": "🔴 فردا تو اکثر شهر های کشور جلسه ویژه جهت تصمیم گیری قطعی درمورد حضوری یا غیرحضوری بودن مدارس داخل استانداری هر استان بر",
+   "text": "🔴 فردا تو اکثر شهر های کشور جلسه ویژه جهت تصمیم گیری قطعی درمورد حضوری یا غیرحضوری بودن مدارس داخل استانداری هر استان برگزار میشه ! \n\n 🔹 خبری اعلام بشه فورا در کانال گذاشته می‌شود.\n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59318",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-24T17:26:56+00:00"
+  },
   {
    "title": "🔴 #فوری امتحانات نوبت اول استان خوزستان در بازه زمانی دو هفته ای برگزار خواهد شد! \n\nاطلاعیه آموزش و پرورش خوزستان درباره",
    "text": "🔴 #فوری امتحانات نوبت اول استان خوزستان در بازه زمانی دو هفته ای برگزار خواهد شد! \n\nاطلاعیه آموزش و پرورش خوزستان درباره نحوه برگزاری امتحانات داخلی نوبت اول\n\n 🔹 باتوجه به مصوبه ستاد استان خوزستان و ضوابط مربوط به برگزار",
@@ -2312,127 +2548,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-23T18:09:36+00:00"
-  },
-  {
-   "title": "مدارس آذربایجان‌غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف",
-   "text": "مدارس آذربایجان‌غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف\n\nآموزش و پرورش آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: تمامی مدارس استان از روز شنبه پنجم دی ماه دایر است و تدریس نیز به صورت حضوری پیگ",
-   "url": "https://www.yjc.ir/fa/news/9161626/مدارس-آذربایجان‌غربی-از-۵-دی‌ماه-حضوری-می‌شود-ممنوعیت-برگزاری-امتحان-در-ایام-اعتکاف",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-23T16:55:55+00:00"
-  },
-  {
-   "title": "مدارس آذربایجان‌غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف",
-   "text": "مدارس آذربایجان‌غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف\n\nارومیه - ایرنا - آموزش و پرورش آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: تمامی مدارس استان از روز شنبه پنجم دی ماه دایر است و تدریس نیز ",
-   "url": "https://www.irna.ir/news/86357632/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B2-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C",
-   "source": "ایرنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-23T16:07:48+00:00"
-  },
-  {
-   "title": "مدارس آذربایجان غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف",
-   "text": "مدارس آذربایجان غربی از ۵ دی‌ماه حضوری می‌شود/ ممنوعیت برگزاری امتحان در ایام اعتکاف\n\nارومیه - ایرنا - آموزش و پرورش آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: تمامی مدارس استان از روز شنبه پنجم دی ماه دایر است و تدریس نیز ",
-   "url": "https://www.irna.ir/news/86357632/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B2-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C",
-   "source": "ایرنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-23T16:01:11+00:00"
-  },
-  {
-   "title": "⭕️ طبق صحبت‌های سخنگوی آموزش و پرورش؛ فعالیت مدارس کشور در روز پنجشنبه تعطیل خواهد بود و جزئیات مربوط به فعالیت مقاطع مخ",
-   "text": "⭕️ طبق صحبت‌های سخنگوی آموزش و پرورش؛ فعالیت مدارس کشور در روز پنجشنبه تعطیل خواهد بود و جزئیات مربوط به فعالیت مقاطع مختلف تحصیلی از شنبه 5 دی متعاقباً اطلاع‌رسانی می‌شود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 ",
-   "url": "https://t.me/Akhbare_madrs/36113",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "پنجشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T15:01:07+00:00"
-  },
-  {
-   "title": "🔴 سخنگوی آموزش‌‌وپرورش: فعالیت مدارس در روز پنجشنبه 3 دی تعطیل است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
-   "text": "🔴 سخنگوی آموزش‌‌وپرورش: فعالیت مدارس در روز پنجشنبه 3 دی تعطیل است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36110",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "پنجشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-23T14:34:32+00:00"
   }
  ],
  "chart": [
@@ -2534,7 +2649,7 @@
   },
   {
    "date": "2026-12-19",
-   "count": 28
+   "count": 23
   },
   {
    "date": "2026-12-20",
@@ -2554,17 +2669,17 @@
   },
   {
    "date": "2026-12-24",
-   "count": 34
+   "count": 39
   }
  ],
  "top": [
   {
-   "name": "لرستان",
+   "name": "تهران",
    "count": 15
   },
   {
-   "name": "تهران",
-   "count": 13
+   "name": "لرستان",
+   "count": 15
   },
   {
    "name": "البرز",
@@ -2583,11 +2698,11 @@
    "count": 7
   },
   {
-   "name": "آذربایجان غربی",
+   "name": "خوزستان",
    "count": 6
   },
   {
-   "name": "خوزستان",
+   "name": "سمنان",
    "count": 6
   }
  ],
