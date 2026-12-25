@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:14:29.722946+03:30",
+ "updated": "2026-12-25T19:25:15.771607+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1381,6 +1381,24 @@
  },
  "news": [
   {
+   "title": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
+   "text": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36295",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-25T15:50:27+00:00"
+  },
+  {
    "title": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "text": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "url": "https://t.me/Akhbare_madrs/36294",
@@ -2706,36 +2724,6 @@
     "lorestan"
    ],
    "ts": "2026-12-25T11:42:15+00:00"
-  },
-  {
-   "title": "🔴 مدارس دوره ابتدایی شهرستان های قوچان و  باخرز غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
-   "text": "🔴 مدارس دوره ابتدایی شهرستان های قوچان و  باخرز غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36258",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "قوچان",
-    "باخرز",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T11:36:47+00:00"
   }
  ],
  "chart": [
@@ -2849,7 +2837,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 16
+   "count": 15
   },
   {
    "date": "2026-12-24",
@@ -2857,7 +2845,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 101
+   "count": 102
   }
  ],
  "top": [
@@ -2871,7 +2859,7 @@
   },
   {
    "name": "تهران",
-   "count": 15
+   "count": 14
   },
   {
    "name": "آذربایجان شرقی",
