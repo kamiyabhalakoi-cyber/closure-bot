@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:10:19.793178+03:30",
+ "updated": "2026-12-26T02:21:00.059044+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -244,10 +244,10 @@
    "name": "سمنان",
    "x": 6,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -431,10 +431,10 @@
    "name": "مازندران",
    "x": 5,
    "y": 0,
-   "status": "closed",
-   "count": 4,
+   "status": "warning",
+   "count": 3,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "warning",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,39 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 آخرین وضعیت فعالیت مدارس استان خراسان رضوی در نوبت صبح روز شنبه \n\n 🔹 فعالیت آموزشی مدارس دوره ابتدایی\nکوهسرخ ، تربت جا",
+   "text": "🔴 آخرین وضعیت فعالیت مدارس استان خراسان رضوی در نوبت صبح روز شنبه \n\n 🔹 فعالیت آموزشی مدارس دوره ابتدایی\nکوهسرخ ، تربت جام ، خوشاب، خواف، رشتخوار و نوخندان در نوبت صبح روز شنبه پنجم دی‌ماه ۱۴۰۵ در نوبت صبح به‌صورت غیرحضور",
+   "url": "https://t.me/Akhbare_madrs/36346",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "چناران",
+    "تربت جام",
+    "قوچان"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "lorestan"
+   ],
+   "ts": "2026-12-25T22:40:46+00:00"
+  },
   {
    "title": "🔴 آخرین وضعیت فعالیت مدارس استان در نوبت صبح روز شنبه \n\n 🔹 فعالیت آموزشی مدارس دوره ابتدایی\nکوهسرخ ، تربت جام ، خوشاب، خ",
    "text": "🔴 آخرین وضعیت فعالیت مدارس استان در نوبت صبح روز شنبه \n\n 🔹 فعالیت آموزشی مدارس دوره ابتدایی\nکوهسرخ ، تربت جام ، خوشاب، خواف، رشتخوار و نوخندان در نوبت صبح روز شنبه پنجم دی‌ماه ۱۴۰۵ در نوبت صبح به‌صورت غیرحضوری خواهد بود:",
@@ -2752,32 +2785,6 @@
     "isfahan"
    ],
    "ts": "2026-12-25T16:36:35+00:00"
-  },
-  {
-   "title": "نحوه فعالیت مدارس شهرستان‌های خراسان جنوبی در روز شنبه اعلام شد",
-   "text": "نحوه فعالیت مدارس شهرستان‌های خراسان جنوبی در روز شنبه اعلام شد\n\nبیرجند- با توجه به برودت هوا، ساعت آغاز فعالیت مدارس نوبت صبح در پنج شهرستان خراسان جنوبی تغییر کرد و مدارس برخی شهرستان‌ها نیز طبق روال عادی فعالیت خواهند",
-   "url": "https://www.mehrnews.com/news/7053237/%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
-   "source": "مهر",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بیرجند"
-   ],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2026-12-25T16:35:04+00:00"
   }
  ],
  "chart": [
@@ -2891,11 +2898,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 22
+   "count": 21
   },
   {
    "date": "2026-12-25",
-   "count": 153
+   "count": 154
   },
   {
    "date": "2026-12-26",
@@ -2909,7 +2916,7 @@
   },
   {
    "name": "لرستان",
-   "count": 28
+   "count": 29
   },
   {
    "name": "مرکزی",
@@ -2917,28 +2924,28 @@
   },
   {
    "name": "تهران",
-   "count": 14
+   "count": 13
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 14
+   "count": 13
   },
   {
    "name": "آذربایجان غربی",
-   "count": 11
+   "count": 10
   },
   {
    "name": "فارس",
-   "count": 11
+   "count": 10
   },
   {
    "name": "خوزستان",
-   "count": 10
+   "count": 9
   }
  ],
  "stats": {
-  "closed": 27,
-  "warning": 2,
+  "closed": 25,
+  "warning": 3,
   "total_news": 200
  }
 }
