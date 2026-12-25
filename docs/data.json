@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:25:15.771607+03:30",
+ "updated": "2026-12-25T19:36:15.917471+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,11 +279,11 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,94 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 تقریبا تمام کشور فردا بازه به جز اراک که اصفهان و هرمزگان که مشخص نیستن وضعیتشون و جاهایی که تعطیله تبریز فقط تعطیله و",
+   "text": "🔴 تقریبا تمام کشور فردا بازه به جز اراک که اصفهان و هرمزگان که مشخص نیستن وضعیتشون و جاهایی که تعطیله تبریز فقط تعطیله و برخی شهرستان های فارس و خراسان رضوی و بیرجند \n\n وضعیت امتحان های مدارس و دانشگاه ها هم مشخص نیست هم",
+   "url": "https://t.me/Akhbare_madrs/36299",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "بیرجند",
+    "اراک"
+   ],
+   "provinces": [
+    "آذربایجان شرقی",
+    "فارس",
+    "هرمزگان",
+    "اصفهان",
+    "خراسان رضوی",
+    "خراسان جنوبی",
+    "مرکزی"
+   ],
+   "province_keys": [
+    "east_azarbaijan",
+    "fars",
+    "hormozgan",
+    "isfahan",
+    "khorasan_razavi",
+    "khorasan_south",
+    "markazi"
+   ],
+   "ts": "2026-12-25T16:02:30+00:00"
+  },
+  {
+   "title": "🔴 فوری کلاس‌های تئوری کارشناسی دانشگاه علوم پزشکی ایلام مجازی شد\n \n 🔹 کلاس‌های تئوری مقطع کارشناسی دانشگاه علوم پزشکی ای",
+   "text": "🔴 فوری کلاس‌های تئوری کارشناسی دانشگاه علوم پزشکی ایلام مجازی شد\n \n 🔹 کلاس‌های تئوری مقطع کارشناسی دانشگاه علوم پزشکی ایلام از ۵ تا ۱۰ دی‌ماه ۱۴۰۵ به‌صورت مجازی برگزار خواهد شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 ",
+   "url": "https://t.me/Akhbare_madrs/36298",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۰ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "ایلام"
+   ],
+   "province_keys": [
+    "ilam"
+   ],
+   "ts": "2026-12-25T15:57:01+00:00"
+  },
+  {
+   "title": "⭕️ تعیین تکلیف فعالیت مدارس اراک تا ساعت ۲۰ امشب \n\n 🔹 تصمیم‌گیری درباره فعالیت مدارس در اراک بر اساس رصد شاخص‌ها تا ساعت",
+   "text": "⭕️ تعیین تکلیف فعالیت مدارس اراک تا ساعت ۲۰ امشب \n\n 🔹 تصمیم‌گیری درباره فعالیت مدارس در اراک بر اساس رصد شاخص‌ها تا ساعت ۲۰ امشب انجام و اطلاع‌رسانی می‌شود؛ هرگونه تغییر وضعیت نیز توسط اداره کل آموزش و پرورش استان اعلام ",
+   "url": "https://t.me/Akhbare_madrs/36297",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اراک"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T15:55:56+00:00"
+  },
   {
    "title": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
    "text": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2636,94 +2724,6 @@
     "lorestan"
    ],
    "ts": "2026-12-25T11:57:09+00:00"
-  },
-  {
-   "title": "مدارس زاهدان و سیستان شنبه غیرحضوری شد",
-   "text": "مدارس زاهدان و سیستان شنبه غیرحضوری شد\n\nزاهدان- فعالیت مدارس در قطب‌های آموزشی زاهدان و سیستان به دلیل برودت هوا در روز شنبه پنجم دی‌ماه غیرحضوری اعلام شد و مدارس سایر شهرستان‌های سیستان و بلوچستان به‌صورت حضوری فعالیت م",
-   "url": "https://www.mehrnews.com/news/7053013/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D9%88-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان",
-    "زاهدان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-25T11:53:47+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی قوچان، باخرز و گناباد غیرحضوری شد",
-   "text": "مدارس ابتدایی قوچان، باخرز و گناباد غیرحضوری شد\n\nمشهد- براساس اطلاعیه آموزش و پرورش خراسان رضوی مدارس ابتدایی قوچان، باخرز و گناباد به علت برودت هوا شنبه پنجم دی ماه ۱۴۰۵ حضوری شد.",
-   "url": "https://www.mehrnews.com/news/7053000/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%B1%D8%B2-%D9%88-%DA%AF%D9%86%D8%A7%D8%A8%D8%A7%D8%AF-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "قوچان",
-    "باخرز",
-    "گناباد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T11:48:11+00:00"
-  },
-  {
-   "title": "🔴 مدارس دوره ابتدایی شهرستان گناباد غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدا",
-   "text": "🔴 مدارس دوره ابتدایی شهرستان گناباد غیرحضوری شد\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36259",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "گناباد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T11:42:15+00:00"
   }
  ],
  "chart": [
@@ -2837,7 +2837,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 15
+   "count": 12
   },
   {
    "date": "2026-12-24",
@@ -2845,7 +2845,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 102
+   "count": 105
   }
  ],
  "top": [
@@ -2855,7 +2855,7 @@
   },
   {
    "name": "خراسان رضوی",
-   "count": 26
+   "count": 27
   },
   {
    "name": "تهران",
@@ -2863,10 +2863,10 @@
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 12
+   "count": 13
   },
   {
-   "name": "کرمان",
+   "name": "مرکزی",
    "count": 11
   },
   {
@@ -2874,12 +2874,12 @@
    "count": 10
   },
   {
-   "name": "مرکزی",
-   "count": 9
+   "name": "کرمان",
+   "count": 10
   },
   {
    "name": "فارس",
-   "count": 7
+   "count": 8
   }
  ],
  "stats": {
