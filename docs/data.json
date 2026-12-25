@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:58:48.119437+03:30",
+ "updated": "2026-12-25T12:10:03.983508+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,255 +1131,163 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.9,
-   "pm25": 143
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 79
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.8,
-   "pm25": 46
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.6,
-   "pm25": 32
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.5,
-   "pm25": 27
+   "reason": ""
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.1,
-   "pm25": 112
+   "risk": "low",
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.6,
-   "pm25": 34
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 10.4,
-   "pm25": 35
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -7.1,
-   "pm25": 24
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.1,
-   "pm25": 97
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.3,
-   "pm25": 29
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.5,
-   "pm25": 20
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 8.5,
-   "pm25": 70
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.0,
-   "pm25": 41
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.6,
-   "pm25": 22
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.8,
-   "pm25": 38
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 78
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.2,
-   "pm25": 48
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.5,
-   "pm25": 41
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 34
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.6,
-   "pm25": 35
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.1,
-   "pm25": 26
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.8,
-   "pm25": 32
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.7,
-   "pm25": 13
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.8,
-   "pm25": 31
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.5,
-   "pm25": 39
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.7,
-   "pm25": 14
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.8,
-   "pm25": 38
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.6,
-   "pm25": 37
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.8,
-   "pm25": 29
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.4,
-   "pm25": 37
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه ",
+   "text": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه و شهرستان‌های مراغه، بناب، عجب‌شیر، آذرشهر، شبستر، اسکو و ملکان به‌صورت غیرحضوری و در سایر شهرستان‌ه",
+   "url": "https://t.me/moallemannews/59328",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "مراغه",
+    "آذرشهر",
+    "اسکو"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T08:35:16+00:00"
+  },
   {
    "title": "زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی کاملاً ضروری است ، چرا که با تعطیلی مراکز آموزشی، مصرف بر",
    "text": "زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی کاملاً ضروری است ، چرا که با تعطیلی مراکز آموزشی، مصرف برق و گاز در کلاس‌های درس، سالن‌ها و فضاهای جانبی مدارس کاهش می‌یابد و میزان مصرف انرژی دانش‌آموزان در",
@@ -2515,30 +2423,6 @@
     "kerman"
    ],
    "ts": "2026-12-24T13:51:50+00:00"
-  },
-  {
-   "title": "🔴 # فوری | امتحانات ۱۲ تا ۱۴ دی ماه در مدارس استان کرمان لغو شد \n\n 🔹 رئیس اداره ارزشیابی و تضمین کیفیت نظام آموزش‌وپرورش",
-   "text": "🔴 # فوری | امتحانات ۱۲ تا ۱۴ دی ماه در مدارس استان کرمان لغو شد \n\n 🔹 رئیس اداره ارزشیابی و تضمین کیفیت نظام آموزش‌وپرورش استان کرمان : باتوجه به برنامه‌های گرامیداشت سالروز شهادت سردار شهید حاج قاسم سلیمانی از برگزاری هر",
-   "url": "https://t.me/moallemannews/59307",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۴ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-24T13:39:53+00:00"
   }
  ],
  "chart": [
@@ -2640,7 +2524,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 46
+   "count": 45
   },
   {
    "date": "2026-12-21",
@@ -2660,7 +2544,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 6
+   "count": 7
   }
  ],
  "top": [
@@ -2693,7 +2577,7 @@
    "count": 6
   },
   {
-   "name": "آذربایجان غربی",
+   "name": "آذربایجان شرقی",
    "count": 5
   }
  ],
