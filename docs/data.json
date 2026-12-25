@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:39:08.208777+03:30",
+ "updated": "2026-12-25T16:50:11.590340+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 20,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 25,
+   "count": 26,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,113 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس شازند پنجم دی غیرحضوری است",
+   "text": "مدارس شازند پنجم دی غیرحضوری است\n\nدر پی افزایش آلاینده‌های جوی؛ مدارس شهرستان شازند فردا شنبه غیرحضوری شدند.",
+   "url": "https://www.isna.ir/news/1405100401592/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D9%BE%D9%86%D8%AC%D9%85-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شازند"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T13:15:55+00:00"
+  },
+  {
+   "title": "🔴 فعالیت مدارس زنجان از فردا حضوری خواهد بود! \n\nمدیرکل مدیریت بحران استان زنجان:\n ◀️ مدارس و ادارات استان زنجان فردا، شن",
+   "text": "🔴 فعالیت مدارس زنجان از فردا حضوری خواهد بود! \n\nمدیرکل مدیریت بحران استان زنجان:\n ◀️ مدارس و ادارات استان زنجان فردا، شنبه پنجم دی‌ماه، طبق روال عادی فعالیت خواهند کرد و دانش‌آموزان پس از یک دوره آموزش غیرحضوری، بار دیگر",
+   "url": "https://t.me/moallemannews/59350",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "زنجان"
+   ],
+   "province_keys": [
+    "lorestan",
+    "zanjan"
+   ],
+   "ts": "2026-12-25T13:13:56+00:00"
+  },
+  {
+   "title": "🔴 مدارس زنجان از فردا حضوری خواهد بود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "text": "🔴 مدارس زنجان از فردا حضوری خواهد بود \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36270",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-25T13:12:54+00:00"
+  },
+  {
+   "title": "مدارس شازند فردا غیرحضوری هستند",
+   "text": "مدارس شازند فردا غیرحضوری هستند\n\nدر پی افزایش آلاینده‌های جوی؛ مدارس شهرستان شازند فردا شنبه غیرحضوری شدند.",
+   "url": "https://www.isna.ir/news/1405100401592/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شازند"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T13:10:16+00:00"
+  },
   {
    "title": "🔴 آغاز فعالیت مدارس نوبت صبح شهرستان بیرجند از ساعت ۸ صبح \n\n 🔹 بر اساس تصمیم شورای آموزش‌وپرورش شهرستان و با توجه به پیش",
    "text": "🔴 آغاز فعالیت مدارس نوبت صبح شهرستان بیرجند از ساعت ۸ صبح \n\n 🔹 بر اساس تصمیم شورای آموزش‌وپرورش شهرستان و با توجه به پیش‌بینی کاهش دما و برودت هوا و به‌ منظور حفظ سلامت و ایمنی دانش‌آموزان و نوآموزان، فعالیت تمامی مدارس ",
@@ -2621,102 +2728,6 @@
     "hamedan"
    ],
    "ts": "2026-12-25T10:31:06+00:00"
-  },
-  {
-   "title": "🔴 زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی ضروری است \n\n 🔹 زارعی با اشاره به ضرورت مدیریت مصرف انرژ",
-   "text": "🔴 زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی ضروری است \n\n 🔹 زارعی با اشاره به ضرورت مدیریت مصرف انرژی گفت: با تعطیلی مدارس، مصرف برق و گاز در کلاس‌های درس، سالن‌ها و سایر فضاهای آموزشی کاهش می‌یابد.\n ",
-   "url": "https://t.me/Akhbare_madrs/36238",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T10:29:53+00:00"
-  },
-  {
-   "title": "🔴 فوری مدارس استان مرکزی از فردا حضوری می شوند!!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
-   "text": "🔴 فوری مدارس استان مرکزی از فردا حضوری می شوند!!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36232",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-25T10:25:41+00:00"
-  },
-  {
-   "title": "🔴 فووووری مشهد آموزش و پرورش : فردا مدارس ۵ دی ماه حضوریه! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs",
-   "text": "🔴 فووووری مشهد آموزش و پرورش : فردا مدارس ۵ دی ماه حضوریه! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36231",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T10:24:29+00:00"
-  },
-  {
-   "title": "فعالیت مدارس تنها هشت شهرستان جنوب کرمان حضوری شد",
-   "text": "فعالیت مدارس تنها هشت شهرستان جنوب کرمان حضوری شد\n\nکرمان - ایرنا - مدیرکل آموزش و پرورش استان کرمان با اشاره به برگزاری آموزش حضوری در مدارس هشت شهرستان جنوب این استان طی روزهای شنبه و یکشنبه هفته آینده گفت: آموزش در سای",
-   "url": "https://www.irna.ir/news/86358654/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%86%D9%87%D8%A7-%D9%87%D8%B4%D8%AA-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-25T10:22:56+00:00"
   }
  ],
  "chart": [
@@ -2822,7 +2833,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 11
+   "count": 7
   },
   {
    "date": "2026-12-22",
@@ -2838,13 +2849,13 @@
   },
   {
    "date": "2026-12-25",
-   "count": 75
+   "count": 79
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 25
+   "count": 26
   },
   {
    "name": "خراسان رضوی",
@@ -2852,7 +2863,7 @@
   },
   {
    "name": "تهران",
-   "count": 20
+   "count": 19
   },
   {
    "name": "آذربایجان شرقی",
