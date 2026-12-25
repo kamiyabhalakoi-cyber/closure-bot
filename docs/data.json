@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:58:17.562764+03:30",
+ "updated": "2026-12-25T20:09:38.530032+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,15 +92,15 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.5,
-   "pm25": 140
+   "pm25": 0
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.7,
-   "pm25": 82
+   "pm25": 0
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.4,
-   "pm25": 46
+   "pm25": 0
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.2,
-   "pm25": 31
+   "pm25": 0
   },
   "ardabil": {
    "risk": "low",
@@ -1168,15 +1168,15 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.7,
-   "pm25": 29
+   "pm25": 0
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.2,
-   "pm25": 117
+   "pm25": 0
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.0,
-   "pm25": 35
+   "pm25": 0
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 11.2,
-   "pm25": 33
+   "pm25": 0
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,7 +1200,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -7.4,
-   "pm25": 23
+   "pm25": 0
   },
   "khorasan_razavi": {
    "risk": "low",
@@ -1208,7 +1208,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.7,
-   "pm25": 97
+   "pm25": 0
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -6.8,
-   "pm25": 30
+   "pm25": 0
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.4,
-   "pm25": 22
+   "pm25": 0
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 7.6,
-   "pm25": 69
+   "pm25": 0
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.2,
-   "pm25": 43
+   "pm25": 0
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.9,
-   "pm25": 21
+   "pm25": 0
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.9,
-   "pm25": 40
+   "pm25": 0
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.6,
-   "pm25": 79
+   "pm25": 0
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.6,
-   "pm25": 47
+   "pm25": 0
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.0,
-   "pm25": 43
+   "pm25": 0
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -1.2,
-   "pm25": 34
+   "pm25": 0
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -6.1,
-   "pm25": 33
+   "pm25": 0
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.8,
-   "pm25": 25
+   "pm25": 0
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.7,
-   "pm25": 30
+   "pm25": 0
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.7,
-   "pm25": 13
+   "pm25": 0
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.6,
-   "pm25": 35
+   "pm25": 0
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.3,
-   "pm25": 38
+   "pm25": 0
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.6,
-   "pm25": 14
+   "pm25": 0
   },
   "markazi": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.3,
-   "pm25": 36
+   "pm25": 0
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 4.3,
-   "pm25": 38
+   "pm25": 0
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -3.0,
-   "pm25": 28
+   "pm25": 0
   },
   "yazd": {
    "risk": "low",
@@ -1376,10 +1376,88 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -5.1,
-   "pm25": 37
+   "pm25": 0
   }
  },
  "news": [
+  {
+   "title": "🔴 فعالیت حضوری تمامی مدارس در سراسر استان اصفهان از شنبه پنجم دی‌ماه \n\n 🔹 «اداره اطلاع‌رسانی و روابط عمومی اداره‌کل آموز",
+   "text": "🔴 فعالیت حضوری تمامی مدارس در سراسر استان اصفهان از شنبه پنجم دی‌ماه \n\n 🔹 «اداره اطلاع‌رسانی و روابط عمومی اداره‌کل آموزش‌وپرورش استان اصفهان»: فعالیت مدارس استان از روز شنبه پنجم دی‌ماه، مطابق روال عادی و به‌صورت حضوری ",
+   "url": "https://t.me/moallemannews/59372",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-25T16:36:35+00:00"
+  },
+  {
+   "title": "نحوه فعالیت مدارس شهرستان‌های خراسان جنوبی در روز شنبه اعلام شد",
+   "text": "نحوه فعالیت مدارس شهرستان‌های خراسان جنوبی در روز شنبه اعلام شد\n\nبیرجند- با توجه به برودت هوا، ساعت آغاز فعالیت مدارس نوبت صبح در پنج شهرستان خراسان جنوبی تغییر کرد و مدارس برخی شهرستان‌ها نیز طبق روال عادی فعالیت خواهند",
+   "url": "https://www.mehrnews.com/news/7053237/%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
+   "source": "مهر",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بیرجند"
+   ],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2026-12-25T16:35:04+00:00"
+  },
+  {
+   "title": "🔴 فوری همدان | غیرحضوری شدن مراکز پیش دبستانی و مدارس ابتدایی در روز شنبه \n\n 🔹 تمامی مراکز پیش دبستانی و مدارس ابتدایی س",
+   "text": "🔴 فوری همدان | غیرحضوری شدن مراکز پیش دبستانی و مدارس ابتدایی در روز شنبه \n\n 🔹 تمامی مراکز پیش دبستانی و مدارس ابتدایی سراسر استان همدان در نوبت صبح و بعدازظهر، در روز شنبه ۵ دی ماه ۱۴۰۵، به‌صورت غیرحضوری برگزار می‌شوند.",
+   "url": "https://t.me/Akhbare_madrs/36309",
+   "source": "کانال Akhbare_madrs · کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2026-12-25T16:34:30+00:00"
+  },
   {
    "title": "وضعیت مدارس همدان که بخاری مدرسه یخ زده.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
    "text": "وضعیت مدارس همدان که بخاری مدرسه یخ زده.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2635,94 +2713,6 @@
     "lorestan"
    ],
    "ts": "2026-12-25T12:34:59+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی مشهد فردا در نوبت صبح غیرحضوری برگزار می شود",
-   "text": "مدارس ابتدایی مشهد فردا در نوبت صبح غیرحضوری برگزار می شود\n\nبراساس اطلاعیه آموزش و پرورش خراسان رضوی به دلیل برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان مشهد فردا در نوبت صبح به‌صورت غیرحضوری برگزار خواهد ش",
-   "url": "https://www.yjc.ir/fa/news/9162090/مدارس-ابتدایی-مشهد-فردا-در-نوبت-صبح-غیرحضوری-برگزار-می-شود",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T12:31:06+00:00"
-  },
-  {
-   "title": "🔴 کلاس‌های دانشگاه علوم پزشکی مشهد تا اطلاع ثانوی مجازی شد؛ امتحانات حضوری است! \n\n 🔹 تمامی کلاس‌های نظری دانشکده‌های دان",
-   "text": "🔴 کلاس‌های دانشگاه علوم پزشکی مشهد تا اطلاع ثانوی مجازی شد؛ امتحانات حضوری است! \n\n 🔹 تمامی کلاس‌های نظری دانشکده‌های دانشگاه علوم پزشکی مشهد تا اطلاع ثانوی به‌صورت غیرحضوری برگزار می‌شود.\n 🔹 آموزش کارآموزان، کارورزان، دس",
-   "url": "https://t.me/Akhbare_madrs/36263",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T12:26:33+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی مشهد فردا ۵ دی ماه نوبت صبح مجازی شد",
-   "text": "مدارس ابتدایی مشهد فردا ۵ دی ماه نوبت صبح مجازی شد\n\nبه دلیل برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان مشهد در نوبت صبح در روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت غیرحضوری برگزار خواهد شد.",
-   "url": "https://www.isna.ir/news/1405100401579/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%D8%B4%D9%87%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%86%D9%88%D8%A8%D8%AA-%D8%B5%D8%A8%D8%AD-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T12:24:29+00:00"
   }
  ],
  "chart": [
@@ -2836,7 +2826,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 8
+   "count": 5
   },
   {
    "date": "2026-12-24",
@@ -2844,7 +2834,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 109
+   "count": 110
   }
  ],
  "top": [
@@ -2870,7 +2860,7 @@
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 11
+   "count": 10
   },
   {
    "name": "کرمان",
