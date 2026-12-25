@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:05:46.276696+03:30",
+ "updated": "2026-12-26T01:16:30.872918+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 28,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.6,
+   "tmin": -1.0,
    "pm25": 28
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
+   "tmin": -1.5,
    "pm25": 29
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.4,
+   "tmin": 1.9,
    "pm25": 20
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.7,
+   "tmin": -1.8,
    "pm25": 94
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.8,
+   "tmin": 6.3,
    "pm25": 64
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 10.8,
+   "tmin": 11.7,
    "pm25": 33
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.8,
+   "tmin": -0.6,
    "pm25": 25
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.6,
+   "tmin": -5.7,
    "pm25": 72
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.4,
+   "tmin": -6.1,
    "pm25": 18
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.5,
+   "tmin": -4.8,
    "pm25": 14
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 10.6,
+   "tmin": 10.0,
    "pm25": 46
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.1,
+   "tmin": 1.0,
    "pm25": 36
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.7,
+   "tmin": -3.8,
    "pm25": 19
   },
   "sistan": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.2,
+   "tmin": 0.0,
    "pm25": 64
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.2,
+   "tmin": -0.5,
    "pm25": 32
   },
   "qom": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.1,
+   "tmin": 0.3,
    "pm25": 36
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.6,
+   "tmin": 1.0,
    "pm25": 28
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.1,
+   "tmin": -7.0,
    "pm25": 33
   },
   "kermanshah": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.1,
+   "tmin": 0.2,
    "pm25": 25
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.0,
+   "tmin": 2.5,
    "pm25": 16
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.4,
+   "tmin": 5.6,
    "pm25": 25
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.0,
+   "tmin": 1.3,
    "pm25": 28
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.6,
+   "tmin": -1.3,
    "pm25": 16
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.9,
+   "tmin": 0.7,
    "pm25": 26
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.8,
+   "tmin": 5.6,
    "pm25": 33
   },
   "hamedan": {
@@ -1375,11 +1375,40 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.6,
+   "tmin": -2.4,
    "pm25": 32
   }
  },
  "news": [
+  {
+   "title": "🔴 حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه \n\n ▪️ لغو تعطیلی مدارس ابتدایی \n\n 🔹 آموزش و پرورش خراسان رضوی از حضوری شد",
+   "text": "🔴 حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه \n\n ▪️ لغو تعطیلی مدارس ابتدایی \n\n 🔹 آموزش و پرورش خراسان رضوی از حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه طبق تصمیم‌گیری جدید خبر داد، در حالی که عصر امروز اعلام شده بود",
+   "url": "https://t.me/Akhbare_madrs/36345",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "امروز",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-25T21:40:29+00:00"
+  },
   {
    "title": "اطلاعیه جدید؛مدارس خراسان رضوی فردا حضوری برگزار می‌شود",
    "text": "اطلاعیه جدید؛مدارس خراسان رضوی فردا حضوری برگزار می‌شود\n\nمشهد- براساس آخرین اطلاعیه آموزش و پرورش خراسان رضوی تمامی مدارس استان خراسان رضوی در همه دوره‌های تحصیلی ابتدایی و متوسطه، روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت حضوری",
@@ -2744,28 +2773,6 @@
     "hamedan"
    ],
    "ts": "2026-12-25T16:34:30+00:00"
-  },
-  {
-   "title": "وضعیت مدارس همدان که بخاری مدرسه یخ زده.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "وضعیت مدارس همدان که بخاری مدرسه یخ زده.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36304",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2026-12-25T16:16:57+00:00"
   }
  ],
  "chart": [
@@ -2879,11 +2886,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 23
+   "count": 22
   },
   {
    "date": "2026-12-25",
-   "count": 151
+   "count": 152
   },
   {
    "date": "2026-12-26",
@@ -2893,11 +2900,11 @@
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 33
+   "count": 34
   },
   {
    "name": "لرستان",
-   "count": 28
+   "count": 27
   },
   {
    "name": "مرکزی",
