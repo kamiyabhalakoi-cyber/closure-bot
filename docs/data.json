@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:50:11.590340+03:30",
+ "updated": "2026-12-25T17:01:09.850702+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -279,9 +279,9 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
-    "madrasa": "warning",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 26,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,89 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس دوره ابتدایی ۵ شهرستان دیگر خراسان رضوی در نوبت صبح غیرحضوری شد",
+   "text": "مدارس دوره ابتدایی ۵ شهرستان دیگر خراسان رضوی در نوبت صبح غیرحضوری شد\n\nمشهد- با توجه به برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی تایباد، چناران، گلبهار، فریمان و تربت حیدریه در روز شنبه پنجم دی‌ماه ۱۴۰۵ در نوبت ",
+   "url": "https://www.mehrnews.com/news/7053115/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D9%88%D8%B1%D9%87-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DB%B5-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%D9%86%D9%88%D8%A8%D8%AA-%D8%B5%D8%A8%D8%AD-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "تربت حیدریه",
+    "چناران",
+    "فریمان"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "lorestan"
+   ],
+   "ts": "2026-12-25T13:30:14+00:00"
+  },
+  {
+   "title": "فعالیت مدارس استان بوشهر روز شنبه حضوری است",
+   "text": "فعالیت مدارس استان بوشهر روز شنبه حضوری است\n\nبوشهر - ایرنا - سخنگوی اداره‌کل آموزش و پرورش استان بوشهر گفت: کلاس‌های درس در همه مقاطع تحصیلی این استان روز شنبه پنجم دی‌ماه، طبق برنامه عادی و به‌صورت حضوری برگزار می‌شود.",
+   "url": "https://www.irna.ir/news/86358784/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2026-12-25T13:26:58+00:00"
+  },
+  {
+   "title": "🔴 #فوری قزوین مدارس استان قزوین از شنبه پنجم دی‌ماه حضوری فعالیت می‌کنند \n\n 🔹 معاون هماهنگی امور عمرانی استاندار قزوین گ",
+   "text": "🔴 #فوری قزوین مدارس استان قزوین از شنبه پنجم دی‌ماه حضوری فعالیت می‌کنند \n\n 🔹 معاون هماهنگی امور عمرانی استاندار قزوین گفت: فعالیت آموزشی مدارس استان از روز شنبه ۵ دی‌ماه در تمامی مقاطع تحصیلی به‌صورت حضوری دنبال خواهد ش",
+   "url": "https://t.me/Akhbare_madrs/36271",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2026-12-25T13:26:21+00:00"
+  },
   {
    "title": "مدارس شازند پنجم دی غیرحضوری است",
    "text": "مدارس شازند پنجم دی غیرحضوری است\n\nدر پی افزایش آلاینده‌های جوی؛ مدارس شهرستان شازند فردا شنبه غیرحضوری شدند.",
@@ -2650,84 +2733,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-25T10:32:10+00:00"
-  },
-  {
-   "title": "هیچ برنامه‌ای برای تعطیلی مدارس یا ادارات مشهد برای فردا وجود ندارد",
-   "text": "هیچ برنامه‌ای برای تعطیلی مدارس یا ادارات مشهد برای فردا وجود ندارد\n\nمشهد- مدیرکل روابط عمومی استانداری خراسان رضوی گفت: مدیریت خراسان رضوی هیچ تصمیمی برای تعطیلی ادارات و یا مدارس مشهد در روز شنبه اتخاذ نکرده است.",
-   "url": "https://www.mehrnews.com/news/7052881/%D9%87%DB%8C%DA%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%8C%D8%A7-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B4%D9%87%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D9%88%D8%AC%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T10:31:39+00:00"
-  },
-  {
-   "title": "🔴 مدارس مشهد فردا دایر هستند \n\n گرایلی، مدیرکل روابط عمومی استانداری خراسان رضوی:\n 🔹 تاکنون هیچ تصمیمی برای تعطیلی مدارس",
-   "text": "🔴 مدارس مشهد فردا دایر هستند \n\n گرایلی، مدیرکل روابط عمومی استانداری خراسان رضوی:\n 🔹 تاکنون هیچ تصمیمی برای تعطیلی مدارس و ادارات استان در روز شنبه اتخاذ نشده و در صورت لزوم، تصمیمات روزهای آینده به اطلاع مردم خواهد رسید",
-   "url": "https://t.me/Akhbare_madrs/36239",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T10:31:07+00:00"
-  },
-  {
-   "title": "🔴 فعالیت مدارس استان همدان فردا حضوری خواهد بود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمد",
-   "text": "🔴 فعالیت مدارس استان همدان فردا حضوری خواهد بود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36234",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2026-12-25T10:31:06+00:00"
   }
  ],
  "chart": [
@@ -2833,7 +2838,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 7
+   "count": 4
   },
   {
    "date": "2026-12-22",
@@ -2849,21 +2854,21 @@
   },
   {
    "date": "2026-12-25",
-   "count": 79
+   "count": 81
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 26
+   "count": 27
   },
   {
    "name": "خراسان رضوی",
-   "count": 23
+   "count": 24
   },
   {
    "name": "تهران",
-   "count": 19
+   "count": 18
   },
   {
    "name": "آذربایجان شرقی",
