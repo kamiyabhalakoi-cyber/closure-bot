@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:30:50.426801+03:30",
+ "updated": "2026-12-25T18:41:28.728357+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,10 +7,10 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 17,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,109 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فعالیت تمامی مدارس آذربایجان غربی فردا حضوری خواهد بود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs |",
+   "text": "🔴 فعالیت تمامی مدارس آذربایجان غربی فردا حضوری خواهد بود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36286",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T15:07:47+00:00"
+  },
+  {
+   "title": "🔴 آغاز فعالیت مدارس شهرستان اقلید فارس با یک ساعت تأخیر در روز شنبه ۵ دی‌ماه \n\n 🔹 به‌دلیل برودت هوا، فعالیت تمامی مدارس ",
+   "text": "🔴 آغاز فعالیت مدارس شهرستان اقلید فارس با یک ساعت تأخیر در روز شنبه ۵ دی‌ماه \n\n 🔹 به‌دلیل برودت هوا، فعالیت تمامی مدارس شهرستان اقلید در استان فارس، روز شنبه ۵ دی‌ماه با یک ساعت تأخیر آغاز خواهد شد.\n\n اولین چنلی که خبر ت",
+   "url": "https://t.me/Akhbare_madrs/36285",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اقلید"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-25T15:07:45+00:00"
+  },
+  {
+   "title": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشو",
+   "text": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشور برای آموزش حضوری دانش‌آموزان دایر است!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
+   "url": "https://t.me/Akhbare_madrs/36284",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2026-12-25T15:06:39+00:00"
+  },
+  {
+   "title": "🔴 فارس | در پی برودت هوا، تمامی مدارس شهرستان آباده استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح ",
+   "text": "🔴 فارس | در پی برودت هوا، تمامی مدارس شهرستان آباده استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعالیت خود را آغاز خواهند کرد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
+   "url": "https://t.me/Akhbare_madrs/36283",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "آباده"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-25T15:05:33+00:00"
+  },
   {
    "title": "🔴 #فوری ایلام | آغاز فعالیت حضوری مدارس استان ایلام از فردا شنبه پنجم دی‌ماه \n\n 🔹 اداره اطلاع رسانی و روابط عمومی آموزش ",
    "text": "🔴 #فوری ایلام | آغاز فعالیت حضوری مدارس استان ایلام از فردا شنبه پنجم دی‌ماه \n\n 🔹 اداره اطلاع رسانی و روابط عمومی آموزش و پرورش استان ایلام باصدور اطلاعیه‌ای آغاز فعالیت حضوری مدارس استان را بر اساس اعلام وزارت آموزش و پ",
@@ -2632,122 +2735,6 @@
     "qom"
    ],
    "ts": "2026-12-25T11:03:35+00:00"
-  },
-  {
-   "title": "تغییر در تصمیم گیری؛مدارس ابتدایی مشهد فردا غیرحضوری برگزار می شود",
-   "text": "تغییر در تصمیم گیری؛مدارس ابتدایی مشهد فردا غیرحضوری برگزار می شود\n\nمشهد- براساس اطلاعیه آموزش و پرورش خراسان رضوی به دلیل برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان مشهد در روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صو",
-   "url": "https://www.mehrnews.com/news/7052927/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AF%D8%B1-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%D8%B4%D9%87%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T11:01:46+00:00"
-  },
-  {
-   "title": "اعلام نحوه فعالیت مدارس استان سیستان و بلوچستان در روز شنبه ۵ دی‌ماه",
-   "text": "اعلام نحوه فعالیت مدارس استان سیستان و بلوچستان در روز شنبه ۵ دی‌ماه\n\nروابط‌عمومی استانداری سیستان‌ و بلوچستان از غیرحضوری شدن فعالیت آموزشی مدارس ۹ شهرستان در قطب‌های آموزشی زاهدان و سیستان در روز شنبه (پنجم دی‌) به‌دلی",
-   "url": "https://www.isna.ir/news/1405100401527/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان",
-    "زاهدان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-25T11:01:42+00:00"
-  },
-  {
-   "title": "🔴 استانداری قم: دانش‌آموزان، معلمان و عوامل اجرایی مدارس که در مراسم معنوی اعتکاف شرکت کرده‌اند، با هماهنگی مسئولان آموز",
-   "text": "🔴 استانداری قم: دانش‌آموزان، معلمان و عوامل اجرایی مدارس که در مراسم معنوی اعتکاف شرکت کرده‌اند، با هماهنگی مسئولان آموزش‌وپرورش می‌توانند در روز شنبه به‌صورت غیرحضوری فعالیت کنند.\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59341",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-25T10:57:55+00:00"
-  },
-  {
-   "title": "🔴 #فوری مشهد | مدارس ابتدایی مشهد تعطیل شد \n\n ◀️ به دلیل برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان مشهد ",
-   "text": "🔴 #فوری مشهد | مدارس ابتدایی مشهد تعطیل شد \n\n ◀️ به دلیل برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان مشهد در روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت غیرحضوری برگزار خواهد شد.\n ◀️ فعالیت آموزشی سایر مقاطع تحصیلی د",
-   "url": "https://t.me/moallemannews/59340",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T10:57:53+00:00"
   }
  ],
  "chart": [
@@ -2857,7 +2844,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 10
+   "count": 6
   },
   {
    "date": "2026-12-23",
@@ -2869,7 +2856,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 93
+   "count": 96
   }
  ],
  "top": [
@@ -2883,11 +2870,11 @@
   },
   {
    "name": "تهران",
-   "count": 17
+   "count": 15
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 13
+   "count": 12
   },
   {
    "name": "کرمان",
@@ -2899,11 +2886,11 @@
   },
   {
    "name": "مرکزی",
-   "count": 10
+   "count": 9
   },
   {
    "name": "البرز",
-   "count": 7
+   "count": 6
   }
  ],
  "stats": {
