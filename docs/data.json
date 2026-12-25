@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:23:07.003391+03:30",
+ "updated": "2026-12-25T17:33:58.576005+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,10 +160,10 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -415,10 +415,10 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 30,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,62 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس شازند در پی افزایش آلاینده‌های جوی فردا شنبه غیرحضوری است",
+   "text": "فعالیت مدارس شازند در پی افزایش آلاینده‌های جوی فردا شنبه غیرحضوری است\n\nاراک- بر اساس اطلاعیه اداره‌کل آموزش و پرورش استان مرکزی، در پی افزایش آلاینده‌های جوی و به تصمیم کارگروه شرایط اضطرار آلودگی هوا، فعالیت تمامی مدار",
+   "url": "https://www.mehrnews.com/news/7053140/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A2%D9%84%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D9%88%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی",
+    "اراک",
+    "شازند"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T13:59:44+00:00"
+  },
+  {
+   "title": "🔴 مدارس ابتدایی شهرستان های فریمان و تربت حیدریه هم تعطیل شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_mad",
+   "text": "🔴 مدارس ابتدایی شهرستان های فریمان و تربت حیدریه هم تعطیل شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36277",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تربت حیدریه",
+    "فریمان"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-25T13:56:54+00:00"
+  },
   {
    "title": "مدارس شازند فردا پنجم دی‌ماه غیرحضوری شد",
    "text": "مدارس شازند فردا پنجم دی‌ماه غیرحضوری شد\n\nاراک - ایرنا - دبیرخانه کارگروه شرایط اضطرار آلودگی هوای استان مرکزی اعلام کرد: فعالیت تمامی مقاطع تحصیلی شهرستان شازند فردا (شنبه پنجم دی‌ماه) به دلیل شرایط آلودگی هوا به‌صورت غ",
@@ -2713,54 +2769,6 @@
     "sistan"
    ],
    "ts": "2026-12-25T10:46:03+00:00"
-  },
-  {
-   "title": "🔴 وزارت بهداشت: حداکثر دو دوره تعطیلی پنج‌روزه برای مدارس در نظر گرفته شد\n \n ◀️ قباد مرادی، رئیس مرکز مدیریت بیماری‌های ",
-   "text": "🔴 وزارت بهداشت: حداکثر دو دوره تعطیلی پنج‌روزه برای مدارس در نظر گرفته شد\n \n ◀️ قباد مرادی، رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت: بر اساس یافته‌ها، میزان ابتلا در میان افرادی که علائم عفونت‌های تنفسی داشته‌اند،",
-   "url": "https://t.me/moallemannews/59339",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-25T10:46:01+00:00"
-  },
-  {
-   "title": "🔴 فوری استانداری مشهد هنوز اعلام نکردیم روند مدارس به چه گونه است! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
-   "text": "🔴 فوری استانداری مشهد هنوز اعلام نکردیم روند مدارس به چه گونه است! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36246",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-25T10:44:58+00:00"
   }
  ],
  "chart": [
@@ -2870,7 +2878,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 17
+   "count": 15
   },
   {
    "date": "2026-12-23",
@@ -2882,17 +2890,17 @@
   },
   {
    "date": "2026-12-25",
-   "count": 86
+   "count": 88
   }
  ],
  "top": [
   {
    "name": "لرستان",
-   "count": 30
+   "count": 28
   },
   {
    "name": "خراسان رضوی",
-   "count": 28
+   "count": 27
   },
   {
    "name": "تهران",
@@ -2912,7 +2920,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 8
+   "count": 9
   },
   {
    "name": "البرز",
