@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:01:00.171013+03:30",
+ "updated": "2026-12-25T21:11:57.439666+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,11 +346,11 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "closed",
-   "count": 5,
+   "status": "warning",
+   "count": 3,
    "layers": {
-    "madrasa": "closed",
-    "daneshgah": "closed",
+    "madrasa": "warning",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,79 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس ۴ شهر خوزستان فردا صبح غیرحضوری شد",
+   "text": "فعالیت مدارس ۴ شهر خوزستان فردا صبح غیرحضوری شد\n\nبنابر بر اعلام کارگروه اضطرار آلودگی هوای خوزستان، فعالیت مدارس چهار شهر خوزستان در نوبت صبح روز سنبه غیرحضوری است.",
+   "url": "https://www.isna.ir/news/1405100401712/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B4-%D8%B4%D9%87%D8%B1-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B5%D8%A8%D8%AD-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-25T17:41:06+00:00"
+  },
+  {
+   "title": "🔴 زمان امتحانات دانشگاه شریف اعلام شد \n \nمعاونت آموزشی دانشگاه شریف:\n 🔹 امتحانات ورودی‌های ۴۰۵ کارشناسی از ۱۴ تا ۲۰ بهمن",
+   "text": "🔴 زمان امتحانات دانشگاه شریف اعلام شد \n \nمعاونت آموزشی دانشگاه شریف:\n 🔹 امتحانات ورودی‌های ۴۰۵ کارشناسی از ۱۴ تا ۲۰ بهمن برگزار می‌شود.\n 🔹 امتحانات سایر دانشجویان (غیر از ۴۰۵ کارشناسی)  نیز از ۳ تا ۱۵ بهمن ماه است.\n 🔹 شر",
+   "url": "https://t.me/Akhbare_madrs/36328",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۲۰ بهمن",
+    "۱۵ بهمن",
+    "۲۴ بهمن"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-25T17:39:17+00:00"
+  },
+  {
+   "title": "فعالیت تمامی مدارس استان مرکزی در روز ۵ دی‌ غیرحضوری است",
+   "text": "فعالیت تمامی مدارس استان مرکزی در روز ۵ دی‌ غیرحضوری است\n\nفعالیت تمامی مدارس استان مرکزی روز شنبه ۵ دی‌ماه غیرحضوری است.",
+   "url": "https://www.isna.ir/news/1405100401710/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%DB%B5-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T17:35:27+00:00"
+  },
   {
    "title": "مدارس کدام استان ها شنبه غیرحضوری است؟",
    "text": "مدارس کدام استان ها شنبه غیرحضوری است؟\n\nدر پی ادامه برودت هوا و لزوم صرفه جویی در انرژی مدارس در برخی از استان ها روز شنبه به صورت غیرحضوری برگزار می شود.",
@@ -2634,85 +2707,6 @@
     "west_azarbaijan"
    ],
    "ts": "2026-12-25T15:07:47+00:00"
-  },
-  {
-   "title": "🔴 آغاز فعالیت مدارس شهرستان اقلید فارس با یک ساعت تأخیر در روز شنبه ۵ دی‌ماه \n\n 🔹 به‌دلیل برودت هوا، فعالیت تمامی مدارس ",
-   "text": "🔴 آغاز فعالیت مدارس شهرستان اقلید فارس با یک ساعت تأخیر در روز شنبه ۵ دی‌ماه \n\n 🔹 به‌دلیل برودت هوا، فعالیت تمامی مدارس شهرستان اقلید در استان فارس، روز شنبه ۵ دی‌ماه با یک ساعت تأخیر آغاز خواهد شد.\n\n اولین چنلی که خبر ت",
-   "url": "https://t.me/Akhbare_madrs/36285",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اقلید"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-25T15:07:45+00:00"
-  },
-  {
-   "title": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشو",
-   "text": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشور برای آموزش حضوری دانش‌آموزان دایر است!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
-   "url": "https://t.me/Akhbare_madrs/36284",
-   "source": "کانال Akhbare_madrs",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-25T15:06:39+00:00"
-  },
-  {
-   "title": "🔴 فارس | در پی برودت هوا، تمامی مدارس شهرستان آباده استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح ",
-   "text": "🔴 فارس | در پی برودت هوا، تمامی مدارس شهرستان آباده استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعالیت خود را آغاز خواهند کرد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
-   "url": "https://t.me/Akhbare_madrs/36283",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "آباده"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-25T15:05:33+00:00"
   }
  ],
  "chart": [
@@ -2830,11 +2824,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 37
+   "count": 34
   },
   {
    "date": "2026-12-25",
-   "count": 134
+   "count": 137
   }
  ],
  "top": [
@@ -2847,6 +2841,10 @@
    "count": 30
   },
   {
+   "name": "مرکزی",
+   "count": 15
+  },
+  {
    "name": "تهران",
    "count": 14
   },
@@ -2855,25 +2853,21 @@
    "count": 14
   },
   {
-   "name": "مرکزی",
-   "count": 14
-  },
-  {
    "name": "سیستان و بلوچستان",
    "count": 10
   },
   {
-   "name": "کرمان",
-   "count": 10
+   "name": "خوزستان",
+   "count": 9
   },
   {
-   "name": "فارس",
+   "name": "کرمان",
    "count": 9
   }
  ],
  "stats": {
-  "closed": 28,
-  "warning": 1,
+  "closed": 27,
+  "warning": 2,
   "total_news": 200
  }
 }
