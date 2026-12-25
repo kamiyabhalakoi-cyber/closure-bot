@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:46:12.166003+03:30",
+ "updated": "2026-12-25T17:57:28.577312+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 27,
+   "count": 26,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -193,10 +193,10 @@
    "name": "خراسان شمالی",
    "x": 7,
    "y": 0,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -245,10 +245,10 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,60 @@
   }
  },
  "news": [
+  {
+   "title": "فوری؛ مدارس این شهر فردا پنجم دی‌ماه تعطیل شد",
+   "text": "فوری؛ مدارس این شهر فردا پنجم دی‌ماه تعطیل شد\n\nدبیرخانه کارگروه شرایط اضطرار آلودگی هوای استان مرکزی اعلام کرد: فعالیت تمامی مقاطع تحصیلی شهرستان شازند فردا (شنبه پنجم دی‌ماه) به دلیل شرایط آلودگی هوا به‌صورت غیرحضوری و ",
+   "url": "https://www.hamshahrionline.ir/news/1097555/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%DB%8C%D9%86-%D8%B4%D9%87%D8%B1-%D9%81%D8%B1%D8%AF%D8%A7-%D9%BE%D9%86%D8%AC%D9%85-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی",
+    "شازند"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T14:26:38+00:00"
+  },
+  {
+   "title": "🔴 مدارس خراسان شمالی فردا شنبه ۵ دی‌ماه حضوری است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
+   "text": "🔴 مدارس خراسان شمالی فردا شنبه ۵ دی‌ماه حضوری است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36278",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان شمالی"
+   ],
+   "province_keys": [
+    "khorasan_north"
+   ],
+   "ts": "2026-12-25T14:19:19+00:00"
+  },
   {
    "title": "مدارس استان قزوین از شنبه به‌صورت حضوری فعالیت می‌کنند",
    "text": "مدارس استان قزوین از شنبه به‌صورت حضوری فعالیت می‌کنند\n\nقزوین- معاون هماهنگی امور عمرانی استاندار قزوین از بازگشایی مدارس استان در تمامی مقاطع تحصیلی از روز شنبه پنجم دی‌ماه خبر داد.",
@@ -2716,54 +2770,6 @@
     "lorestan"
    ],
    "ts": "2026-12-25T10:52:35+00:00"
-  },
-  {
-   "title": "گره کرایه سرویس مدارس در خرم‌آباد؛ نیم‌بها روی کاغذ و کامل در عمل",
-   "text": "گره کرایه سرویس مدارس در خرم‌آباد؛ نیم‌بها روی کاغذ و کامل در عمل\n\nخرم‌آباد- در حالی که آموزش‌وپرورش لرستان هزینه سرویس مدارس در آذرماه را به دلیل تعطیلی کلاس‌های حضوری ۵۰ درصد تعیین کرده، برخی خانواده‌ها می‌گویند از آنه",
-   "url": "https://www.mehrnews.com/news/7052876/%DA%AF%D8%B1%D9%87-%DA%A9%D8%B1%D8%A7%DB%8C%D9%87-%D8%B3%D8%B1%D9%88%DB%8C%D8%B3-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D9%86%DB%8C%D9%85-%D8%A8%D9%87%D8%A7-%D8%B1%D9%88%DB%8C-%DA%A9%D8%A7%D8%BA%D8%B0-%D9%88-%DA%A9%D8%A7%D9%85%D9%84-%D8%AF%D8%B1",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "خرم‌آباد"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-25T10:47:51+00:00"
-  },
-  {
-   "title": "🔴 وزارت بهداشت: حداکثر دو دوره تعطیلی پنج‌روزه برای مدارس در نظر گرفته شد\n \n قباد مرادی، رئیس مرکز مدیریت بیماری‌های واگ",
-   "text": "🔴 وزارت بهداشت: حداکثر دو دوره تعطیلی پنج‌روزه برای مدارس در نظر گرفته شد\n \n قباد مرادی، رئیس مرکز مدیریت بیماری‌های واگیر وزارت بهداشت: \n 🔹 بر اساس یافته‌ها، میزان ابتلا در میان افرادی که علائم عفونت‌های تنفسی داشته‌اند",
-   "url": "https://t.me/Akhbare_madrs/36248",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-25T10:47:16+00:00"
   }
  ],
  "chart": [
@@ -2873,7 +2879,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 15
+   "count": 13
   },
   {
    "date": "2026-12-23",
@@ -2885,7 +2891,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 88
+   "count": 90
   }
  ],
  "top": [
@@ -2895,7 +2901,7 @@
   },
   {
    "name": "خراسان رضوی",
-   "count": 27
+   "count": 26
   },
   {
    "name": "تهران",
@@ -2915,7 +2921,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 9
+   "count": 10
   },
   {
    "name": "البرز",
@@ -2923,7 +2929,7 @@
   }
  ],
  "stats": {
-  "closed": 26,
+  "closed": 27,
   "warning": 0,
   "total_news": 200
  }
