@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:43:53.422068+03:30",
+ "updated": "2026-12-25T20:55:11.128845+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 30,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 32,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1256,6 +1256,119 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 🔹 خوزستان| کارگروه اضطرار آلودگی هوای خوزستان اعلام کرد فعالیت مدارس در نوبت صبح روز شنبه ۵ دی‌ماه در شهرهای اهواز، کا",
+   "text": "🔴 🔹 خوزستان| کارگروه اضطرار آلودگی هوای خوزستان اعلام کرد فعالیت مدارس در نوبت صبح روز شنبه ۵ دی‌ماه در شهرهای اهواز، کارون، حمیدیه و ملاثانی به‌صورت غیرحضوری خواهد بود. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59379",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز",
+    "کارون",
+    "حمیدیه"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-25T17:24:11+00:00"
+  },
+  {
+   "title": "حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه/ لغو تعطیلی مدارس ابتدایی",
+   "text": "حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه/ لغو تعطیلی مدارس ابتدایی\n\nآموزش و پرورش خراسان رضوی از حضوری شدن کلیه مدارس خراسان رضوی در روز شنبه طبق تصمیم‌گیری جدید خبر داد، در حالی که عصر امروز اعلام شده بود مدارس ابتد",
+   "url": "https://www.isna.ir/news/1405100401708/%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%DA%A9%D9%84%DB%8C%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D9%84%D8%BA%D9%88-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "امروز",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-25T17:23:53+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی البرز غیرحضوری شد/اجرای طرح زوج و فرد در کرج",
+   "text": "مدارس ابتدایی البرز غیرحضوری شد/اجرای طرح زوج و فرد در کرج\n\nرئیس کمیته اضطرار آلودگی هوای استان البرز از غیرحضوری شدن مدارس ابتدایی و تعطیلی مهدکودک‌ها و مراکز پیش‌دبستانی استان در روز شنبه پنجم دی‌ماه خبر داد.",
+   "url": "https://www.isna.ir/news/1405100401707/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%B2%D9%88%D8%AC-%D9%88-%D9%81%D8%B1%D8%AF-%D8%AF%D8%B1-%DA%A9%D8%B1%D8%AC",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-25T17:20:34+00:00"
+  },
+  {
+   "title": "مدارس چهار شهرستان خوزستان شنبه مجازی شد",
+   "text": "مدارس چهار شهرستان خوزستان شنبه مجازی شد\n\nاهواز - ایرنا - مدارس چهار شهرستان خوزستان شنبه پنجم دی‌ماه در نوبت صبح غیرحضوری شد.",
+   "url": "https://www.irna.ir/news/86358918/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%86%D9%87%D8%A7%D8%B1-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%86%D8%A8%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-25T17:18:23+00:00"
+  },
   {
    "title": "فعالیت مدارس ابتدایی و پیش‌دبستانی همدان شنبه غیرحضوری شد",
    "text": "فعالیت مدارس ابتدایی و پیش‌دبستانی همدان شنبه غیرحضوری شد\n\nهمدان- ایرنا- اداره کل آموزش و پرورش استان همدان در اطلاعیه ای از غیرحضوری شدن فعالیت آموزشی مراکز پیش‌دبستانی و مدارس ابتدایی استان در هر ۲ نوبت صبح و بعدازظهر ",
@@ -2481,103 +2594,6 @@
     "ilam"
    ],
    "ts": "2026-12-25T14:37:21+00:00"
-  },
-  {
-   "title": "یک میلیون دانش‌آموز واسه فرار از مدرسه رفتن اعتکاف\n 😂 😂 خوش میگذره؟ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
-   "text": "یک میلیون دانش‌آموز واسه فرار از مدرسه رفتن اعتکاف\n 😂 😂 خوش میگذره؟ \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36280",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T14:31:49+00:00"
-  },
-  {
-   "title": "🔴 تمامی مدارس استان گلستان شنبه ۵ دی‌ماه حضوری هستند! \n\n 🔹 بر اساس اعلام وزارت آموزش‌وپرورش، فعالیت آموزشی مدارس استان گ",
-   "text": "🔴 تمامی مدارس استان گلستان شنبه ۵ دی‌ماه حضوری هستند! \n\n 🔹 بر اساس اعلام وزارت آموزش‌وپرورش، فعالیت آموزشی مدارس استان گلستان در تمامی مقاطع تحصیلی، روز شنبه ۵ دی‌ماه به‌صورت حضوری برگزار خواهد شد.\n\n اولین چنلی که خبر تع",
-   "url": "https://t.me/Akhbare_madrs/36279",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2026-12-25T14:30:45+00:00"
-  },
-  {
-   "title": "فوری؛ مدارس این شهر فردا پنجم دی‌ماه تعطیل شد",
-   "text": "فوری؛ مدارس این شهر فردا پنجم دی‌ماه تعطیل شد\n\nدبیرخانه کارگروه شرایط اضطرار آلودگی هوای استان مرکزی اعلام کرد: فعالیت تمامی مقاطع تحصیلی شهرستان شازند فردا (شنبه پنجم دی‌ماه) به دلیل شرایط آلودگی هوا به‌صورت غیرحضوری و ",
-   "url": "https://www.hamshahrionline.ir/news/1097555/%D9%81%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%DB%8C%D9%86-%D8%B4%D9%87%D8%B1-%D9%81%D8%B1%D8%AF%D8%A7-%D9%BE%D9%86%D8%AC%D9%85-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%AF",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی",
-    "شازند"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-25T14:26:38+00:00"
-  },
-  {
-   "title": "🔴 مدارس خراسان شمالی فردا شنبه ۵ دی‌ماه حضوری است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
-   "text": "🔴 مدارس خراسان شمالی فردا شنبه ۵ دی‌ماه حضوری است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36278",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان شمالی"
-   ],
-   "province_keys": [
-    "khorasan_north"
-   ],
-   "ts": "2026-12-25T14:19:19+00:00"
   }
  ],
  "chart": [
@@ -2695,21 +2711,21 @@
   },
   {
    "date": "2026-12-24",
-   "count": 40
+   "count": 37
   },
   {
    "date": "2026-12-25",
-   "count": 129
+   "count": 133
   }
  ],
  "top": [
   {
-   "name": "لرستان",
-   "count": 32
+   "name": "خراسان رضوی",
+   "count": 31
   },
   {
-   "name": "خراسان رضوی",
-   "count": 30
+   "name": "لرستان",
+   "count": 31
   },
   {
    "name": "تهران",
@@ -2733,7 +2749,7 @@
   },
   {
    "name": "فارس",
-   "count": 10
+   "count": 9
   }
  ],
  "stats": {
