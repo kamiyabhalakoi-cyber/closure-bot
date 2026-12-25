@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:03:23.288216+03:30",
+ "updated": "2026-12-25T19:14:29.722946+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -142,10 +142,10 @@
    "name": "چهارمحال و بختیاری",
    "x": 3,
    "y": 3,
-   "status": "none",
-   "count": 0,
+   "status": "warning",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "warning",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -312,10 +312,10 @@
    "name": "کردستان",
    "x": 1,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,129 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "text": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36294",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کردستان"
+   ],
+   "province_keys": [
+    "kurdistan"
+   ],
+   "ts": "2026-12-25T15:41:46+00:00"
+  },
+  {
+   "title": "🔴 تمامی مدارس شهرستان های آباده و اقلید و صفاشهر استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعا",
+   "text": "🔴 تمامی مدارس شهرستان های آباده و اقلید و صفاشهر استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعالیت خود را آغاز خواهند کرد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدا",
+   "url": "https://t.me/Akhbare_madrs/36293",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "آباده",
+    "اقلید"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-25T15:41:45+00:00"
+  },
+  {
+   "title": "شرایط غیرحضوری شدن مدارس اعلام شد",
+   "text": "شرایط غیرحضوری شدن مدارس اعلام شد\n\nسخنگوی وزارت آموزش‌وپرورش گفت: اطلاع‌ رسانی درباره غیرحضوری شدن آموزش از طریق مراجع محلی انجام خواهد شد.",
+   "url": "https://www.mehrnews.com/news/7053195/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-25T15:39:46+00:00"
+  },
+  {
+   "title": "🔴 آغاز فعالیت حضوری مدارس استان زنجان از فردا \n\n 🔹 مدیرکل مدیریت بحران استان زنجان اعلام کرد:آموزش در تمامی مدارس استان ",
+   "text": "🔴 آغاز فعالیت حضوری مدارس استان زنجان از فردا \n\n 🔹 مدیرکل مدیریت بحران استان زنجان اعلام کرد:آموزش در تمامی مدارس استان در همه مقاطع تحصیلی و شهرستان‌ها به‌ صورت حضوری است!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @",
+   "url": "https://t.me/Akhbare_madrs/36292",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2026-12-25T15:33:58+00:00"
+  },
+  {
+   "title": "🔴 مدارس چهارمحال و بختیاری از شنبه حضوری؛ امتحانات از دوشنبه ۷ دی‌ماه آغاز می‌شود \n\n 🔹 اداره‌کل آموزش‌وپرورش چهارمحال و ",
+   "text": "🔴 مدارس چهارمحال و بختیاری از شنبه حضوری؛ امتحانات از دوشنبه ۷ دی‌ماه آغاز می‌شود \n\n 🔹 اداره‌کل آموزش‌وپرورش چهارمحال و بختیاری اعلام کرد تمامی مدارس استان از شنبه ۵ دی‌ماه طبق روال عادی و به‌صورت حضوری فعالیت خواهند کرد",
+   "url": "https://t.me/Akhbare_madrs/36291",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۷ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال"
+   ],
+   "provinces": [
+    "چهارمحال و بختیاری"
+   ],
+   "province_keys": [
+    "chaharmahal"
+   ],
+   "ts": "2026-12-25T15:33:57+00:00"
+  },
   {
    "title": "🔴 آغاز فعالیت مدارس صفاشهر فارس با نیم ساعت تأخیر در روز شنبه \n\n 🔹 به‌دلیل برودت هوا، تمامی مدارس صفاشهر استان فارس، روز",
    "text": "🔴 آغاز فعالیت مدارس صفاشهر فارس با نیم ساعت تأخیر در روز شنبه \n\n 🔹 به‌دلیل برودت هوا، تمامی مدارس صفاشهر استان فارس، روز شنبه ۵ دی‌ماه ۱۴۰۵ فعالیت آموزشی خود را با ۳۰ دقیقه تأخیر آغاز خواهند کرد.\n\n اولین چنلی که خبر تعطی",
@@ -2613,125 +2736,6 @@
     "lorestan"
    ],
    "ts": "2026-12-25T11:36:47+00:00"
-  },
-  {
-   "title": "🔴 فعالیت آموزشی مدارس دوره ابتدایی شهرستان های قوچان و  باخرز  نیز در روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت غیرحضوری برگزار ",
-   "text": "🔴 فعالیت آموزشی مدارس دوره ابتدایی شهرستان های قوچان و  باخرز  نیز در روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت غیرحضوری برگزار خواهد شد. \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59343",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "قوچان",
-    "باخرز",
-    "دوره"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T11:36:45+00:00"
-  },
-  {
-   "title": "یه دانش‌آموز رندوم: تو ایران وضعیت یجوریه که دختر پسرا به هم رحم نمیکنن، الان تو مدرسه ما دخترا میترسن برن توالت چون ممک",
-   "text": "یه دانش‌آموز رندوم: تو ایران وضعیت یجوریه که دختر پسرا به هم رحم نمیکنن، الان تو مدرسه ما دخترا میترسن برن توالت چون ممکنه بقیه اونجا انگشتشون کنن 😂 \nبعد یسری کصخل میگن کاشکی مدارس مختلط بشه، بدت بیاد مشتی بدت بیاد \n\n او",
-   "url": "https://t.me/Akhbare_madrs/36256",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T11:35:18+00:00"
-  },
-  {
-   "title": "مدارس قم شنبه پنجم دی‌ماه دایر است؛ تسهیلات غیرحضوری برای معتکفان",
-   "text": "مدارس قم شنبه پنجم دی‌ماه دایر است؛ تسهیلات غیرحضوری برای معتکفان\n\nقم- مدارس استان قم روز شنبه پنجم دی‌ماه به‌صورت حضوری دایر هستند و تنها دانش‌آموزان و فرهنگیان معتکف، با هماهنگی مسئولان آموزش‌وپرورش، مجاز به فعالیت غیر",
-   "url": "https://www.mehrnews.com/news/7052951/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%82%D9%85-%D8%B4%D9%86%D8%A8%D9%87-%D9%BE%D9%86%D8%AC%D9%85-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AF%D8%A7%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA-%D8%AA%D8%B3%D9%87%DB%8C%D9%84%D8%A7%D8%AA-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D8%AA%DA%A9%D9%81%D8%A7%D9%86",
-   "source": "مهر",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قم"
-   ],
-   "province_keys": [
-    "qom"
-   ],
-   "ts": "2026-12-25T11:23:48+00:00"
-  },
-  {
-   "title": "🔴 حتما وزیر آموزش‌وپرورش الان درگیر جلسات تعطیلی مدارسه\n\n+ کاظمی صبح جمعه:\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n ",
-   "text": "🔴 حتما وزیر آموزش‌وپرورش الان درگیر جلسات تعطیلی مدارسه\n\n+ کاظمی صبح جمعه:\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36255",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "جمعه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T11:17:47+00:00"
-  },
-  {
-   "title": "🔴 سخنگوی آموزش‌وپرورش استان بوشهر: مدارس استان شنبه ۵ دی‌ماه به‌صورت حضوری فعالیت می‌کنند \n\n اولین چنلی که خبر تعطیلی رو",
-   "text": "🔴 سخنگوی آموزش‌وپرورش استان بوشهر: مدارس استان شنبه ۵ دی‌ماه به‌صورت حضوری فعالیت می‌کنند \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36253",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-25T11:09:19+00:00"
   }
  ],
  "chart": [
@@ -2841,7 +2845,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 4
+   "count": 0
   },
   {
    "date": "2026-12-23",
@@ -2853,7 +2857,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 97
+   "count": 101
   }
  ],
  "top": [
@@ -2875,7 +2879,7 @@
   },
   {
    "name": "کرمان",
-   "count": 12
+   "count": 11
   },
   {
    "name": "سیستان و بلوچستان",
@@ -2886,13 +2890,13 @@
    "count": 9
   },
   {
-   "name": "البرز",
-   "count": 6
+   "name": "فارس",
+   "count": 7
   }
  ],
  "stats": {
-  "closed": 27,
-  "warning": 0,
+  "closed": 28,
+  "warning": 1,
   "total_news": 200
  }
 }
