@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:10:03.983508+03:30",
+ "updated": "2026-12-25T12:21:28.165400+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -363,8 +363,8 @@
    "name": "کهگیلویه و بویراحمد",
    "x": 4,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
     "madrasa": "none",
     "daneshgah": "none",
@@ -1131,131 +1131,319 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.9,
+   "pm25": 143
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.2,
+   "pm25": 79
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 46
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.6,
+   "pm25": 32
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.5,
+   "pm25": 27
   },
   "isfahan": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.1,
+   "pm25": 112
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.6,
+   "pm25": 34
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 10.4,
+   "pm25": 35
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -7.1,
+   "pm25": 24
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.1,
+   "pm25": 97
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.3,
+   "pm25": 29
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.5,
+   "pm25": 20
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 8.5,
+   "pm25": 70
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.0,
+   "pm25": 41
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.6,
+   "pm25": 22
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.8,
+   "pm25": 38
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.2,
+   "pm25": 78
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.2,
+   "pm25": 48
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.5,
+   "pm25": 41
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.8,
+   "pm25": 34
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.6,
+   "pm25": 35
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.1,
+   "pm25": 26
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.8,
+   "pm25": 32
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.7,
+   "pm25": 13
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.8,
+   "pm25": 31
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.5,
+   "pm25": 39
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 14
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.8,
+   "pm25": 38
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 5.6,
+   "pm25": 37
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.8,
+   "pm25": 29
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -4.4,
+   "pm25": 37
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد! \n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه",
+   "text": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد! \n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه و شهرستان‌های مراغه، بناب، عجب‌شیر، آذرشهر، شبستر، اسکو و ملکان به‌صورت غیرحضوری و در سایر شهرستان‌",
+   "url": "https://t.me/Akhbare_madrs/36217",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "مراغه",
+    "آذرشهر",
+    "اسکو"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T08:46:39+00:00"
+  },
+  {
+   "title": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n \n ◀️ در نواحی پنجگانه تبریز و منطقه خسروشا",
+   "text": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n \n ◀️ در نواحی پنجگانه تبریز و منطقه خسروشاه و شهرستان‌های مراغه، بناب، عجب‌شیر، آذرشهر، شبستر، اسکو و ملکان به‌صورت غیرحضوری و در سایر شهرستان",
+   "url": "https://t.me/moallemannews/59328",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "مراغه",
+    "آذرشهر",
+    "اسکو"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T08:41:07+00:00"
+  },
   {
    "title": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه ",
    "text": "🔴 #فوری | فعالیت برخی مدارس آذربایجان شرقی از روز شنبه ۵ دی‌ماه غیرحضوری شد!\n\n 🔹 در نواحی پنجگانه تبریز و منطقه خسروشاه و شهرستان‌های مراغه، بناب، عجب‌شیر، آذرشهر، شبستر، اسکو و ملکان به‌صورت غیرحضوری و در سایر شهرستان‌ه",
@@ -2374,55 +2562,6 @@
     "qom"
    ],
    "ts": "2026-12-24T14:01:38+00:00"
-  },
-  {
-   "title": "اطلاعیه جدید آموزش و پرورش؛ مدارس این استان بصورت حضوری و مجازی برگزار می‌شود",
-   "text": "اطلاعیه جدید آموزش و پرورش؛ مدارس این استان بصورت حضوری و مجازی برگزار می‌شود\n\nاداره کل آموزش و پرورش استان هرمزگان در خصوص نحوه استمرار فعالیت آموزشی مدارس استان هرمزگان از روز شنبه ۵ دی‌ماه اطلاعیه‌ای صادر کرد.",
-   "url": "https://fararu.com/fa/news/1026424/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86-%D8%A8%D8%B5%D9%88%D8%B1%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%88-%D9%87%D9%85-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "هرمزگان"
-   ],
-   "province_keys": [
-    "hormozgan"
-   ],
-   "ts": "2026-12-24T13:56:24+00:00"
-  },
-  {
-   "title": "🔴 در روزهای ۱۲ تا ۱۴ دی ماه در مدارس استان کرمان آزمونی برگزار نخواهد شد! \n\nرئیس اداره ارزشیابی و تضمین کیفیت نظام آموزش",
-   "text": "🔴 در روزهای ۱۲ تا ۱۴ دی ماه در مدارس استان کرمان آزمونی برگزار نخواهد شد! \n\nرئیس اداره ارزشیابی و تضمین کیفیت نظام آموزش‌وپرورش استان کرمان :\n 🔹 باتوجه به برنامه‌های گرامیداشت سالروز شهادت سردار شهید حاج قاسم سلیمانی از ",
-   "url": "https://t.me/Akhbare_madrs/36167",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۴ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمان"
-   ],
-   "province_keys": [
-    "kerman"
-   ],
-   "ts": "2026-12-24T13:51:50+00:00"
   }
  ],
  "chart": [
@@ -2524,7 +2663,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 45
+   "count": 43
   },
   {
    "date": "2026-12-21",
@@ -2544,7 +2683,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 7
+   "count": 9
   }
  ],
  "top": [
@@ -2561,6 +2700,10 @@
    "count": 9
   },
   {
+   "name": "آذربایجان شرقی",
+   "count": 7
+  },
+  {
    "name": "کرمان",
    "count": 7
   },
@@ -2575,14 +2718,10 @@
   {
    "name": "سمنان",
    "count": 6
-  },
-  {
-   "name": "آذربایجان شرقی",
-   "count": 5
   }
  ],
  "stats": {
-  "closed": 27,
+  "closed": 26,
   "warning": 1,
   "total_news": 200
  }
