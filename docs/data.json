@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:11:57.439666+03:30",
+ "updated": "2026-12-25T21:22:50.681707+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,63 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس ابتدایی البرز غیر حضوری؛ مهدکودک و پیش دبستانی ها تعطیل هستند",
+   "text": "مدارس ابتدایی البرز غیر حضوری؛ مهدکودک و پیش دبستانی ها تعطیل هستند\n\nکرج- رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز ، گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای روز شنبه ۵ دی ماه ۱۴۰۵  ، مدارس در  مقطع  ابت",
+   "url": "https://www.mehrnews.com/news/7053264/%D9%85%D8%B5%D9%88%D8%A8%D8%A7%D8%AA-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-25T17:51:52+00:00"
+  },
+  {
+   "title": "🔴 فعالیت تمامی مدارس شهرستان بوانات استان فارس در روز شنبه ۵ دی‌ماه ۱۴۰۵ با یک ساعت تأخیر و رأس ساعت ۸:۳۰ صبح آغاز خواهد",
+   "text": "🔴 فعالیت تمامی مدارس شهرستان بوانات استان فارس در روز شنبه ۵ دی‌ماه ۱۴۰۵ با یک ساعت تأخیر و رأس ساعت ۸:۳۰ صبح آغاز خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36331",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بوانات"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-25T17:51:08+00:00"
+  },
   {
    "title": "فعالیت مدارس ۴ شهر خوزستان فردا صبح غیرحضوری شد",
    "text": "فعالیت مدارس ۴ شهر خوزستان فردا صبح غیرحضوری شد\n\nبنابر بر اعلام کارگروه اضطرار آلودگی هوای خوزستان، فعالیت مدارس چهار شهر خوزستان در نوبت صبح روز سنبه غیرحضوری است.",
@@ -2658,55 +2715,6 @@
     "fars"
    ],
    "ts": "2026-12-25T15:24:37+00:00"
-  },
-  {
-   "title": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشو",
-   "text": "🔴 مدارس مازندران از شنبه حضوری است \n\n 🔹 مدیر کل آموزش و پرورش مازندران :  مدارس استان از فردا (شنبه) همزمان با سراسر کشور برای آموزش حضوری دانش‌آموزان دایر است!\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59363",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2026-12-25T15:18:16+00:00"
-  },
-  {
-   "title": "🔴 فعالیت تمامی مدارس آذربایجان غربی فردا حضوری خواهد بود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs |",
-   "text": "🔴 فعالیت تمامی مدارس آذربایجان غربی فردا حضوری خواهد بود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36286",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-25T15:07:47+00:00"
   }
  ],
  "chart": [
@@ -2824,11 +2832,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 34
+   "count": 32
   },
   {
    "date": "2026-12-25",
-   "count": 137
+   "count": 139
   }
  ],
  "top": [
@@ -2857,11 +2865,11 @@
    "count": 10
   },
   {
-   "name": "خوزستان",
-   "count": 9
+   "name": "فارس",
+   "count": 10
   },
   {
-   "name": "کرمان",
+   "name": "البرز",
    "count": 9
   }
  ],
