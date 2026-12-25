@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:21:08.822736+03:30",
+ "updated": "2026-12-25T20:32:28.376865+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -99,8 +99,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -109,7 +109,7 @@
    "x": 1,
    "y": 3,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 30,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,255 +1131,302 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.5,
-   "pm25": 140
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.7,
-   "pm25": 82
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.4,
-   "pm25": 46
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 31
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 29
+   "reason": ""
   },
   "isfahan": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.2,
-   "pm25": 117
+   "risk": "low",
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.0,
-   "pm25": 35
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 11.2,
-   "pm25": 33
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -7.4,
-   "pm25": 23
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.7,
-   "pm25": 97
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.8,
-   "pm25": 30
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.4,
-   "pm25": 22
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 7.6,
-   "pm25": 69
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.2,
-   "pm25": 43
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.9,
-   "pm25": 21
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.9,
-   "pm25": 40
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.6,
-   "pm25": 79
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.6,
-   "pm25": 47
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.0,
-   "pm25": 43
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 34
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.1,
-   "pm25": 33
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 25
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.7,
-   "pm25": 30
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.7,
-   "pm25": 13
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.6,
-   "pm25": 35
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.3,
-   "pm25": 38
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.6,
-   "pm25": 14
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.3,
-   "pm25": 36
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.3,
-   "pm25": 38
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.0,
-   "pm25": 28
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.1,
-   "pm25": 37
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | مدارس البرز در مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند\n \n 🔹 رئیس کارگروه کمیته اضطرار ",
+   "text": "🔴 #فوری | مدارس البرز در مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند\n \n 🔹 رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز که ساعتی پیش برگزار شد ، گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای رو",
+   "url": "https://t.me/Akhbare_madrs/36319",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-25T17:01:33+00:00"
+  },
+  {
+   "title": "🔴 فوری خوزستان| کارگروه اضطرار آلودگی هوای خوزستان اعلام کرد فعالیت مدارس در نوبت صبح روز شنبه ۵ دی‌ماه در شهرهای اهواز،",
+   "text": "🔴 فوری خوزستان| کارگروه اضطرار آلودگی هوای خوزستان اعلام کرد فعالیت مدارس در نوبت صبح روز شنبه ۵ دی‌ماه در شهرهای اهواز، کارون، حمیدیه و ملاثانی به‌صورت غیرحضوری خواهد بود. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59379",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز",
+    "کارون",
+    "حمیدیه"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-25T17:01:31+00:00"
+  },
+  {
+   "title": "🔴 البرز | مدارس در مقطع ابتدایی غیرحضوری شد -پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 البرز | مدارس در مقطع ابتدایی غیرحضوری شد -پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59378",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-25T16:59:26+00:00"
+  },
+  {
+   "title": "🔴 فوری فعالیت مدارس سراب شنبه با یک ساعت تأخیر آغاز می‌شود \n\n 🔹 با توجه به برودت هوا و کاهش محسوس دما و به‌منظور حفظ سلا",
+   "text": "🔴 فوری فعالیت مدارس سراب شنبه با یک ساعت تأخیر آغاز می‌شود \n\n 🔹 با توجه به برودت هوا و کاهش محسوس دما و به‌منظور حفظ سلامت و ایمنی دانش‌آموزان، فعالیت آموزشی تمامی مدارس شهرستان سراب در همه مقاطع تحصیلی، اعم از شهری و رو",
+   "url": "https://t.me/Akhbare_madrs/36317",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سراب"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T16:58:23+00:00"
+  },
+  {
+   "title": "🔴 آغاز امتحانات داخلی مدارس متوسطه اول و دوم استان ایلام از ۱۲ دی‌ماه به شکل حضوری \n\n زینی مدیر کل آموزش و پرورش ایلام:\n",
+   "text": "🔴 آغاز امتحانات داخلی مدارس متوسطه اول و دوم استان ایلام از ۱۲ دی‌ماه به شکل حضوری \n\n زینی مدیر کل آموزش و پرورش ایلام:\n 🔹 زمان آغاز امتحانات داخلی دوره‌های متوسطه اول و دوم از روز شنبه ۱۲ دی‌ماه تعیین شده است اما در عین",
+   "url": "https://t.me/Akhbare_madrs/36316",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "middle"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "ایلام",
+    "لرستان"
+   ],
+   "province_keys": [
+    "ilam",
+    "lorestan"
+   ],
+   "ts": "2026-12-25T16:55:52+00:00"
+  },
+  {
+   "title": "🔴 غيرحضورى شدن مدارس اذربايجان غربى\n \n 🔹 فردا شنبه ۵ دی‌ماه فعالیت تمامی مراکز پیش دبستانی و مدارس ابتدایی شهرستان های م",
+   "text": "🔴 غيرحضورى شدن مدارس اذربايجان غربى\n \n 🔹 فردا شنبه ۵ دی‌ماه فعالیت تمامی مراکز پیش دبستانی و مدارس ابتدایی شهرستان های ماکو و شاهین‌دژ در هر دو شیفت صبح و بعدازظهر غیرحضوری خواهد بود \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59376",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شاهین‌دژ"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T16:54:48+00:00"
+  },
   {
    "title": "🔴 اطلاعیه غیرحضوری شدن مدارس اذربایجان غربی \n\n 🔹 بدلیل بالابودن شاخص های آلایندگی و آلودگی هوا، فردا شنبه ۵ دی‌ماه فعالی",
    "text": "🔴 اطلاعیه غیرحضوری شدن مدارس اذربایجان غربی \n\n 🔹 بدلیل بالابودن شاخص های آلایندگی و آلودگی هوا، فردا شنبه ۵ دی‌ماه فعالیت تمامی مراکز پیش دبستانی و مدارس ابتدایی شهرستان های ماکو و شاهین‌دژ در هر دو شیفت صبح و بعدازظهر ب",
@@ -2530,183 +2577,6 @@
     "khorasan_razavi"
    ],
    "ts": "2026-12-25T13:47:07+00:00"
-  },
-  {
-   "title": "🔴 فوری فعالیت مدارس خراسان رضوی در روز شنبه \n\n 🔹 بر اساس تصمیم ستاد مدیریت شهرستان سبزوار، تمامی مدارس این شهرستان در هم",
-   "text": "🔴 فوری فعالیت مدارس خراسان رضوی در روز شنبه \n\n 🔹 بر اساس تصمیم ستاد مدیریت شهرستان سبزوار، تمامی مدارس این شهرستان در همه مقاطع تحصیلی، روز شنبه ۵ دی‌ماه به‌صورت حضوری و طبق روال عادی فعالیت خواهند کرد.\n 🔹 در مقابل، با ت",
-   "url": "https://t.me/Akhbare_madrs/36275",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سبزوار",
-    "درگز",
-    "سرخس",
-    "طرقبه"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T13:47:05+00:00"
-  },
-  {
-   "title": "🔴 فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان های طرقبه شاندیز ، درگز و سرخس در روز شنبه نوبت صبح به‌صورت غیرحضوری بر",
-   "text": "🔴 فعالیت آموزشی تمامی مدارس دوره ابتدایی شهرستان های طرقبه شاندیز ، درگز و سرخس در روز شنبه نوبت صبح به‌صورت غیرحضوری برگزار خواهد شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36275",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "درگز",
-    "سرخس",
-    "طرقبه",
-    "شاندیز"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T13:42:56+00:00"
-  },
-  {
-   "title": "مدارس دوره ابتدایی ۵ شهرستان دیگر خراسان رضوی در نوبت صبح غیرحضوری شد",
-   "text": "مدارس دوره ابتدایی ۵ شهرستان دیگر خراسان رضوی در نوبت صبح غیرحضوری شد\n\nمشهد- با توجه به برودت هوا، فعالیت آموزشی تمامی مدارس دوره ابتدایی تایباد، چناران، گلبهار، فریمان و تربت حیدریه در روز شنبه پنجم دی‌ماه ۱۴۰۵ در نوبت ",
-   "url": "https://www.mehrnews.com/news/7053115/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D9%88%D8%B1%D9%87-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DB%B5-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%D9%86%D9%88%D8%A8%D8%AA-%D8%B5%D8%A8%D8%AD-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد",
-    "تربت حیدریه",
-    "چناران",
-    "فریمان"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "لرستان"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "lorestan"
-   ],
-   "ts": "2026-12-25T13:30:14+00:00"
-  },
-  {
-   "title": "فعالیت مدارس استان بوشهر روز شنبه حضوری است",
-   "text": "فعالیت مدارس استان بوشهر روز شنبه حضوری است\n\nبوشهر - ایرنا - سخنگوی اداره‌کل آموزش و پرورش استان بوشهر گفت: کلاس‌های درس در همه مقاطع تحصیلی این استان روز شنبه پنجم دی‌ماه، طبق برنامه عادی و به‌صورت حضوری برگزار می‌شود.",
-   "url": "https://www.irna.ir/news/86358784/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایرنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2026-12-25T13:26:58+00:00"
-  },
-  {
-   "title": "🔴 #فوری قزوین مدارس استان قزوین از شنبه پنجم دی‌ماه حضوری فعالیت می‌کنند \n\n 🔹 معاون هماهنگی امور عمرانی استاندار قزوین گ",
-   "text": "🔴 #فوری قزوین مدارس استان قزوین از شنبه پنجم دی‌ماه حضوری فعالیت می‌کنند \n\n 🔹 معاون هماهنگی امور عمرانی استاندار قزوین گفت: فعالیت آموزشی مدارس استان از روز شنبه ۵ دی‌ماه در تمامی مقاطع تحصیلی به‌صورت حضوری دنبال خواهد ش",
-   "url": "https://t.me/Akhbare_madrs/36271",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2026-12-25T13:26:21+00:00"
-  },
-  {
-   "title": "مدارس شازند پنجم دی غیرحضوری است",
-   "text": "مدارس شازند پنجم دی غیرحضوری است\n\nدر پی افزایش آلاینده‌های جوی؛ مدارس شهرستان شازند فردا شنبه غیرحضوری شدند.",
-   "url": "https://www.isna.ir/news/1405100401592/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D9%BE%D9%86%D8%AC%D9%85-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "شازند"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-25T13:15:55+00:00"
   }
  ],
  "chart": [
@@ -2824,21 +2694,25 @@
   },
   {
    "date": "2026-12-24",
-   "count": 52
+   "count": 46
   },
   {
    "date": "2026-12-25",
-   "count": 117
+   "count": 123
   }
  ],
  "top": [
+  {
+   "name": "لرستان",
+   "count": 31
+  },
   {
    "name": "خراسان رضوی",
    "count": 30
   },
   {
-   "name": "لرستان",
-   "count": 30
+   "name": "آذربایجان شرقی",
+   "count": 15
   },
   {
    "name": "مرکزی",
@@ -2846,10 +2720,6 @@
   },
   {
    "name": "تهران",
-   "count": 14
-  },
-  {
-   "name": "آذربایجان شرقی",
    "count": 14
   },
   {
