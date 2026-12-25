@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:33:55.541802+03:30",
+ "updated": "2026-12-25T21:44:30.676211+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 29,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -466,7 +466,7 @@
    "x": 5,
    "y": 4,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,129 @@
   }
  },
  "news": [
+  {
+   "title": "برخی مدارس در آذربایجان غربی ۵ دی غیرحضوری شد",
+   "text": "برخی مدارس در آذربایجان غربی ۵ دی غیرحضوری شد\n\nبدلیل بالابودن شاخص های آلایندگی و آلودگی هوا، فردا شنبه ۵ دی‌ماه فعالیت تمامی کودکستان‌ها، مراکز پیش دبستانی و مدارس ابتدایی شهرستان‌های ارومیه، ماکو و شاهین‌دژ غیرحضوری اس",
+   "url": "https://www.isna.ir/news/1405100401714/%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%DB%B5-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه",
+    "شاهین‌دژ"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T18:13:34+00:00"
+  },
+  {
+   "title": "🔴 فوری ارومیه | مدارس ابتدایی شهرستان ارومیه هم غیرحضوری شد!\n \n 🔹 در پی افزایش شاخص های آلودگی هوا و با تصمیم کارگروه اض",
+   "text": "🔴 فوری ارومیه | مدارس ابتدایی شهرستان ارومیه هم غیرحضوری شد!\n \n 🔹 در پی افزایش شاخص های آلودگی هوا و با تصمیم کارگروه اضطرار آلودگی هوای استان، فعالیت تمامی کودکستان ها، مراکز پیش دبستانی و مدارس ابتدایی شهرستان ارومیه د",
+   "url": "https://t.me/Akhbare_madrs/36339",
+   "source": "کانال Akhbare_madrs · کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T18:09:42+00:00"
+  },
+  {
+   "title": "برخی مدارس در آذربایجان غربی ۵ دی غیرحضوری شد",
+   "text": "برخی مدارس در آذربایجان غربی ۵ دی غیرحضوری شد\n\nبدلیل بالابودن شاخص های آلایندگی و آلودگی هوا، فردا شنبه ۵ دی‌ماه فعالیت تمامی کودکستان‌ها، مراکز پیش دبستانی و مدارس ابتدایی شهرستان‌های ماکو و شاهین‌دژ غیرحضوری است.",
+   "url": "https://www.isna.ir/news/1405100401714/%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%DB%B5-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شاهین‌دژ"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T18:08:16+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی البرز فردا شنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی البرز فردا شنبه غیرحضوری شد\n\nکرج - ایرنا - رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای روز شنبه پنجم دی ماه  مدارس در مقطع ابتدایی غیر حضوری خواهند شد ",
+   "url": "https://www.irna.ir/news/86358946/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-25T18:05:03+00:00"
+  },
   {
    "title": "مدارس استان مرکزی فردا شنبه به‌صورت غیرحضوری فعالیت می‌کنند",
    "text": "مدارس استان مرکزی فردا شنبه به‌صورت غیرحضوری فعالیت می‌کنند\n\nاراک- در پی اعلام شرایط اضطرار ناشی از آلودگی هوا و برودت شدید دما، فعالیت مدارس استان مرکزی در تمامی مقاطع تحصیلی، فردا شنبه به‌صورت غیرحضوری و از طریق سامانه",
@@ -2633,95 +2756,6 @@
     "markazi"
    ],
    "ts": "2026-12-25T15:55:56+00:00"
-  },
-  {
-   "title": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
-   "text": "⭕️ وزیر علوم: بنای وزارت علوم بر حضوری بودن امتحانات دانشگاه ‌هاست!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36295",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T15:50:27+00:00"
-  },
-  {
-   "title": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "text": "🔴 مدارس کردستان فردا ۵ دی ماه حضوری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36294",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کردستان"
-   ],
-   "province_keys": [
-    "kurdistan"
-   ],
-   "ts": "2026-12-25T15:41:46+00:00"
-  },
-  {
-   "title": "🔴 تمامی مدارس شهرستان های آباده و اقلید و صفاشهر استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعا",
-   "text": "🔴 تمامی مدارس شهرستان های آباده و اقلید و صفاشهر استان فارس روز شنبه ۵دیماه ۱۴۰۵ با یک ساعت تاخیر و راس ساعت ۸:۳۰صبح فعالیت خود را آغاز خواهند کرد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدا",
-   "url": "https://t.me/Akhbare_madrs/36293",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "آباده",
-    "اقلید"
-   ],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-25T15:41:45+00:00"
-  },
-  {
-   "title": "شرایط غیرحضوری شدن مدارس اعلام شد",
-   "text": "شرایط غیرحضوری شدن مدارس اعلام شد\n\nسخنگوی وزارت آموزش‌وپرورش گفت: اطلاع‌ رسانی درباره غیرحضوری شدن آموزش از طریق مراجع محلی انجام خواهد شد.",
-   "url": "https://www.mehrnews.com/news/7053195/%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T15:39:46+00:00"
   }
  ],
  "chart": [
@@ -2839,11 +2873,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 30
+   "count": 27
   },
   {
    "date": "2026-12-25",
-   "count": 141
+   "count": 145
   }
  ],
  "top": [
@@ -2853,7 +2887,7 @@
   },
   {
    "name": "لرستان",
-   "count": 29
+   "count": 28
   },
   {
    "name": "مرکزی",
@@ -2868,15 +2902,15 @@
    "count": 14
   },
   {
+   "name": "البرز",
+   "count": 10
+  },
+  {
    "name": "خوزستان",
    "count": 10
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 10
-  },
-  {
-   "name": "فارس",
    "count": 10
   }
  ],
