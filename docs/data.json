@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:17:04.234915+03:30",
+ "updated": "2026-12-25T22:27:50.269760+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 32,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "warning",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "warning",
     "daneshgah": "none",
@@ -1380,6 +1380,97 @@
   }
  },
  "news": [
+  {
+   "title": "اطلاعیه جدید؛مدارس خراسان رضوی فردا حضوری برگزار می‌شود",
+   "text": "اطلاعیه جدید؛مدارس خراسان رضوی فردا حضوری برگزار می‌شود\n\nمشهد- براساس آخرین اطلاعیه آموزش و پرورش خراسان رضوی تمامی مدارس استان خراسان رضوی در همه دوره‌های تحصیلی ابتدایی و متوسطه، روز شنبه پنجم دی‌ماه ۱۴۰۵ به‌صورت حضوری",
+   "url": "https://www.mehrnews.com/news/7053294/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "مهر",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد",
+    "دوره"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "lorestan"
+   ],
+   "ts": "2026-12-25T18:53:35+00:00"
+  },
+  {
+   "title": "مدارس شهرستان ارومیه شنبه غیرحضوری شد",
+   "text": "مدارس شهرستان ارومیه شنبه غیرحضوری شد\n\nارومیه - آموزش و پرورش آذربایجان غربی اعلام کرد: به دلیل آلودگی هوا مدارس ابتدایی شهرستان ارومیه شنبه ۵ دی ماه غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7053293/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T18:51:32+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی ماکو، ارومیه و شاهین‌دژ شنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی ماکو، ارومیه و شاهین‌دژ شنبه غیرحضوری شد\n\nارومیه - ایرنا - آموزش و پرورش آذربایجان‌غربی اعلام کرد: مدارس ابتدایی، کودکستان ها و مراکز پیش دبستانی سه شهرستان ماکو، ارومیه و شاهین دژ روز شنبه پنجم دی‌ماه غیرح",
+   "url": "https://www.irna.ir/news/86358962/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%D8%A7%DA%A9%D9%88-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87-%D9%88-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%AF%DA%98-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه",
+    "شاهین‌دژ"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-25T18:48:14+00:00"
+  },
   {
    "title": "🔴 مدارس ابتدایی شهرستان ارومیه هم غیرحضوری شد! \n\n 🔹 در پی افزایش شاخص های آلودگی هوا و با تصمیم کارگروه اضطرار آلودگی هو",
    "text": "🔴 مدارس ابتدایی شهرستان ارومیه هم غیرحضوری شد! \n\n 🔹 در پی افزایش شاخص های آلودگی هوا و با تصمیم کارگروه اضطرار آلودگی هوای استان، فعالیت تمامی کودکستان ها، مراکز پیش دبستانی و مدارس ابتدایی شهرستان ارومیه در روز شنبه ۵ د",
@@ -2675,69 +2766,6 @@
     "hamedan"
    ],
    "ts": "2026-12-25T16:16:57+00:00"
-  },
-  {
-   "title": "تمام مدارس کرمانشاه شنبه ۵ دی حضوری دایر است",
-   "text": "تمام مدارس کرمانشاه شنبه ۵ دی حضوری دایر است\n\nکرمانشاه- ایرنا- روابط عمومی آموزش و پرورش استان کرمانشاه اعلام کرد: تمامی مدارس استان در همه مقاطع تحصیلی روز شنبه پنجم دی به‌صورت حضوری فعالیت خواهند کرد و آموزش طبق روال ع",
-   "url": "https://www.irna.ir/news/86358889/%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%A7%DB%8C%D8%B1-%D8%A7%D8%B3%D8%AA",
-   "source": "ایرنا",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "کرمانشاه"
-   ],
-   "province_keys": [
-    "kermanshah"
-   ],
-   "ts": "2026-12-25T16:16:41+00:00"
-  },
-  {
-   "title": "🔴 البته یک سری مدارس خودجوش امتحانای فردا رو یا کنسل کردن یا انداختن یک تایم دیگه و بعضیا هم کلا اعلام کردن نوبت اول رو ",
-   "text": "🔴 البته یک سری مدارس خودجوش امتحانای فردا رو یا کنسل کردن یا انداختن یک تایم دیگه و بعضیا هم کلا اعلام کردن نوبت اول رو مجازی میخوان امتحان بگیرن گزارشاتی داریم اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 🚀 @Akhbare_madrs | ",
-   "url": "https://t.me/Akhbare_madrs/36300",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T16:09:33+00:00"
-  },
-  {
-   "title": "باخت ما اعتماد به ناترازی بود وگرنه ما کجا و امتحان حضوری کجا 😵 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_",
-   "text": "باخت ما اعتماد به ناترازی بود وگرنه ما کجا و امتحان حضوری کجا 😵 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36301",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-25T16:07:26+00:00"
   }
  ],
  "chart": [
@@ -2855,17 +2883,17 @@
   },
   {
    "date": "2026-12-24",
-   "count": 25
+   "count": 23
   },
   {
    "date": "2026-12-25",
-   "count": 149
+   "count": 151
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 32
+   "count": 33
   },
   {
    "name": "لرستان",
@@ -2884,12 +2912,12 @@
    "count": 14
   },
   {
-   "name": "فارس",
+   "name": "آذربایجان غربی",
    "count": 11
   },
   {
-   "name": "البرز",
-   "count": 10
+   "name": "فارس",
+   "count": 11
   },
   {
    "name": "خوزستان",
