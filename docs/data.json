@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:49:18.087178+03:30",
+ "updated": "2026-12-25T14:00:29.643988+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,11 +24,11 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 12,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -312,10 +312,10 @@
    "name": "کردستان",
    "x": 1,
    "y": 1,
-   "status": "closed",
-   "count": 2,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,234 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی ضروری است \n\n 🔹 زارعی با اشاره به ضرورت مدیریت مصرف انرژ",
+   "text": "🔴 زارعی، کارشناس مسائل شهری: تعطیلی مدارس در شرایط ناترازی انرژی ضروری است \n\n 🔹 زارعی با اشاره به ضرورت مدیریت مصرف انرژی گفت: با تعطیلی مدارس، مصرف برق و گاز در کلاس‌های درس، سالن‌ها و سایر فضاهای آموزشی کاهش می‌یابد.\n ",
+   "url": "https://t.me/Akhbare_madrs/36238",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-25T10:29:53+00:00"
+  },
+  {
+   "title": "🔴 فوری مدارس استان مرکزی از فردا حضوری می شوند!!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارم",
+   "text": "🔴 فوری مدارس استان مرکزی از فردا حضوری می شوند!!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36232",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-25T10:25:41+00:00"
+  },
+  {
+   "title": "🔴 فووووری مشهد آموزش و پرورش : فردا مدارس ۵ دی ماه حضوریه! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs",
+   "text": "🔴 فووووری مشهد آموزش و پرورش : فردا مدارس ۵ دی ماه حضوریه! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36231",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-25T10:24:29+00:00"
+  },
+  {
+   "title": "فعالیت مدارس تنها هشت شهرستان جنوب کرمان حضوری شد",
+   "text": "فعالیت مدارس تنها هشت شهرستان جنوب کرمان حضوری شد\n\nکرمان - ایرنا - مدیرکل آموزش و پرورش استان کرمان با اشاره به برگزاری آموزش حضوری در مدارس هشت شهرستان جنوب این استان طی روزهای شنبه و یکشنبه هفته آینده گفت: آموزش در سای",
+   "url": "https://www.irna.ir/news/86358654/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%86%D9%87%D8%A7-%D9%87%D8%B4%D8%AA-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-25T10:22:56+00:00"
+  },
+  {
+   "title": "🔴 استاندار اصفهان در جلسه امروز صبح مدیریت ناترازی انرژی بیان کرد: \n\n تعطیلی‌های مکرر، علاوه بر تأثیرگذاری بر فرآیند آمو",
+   "text": "🔴 استاندار اصفهان در جلسه امروز صبح مدیریت ناترازی انرژی بیان کرد: \n\n تعطیلی‌های مکرر، علاوه بر تأثیرگذاری بر فرآیند آموزش دانش‌آموزان، موجب اختلال در فعالیت دستگاه‌های اجرایی، نارضایتی عمومی و توقف بخشی از امور جاری مرد",
+   "url": "https://t.me/Akhbare_madrs/36230",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2026-12-25T10:22:23+00:00"
+  },
+  {
+   "title": "🔴 مدارس شهرستان مرند هم غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "text": "🔴 مدارس شهرستان مرند هم غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36229",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مرند"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T10:21:19+00:00"
+  },
+  {
+   "title": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه",
+   "text": "اعلام نحوه فعالیت مدارس آذربایجان‌شرقی برای فردا شنبه\n\nمعاون عمرانی استاندار و رییس کارگروه شرایط اضطرار آلودگی هوای استان آذربایجان شرقی گفت: فعالیت مدارس استان در روز شنبه ۵ دی‌ماه در نواحی پنجگانه تبریز و منطقه خسروشا",
+   "url": "https://www.yjc.ir/fa/news/9162030/اعلام-نحوه-فعالیت-مدارس-آذربایجان‌شرقی-برای-فردا-شنبه",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "مراغه",
+    "مرند",
+    "آذرشهر"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2026-12-25T10:20:22+00:00"
+  },
+  {
+   "title": "آموزش حضوری در مدارس ۸ شهرستان جنوبی و غیرحضوری شدن مدارس در سایر نقاط استان",
+   "text": "آموزش حضوری در مدارس ۸ شهرستان جنوبی و غیرحضوری شدن مدارس در سایر نقاط استان\n\nمدیرکل آموزش و پرورش استان کرمان از آموزش حضوری در مدارس ۸ شهرستان جنوبی (به جز بخش‌های ساردوئیه و جبالبارز شمالی) در روز‌های شنبه و یکشنبه ۵ ",
+   "url": "https://www.yjc.ir/fa/news/9162037/آموزش-حضوری-در-مدارس-۸-شهرستان-جنوبی-و-غیرحضوری-شدن-مدارس-در-سایر-نقاط-استان",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۶ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2026-12-25T10:20:15+00:00"
+  },
+  {
+   "title": "🔴 فعالیت حضوری مدارس گیلان از روز شنبه! \n\n دستیار، مدیرکل آموزش و پرورش گیلان:\n 🔹 مدارس استان از فردا (شنبه) همزمان با س",
+   "text": "🔴 فعالیت حضوری مدارس گیلان از روز شنبه! \n\n دستیار، مدیرکل آموزش و پرورش گیلان:\n 🔹 مدارس استان از فردا (شنبه) همزمان با سراسر کشور برای آموزش حضوری دانش‌آموزان دایر است.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
+   "url": "https://t.me/Akhbare_madrs/36228",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2026-12-25T10:20:15+00:00"
+  },
   {
    "title": "🔴 # فوری سیستان‌وبلوچستان | فعالیت مدارس برخی مناطق غیرحضوری شد \n\n 🔹 بر اساس اعلام مسئولان، فعالیت آموزشی تمامی مدارس در",
    "text": "🔴 # فوری سیستان‌وبلوچستان | فعالیت مدارس برخی مناطق غیرحضوری شد \n\n 🔹 بر اساس اعلام مسئولان، فعالیت آموزشی تمامی مدارس در همه مقاطع تحصیلی، همچنین مدارس عشایری و استثنایی در قطب‌های آموزشی زاهدان و سیستان، به‌صورت غیرحضور",
@@ -2400,207 +2628,6 @@
     "golestan"
    ],
    "ts": "2026-12-24T19:07:26+00:00"
-  },
-  {
-   "title": "وضعیت فعالیت مدارس در شنبه ۵ دی‌ماه",
-   "text": "وضعیت فعالیت مدارس در شنبه ۵ دی‌ماه\n\nزیرتیتر: سخنگوی وزارت آموزش‌وپرورش اعلام کرد در صورت نامساعد بودن شرایط جوی، تصمیم‌گیری درباره غیرحضوری شدن مدارس به مسئولان مناطق واگذار می‌شود.",
-   "url": "https://fararu.com/fa/news/1026459/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88-%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T18:36:42+00:00"
-  },
-  {
-   "title": "🔴 سخنگوی وزارت آموزش‌وپرورش با اعلام  این‌که آموزش در تمام مقاطع تحصیلی روز شنبه پنجم دی‌ماه به‌صورت حضوری دنبال می‌شود،",
-   "text": "🔴 سخنگوی وزارت آموزش‌وپرورش با اعلام  این‌که آموزش در تمام مقاطع تحصیلی روز شنبه پنجم دی‌ماه به‌صورت حضوری دنبال می‌شود، تأکید کرد: در صورت بروز شرایط جوی خاص یا کمبود انرژی در برخی شهرستان‌ها و مناطق، اطلاع‌رسانی درباره",
-   "url": "https://t.me/Akhbare_madrs/36198",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T18:27:45+00:00"
-  },
-  {
-   "title": "🔴 استانداری استان مرکزی امروز برای پنجمین روز متوالی تشکیل جلسه اضطرار آلودگی هوا داده و برخی محدودیت‌هایی اعلام کرده!\n ",
-   "text": "🔴 استانداری استان مرکزی امروز برای پنجمین روز متوالی تشکیل جلسه اضطرار آلودگی هوا داده و برخی محدودیت‌هایی اعلام کرده!\n \n 🔹 با توجه به تداوم وضعیت آلودگی هوا در استان مرکزی، احتمال تعطیلی برخی مقاطع استان در روز شنبه و ی",
-   "url": "https://t.me/Akhbare_madrs/36196",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-24T18:20:02+00:00"
-  },
-  {
-   "title": "مدرسه ما داره مثل نوبت دوم پارسال واسه امتحان های غیر حضوری آماده میشه",
-   "text": "مدرسه ما داره مثل نوبت دوم پارسال واسه امتحان های غیر حضوری آماده میشه",
-   "url": "https://t.me/Akhbare_madrs/36194",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T18:00:20+00:00"
-  },
-  {
-   "title": "🔴 مدیرکل آموزش و پرورش لرستان: امتحانات متوسطه اول و دوم را با یک هفته تأخیر برگزار خواهیم کرد! \n\n اولین چنلی که خبر تعط",
-   "text": "🔴 مدیرکل آموزش و پرورش لرستان: امتحانات متوسطه اول و دوم را با یک هفته تأخیر برگزار خواهیم کرد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36193",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "middle"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-24T17:51:32+00:00"
-  },
-  {
-   "title": "🔴 هر پسری باید دانشگاه تک‌جنسیتی، سربازی یا محیط کار مردونه رو تجربه کنه تا بفهمه هر فضایی بدون حضور زن، چقدر چندش و مزخ",
-   "text": "🔴 هر پسری باید دانشگاه تک‌جنسیتی، سربازی یا محیط کار مردونه رو تجربه کنه تا بفهمه هر فضایی بدون حضور زن، چقدر چندش و مزخرف و غیرقابل تحمله و تفکیک فقط برای زباله‌ست!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare",
-   "url": "https://t.me/Akhbare_madrs/36192",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T17:39:50+00:00"
-  },
-  {
-   "title": "🔴 #فوری | وزارت آموزش و پرورش: مدارس سراسر کشور شنبه ۵ دی‌ماه حضوری است \n\n 🔹 اگر شهرستان یا مناطقی درگیر شدت برودت هوا و",
-   "text": "🔴 #فوری | وزارت آموزش و پرورش: مدارس سراسر کشور شنبه ۵ دی‌ماه حضوری است \n\n 🔹 اگر شهرستان یا مناطقی درگیر شدت برودت هوا و بارندگی باشند به صورت محلی اطلاع‌رسانی می‌شود!/قدس‌آنلاین\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇",
-   "url": "https://t.me/Akhbare_madrs/36190",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "قدس"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-24T17:36:26+00:00"
-  },
-  {
-   "title": "مدارس سراسر کشور شنبه ۵ دی‌ ماه حضوری است",
-   "text": "مدارس سراسر کشور شنبه ۵ دی‌ ماه حضوری است\n\nتهران - ایرنا -سخنگوی وزارت آموزش‌وپرورش با اعلام اینکه آموزش در همه مقاطع تحصیلی روز شنبه پنجم دی‌ 1405 به‌صورت حضوری دنبال می‌شود، تأکید کرد: در صورت بروز شرایط جوی خاص در برخ",
-   "url": "https://www.irna.ir/news/86358319/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D9%86%D8%A8%D9%87-%DB%B5-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-24T17:36:09+00:00"
-  },
-  {
-   "title": "🔴 ویژه/فوری | تکذیب اختیار تعطیلی به استانداران\n \n 🔹 معاون مدیریت مصرف بهینه انرژی رییس جمهور اعلام کرده اختیارات به است",
-   "text": "🔴 ویژه/فوری | تکذیب اختیار تعطیلی به استانداران\n \n 🔹 معاون مدیریت مصرف بهینه انرژی رییس جمهور اعلام کرده اختیارات به استانداران داده شده تا تصمیمات مورد نیاز استان در مورد نیروگاه های خورشیدی و.. متناسب با شرایط استان گر",
-   "url": "https://t.me/Akhbare_madrs/36189",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "denied",
-   "levels": [],
-   "effect": [
-    "جمعه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-24T17:33:18+00:00"
   }
  ],
  "chart": [
@@ -2702,7 +2729,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 28
+   "count": 19
   },
   {
    "date": "2026-12-21",
@@ -2722,7 +2749,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 25
+   "count": 33
   }
  ],
  "top": [
@@ -2732,23 +2759,23 @@
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 12
+   "count": 14
   },
   {
    "name": "کرمان",
-   "count": 12
+   "count": 14
   },
   {
    "name": "لرستان",
    "count": 10
   },
   {
-   "name": "البرز",
+   "name": "کرمانشاه",
    "count": 7
   },
   {
-   "name": "کرمانشاه",
-   "count": 7
+   "name": "البرز",
+   "count": 6
   },
   {
    "name": "سمنان",
@@ -2760,7 +2787,7 @@
   }
  ],
  "stats": {
-  "closed": 25,
+  "closed": 24,
   "warning": 0,
   "total_news": 200
  }
