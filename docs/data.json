@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:09:52.317405+03:30",
+ "updated": "2026-12-26T18:21:15.674782+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,10 +7,10 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 34,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "warning",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "warning",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 23,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,107 @@
   }
  },
  "news": [
+  {
+   "title": "دانشگاه تعطیل نیست، جریان علم فعال‌تر از گذشته است",
+   "text": "دانشگاه تعطیل نیست، جریان علم فعال‌تر از گذشته است\n\nتهران- ایرنا- رئیس دانشکده علوم اجتماعی، ارتباطات و رسانه دانشگاه آزاد اسلامی گفت: با وجود غیرحضوری شدن کلاس‌ها، فعالیت‌های علمی، پژوهشی و فرهنگی دانشگاه نه‌تنها تعطیل ",
+   "url": "https://www.irna.ir/news/86359768/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%86%DB%8C%D8%B3%D8%AA-%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D9%84%D9%85-%D9%81%D8%B9%D8%A7%D9%84-%D8%AA%D8%B1-%D8%A7%D8%B2-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-26T14:50:25+00:00"
+  },
+  {
+   "title": "⭕️ فوری مدارس بنجار در روز یکشنبه غیرحضوری شد \n\nباتوجه به شرایط جوی و برودت هوا، مدارس بنجار روز یکشنبه ۶ دی ماه در تمام",
+   "text": "⭕️ فوری مدارس بنجار در روز یکشنبه غیرحضوری شد \n\nباتوجه به شرایط جوی و برودت هوا، مدارس بنجار روز یکشنبه ۶ دی ماه در تمامی مقاطع غیرحضوری اعلام شد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36427",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۶ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-26T14:48:32+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی البرز باز هم مجازی شد",
+   "text": "مدارس ابتدایی البرز باز هم مجازی شد\n\nرئیس کمیته اضطرار آلودگی هوای استان البرز از غیرحضوری شدن مدارس ابتدایی و تعطیلی مهدکودک‌ها و مراکز پیش‌دبستانی استان در روز یکشنبه شش دی‌ خبر داد و گفت: مادران شاغل دارای فرزند در گر",
+   "url": "https://www.isna.ir/news/1405100502378/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-26T14:46:59+00:00"
+  },
+  {
+   "title": "🔴 #فوری سیستان و بلوچستان | مدارس بنجار در تمامی مقاطع تحصیلی در روز یکشنبه غیرحضوری شد \n\n 🔹️ باتوجه به شرایط جوی و برود",
+   "text": "🔴 #فوری سیستان و بلوچستان | مدارس بنجار در تمامی مقاطع تحصیلی در روز یکشنبه غیرحضوری شد \n\n 🔹️ باتوجه به شرایط جوی و برودت هوا، مدارس بنجار روز یکشنبه ۶ دیماه در تمامی مقاطع غیرحضوری اعلام شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59406",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۶ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2026-12-26T14:43:05+00:00"
+  },
   {
    "title": "مدارس کدام شهرها فردا یکشنبه ۶ دی تعطیل و غیرحضوری شد؟",
    "text": "مدارس کدام شهرها فردا یکشنبه ۶ دی تعطیل و غیرحضوری شد؟\n\nفعالیت آموزشی در برخی مناطق استان‌های آذربایجان شرقی، البرز، کرمان و سیستان و بلوچستان به صورت مجازی خواهد بود.",
@@ -2509,86 +2610,6 @@
     "sistan"
    ],
    "ts": "2026-12-26T10:50:34+00:00"
-  },
-  {
-   "title": "📌 امتحانات دی‌ماه حضوری برگزار می‌شود/ برنامه آموزش‌وپرورش برای جبران افت یادگیری و تقویت آموزش \n\n 🔹 علی فرهادی؛ سخنگوی ",
-   "text": "📌 امتحانات دی‌ماه حضوری برگزار می‌شود/ برنامه آموزش‌وپرورش برای جبران افت یادگیری و تقویت آموزش \n\n 🔹 علی فرهادی؛ سخنگوی وزارت آموزش‌وپرورش با تأکید بر برگزاری حضوری امتحانات دی‌ماه، از پایش وضعیت یادگیری دانش‌آموزان پس ا",
-   "url": "https://t.me/moallemannews/59395",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T10:33:55+00:00"
-  },
-  {
-   "title": "کیفیت آموزش مجازی دانش آموزان رصد می شود",
-   "text": "کیفیت آموزش مجازی دانش آموزان رصد می شود\n\nمعاون آموزش ابتدایی آموزش و پرورش، با تشریح سازوکارهای نظارتی بر عملکرد آموزشی و تربیتی معلمان، تقویت مهارت‌های زندگی دانش‌آموزان و توسعه برنامه‌های هویت‌محور در دوره ابتدایی تأک",
-   "url": "https://www.mehrnews.com/news/7053951/%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%B1%D8%B5%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-26T10:32:27+00:00"
-  },
-  {
-   "title": "🔴 کاهش ۲۰ درصدی مصرف گاز در استان‌ها الزامی است؛ تعطیلی مدارس و ادارات راهکار اصلی نیست \n\n 🔹 استاندار مرکزی با تأکید بر ",
-   "text": "🔴 کاهش ۲۰ درصدی مصرف گاز در استان‌ها الزامی است؛ تعطیلی مدارس و ادارات راهکار اصلی نیست \n\n 🔹 استاندار مرکزی با تأکید بر ضرورت کاهش ۲۰ درصدی مصرف گاز در استان‌ها گفت: مدیریت مصرف انرژی یک مسئولیت ملی و تکلیف قانونی است و ",
-   "url": "https://t.me/Akhbare_madrs/36370",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T10:27:23+00:00"
-  },
-  {
-   "title": "کاهش مصرف گاز نباید به قیمت کاهش تولید تمام شود/ قطع گاز ۱۷۲۷ باغ‌ویلا و ۸۲ اداره",
-   "text": "کاهش مصرف گاز نباید به قیمت کاهش تولید تمام شود/ قطع گاز ۱۷۲۷ باغ‌ویلا و ۸۲ اداره\n\nاستاندار مرکزی با تأکید بر ضرورت کاهش ۲۰ درصدی مصرف گاز گفت: مدیریت مصرف نباید به تعطیلی گسترده ادارات، مراکز آموزشی و بخش‌های اقتصادی من",
-   "url": "https://www.isna.ir/news/1405100502188/%DA%A9%D8%A7%D9%87%D8%B4-%D9%85%D8%B5%D8%B1%D9%81-%DA%AF%D8%A7%D8%B2-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D9%85%D8%A7%D9%85-%D8%B4%D9%88%D8%AF-%D9%82%D8%B7%D8%B9-%DA%AF%D8%A7%D8%B2-%DB%B1%DB%B7%DB%B2%DB%B7",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T10:27:04+00:00"
   }
  ],
  "chart": [
@@ -2706,44 +2727,44 @@
   },
   {
    "date": "2026-12-25",
-   "count": 99
+   "count": 96
   },
   {
    "date": "2026-12-26",
-   "count": 76
+   "count": 80
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 34
+   "count": 32
   },
   {
    "name": "لرستان",
-   "count": 23
+   "count": 21
   },
   {
    "name": "آذربایجان شرقی",
    "count": 17
   },
   {
+   "name": "البرز",
+   "count": 15
+  },
+  {
    "name": "مرکزی",
    "count": 15
   },
   {
-   "name": "البرز",
-   "count": 14
+   "name": "سیستان و بلوچستان",
+   "count": 13
   },
   {
    "name": "فارس",
    "count": 13
   },
   {
-   "name": "سیستان و بلوچستان",
-   "count": 12
-  },
-  {
-   "name": "آذربایجان غربی",
+   "name": "تهران",
    "count": 10
   }
  ],
