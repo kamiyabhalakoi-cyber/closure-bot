@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:19:58.348038+03:30",
+ "updated": "2026-12-26T21:30:53.608406+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 21,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1135,7 +1135,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.6,
+   "tmin": -1.5,
    "pm25": 131
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.0,
+   "tmin": -0.1,
    "pm25": 80
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.5,
+   "tmin": -1.8,
    "pm25": 30
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.3,
+   "tmin": -2.7,
    "pm25": 28
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.5,
+   "tmin": 1.1,
    "pm25": 20
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.8,
+   "tmin": -1.6,
    "pm25": 106
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.7,
+   "tmin": 6.4,
    "pm25": 69
   },
   "bushehr": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 11.2,
+   "tmin": 10.8,
    "pm25": 29
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.7,
+   "tmin": -1.5,
    "pm25": 23
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.1,
+   "tmin": -6.5,
    "pm25": 77
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.6,
+   "tmin": -5.8,
    "pm25": 19
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.9,
+   "tmin": -5.5,
    "pm25": 15
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 10.2,
+   "tmin": 10.3,
    "pm25": 47
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.4,
+   "tmin": 0.8,
    "pm25": 41
   },
   "semnan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.2,
+   "tmin": -5.3,
    "pm25": 27
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.2,
+   "tmin": -0.3,
    "pm25": 62
   },
   "qazvin": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.4,
+   "tmin": 0.2,
    "pm25": 38
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.3,
+   "tmin": 0.8,
    "pm25": 37
   },
   "kerman": {
@@ -1295,7 +1295,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.0,
+   "tmin": -7.1,
    "pm25": 33
   },
   "kermanshah": {
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.8,
+   "tmin": 0.4,
    "pm25": 29
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.1,
+   "tmin": 0.4,
    "pm25": 23
   },
   "golestan": {
@@ -1319,7 +1319,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.9,
+   "tmin": 1.6,
    "pm25": 18
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.5,
+   "tmin": 5.6,
    "pm25": 29
   },
   "lorestan": {
@@ -1335,7 +1335,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.1,
+   "tmin": 2.0,
    "pm25": 32
   },
   "mazandaran": {
@@ -1343,7 +1343,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.2,
+   "tmin": -2.1,
    "pm25": 16
   },
   "markazi": {
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.9,
+   "tmin": 0.7,
    "pm25": 30
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 4.9,
+   "tmin": 5.4,
    "pm25": 32
   },
   "hamedan": {
@@ -1375,11 +1375,59 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.3,
+   "tmin": -2.2,
    "pm25": 32
   }
  },
  "news": [
+  {
+   "title": "یجوری درس نمیخونم انگار پایان ترم من قرار از استادا امتحان بگیرم\n\n این منم 😂 👊🏻 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️",
+   "text": "یجوری درس نمیخونم انگار پایان ترم من قرار از استادا امتحان بگیرم\n\n این منم 😂 👊🏻 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36468",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-26T17:57:07+00:00"
+  },
+  {
+   "title": "🔴 #فوری فارس | تمامی مدارس شهرستان‌های اقلید ، خرم‌بید ، پاسارگاد فردا یکشنبه ۶ دی‌ با یک ساعت تاخیر آغاز خواهد شد ! \n\n ",
+   "text": "🔴 #فوری فارس | تمامی مدارس شهرستان‌های اقلید ، خرم‌بید ، پاسارگاد فردا یکشنبه ۶ دی‌ با یک ساعت تاخیر آغاز خواهد شد ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36465",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اقلید",
+    "پاسارگاد",
+    "خرم‌بید"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-26T17:51:40+00:00"
+  },
   {
    "title": "مدارس تهران و البرز فردا یکشنبه تعطیل شد؟",
    "text": "مدارس تهران و البرز فردا یکشنبه تعطیل شد؟\n\nپیگیری‌ها از حضوری بودن آموزش در استان‌های تهران و اصفهان حکایت دارد.",
@@ -2750,57 +2798,6 @@
     "alborz"
    ],
    "ts": "2026-12-26T13:58:16+00:00"
-  },
-  {
-   "title": "⭕️ فوری البرز | مدارس در  مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند/ مادران باردار و بیماری‌های خا",
-   "text": "⭕️ فوری البرز | مدارس در  مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند/ مادران باردار و بیماری‌های خاص به دورکاری بروند \n\n 🔹 رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز که ساعتی پیش برگزار شد ، گ",
-   "url": "https://t.me/Akhbare_madrs/36418",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۶ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-26T13:54:52+00:00"
-  },
-  {
-   "title": "هیچ ابزاری جایگزین کلاس‌های حضوری مدارس نمی‌شود",
-   "text": "هیچ ابزاری جایگزین کلاس‌های حضوری مدارس نمی‌شود\n\nایلام - ایرنا - مدیرکل آموزش و پرورش ایلام با اشاره به آسیب‌های جبران‌ناپذیر تعطیلی‌های پی‌درپی بر کیفیت یادگیری و میانگین نمره‌ پایانی دانش‌آموزان گفت که آموزش غیرحضوری ر",
-   "url": "https://www.irna.ir/news/86359155/%D9%87%DB%8C%DA%86-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "ایلام"
-   ],
-   "province_keys": [
-    "ilam"
-   ],
-   "ts": "2026-12-26T13:38:30+00:00"
   }
  ],
  "chart": [
@@ -2918,11 +2915,11 @@
   },
   {
    "date": "2026-12-25",
-   "count": 69
+   "count": 67
   },
   {
    "date": "2026-12-26",
-   "count": 108
+   "count": 110
   }
  ],
  "top": [
@@ -2936,7 +2933,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 21
+   "count": 20
   },
   {
    "name": "آذربایجان غربی",
@@ -2944,7 +2941,7 @@
   },
   {
    "name": "خراسان رضوی",
-   "count": 18
+   "count": 17
   },
   {
    "name": "تهران",
@@ -2952,7 +2949,7 @@
   },
   {
    "name": "فارس",
-   "count": 13
+   "count": 14
   },
   {
    "name": "سیستان و بلوچستان",
