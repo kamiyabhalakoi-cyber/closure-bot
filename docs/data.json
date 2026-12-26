@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:43:42.993666+03:30",
+ "updated": "2026-12-26T18:54:58.454573+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 29,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -295,10 +295,10 @@
    "name": "قم",
    "x": 4,
    "y": 2,
-   "status": "warning",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "warning",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,126 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 مسمومیت ۱۵ دانش‌آموز با مونوکسید کربن در مدرسه‌ای در مهاباد \n\n 🔹 رئیس اورژانس پیش‌بیمارستانی و مدیریت حوادث آذربایجان ",
+   "text": "🔴 مسمومیت ۱۵ دانش‌آموز با مونوکسید کربن در مدرسه‌ای در مهاباد \n\n 🔹 رئیس اورژانس پیش‌بیمارستانی و مدیریت حوادث آذربایجان غربی اعلام کرد امروز شنبه ۵ دی‌ماه گزارش مسمومیت با گاز مونوکسید کربن در مدرسه «قادر احمدی‌آذر» واقع",
+   "url": "https://t.me/Akhbare_madrs/36436",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۵ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مهاباد"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-26T15:22:17+00:00"
+  },
+  {
+   "title": "🔴 وزیر علوم: بین امتحانات و شروع ترم، تعطیلی نخواهیم داشت \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs ",
+   "text": "🔴 وزیر علوم: بین امتحانات و شروع ترم، تعطیلی نخواهیم داشت \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36435",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-26T15:21:12+00:00"
+  },
+  {
+   "title": "مدارس البرز در  مقطع ابتدایی غیرحضوری و پیش دبستانی تعطیل شد",
+   "text": "مدارس البرز در  مقطع ابتدایی غیرحضوری و پیش دبستانی تعطیل شد\n\nکرج- مدارس البرز در  مقطع ابتدایی غیرحضوری و پیش‌دبستانی‌ و مهدکودک‌ها تعطیل فردا هستند و همچنین مادران باردار، دانش‌آموزان مهدکودک، پیش‌دبستانی، ابتدایی و بی",
+   "url": "https://www.mehrnews.com/news/7054260/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D9%85%D9%82%D8%B7%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-26T15:20:44+00:00"
+  },
+  {
+   "title": "مدارس در  مقطع ابتدایی غیرحضوری شد",
+   "text": "مدارس در  مقطع ابتدایی غیرحضوری شد\n\nکرج- مدارس در  مقطع ابتدایی غیرحضوری شدو و پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند و همچنین مادران باردار، دانش‌آموزان مهدکودکی، پیش‌دبستانی، ابتدایی و بیماری‌های خاص به دورکاری بروند.",
+   "url": "https://www.mehrnews.com/news/7054260/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D9%85%D9%82%D8%B7%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-26T15:17:10+00:00"
+  },
+  {
+   "title": "🔴 وزیر بهداشت: پیک آنفلوآنزا کاهش یافت | احتمال موج جدید در بهمن ماه \n\nوزیر بهداشت:\n 🔹 پیک نخست آنفلوآنزا در کشور کاهش ی",
+   "text": "🔴 وزیر بهداشت: پیک آنفلوآنزا کاهش یافت | احتمال موج جدید در بهمن ماه \n\nوزیر بهداشت:\n 🔹 پیک نخست آنفلوآنزا در کشور کاهش یافته است و احتمال بروز موج جدید این بیماری در اواخر بهمن و اسفند وجود دارد.\n 🔹 وزارت بهداشت و وزارت ",
+   "url": "https://t.me/Akhbare_madrs/36433",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-26T15:14:48+00:00"
+  },
   {
    "title": "رضوان‌دوست: امتحانات داخلی مدارس از ۷ دی حضوری برگزار می‌شود",
    "text": "رضوان‌دوست: امتحانات داخلی مدارس از ۷ دی حضوری برگزار می‌شود\n\nتبریز- رئیس اداره سنجش آموزش‌وپرورش آذربایجان‌شرقی از آغاز آزمون‌های داخلی نوبت اول مدارس از هفتم دی‌ماه خبر داد و اعلام کرد: این آزمون‌ها به‌صورت حضوری برگزا",
@@ -2498,132 +2618,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-26T12:10:56+00:00"
-  },
-  {
-   "title": "🔴 برگزاری جلسات تصمیم‌گیری درباره مجازی شدن مدارس در چندین استان \n\n 🔹 با توجه به تداوم آلودگی هوا، ناترازی انرژی و شیوع ",
-   "text": "🔴 برگزاری جلسات تصمیم‌گیری درباره مجازی شدن مدارس در چندین استان \n\n 🔹 با توجه به تداوم آلودگی هوا، ناترازی انرژی و شیوع آنفلوانزا، مسئولان چندین استان امروز جلسه‌ای برای بررسی شرایط و تصمیم‌گیری درباره نحوه فعالیت مدارس ",
-   "url": "https://t.me/Akhbare_madrs/36392",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T12:02:27+00:00"
-  },
-  {
-   "title": "🔴 تداوم آلودگی هوا، سرمای شدید و مه‌گرفتگی در استان‌های کشور \n\n ‼️ طبق پیش‌بینی هواشناسی، پایداری جو و وارونگی دما طی دو",
-   "text": "🔴 تداوم آلودگی هوا، سرمای شدید و مه‌گرفتگی در استان‌های کشور \n\n ‼️ طبق پیش‌بینی هواشناسی، پایداری جو و وارونگی دما طی دو روز آینده ادامه دارد و احتمال افزایش آلودگی هوا در شهرهای صنعتی و پرجمعیت وجود دارد.\n\n 🔘 آخرین شاخص",
-   "url": "https://t.me/Akhbare_madrs/36386",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "تبریز",
-    "اهواز",
-    "اراک"
-   ],
-   "provinces": [
-    "البرز",
-    "آذربایجان شرقی",
-    "همدان",
-    "اصفهان",
-    "خوزستان",
-    "مرکزی",
-    "تهران",
-    "زنجان"
-   ],
-   "province_keys": [
-    "alborz",
-    "east_azarbaijan",
-    "hamedan",
-    "isfahan",
-    "khuzestan",
-    "markazi",
-    "tehran",
-    "zanjan"
-   ],
-   "ts": "2026-12-26T11:52:27+00:00"
-  },
-  {
-   "title": "⭕️ تو لرستان دانش آموزا رفتن جلوی آموزش و پرورش اعتراض کردن چرا آموزش مجازی باید امتحانش حضوری باشه!؟\n\n ایشالا مجازیش کن",
-   "text": "⭕️ تو لرستان دانش آموزا رفتن جلوی آموزش و پرورش اعتراض کردن چرا آموزش مجازی باید امتحانش حضوری باشه!؟\n\n ایشالا مجازیش کنن راحت شین 🤲🏻 \n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36382",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2026-12-26T11:40:35+00:00"
-  },
-  {
-   "title": "تغییر چند اطلاعیه روز گذشته آموزش و پرورش خراسان رضوی ناشی از بررسی دقیق‌تر دمای هوا بود",
-   "text": "تغییر چند اطلاعیه روز گذشته آموزش و پرورش خراسان رضوی ناشی از بررسی دقیق‌تر دمای هوا بود\n\nمدیرکل آموزش‌وپرورش خراسان رضوی با اشاره به چند اطلاعیه آموزش و پرورش درخصوص حضوری یا غیرحضوری بودن مدارس استان در روز گذشته، گفت:",
-   "url": "https://www.isna.ir/news/1405100502273/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%86%D9%86%D8%AF-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B1%D9%88%D8%B2-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88-%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-26T11:37:55+00:00"
-  },
-  {
-   "title": "🔴 فرداآخرین مهلت ثبت‌نام کارشناسی ارشد سال ۱۴۰۶ \n\n مهلت شرکت در آزمون کارشناسی ارشد ناپیوسته سال ۱۴۰۶ رشته‌های تحصیلی دا",
-   "text": "🔴 فرداآخرین مهلت ثبت‌نام کارشناسی ارشد سال ۱۴۰۶ \n\n مهلت شرکت در آزمون کارشناسی ارشد ناپیوسته سال ۱۴۰۶ رشته‌های تحصیلی دانشگاه‌های وابسته به وزارت علوم، وزارت بهداشت و دانشگاه آزاد اسلامی فردا ۶ دی‌ماه ۱۴۰۵ پایان می‌یابد.",
-   "url": "https://t.me/Akhbare_madrs/36380",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "پنجشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T11:37:13+00:00"
   }
  ],
  "chart": [
@@ -2741,29 +2735,29 @@
   },
   {
    "date": "2026-12-25",
-   "count": 92
+   "count": 88
   },
   {
    "date": "2026-12-26",
-   "count": 83
+   "count": 88
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 29
-  },
-  {
-   "name": "لرستان",
-   "count": 19
+   "count": 28
   },
   {
    "name": "آذربایجان شرقی",
    "count": 18
   },
   {
+   "name": "لرستان",
+   "count": 18
+  },
+  {
    "name": "البرز",
-   "count": 16
+   "count": 17
   },
   {
    "name": "مرکزی",
@@ -2774,17 +2768,17 @@
    "count": 13
   },
   {
-   "name": "سیستان و بلوچستان",
-   "count": 12
+   "name": "آذربایجان غربی",
+   "count": 11
   },
   {
-   "name": "تهران",
-   "count": 10
+   "name": "سیستان و بلوچستان",
+   "count": 11
   }
  ],
  "stats": {
   "closed": 22,
-  "warning": 5,
+  "warning": 4,
   "total_news": 200
  }
 }
