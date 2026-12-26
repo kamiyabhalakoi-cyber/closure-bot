@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:58:56.485583+03:30",
+ "updated": "2026-12-26T18:09:52.317405+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -125,10 +125,10 @@
    "name": "بوشهر",
    "x": 3,
    "y": 4,
-   "status": "closed",
-   "count": 2,
+   "status": "warning",
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "warning",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,87 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس کدام شهرها فردا یکشنبه ۶ دی تعطیل و غیرحضوری شد؟",
+   "text": "مدارس کدام شهرها فردا یکشنبه ۶ دی تعطیل و غیرحضوری شد؟\n\nفعالیت آموزشی در برخی مناطق استان‌های آذربایجان شرقی، البرز، کرمان و سیستان و بلوچستان به صورت مجازی خواهد بود.",
+   "url": "https://fararu.com/fa/news/1026837/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%DB%8C%D9%86-%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B6-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سیستان",
+    "بلوچستان"
+   ],
+   "provinces": [
+    "البرز",
+    "آذربایجان شرقی",
+    "کرمان",
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "alborz",
+    "east_azarbaijan",
+    "kerman",
+    "sistan"
+   ],
+   "ts": "2026-12-26T14:30:50+00:00"
+  },
+  {
+   "title": "جدیدترین اطلاعیه تعطیلی مدارس کشور فردا یکشنبه ۶ دی",
+   "text": "جدیدترین اطلاعیه تعطیلی مدارس کشور فردا یکشنبه ۶ دی\n\nمدارس برخی شهرها و استانهای کشور به دلیل آلودگی هوا و بر اساس تصمیم کارگروه های اضطرار آلودگی هوا در استانهای مختلف ، فردا ۶ دی غیرحضوری شد.",
+   "url": "https://www.hamshahrionline.ir/news/1097912/%D8%AC%D8%AF%DB%8C%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%B4%D9%88%D8%B1-%D9%81%D8%B1%D8%AF%D8%A7-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B6-%D8%AF%DB%8C",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-26T14:30:13+00:00"
+  },
+  {
+   "title": "آموزش حضوری دانش آموزان اولویت اصلی استان خراسان رضوی است",
+   "text": "آموزش حضوری دانش آموزان اولویت اصلی استان خراسان رضوی است\n\nمشهد- ایرنا- مدیر کل آموزش و پرورش خراسان رضوی در خصوص لغو ناگهانی غیرحضوری شدن مدارس استان گفت: اولویت اصلی استان در کنار سیاست‌های وزارت آموزش و پرورش، برگزاری",
+   "url": "https://www.irna.ir/news/86359658/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2026-12-26T14:30:09+00:00"
+  },
   {
    "title": "مدارس البرز در مقطع ابتدایی فردا یکشنبه غیرحضوری شد",
    "text": "مدارس البرز در مقطع ابتدایی فردا یکشنبه غیرحضوری شد\n\nکرج - ایرنا - رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای روز یکشنبه ۶ دی ماه مدارس در  مقطع  ابتدایی غیر حضوری ",
@@ -2508,81 +2589,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-26T10:27:04+00:00"
-  },
-  {
-   "title": "🔴 امتحانات دی‌ماه حضوری برگزار می‌شود/ برنامه آموزش‌وپرورش برای جبران افت یادگیری و تقویت آموزش\n \n 🔹 علی فرهادی؛ سخنگوی ",
-   "text": "🔴 امتحانات دی‌ماه حضوری برگزار می‌شود/ برنامه آموزش‌وپرورش برای جبران افت یادگیری و تقویت آموزش\n \n 🔹 علی فرهادی؛ سخنگوی وزارت آموزش‌وپرورش با تأکید بر برگزاری حضوری امتحانات دی‌ماه، از پایش وضعیت یادگیری دانش‌آموزان پس ا",
-   "url": "https://t.me/Akhbare_madrs/36369",
-   "source": "کانال Akhbare_madrs",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-26T10:26:20+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی ۱۳ شهرستان سیستان و بلوچستان روز یکشنبه غیرحضوری است",
-   "text": "مدارس ابتدایی ۱۳ شهرستان سیستان و بلوچستان روز یکشنبه غیرحضوری است\n\nزاهدان - ایرنا - استانداری سیستان و بلوچستان اعلام کرد که فعالیت مدارس ابتدایی ۱۳ شهرستان این استان در روز یکشنبه (ششم دی) با توجه به شرایط جوی و برودت ",
-   "url": "https://www.irna.ir/news/86359491/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DB%B1%DB%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان",
-    "زاهدان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-26T10:10:43+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی ۱۴ شهرستان این استان غیرحضوری شد",
-   "text": "مدارس ابتدایی ۱۴ شهرستان این استان غیرحضوری شد\n\nبر اساس اطلاعیه مسئولان آموزش‌وپرورش سیستان‌وبلوچستان، فعالیت آموزشی مدارس ابتدایی، استثنایی و عشایری در سه قطب آموزشی این استان به‌صورت غیرحضوری برگزار خواهد شد.",
-   "url": "https://fararu.com/fa/news/1026762/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DB%B1%DB%B4-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D8%A7%D9%86-%D9%88%D8%A8%D9%84%D9%88%DA%86%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-26T10:08:03+00:00"
   }
  ],
  "chart": [
@@ -2700,17 +2706,17 @@
   },
   {
    "date": "2026-12-25",
-   "count": 102
+   "count": 99
   },
   {
    "date": "2026-12-26",
-   "count": 73
+   "count": 76
   }
  ],
  "top": [
   {
    "name": "خراسان رضوی",
-   "count": 33
+   "count": 34
   },
   {
    "name": "لرستان",
@@ -2718,7 +2724,7 @@
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 16
+   "count": 17
   },
   {
    "name": "مرکزی",
@@ -2726,7 +2732,7 @@
   },
   {
    "name": "البرز",
-   "count": 13
+   "count": 14
   },
   {
    "name": "فارس",
@@ -2742,8 +2748,8 @@
   }
  ],
  "stats": {
-  "closed": 23,
-  "warning": 4,
+  "closed": 22,
+  "warning": 5,
   "total_news": 200
  }
 }
