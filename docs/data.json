@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:24:41.489546+03:30",
+ "updated": "2026-12-27T17:36:14.509344+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -65,8 +65,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -116,8 +116,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "warning",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "warning",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,255 +1131,225 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.0,
-   "pm25": 136
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.1,
-   "pm25": 66
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.3,
-   "precip": 2.6,
-   "tmin": -0.9,
-   "pm25": 45
+   "reason": ""
   },
   "west_azarbaijan": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 2.2,
-   "precip": 6.2,
-   "tmin": -1.4,
-   "pm25": 27
+   "risk": "low",
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.3,
-   "tmin": -0.2,
-   "pm25": 27
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.5,
-   "pm25": 92
+   "reason": ""
   },
   "ilam": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 3.8,
-   "tmin": 5.9,
-   "pm25": 120
+   "risk": "low",
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 12.9,
-   "pm25": 28
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.5,
-   "pm25": 23
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.0,
-   "pm25": 100
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.3,
-   "pm25": 28
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.3,
-   "pm25": 18
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 12.8,
-   "pm25": 75
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 0.4,
-   "pm25": 20
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 24
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 20
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.0,
-   "pm25": 77
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 41
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": -0.5,
-   "pm25": 39
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.4,
-   "tmin": -0.3,
-   "pm25": 27
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.8,
-   "pm25": 51
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 3.1,
-   "tmin": -0.1,
-   "pm25": 23
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 29
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.9,
-   "pm25": 27
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 5.0,
-   "pm25": 30
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.1,
-   "tmin": 0.3,
-   "pm25": 28
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.1,
-   "pm25": 21
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": -0.0,
-   "pm25": 20
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 5.4,
-   "pm25": 44
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.1,
-   "precip": 0.4,
-   "tmin": -1.0,
-   "pm25": 24
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 28
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "آخرین اطلاعیه ها درباره تعطیلی مدارس شهرهای کشور فردا دوشنبه ۷ دی",
+   "text": "آخرین اطلاعیه ها درباره تعطیلی مدارس شهرهای کشور فردا دوشنبه ۷ دی\n\nمدارس برخی شهرها و استانهای کشور به دلیل آلودگی هوا و بر اساس تصمیم کارگروه های اضطرار آلودگی هوا در استانهای مختلف ، فردا ۶ دی غیرحضوری شد.",
+   "url": "https://www.hamshahrionline.ir/news/1098275/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-27T14:05:48+00:00"
+  },
+  {
+   "title": "🔴 برگزاری برنامه‌های صبحگاهی و فعالیت‌های ورزشی در فضای باز مدارس تهران در تمامی مقاطع تحصیلی دوشنبه ممنوع شد ، مدارس حض",
+   "text": "🔴 برگزاری برنامه‌های صبحگاهی و فعالیت‌های ورزشی در فضای باز مدارس تهران در تمامی مقاطع تحصیلی دوشنبه ممنوع شد ، مدارس حضوری هست.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36544",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-27T14:05:14+00:00"
+  },
+  {
+   "title": "🔴 #فوری‌ فرهادی سخنگوی وزارت آموزش‌ و پرورش : در صورت تداوم آموزش غیرحضوری امتحانات نوبت اول در بهمن ماه برگزار خواهد شد",
+   "text": "🔴 #فوری‌ فرهادی سخنگوی وزارت آموزش‌ و پرورش : در صورت تداوم آموزش غیرحضوری امتحانات نوبت اول در بهمن ماه برگزار خواهد شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59449",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-27T14:01:06+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی البرز ۷ دی غیرحضوری شد",
+   "text": "مدارس ابتدایی البرز ۷ دی غیرحضوری شد\n\nرئیس کمیته اضطرار آلودگی هوای استان البرز از غیرحضوری شدن مدارس مقطع ابتدایی و تعطیلی مهدکودک‌ها و مراکز پیش‌دبستانی استان در روز دوشنبه هفتم دی‌ماه خبر داد.",
+   "url": "https://www.isna.ir/news/1405100603177/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۷ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-27T13:57:38+00:00"
+  },
   {
    "title": "❌ #فوری | امتحانات نوبت اول مدارس آذربایجان شرقی از ۷ دی‌ماه به‌ صورت حضوری برگزار می‌شود / زمان جایگزین آزمون‌ها در روز",
    "text": "❌ #فوری | امتحانات نوبت اول مدارس آذربایجان شرقی از ۷ دی‌ماه به‌ صورت حضوری برگزار می‌شود / زمان جایگزین آزمون‌ها در روزهای غیرحضوری اعلام می‌شود \n\n ✔️ رئیس اداره سنجش آموزش‌ و پرورش آذربایجان‌ شرقی: آزمون‌های داخلی مدار",
@@ -2468,82 +2438,6 @@
     "hamedan"
    ],
    "ts": "2026-12-27T07:23:21+00:00"
-  },
-  {
-   "title": "امتحانات دانشجویان علوم پزشکی حضوری برگزار می‌شود",
-   "text": "امتحانات دانشجویان علوم پزشکی حضوری برگزار می‌شود\n\nمعاون فرهنگی و دانشجویی وزارت بهداشت، با تشریح آخرین وضعیت فعالیت آموزشی و دانشجویی دانشگاه‌های علوم پزشکی، از مجازی شدن دروس غیربالینی و تعطیلی خوابگاه‌های دانشجویی خبر",
-   "url": "https://www.isna.ir/news/1405100602733/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%B9%D9%84%D9%88%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-   "source": "ایسنا",
-   "kind": "open",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T07:15:04+00:00"
-  },
-  {
-   "title": "امتحانات دوازدهمی‌ها قطعاً «حضوری» است/ پرهیز از تعطیلی سراسری مدارس کشور",
-   "text": "امتحانات دوازدهمی‌ها قطعاً «حضوری» است/ پرهیز از تعطیلی سراسری مدارس کشور\n\nوزیر آموزش و پرورش با تأکید بر اینکه اصل بر حضوری بودن کلاس‌ها و امتحانات مدارس است، گفت: امتحانات پایه دوازدهم قطعاً حضوری خواهد بود. تلاش می‌کن",
-   "url": "https://www.isna.ir/news/1405100602695/%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85%DB%8C-%D9%87%D8%A7-%D9%82%D8%B7%D8%B9%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA-%D9%BE%D8%B1%D9%87%DB%8C%D8%B2-%D8%A7%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T06:49:17+00:00"
-  },
-  {
-   "title": "🔴 معاون دانشجویی وزارت بهداشت: امتحانات دانشگاه‌های علوم پزشکی پس از سوم بهمن‌ماه به‌صورت حضوری برگزار می‌شود! \n\n 🔗 @Moa",
-   "text": "🔴 معاون دانشجویی وزارت بهداشت: امتحانات دانشگاه‌های علوم پزشکی پس از سوم بهمن‌ماه به‌صورت حضوری برگزار می‌شود! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59427",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T06:48:40+00:00"
-  },
-  {
-   "title": "مشکلات بازار تهران در کارگروهی ویژه بررسی می‌شود/ تعدادی از مجتمع‌های تجاری ناایمن تعطیل شدند",
-   "text": "مشکلات بازار تهران در کارگروهی ویژه بررسی می‌شود/ تعدادی از مجتمع‌های تجاری ناایمن تعطیل شدند\n\nرییس شورای اسلامی تهران گفت:کمیته ایمن‌سازی شورا با کمک قوه قضاییه و از طریق بازدیدهای مستمر، نقاط ناایمن را بررسی کرده و احک",
-   "url": "https://www.hamshahrionline.ir/news/1098027/%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B2-%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D9%87%D8%A7%DB%8C",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-27T06:47:05+00:00"
   }
  ],
  "chart": [
@@ -2657,7 +2551,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 18
+   "count": 15
   },
   {
    "date": "2026-12-26",
@@ -2665,7 +2559,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 41
+   "count": 45
   }
  ],
  "top": [
@@ -2683,7 +2577,7 @@
   },
   {
    "name": "تهران",
-   "count": 15
+   "count": 16
   },
   {
    "name": "خراسان رضوی",
