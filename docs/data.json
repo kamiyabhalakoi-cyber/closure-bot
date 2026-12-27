@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:06:36.571135+03:30",
+ "updated": "2026-12-27T22:17:25.041022+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 17,
+   "count": 19,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,95 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحضوری است",
+   "text": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحضوری است\n\nدر پی ماندگاری آلودگی هوا؛ مدارس ابتدایی شهر اراک و چند روستا فردا دوشنبه غیرحضوری شدند.",
+   "url": "https://www.isna.ir/news/1405100603305/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B1%D8%A7%DA%A9-%D9%88-%DA%86%D9%86%D8%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7-%DB%B7-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اراک"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-27T18:42:39+00:00"
+  },
+  {
+   "title": "🔴 فارس | تمامی مدارس شهرستان‌های پاسارگاد و خرم‌بید روز دوشنبه ۷دیماه ۱۴۰۵ با یک ساعت تاخیر فعالیت خود را آغاز خواهند کر",
+   "text": "🔴 فارس | تمامی مدارس شهرستان‌های پاسارگاد و خرم‌بید روز دوشنبه ۷دیماه ۱۴۰۵ با یک ساعت تاخیر فعالیت خود را آغاز خواهند کرد.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36584",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۷ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پاسارگاد",
+    "خرم‌بید"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-27T18:42:36+00:00"
+  },
+  {
+   "title": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحصوری است",
+   "text": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحصوری است\n\nدر پی ماندگاری آلودگی هوا؛ مدارس ابتدایی شهر اراک و چند روستا فردا دوشنبه غیرحضوری شدند.",
+   "url": "https://www.isna.ir/news/1405100603305/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B1%D8%A7%DA%A9-%D9%88-%DA%86%D9%86%D8%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7-%DB%B7-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B5%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اراک"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2026-12-27T18:41:48+00:00"
+  },
   {
    "title": "فعالیت مدارس ابتدایی اراک و چند روستا فردا غیرحصوری شد",
    "text": "فعالیت مدارس ابتدایی اراک و چند روستا فردا غیرحصوری شد\n\nدر پی ماندگاری آلودگی هوا؛ مدارس ابتدایی شهر اراک و چند روستا فردا دوشنبه غیرحضوری شدند.",
@@ -2637,92 +2726,6 @@
     "east_azarbaijan"
    ],
    "ts": "2026-12-27T13:22:22+00:00"
-  },
-  {
-   "title": "🔴 #فوری | مدارس البرز در  مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند \n\n 🔹 رئیس کارگروه کمیته اضطرار",
-   "text": "🔴 #فوری | مدارس البرز در  مقطع ابتدایی غیرحضوری شد/ پیش‌دبستانی‌ و مهدکودک‌ها تعطیل هستند \n\n 🔹 رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز که ساعتی پیش برگزار شد ، گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای ر",
-   "url": "https://t.me/moallemannews/59446",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۷ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-27T13:19:59+00:00"
-  },
-  {
-   "title": "🔴 #فوری | مدارس تبریز و چند شهرستان آذربایجان شرقی فردا غیرحضوری شد \n\n 🔗 @MoallemanNews",
-   "text": "🔴 #فوری | مدارس تبریز و چند شهرستان آذربایجان شرقی فردا غیرحضوری شد \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59444",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "تبریز"
-   ],
-   "provinces": [
-    "آذربایجان شرقی"
-   ],
-   "province_keys": [
-    "east_azarbaijan"
-   ],
-   "ts": "2026-12-27T13:18:56+00:00"
-  },
-  {
-   "title": "🔴 فوری | مدارس ابتدایی البرز دوشنبه ۷ دی‌ماه غیرحضوری شد 🔹 مدارس ابتدایی استان البرز به‌جز شهرستان طالقان و بخش آسارا غی",
-   "text": "🔴 فوری | مدارس ابتدایی البرز دوشنبه ۷ دی‌ماه غیرحضوری شد 🔹 مدارس ابتدایی استان البرز به‌جز شهرستان طالقان و بخش آسارا غیرحضوری و تمامی مهدکودک‌ها و پیش‌دبستانی‌های این مناطق تعطیل هستند. 🔹 امتحانات مدارس در تمامی مقاطع ط",
-   "url": "https://t.me/Akhbare_madrs/36533",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۷ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "طالقان"
-   ],
-   "provinces": [
-    "البرز"
-   ],
-   "province_keys": [
-    "alborz"
-   ],
-   "ts": "2026-12-27T13:16:50+00:00"
   }
  ],
  "chart": [
@@ -2840,11 +2843,11 @@
   },
   {
    "date": "2026-12-26",
-   "count": 101
+   "count": 98
   },
   {
    "date": "2026-12-27",
-   "count": 79
+   "count": 82
   }
  ],
  "top": [
@@ -2862,7 +2865,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 17
+   "count": 19
   },
   {
    "name": "تهران",
