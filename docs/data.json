@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:06:25.545732+03:30",
+ "updated": "2026-12-27T19:17:42.277512+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 33,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 12,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,71 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 شاخص آلودگی هوا - آپدیت ساعت 19 \n\n 🔹 همدان 205\n 🔹 تبریز 189 ( تعطیل شد )\n 🔹 اراک 184 \n 🔹 تهران 175 ( تعطیل نشد )\n 🔹 ار",
+   "text": "🔴 شاخص آلودگی هوا - آپدیت ساعت 19 \n\n 🔹 همدان 205\n 🔹 تبریز 189 ( تعطیل شد )\n 🔹 اراک 184 \n 🔹 تهران 175 ( تعطیل نشد )\n 🔹 ارومیه 159\n 🔹 قم 152\n 🔹 کرج 151 ( ابتدایی تعطیل شد )\n 🔹 اصفهان 144  \n\n اولین چنلی که خبر تعطیلی رو میذ",
+   "url": "https://t.me/Akhbare_madrs/36571",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج",
+    "تبریز",
+    "ارومیه",
+    "اراک"
+   ],
+   "provinces": [
+    "البرز",
+    "آذربایجان شرقی",
+    "همدان",
+    "اصفهان",
+    "مرکزی",
+    "قم",
+    "تهران",
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "alborz",
+    "east_azarbaijan",
+    "hamedan",
+    "isfahan",
+    "markazi",
+    "qom",
+    "tehran",
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-27T15:42:54+00:00"
+  },
+  {
+   "title": "🔴 آذربایجان غربی | جلسه مدیریت بحران آذربایجان‌غربی با محوریت بررسی وضعیت فعالیت مدارس و احتمال تعطیلی آن‌ها درحال برگزا",
+   "text": "🔴 آذربایجان غربی | جلسه مدیریت بحران آذربایجان‌غربی با محوریت بررسی وضعیت فعالیت مدارس و احتمال تعطیلی آن‌ها درحال برگزاری است \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36570",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-27T15:37:27+00:00"
+  },
   {
    "title": "مدارس ۱۱ شهرستان آذربایجان شرقی ۷ دی غیرحضوری شد",
    "text": "مدارس ۱۱ شهرستان آذربایجان شرقی ۷ دی غیرحضوری شد\n\nمعاون هماهنگی امور عمرانی استاندار آذربایجان شرقی از غیرحضوری شدن فعالیت مدارس تمامی مقاطع تحصیلی در ۱۱ شهرستان استان در روز دوشنبه ۷ دی به دلیل تداوم آلودگی هوا خبر داد.",
@@ -2605,52 +2670,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-27T09:38:27+00:00"
-  },
-  {
-   "title": "آغاز امتحانات نوبت اول مدارس گلستان به صورت حضوری",
-   "text": "آغاز امتحانات نوبت اول مدارس گلستان به صورت حضوری\n\nگرگان- سرپرست معاونت آموزش متوسطه گلستان از آغاز برگزاری حضوری امتحانات نوبت اول (دی‌ماه) دانش‌آموزان از فردا دوشنبه خبر داد و گفت: تمامی آزمون‌ها طبق روال عادی به صورت ",
-   "url": "https://www.mehrnews.com/news/7055006/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%86%D9%88%D8%A8%D8%AA-%D8%A7%D9%88%D9%84-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "مهر",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "گرگان"
-   ],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2026-12-27T09:29:18+00:00"
-  },
-  {
-   "title": "🔴 افزایش احتمال تعطیلی مدارس در پی افزایش مصرف گاز و محدودیت تأمین انرژی در روزهای سرد سال \n\n 🔹 شرکت ملی گاز اعلام کرد س",
-   "text": "🔴 افزایش احتمال تعطیلی مدارس در پی افزایش مصرف گاز و محدودیت تأمین انرژی در روزهای سرد سال \n\n 🔹 شرکت ملی گاز اعلام کرد سهم بخش‌های خانگی، تجاری و صنایع از کل گاز تولیدی کشور به ۸۲ درصد رسیده است؛ موضوعی که ضرورت مدیریت م",
-   "url": "https://t.me/Akhbare_madrs/36510",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T09:29:13+00:00"
   }
  ],
  "chart": [
@@ -2768,21 +2787,21 @@
   },
   {
    "date": "2026-12-26",
-   "count": 118
+   "count": 116
   },
   {
    "date": "2026-12-27",
-   "count": 59
+   "count": 61
   }
  ],
  "top": [
   {
    "name": "آذربایجان شرقی",
-   "count": 33
+   "count": 34
   },
   {
    "name": "البرز",
-   "count": 26
+   "count": 27
   },
   {
    "name": "تهران",
@@ -2790,14 +2809,14 @@
   },
   {
    "name": "آذربایجان غربی",
+   "count": 14
+  },
+  {
+   "name": "مرکزی",
    "count": 12
   },
   {
    "name": "سیستان و بلوچستان",
-   "count": 11
-  },
-  {
-   "name": "مرکزی",
    "count": 11
   },
   {
@@ -2806,7 +2825,7 @@
   },
   {
    "name": "همدان",
-   "count": 8
+   "count": 9
   }
  ],
  "stats": {
