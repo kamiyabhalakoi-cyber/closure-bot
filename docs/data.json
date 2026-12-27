@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:10:01.060989+03:30",
+ "updated": "2026-12-27T18:21:21.292335+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 24,
+   "count": 26,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -295,10 +295,10 @@
    "name": "قم",
    "x": 4,
    "y": 2,
-   "status": "warning",
-   "count": 1,
+   "status": "closed",
+   "count": 2,
    "layers": {
-    "madrasa": "warning",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,123 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 شاخص آلودگی هوا - آپدیت ساعت 18\n \n 🔹 شاخص تبریز : 193 (تعطیل شد)\n 🔹 شاخص البرز : 154 (ابتدایی تعطیل)\n 🔹 شاخص تهران : 1",
+   "text": "🔴 شاخص آلودگی هوا - آپدیت ساعت 18\n \n 🔹 شاخص تبریز : 193 (تعطیل شد)\n 🔹 شاخص البرز : 154 (ابتدایی تعطیل)\n 🔹 شاخص تهران : 175 (زنگ ورزش تعطیل)\n 🔹 شاخص اراک : 182\n 🔹 شاخص همدان : 194\n 🔹 شاخص ارومیه : 155\n 🔹 شاخص قم : 151\n 🔹 ",
+   "url": "https://t.me/Akhbare_madrs/36559",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز",
+    "ارومیه",
+    "اراک"
+   ],
+   "provinces": [
+    "البرز",
+    "آذربایجان شرقی",
+    "همدان",
+    "اصفهان",
+    "مرکزی",
+    "قم",
+    "تهران",
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "alborz",
+    "east_azarbaijan",
+    "hamedan",
+    "isfahan",
+    "markazi",
+    "qom",
+    "tehran",
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-27T14:49:42+00:00"
+  },
+  {
+   "title": "مدارس تهران برای فردا دوشنبه تعیین تکلیف شد",
+   "text": "مدارس تهران برای فردا دوشنبه تعیین تکلیف شد\n\nکارگروه اضطرار آلودگی هوای استان تهران: تمام امتحانات و فعالیت‌های آموزشی مدارس حضوری برگزار می‌شود.",
+   "url": "https://www.hamshahrionline.ir/news/1098283/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%B4%D8%AF",
+   "source": "همشهری",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-27T14:49:01+00:00"
+  },
+  {
+   "title": "🔴 فرهادی؛ سخنگوی وزارت آموزش‌وپرورش: \nدر تمامی مدارسی که آموزش به‌صورت حضوری جریان دارد، سامانه‌های گرمایشی نیز فعال هست",
+   "text": "🔴 فرهادی؛ سخنگوی وزارت آموزش‌وپرورش: \nدر تمامی مدارسی که آموزش به‌صورت حضوری جریان دارد، سامانه‌های گرمایشی نیز فعال هستند و موارد احتمالی بروز مشکل، مربوط به شرایط مقطعی در برخی مدارس خاص است.\n\n اولین چنلی که خبر تعطیلی",
+   "url": "https://t.me/Akhbare_madrs/36558",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-27T14:46:33+00:00"
+  },
+  {
+   "title": "مدارس البرز در مقطع ابتدایی فردا دوشنبه غیرحضوری شد",
+   "text": "مدارس البرز در مقطع ابتدایی فردا دوشنبه غیرحضوری شد\n\nکرج - ایرنا - رئیس کارگروه کمیته اضطرار آلودگی هوای استان البرز گفت: بنا بر نظر کارشناسی و میزان آلودگی هوا برای روز دوشنبه هفتم دی ماه ، مدارس در مقطع  ابتدایی غیرحضو",
+   "url": "https://www.irna.ir/news/86360765/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%AF%D8%B1-%D9%85%D9%82%D8%B7%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج"
+   ],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2026-12-27T14:43:34+00:00"
+  },
   {
    "title": "🔴 فعالیت مدارس استان سمنان فردا حضوری است! \n\n 🔹 برگزاری مراسم صبحگاه، فعالیت‌های ورزشی و هرگونه تجمع غیرضروری دانش‌آموزا",
    "text": "🔴 فعالیت مدارس استان سمنان فردا حضوری است! \n\n 🔹 برگزاری مراسم صبحگاه، فعالیت‌های ورزشی و هرگونه تجمع غیرضروری دانش‌آموزان در فضاهای باز مدارس استان سمنان تا زمان بهبود شرایط جوی ممنوع خواهد بود\n\n اولین چنلی که خبر تعطیلی",
@@ -2512,93 +2629,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-27T08:56:31+00:00"
-  },
-  {
-   "title": "🔴 ابلاغ دستورالعمل مشترک وزارت بهداشت و آموزش‌وپرورش برای ثبت روزانه سرماخوردگی و آنفلوآنزا در مدارس \n\n 🔹 معاون تربیت‌بد",
-   "text": "🔴 ابلاغ دستورالعمل مشترک وزارت بهداشت و آموزش‌وپرورش برای ثبت روزانه سرماخوردگی و آنفلوآنزا در مدارس \n\n 🔹 معاون تربیت‌بدنی و سلامت وزارت آموزش‌وپرورش از ابلاغ دستورالعمل مشترک وزرای آموزش‌وپرورش و بهداشت برای مهار عفونت‌",
-   "url": "https://t.me/Akhbare_madrs/36503",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T08:54:22+00:00"
-  },
-  {
-   "title": "🔴 معاون دانشجویی وزارت بهداشت: امتحانات دانشگاه‌های علوم پزشکی پس از سوم بهمن‌ماه به‌صورت حضوری برگزار می‌شود\n \n اولین چ",
-   "text": "🔴 معاون دانشجویی وزارت بهداشت: امتحانات دانشگاه‌های علوم پزشکی پس از سوم بهمن‌ماه به‌صورت حضوری برگزار می‌شود\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36502",
-   "source": "کانال Akhbare_madrs",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-27T08:52:17+00:00"
-  },
-  {
-   "title": "🔴 مدارس سرد و تعطیلی‌های دقیقه‌نودی پذیرفتنی نیست! \n\nمدیرکل بازرسی استانداری همدان:\n 🔹 مدیریت مصرف انرژی نباید به سلامت ",
-   "text": "🔴 مدارس سرد و تعطیلی‌های دقیقه‌نودی پذیرفتنی نیست! \n\nمدیرکل بازرسی استانداری همدان:\n 🔹 مدیریت مصرف انرژی نباید به سلامت دانش‌آموزان و روند آموزش آنان لطمه بزند.\n 🔹 مسئولان مدارس موظفند دست‌کم از روز قبل، وضعیت موتورخانه‌",
-   "url": "https://t.me/Akhbare_madrs/36501",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2026-12-27T08:49:01+00:00"
-  },
-  {
-   "title": "🔴 فعالیت تمامی مدارس استان سیستان و بلوچستان از روز دوشنبه ۷ دی‌ماه به‌صورت حضوری خواهد بود \n\n 🔹 به گزارش اداره اطلاع‌رس",
-   "text": "🔴 فعالیت تمامی مدارس استان سیستان و بلوچستان از روز دوشنبه ۷ دی‌ماه به‌صورت حضوری خواهد بود \n\n 🔹 به گزارش اداره اطلاع‌رسانی و روابط عمومی اداره‌کل آموزش‌وپرورش استان سیستان و بلوچستان، فعالیت تمامی مدارس استان در همه مقا",
-   "url": "https://t.me/Akhbare_madrs/36500",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۷ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-27T08:47:57+00:00"
   }
  ],
  "chart": [
@@ -2712,7 +2742,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 7
+   "count": 3
   },
   {
    "date": "2026-12-26",
@@ -2720,29 +2750,29 @@
   },
   {
    "date": "2026-12-27",
-   "count": 52
+   "count": 55
   }
  ],
  "top": [
   {
    "name": "آذربایجان شرقی",
-   "count": 28
+   "count": 29
   },
   {
    "name": "البرز",
-   "count": 24
+   "count": 26
   },
   {
    "name": "تهران",
-   "count": 16
-  },
-  {
-   "name": "آذربایجان غربی",
-   "count": 14
+   "count": 18
   },
   {
    "name": "خراسان رضوی",
    "count": 13
+  },
+  {
+   "name": "آذربایجان غربی",
+   "count": 12
   },
   {
    "name": "سیستان و بلوچستان",
@@ -2750,7 +2780,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 10
+   "count": 11
   },
   {
    "name": "لرستان",
@@ -2758,8 +2788,8 @@
   }
  ],
  "stats": {
-  "closed": 21,
-  "warning": 2,
+  "closed": 22,
+  "warning": 1,
   "total_news": 200
  }
 }
