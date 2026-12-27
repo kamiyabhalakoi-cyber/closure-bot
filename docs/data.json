@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:50:34.185098+03:30",
+ "updated": "2026-12-27T20:02:13.079586+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -116,8 +116,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.0,
-   "pm25": 136
+   "tmin": -2.1,
+   "pm25": 0
   },
   "alborz": {
    "risk": "low",
@@ -1144,55 +1144,55 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.1,
-   "pm25": 66
+   "pm25": 0
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.3,
-   "precip": 2.6,
-   "tmin": -0.9,
-   "pm25": 45
+   "snow": 0.4,
+   "precip": 2.9,
+   "tmin": -0.7,
+   "pm25": 0
   },
   "west_azarbaijan": {
    "risk": "medium",
    "reason": "بارش برف",
-   "snow": 2.2,
-   "precip": 6.2,
-   "tmin": -1.4,
-   "pm25": 27
+   "snow": 2.9,
+   "precip": 6.6,
+   "tmin": -1.3,
+   "pm25": 0
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": -0.2,
-   "pm25": 27
+   "precip": 1.0,
+   "tmin": 0.1,
+   "pm25": 0
   },
   "isfahan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.5,
-   "pm25": 92
+   "tmin": -2.6,
+   "pm25": 0
   },
   "ilam": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
-   "precip": 3.8,
-   "tmin": 5.9,
-   "pm25": 120
+   "precip": 4.7,
+   "tmin": 6.1,
+   "pm25": 0
   },
   "bushehr": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 12.9,
-   "pm25": 28
+   "tmin": 13.2,
+   "pm25": 0
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,23 +1200,23 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.5,
-   "pm25": 23
+   "pm25": 0
   },
   "khorasan_razavi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.0,
-   "pm25": 100
+   "tmin": -5.1,
+   "pm25": 0
   },
   "khorasan_south": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.3,
-   "pm25": 28
+   "tmin": -4.4,
+   "pm25": 0
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,31 +1224,31 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -4.3,
-   "pm25": 18
+   "pm25": 0
   },
   "khuzestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.3,
-   "tmin": 12.8,
-   "pm25": 75
+   "precip": 2.9,
+   "tmin": 13.1,
+   "pm25": 0
   },
   "zanjan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 0.4,
-   "pm25": 20
+   "precip": 1.2,
+   "tmin": 0.5,
+   "pm25": 0
   },
   "semnan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.2,
-   "pm25": 24
+   "tmin": -2.3,
+   "pm25": 0
   },
   "sistan": {
    "risk": "low",
@@ -1256,63 +1256,63 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -2.7,
-   "pm25": 20
+   "pm25": 0
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.0,
-   "pm25": 77
+   "tmin": 1.1,
+   "pm25": 0
   },
   "qazvin": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 41
+   "precip": 0.5,
+   "tmin": -2.5,
+   "pm25": 0
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": -0.5,
-   "pm25": 39
+   "precip": 0.0,
+   "tmin": -0.4,
+   "pm25": 0
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.4,
-   "tmin": -0.3,
-   "pm25": 27
+   "precip": 3.2,
+   "tmin": -0.1,
+   "pm25": 0
   },
   "kerman": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.8,
-   "pm25": 51
+   "tmin": -3.9,
+   "pm25": 0
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.1,
-   "tmin": -0.1,
-   "pm25": 23
+   "precip": 3.8,
+   "tmin": -0.2,
+   "pm25": 0
   },
   "kohgiluyeh": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 29
+   "precip": 0.1,
+   "tmin": 1.4,
+   "pm25": 0
   },
   "golestan": {
    "risk": "low",
@@ -1320,23 +1320,23 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.9,
-   "pm25": 27
+   "pm25": 0
   },
   "gilan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 5.0,
-   "pm25": 30
+   "precip": 0.0,
+   "tmin": 5.4,
+   "pm25": 0
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.1,
-   "tmin": 0.3,
-   "pm25": 28
+   "precip": 2.0,
+   "tmin": 0.0,
+   "pm25": 0
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,42 +1344,74 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.1,
-   "pm25": 21
+   "pm25": 0
   },
   "markazi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
+   "precip": 0.0,
    "tmin": -0.0,
-   "pm25": 20
+   "pm25": 0
   },
   "hormozgan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 5.4,
-   "pm25": 44
+   "tmin": 5.3,
+   "pm25": 0
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
-   "precip": 0.4,
-   "tmin": -1.0,
-   "pm25": 24
+   "snow": 0.0,
+   "precip": 1.3,
+   "tmin": -0.9,
+   "pm25": 0
   },
   "yazd": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 28
+   "tmin": -1.5,
+   "pm25": 0
   }
  },
  "news": [
+  {
+   "title": "🔴 مدارس شهرستان‌های ارومیه و میاندوآب در مقطع ابتدایی و مدارس ماکو و مهاباد استان آذربایجان‌غربی در تمامی مقاطع تحصیلی ف",
+   "text": "🔴 مدارس شهرستان‌های ارومیه و میاندوآب در مقطع ابتدایی و مدارس ماکو و مهاباد استان آذربایجان‌غربی در تمامی مقاطع تحصیلی فردا دوشنبه غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36576",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه",
+    "میاندوآب",
+    "مهاباد"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-27T16:21:39+00:00"
+  },
   {
    "title": "🔴 🔹 آموزش غیرحضوری مدارس در برخی از شهرستان آذربایجان‌غربی\n \n 🔹 در پی افزایش شاخص‌های آلودگی هوا و با تصمیم کارگروه اضطر",
    "text": "🔴 🔹 آموزش غیرحضوری مدارس در برخی از شهرستان آذربایجان‌غربی\n \n 🔹 در پی افزایش شاخص‌های آلودگی هوا و با تصمیم کارگروه اضطرار آلودگی هوای استان، مدارس شهرستان‌های ارومیه و میاندوآب در مقطع ابتدایی و مدارس شهرستان‌های ماکو و",
@@ -2657,31 +2689,6 @@
     "kohgiluyeh"
    ],
    "ts": "2026-12-27T10:12:20+00:00"
-  },
-  {
-   "title": "⭕️ رضایی، مدیرکل آموزش‌وپرورش کهگیلویه‌و‌بویراحمد: با توجه به درخواست‌ها و دغدغه‌های مطرح‌شده از سوی دانش‌آموزان، امتحان",
-   "text": "⭕️ رضایی، مدیرکل آموزش‌وپرورش کهگیلویه‌و‌بویراحمد: با توجه به درخواست‌ها و دغدغه‌های مطرح‌شده از سوی دانش‌آموزان، امتحانات روز 7 دی لغو و به زمان دیگری موکول خواهد شد، فاصله زمانی بین امتحانات نیز افزایش خواهد یافت تا دا",
-   "url": "https://t.me/Akhbare_madrs/36514",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "کهگیلویه",
-    "بویراحمد"
-   ],
-   "provinces": [
-    "کهگیلویه و بویراحمد"
-   ],
-   "province_keys": [
-    "kohgiluyeh"
-   ],
-   "ts": "2026-12-27T10:03:46+00:00"
   }
  ],
  "chart": [
@@ -2799,11 +2806,11 @@
   },
   {
    "date": "2026-12-26",
-   "count": 112
+   "count": 111
   },
   {
    "date": "2026-12-27",
-   "count": 65
+   "count": 66
   }
  ],
  "top": [
@@ -2821,7 +2828,7 @@
   },
   {
    "name": "آذربایجان غربی",
-   "count": 15
+   "count": 16
   },
   {
    "name": "مرکزی",
