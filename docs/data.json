@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:44:01.153271+03:30",
+ "updated": "2026-12-29T20:55:29.609245+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 20,
+   "count": 21,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 26,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 31,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 13,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1256,6 +1256,112 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد / اجرای زوج و فرد از درب منازل در پایتخت",
+   "text": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد / اجرای زوج و فرد از درب منازل در پایتخت\n\nکارگروه هماهنگی شرایط اضطرار آلودگی هوای استان تهران، تعطیلی مهدکودک‌ها و پیش‌دبستانی‌ها و فعالیت غیرحضوری مدارس ابتدایی را برای رو",
+   "url": "https://www.isna.ir/news/1405100804939/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B2%D9%88%D8%AC-%D9%88",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "فیروزکوه"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:22:50+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد\n\nتهران- کارگروه اضطرار آلودگی هوای استان تهران از غیرحضوری شدن مدارس ابتدایی به‌جز فیروزکوه، تعطیلی مهدکودک‌ها و اجرای طرح زوج و فرد از درب منازل خبر داد.",
+   "url": "https://www.mehrnews.com/news/7057927/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "فیروزکوه"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:20:27+00:00"
+  },
+  {
+   "title": "🔴 فوری تهران | مدارس ابتدایی شهر تهران فردا مجازی شد\n \nبا مصوبهٔ کمیته اضطرار آلودگی هوا، مدارس ابتدایی شهر تهران چهارشن",
+   "text": "🔴 فوری تهران | مدارس ابتدایی شهر تهران فردا مجازی شد\n \nبا مصوبهٔ کمیته اضطرار آلودگی هوا، مدارس ابتدایی شهر تهران چهارشنبه مجازی شد\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36687",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:15:37+00:00"
+  },
+  {
+   "title": "مدارس در صورت غیرحضوری شدن آزمون‌ها را به بهمن موکول کنند",
+   "text": "مدارس در صورت غیرحضوری شدن آزمون‌ها را به بهمن موکول کنند\n\nسخنگوی وزارت آموزش و پرورش با تشریح ضوابط برگزاری آزمون‌های مدارس در زمستان ۱۴۰۵، از برگزاری حضوری آزمون‌های دی‌ماه به‌عنوان اصل حاکم بر امتحانات خبر داد.",
+   "url": "https://www.mehrnews.com/news/7057919/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%B5%D9%88%D8%B1%D8%AA-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D9%88%DA%A9%D9%88%D9%84-%DA%A9%D9%86%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-29T17:14:39+00:00"
+  },
   {
    "title": "🔴 آذربایجان غربی | تا دقایقی دیگر اطلاعیه‌ای درمورد تعطیلی مدارس آذربایجان غربی منتشر خواهد شد.\n \n اولین چنلی که خبر تعط",
    "text": "🔴 آذربایجان غربی | تا دقایقی دیگر اطلاعیه‌ای درمورد تعطیلی مدارس آذربایجان غربی منتشر خواهد شد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2341,118 +2447,6 @@
     "khuzestan"
    ],
    "ts": "2026-12-29T05:00:24+00:00"
-  },
-  {
-   "title": "تعطیلی‌های پی‌درپی و چالش جبران افت تحصیلی در خوزستان",
-   "text": "تعطیلی‌های پی‌درپی و چالش جبران افت تحصیلی در خوزستان\n\nاهواز – ایرنا – تعطیلی مراکز آموزشی خوزستان به دلایل مختلف طی سال‌های اخیر، موجب عقب‌ماندگی نظام آموزشی این استان از سایر استان‌های کشور شده است و توانمندسازی دوباره",
-   "url": "https://www.irna.ir/news/86361400/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C-%D8%AF%D8%B1%D9%BE%DB%8C-%D9%88-%DA%86%D8%A7%D9%84%D8%B4-%D8%AC%D8%A8%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D8%AA-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C-%D8%AF%D8%B1-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اهواز"
-   ],
-   "provinces": [
-    "خوزستان"
-   ],
-   "province_keys": [
-    "khuzestan"
-   ],
-   "ts": "2026-12-29T04:35:13+00:00"
-  },
-  {
-   "title": "مدارس ۱۰ شهر آذربایجان‌ غربی سه‌ شنبه غیرحضوری شد",
-   "text": "مدارس ۱۰ شهر آذربایجان‌ غربی سه‌ شنبه غیرحضوری شد\n\nارومیه - ستاد مدیریت بحران استانداری آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: به دلیل بارش برف مدارس ۱۰ شهر سه‌ شنبه غیرحضوری شد.",
-   "url": "https://www.mehrnews.com/news/7056852/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DB%B1%DB%B0-%D8%B4%D9%87%D8%B1-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-28T20:34:00+00:00"
-  },
-  {
-   "title": "مدارس ۱۰ شهر آذربایجان‌غربی سه‌شنبه غیرحضوری شد/ برگزاری آزمون‌های نهایی طبق برنامه",
-   "text": "مدارس ۱۰ شهر آذربایجان‌غربی سه‌شنبه غیرحضوری شد/ برگزاری آزمون‌های نهایی طبق برنامه\n\nارومیه - ایرنا - ستاد مدیریت بحران استانداری آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: فعالیت آموزشی کودکستان‌ها، مراکز پیش‌دبستانی و مدا",
-   "url": "https://www.irna.ir/news/86361994/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "۸ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-28T20:13:08+00:00"
-  },
-  {
-   "title": "مدارس ۱۰ شهر آذربایجان‌غربی سه‌شنبه غیرحضوری شد",
-   "text": "مدارس ۱۰ شهر آذربایجان‌غربی سه‌شنبه غیرحضوری شد\n\nارومیه - ایرنا - ستاد مدیریت بحران استانداری آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: فعالیت آموزشی کودکستان‌ها، مراکز پیش‌دبستانی و مدارس برخی شهرستان‌های استان به دلیل با",
-   "url": "https://www.irna.ir/news/86361994/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "۸ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-28T19:56:17+00:00"
   }
  ],
  "chart": [
@@ -2562,7 +2556,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 16
+   "count": 12
   },
   {
    "date": "2026-12-27",
@@ -2574,41 +2568,41 @@
   },
   {
    "date": "2026-12-29",
-   "count": 43
+   "count": 47
   }
  ],
  "top": [
   {
    "name": "آذربایجان غربی",
-   "count": 31
+   "count": 27
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 26
+   "count": 24
   },
   {
    "name": "تهران",
-   "count": 20
-  },
-  {
-   "name": "البرز",
-   "count": 19
+   "count": 21
   },
   {
    "name": "فارس",
    "count": 18
   },
   {
-   "name": "مرکزی",
-   "count": 13
+   "name": "البرز",
+   "count": 17
   },
   {
    "name": "لرستان",
    "count": 12
   },
   {
+   "name": "مرکزی",
+   "count": 11
+  },
+  {
    "name": "اصفهان",
-   "count": 9
+   "count": 7
   }
  ],
  "stats": {
