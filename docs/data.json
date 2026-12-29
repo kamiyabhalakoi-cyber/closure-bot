@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:12:56.269521+03:30",
+ "updated": "2026-12-29T10:23:45.767532+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 33,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 34,
+   "count": 35,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -108,10 +108,10 @@
    "name": "ایلام",
    "x": 1,
    "y": 3,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -125,10 +125,10 @@
    "name": "بوشهر",
    "x": 3,
    "y": 4,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -142,10 +142,10 @@
    "name": "چهارمحال و بختیاری",
    "x": 3,
    "y": 3,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,10 +177,10 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "warning",
     "edari": "none"
    },
    "weather": {
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -227,10 +227,10 @@
    "name": "زنجان",
    "x": 2,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,10 +346,10 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 8,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,208 @@
   }
  },
  "news": [
+  {
+   "title": "دورکاری کارکنان ادارات فارس در چهارشنبه ۹ دی‌ماه؛ مدارس غیرحضوری شد",
+   "text": "دورکاری کارکنان ادارات فارس در چهارشنبه ۹ دی‌ماه؛ مدارس غیرحضوری شد\n\nشیراز- معاون استاندار فارس از دورکاری کارکنان دستگاه‌های اجرایی و غیرحضوری شدن مدارس استان در روز چهارشنبه ۹ دی خبر داد و گفت: آزمون‌های متوسطه حضوری ب",
+   "url": "https://www.mehrnews.com/news/7057111/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B7-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "۹ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-29T06:53:40+00:00"
+  },
+  {
+   "title": "🔴 #فوری | تمامی مدارس استان فارس فردا غیرحضوری شد/آزمون‌ها حضوری است! 🔹 فعالیت تمامی مدارس سراسر استان فارس نیز در روز چ",
+   "text": "🔴 #فوری | تمامی مدارس استان فارس فردا غیرحضوری شد/آزمون‌ها حضوری است! 🔹 فعالیت تمامی مدارس سراسر استان فارس نیز در روز چهارشنبه ۹ دیماه ۱۴۰۵ به صورت غیرحضوری خواهد بود و صرفا در این روز آزمون های دانش آموزان دوره متوسطه ",
+   "url": "https://t.me/Akhbare_madrs/36651",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "middle"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "فارس",
+    "لرستان"
+   ],
+   "province_keys": [
+    "fars",
+    "lorestan"
+   ],
+   "ts": "2026-12-29T06:51:01+00:00"
+  },
+  {
+   "title": "معاون وزیر علوم: امتحانات پایان‌ترم دانشگاه‌ها از سوم بهمن حضوری برگزار می‌شود",
+   "text": "معاون وزیر علوم: امتحانات پایان‌ترم دانشگاه‌ها از سوم بهمن حضوری برگزار می‌شود\n\nبیرجند- ایرنا- معاون آموزشی وزارت علوم، تحقیقات و فناوری با تاکید بر ضرورت حفظ کیفیت آموزش عالی گفت: امتحانات پایان‌ترم دانشگاه‌ها با توجه ب",
+   "url": "https://www.irna.ir/news/86362124/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AA%D8%B1%D9%85-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%B3%D9%88%D9%85-%D8%A8%D9%87%D9%85%D9%86-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بیرجند"
+   ],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2026-12-29T06:49:05+00:00"
+  },
+  {
+   "title": "دورکاری کارکنان ادارات فارس در چهارشنبه ۷ دی‌ماه؛ مدارس غیرحضوری شد",
+   "text": "دورکاری کارکنان ادارات فارس در چهارشنبه ۷ دی‌ماه؛ مدارس غیرحضوری شد\n\nشیراز- معاون استاندار فارس از دورکاری کارکنان دستگاه‌های اجرایی و غیرحضوری شدن مدارس استان در روز چهارشنبه ۹ دی خبر داد و گفت: آزمون‌های متوسطه حضوری ب",
+   "url": "https://www.mehrnews.com/news/7057111/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B7-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "چهارشنبه",
+    "۷ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-29T06:48:12+00:00"
+  },
+  {
+   "title": "⭕️ سامانه سودانی فعال شد؛ طبق پیش‌بینی سازمان هواشناسی امروز فعالیت سامانه بارشی سودانی در استان‌های خوزستان، لرستان، که",
+   "text": "⭕️ سامانه سودانی فعال شد؛ طبق پیش‌بینی سازمان هواشناسی امروز فعالیت سامانه بارشی سودانی در استان‌های خوزستان، لرستان، کهگیلویه و بویراحمد، چهارمحال و بختیاری، ایلام، کرمانشاه، کردستان و آذربایجان غربی ادامه دارد و احتمال",
+   "url": "https://t.me/Akhbare_madrs/36653",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "چهارمحال",
+    "کهگیلویه",
+    "بویراحمد"
+   ],
+   "provinces": [
+    "البرز",
+    "بوشهر",
+    "چهارمحال و بختیاری",
+    "آذربایجان شرقی",
+    "فارس",
+    "همدان",
+    "ایلام",
+    "اصفهان",
+    "کرمان",
+    "کرمانشاه",
+    "خوزستان",
+    "کهگیلویه و بویراحمد",
+    "کردستان",
+    "لرستان",
+    "مازندران",
+    "قزوین",
+    "قم",
+    "تهران",
+    "آذربایجان غربی",
+    "زنجان"
+   ],
+   "province_keys": [
+    "alborz",
+    "bushehr",
+    "chaharmahal",
+    "east_azarbaijan",
+    "fars",
+    "hamedan",
+    "ilam",
+    "isfahan",
+    "kerman",
+    "kermanshah",
+    "khuzestan",
+    "kohgiluyeh",
+    "kurdistan",
+    "lorestan",
+    "mazandaran",
+    "qazvin",
+    "qom",
+    "tehran",
+    "west_azarbaijan",
+    "zanjan"
+   ],
+   "ts": "2026-12-29T06:47:37+00:00"
+  },
+  {
+   "title": "⭕️ آزمون‌های پایان‌ترم دروس عمومی و عملی دانشگاه شهید بهشتی تهران مجازی برگزار می‌شود!\n\n 🔹 آزمون پایان‌ترم دروس عمومی (و",
+   "text": "⭕️ آزمون‌های پایان‌ترم دروس عمومی و عملی دانشگاه شهید بهشتی تهران مجازی برگزار می‌شود!\n\n 🔹 آزمون پایان‌ترم دروس عمومی (ورزش ۱ و تربیت بدنی) و دروس عملی تخصصی دانشکده علوم ورزشی و تندرستی به صورت مجازی برگزار می‌شود.\n 🔹 ب",
+   "url": "https://t.me/Akhbare_madrs/36652",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۳۰ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T06:46:34+00:00"
+  },
   {
    "title": "ادارات این استان نهم دی ماه دورکار شدند",
    "text": "ادارات این استان نهم دی ماه دورکار شدند\n\nمعاون استاندار فارس از دورکاری تمام کارکنان دستگاه‌های اجرایی استان در روز چهارشنبه نهم دی ماه خبر داد .",
@@ -2483,140 +2685,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-28T08:21:42+00:00"
-  },
-  {
-   "title": "🔴 #فوری | در پی شروع جنگ تمامی مدارس تعطیل و کلیه امتحانات در کوبا لغو شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀",
-   "text": "🔴 #فوری | در پی شروع جنگ تمامی مدارس تعطیل و کلیه امتحانات در کوبا لغو شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36590",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-28T07:32:48+00:00"
-  },
-  {
-   "title": "🔴 شورای عالی آموزش‌ و پرورش : براساس کمیسیون اساسنامه‌ها و مقررات تحصیلی ؛ با توجه به برنامه‌های گرامیداشت سالروز شهادت ",
-   "text": "🔴 شورای عالی آموزش‌ و پرورش : براساس کمیسیون اساسنامه‌ها و مقررات تحصیلی ؛ با توجه به برنامه‌های گرامیداشت سالروز شهادت سردار شهید حاج قاسم سلیمانی، از برگزاری هرگونه آزمون در روز 13 دی‌ماه خودداری شود !\n\n اولین چنلی که ",
-   "url": "https://t.me/Akhbare_madrs/36589",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-28T07:31:43+00:00"
-  },
-  {
-   "title": "چراغ سبز مالیاتی به بازار؛ کسب‌وکارها با بدهی زیر ۵۰ میلیون تومان تعطیل نمی‌شوند",
-   "text": "چراغ سبز مالیاتی به بازار؛ کسب‌وکارها با بدهی زیر ۵۰ میلیون تومان تعطیل نمی‌شوند\n\nمدیرکل امور مالیاتی فارس از تسهیل جدید برای اصناف و فعالان اقتصادی خبر داد و اعلام کرد: بر اساس مصوبه جدید، برای صدور یا تمدید پروانه کسب ",
-   "url": "https://www.yjc.ir/fa/news/9163036/چراغ-سبز-مالیاتی-به-بازار-کسب‌وکارها-با-بدهی-زیر-۵۰-میلیون-تومان-تعطیل-نمی‌شوند",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-28T07:10:50+00:00"
-  },
-  {
-   "title": "عضو شورای شهر تهران: وزارت بهداشت پیگیر تعطیلی مدارس شود",
-   "text": "عضو شورای شهر تهران: وزارت بهداشت پیگیر تعطیلی مدارس شود\n\nتهران- ایرنا- رئیس کمیسیون سلامت، محیط‌زیست و خدمات شهری شورای اسلامی شهر تهران با تأکید بر ضرورت اولویت‌دادن به سلامت دانش‌آموزان در روزهای آلوده هوا، خواستار پی",
-   "url": "https://www.irna.ir/news/86361160/%D8%B9%D8%B6%D9%88-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%B4%D9%87%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A8%D9%87%D8%AF%D8%A7%D8%B4%D8%AA-%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%88%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-28T06:56:52+00:00"
-  },
-  {
-   "title": "وقتی آسمان خاکستری می‌شود، ریه‌ و قلب تاوان می‌دهند",
-   "text": "وقتی آسمان خاکستری می‌شود، ریه‌ و قلب تاوان می‌دهند\n\nچند روزی است که تبریز صبح‌هایش را زیر آسمانی خاکستری آغاز می‌کند، آسمانی که نه‌تنها از زیبایی شهر کاسته، بلکه نفس کشیدن در هوای آن را به دغدغه‌ای جدی برای شهروندان تبد",
-   "url": "https://www.isna.ir/news/1405100703440/%D9%88%D9%82%D8%AA%DB%8C-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%AE%D8%A7%DA%A9%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B1%DB%8C%D9%87-%D9%88-%D9%82%D9%84%D8%A8-%D8%AA%D8%A7%D9%88%D8%A7%D9%86-%D9%85%DB%8C-%D8%AF%D9%87%D9%86%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "تبریز"
-   ],
-   "provinces": [
-    "آذربایجان شرقی"
-   ],
-   "province_keys": [
-    "east_azarbaijan"
-   ],
-   "ts": "2026-12-28T05:34:09+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحضوری است",
-   "text": "فعالیت مدارس ابتدایی اراک و چند روستا ۷ دی غیرحضوری است\n\nدر پی ماندگاری آلودگی هوا؛ مدارس ابتدایی شهر اراک و چند روستا فردا دوشنبه غیرحضوری شدند.",
-   "url": "https://www.isna.ir/news/1405100603305/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B1%D8%A7%DA%A9-%D9%88-%DA%86%D9%86%D8%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7-%DB%B7-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-27T18:42:39+00:00"
   }
  ],
  "chart": [
@@ -2726,7 +2794,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 56
+   "count": 50
   },
   {
    "date": "2026-12-27",
@@ -2738,21 +2806,21 @@
   },
   {
    "date": "2026-12-29",
-   "count": 6
+   "count": 11
   }
  ],
  "top": [
   {
    "name": "آذربایجان غربی",
-   "count": 34
+   "count": 35
   },
   {
    "name": "آذربایجان شرقی",
-   "count": 33
+   "count": 32
   },
   {
    "name": "البرز",
-   "count": 28
+   "count": 27
   },
   {
    "name": "مرکزی",
@@ -2760,23 +2828,23 @@
   },
   {
    "name": "تهران",
-   "count": 12
+   "count": 14
+  },
+  {
+   "name": "فارس",
+   "count": 11
   },
   {
    "name": "اصفهان",
-   "count": 9
+   "count": 10
   },
   {
    "name": "لرستان",
-   "count": 8
-  },
-  {
-   "name": "همدان",
-   "count": 7
+   "count": 10
   }
  ],
  "stats": {
-  "closed": 21,
+  "closed": 26,
   "warning": 1,
   "total_news": 200
  }
