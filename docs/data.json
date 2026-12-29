@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:20:01.648646+03:30",
+ "updated": "2026-12-29T20:31:23.434742+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "آلودگی شدید هوا"
    }
   },
   {
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 31,
+   "count": 30,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -167,8 +167,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,12 +1131,12 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": "",
+   "risk": "high",
+   "reason": "آلودگی شدید هوا",
    "snow": 0.0,
    "precip": 3.5,
    "tmin": 0.5,
-   "pm25": 0
+   "pm25": 209
   },
   "alborz": {
    "risk": "low",
@@ -1144,7 +1144,7 @@
    "snow": 0.0,
    "precip": 2.0,
    "tmin": 3.1,
-   "pm25": 0
+   "pm25": 69
   },
   "east_azarbaijan": {
    "risk": "low",
@@ -1152,7 +1152,7 @@
    "snow": 0.0,
    "precip": 0.2,
    "tmin": -1.2,
-   "pm25": 0
+   "pm25": 35
   },
   "west_azarbaijan": {
    "risk": "low",
@@ -1160,7 +1160,7 @@
    "snow": 0.0,
    "precip": 0.6,
    "tmin": 0.1,
-   "pm25": 0
+   "pm25": 10
   },
   "ardabil": {
    "risk": "low",
@@ -1168,7 +1168,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.2,
-   "pm25": 0
+   "pm25": 17
   },
   "isfahan": {
    "risk": "low",
@@ -1176,7 +1176,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 2.0,
-   "pm25": 0
+   "pm25": 80
   },
   "ilam": {
    "risk": "low",
@@ -1184,7 +1184,7 @@
    "snow": 0.0,
    "precip": 0.5,
    "tmin": 3.2,
-   "pm25": 0
+   "pm25": 55
   },
   "bushehr": {
    "risk": "low",
@@ -1192,7 +1192,7 @@
    "snow": 0.0,
    "precip": 0.6,
    "tmin": 16.3,
-   "pm25": 0
+   "pm25": 34
   },
   "chaharmahal": {
    "risk": "low",
@@ -1200,15 +1200,15 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.2,
-   "pm25": 0
+   "pm25": 14
   },
   "khorasan_razavi": {
-   "risk": "low",
-   "reason": "",
+   "risk": "medium",
+   "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.2,
-   "pm25": 0
+   "pm25": 126
   },
   "khorasan_south": {
    "risk": "low",
@@ -1216,7 +1216,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.6,
-   "pm25": 0
+   "pm25": 24
   },
   "khorasan_north": {
    "risk": "low",
@@ -1224,7 +1224,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": -0.9,
-   "pm25": 0
+   "pm25": 25
   },
   "khuzestan": {
    "risk": "low",
@@ -1232,7 +1232,7 @@
    "snow": 0.0,
    "precip": 1.8,
    "tmin": 13.6,
-   "pm25": 0
+   "pm25": 32
   },
   "zanjan": {
    "risk": "low",
@@ -1240,7 +1240,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 0.1,
-   "pm25": 0
+   "pm25": 24
   },
   "semnan": {
    "risk": "low",
@@ -1248,7 +1248,7 @@
    "snow": 0.0,
    "precip": 0.2,
    "tmin": -0.8,
-   "pm25": 0
+   "pm25": 22
   },
   "sistan": {
    "risk": "low",
@@ -1256,7 +1256,7 @@
    "snow": 0.0,
    "precip": 0.4,
    "tmin": 1.2,
-   "pm25": 0
+   "pm25": 18
   },
   "fars": {
    "risk": "low",
@@ -1264,7 +1264,7 @@
    "snow": 0.0,
    "precip": 0.9,
    "tmin": 4.7,
-   "pm25": 0
+   "pm25": 82
   },
   "qazvin": {
    "risk": "low",
@@ -1272,7 +1272,7 @@
    "snow": 0.0,
    "precip": 3.1,
    "tmin": 0.1,
-   "pm25": 0
+   "pm25": 48
   },
   "qom": {
    "risk": "low",
@@ -1280,7 +1280,7 @@
    "snow": 0.0,
    "precip": 2.9,
    "tmin": 2.2,
-   "pm25": 0
+   "pm25": 46
   },
   "kurdistan": {
    "risk": "low",
@@ -1288,7 +1288,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.0,
-   "pm25": 0
+   "pm25": 25
   },
   "kerman": {
    "risk": "low",
@@ -1296,7 +1296,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 1.9,
-   "pm25": 0
+   "pm25": 33
   },
   "kermanshah": {
    "risk": "low",
@@ -1304,7 +1304,7 @@
    "snow": 0.0,
    "precip": 1.0,
    "tmin": 0.2,
-   "pm25": 0
+   "pm25": 40
   },
   "kohgiluyeh": {
    "risk": "low",
@@ -1312,7 +1312,7 @@
    "snow": 0.0,
    "precip": 2.5,
    "tmin": 3.6,
-   "pm25": 0
+   "pm25": 49
   },
   "golestan": {
    "risk": "low",
@@ -1320,7 +1320,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.5,
-   "pm25": 0
+   "pm25": 37
   },
   "gilan": {
    "risk": "low",
@@ -1328,7 +1328,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 6.8,
-   "pm25": 0
+   "pm25": 35
   },
   "lorestan": {
    "risk": "low",
@@ -1336,7 +1336,7 @@
    "snow": 0.0,
    "precip": 1.9,
    "tmin": 3.7,
-   "pm25": 0
+   "pm25": 23
   },
   "mazandaran": {
    "risk": "low",
@@ -1344,7 +1344,7 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 4.1,
-   "pm25": 0
+   "pm25": 28
   },
   "markazi": {
    "risk": "low",
@@ -1352,7 +1352,7 @@
    "snow": 0.0,
    "precip": 0.9,
    "tmin": 1.8,
-   "pm25": 0
+   "pm25": 14
   },
   "hormozgan": {
    "risk": "low",
@@ -1360,7 +1360,7 @@
    "snow": 0.0,
    "precip": 2.9,
    "tmin": 16.0,
-   "pm25": 0
+   "pm25": 45
   },
   "hamedan": {
    "risk": "low",
@@ -1368,7 +1368,7 @@
    "snow": 1.1,
    "precip": 4.5,
    "tmin": -0.6,
-   "pm25": 0
+   "pm25": 31
   },
   "yazd": {
    "risk": "low",
@@ -1376,10 +1376,34 @@
    "snow": 0.0,
    "precip": 0.0,
    "tmin": 3.8,
-   "pm25": 0
+   "pm25": 46
   }
  },
  "news": [
+  {
+   "title": "🔴 شبکه استانی فارس در خبر ساعت 20 : «امتحانات فردا حضوریه.»\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
+   "text": "🔴 شبکه استانی فارس در خبر ساعت 20 : «امتحانات فردا حضوریه.»\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36685",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2026-12-29T16:56:35+00:00"
+  },
   {
    "title": "تعطیلی و پلمب ۲واحد صنفی متخلف در عسلویه؛ محموله آرد قاچاق  کشف شد",
    "text": "تعطیلی و پلمب ۲واحد صنفی متخلف در عسلویه؛ محموله آرد قاچاق  کشف شد\n\nبوشهر _ رئیس اداره تعزیرات حکومتی شهرستان عسلویه از صدور دستور تعطیلی و پلمب دو واحد صنفی متخلف و کشف و ضبط ۲۸ کیسه آرد قاچاق در جریان گشت مشترک نظارتی ",
@@ -2562,32 +2586,6 @@
     "west_azarbaijan"
    ],
    "ts": "2026-12-28T19:40:19+00:00"
-  },
-  {
-   "title": "مدارس برخی شهرستان‌های آذربایجان‌غربی فردا غیرحضوری شد/برگزاری آزمونهای نهایی پابرجاست",
-   "text": "مدارس برخی شهرستان‌های آذربایجان‌غربی فردا غیرحضوری شد/برگزاری آزمونهای نهایی پابرجاست\n\nبا تصمیم ستاد مدیریت بحران استانداری آذربایجان‌غربی و در پی بارش برف، پیش‌بینی افت دما و احتمال یخبندان، فعالیت آموزشی برخی مدارس اس",
-   "url": "https://www.yjc.ir/fa/news/9163333/مدارس-برخی-شهرستان‌های-آذربایجان‌غربی-فردا-غیرحضوری-شدبرگزاری-آزمونهای-نهایی-پابرجاست",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-28T19:36:23+00:00"
   }
  ],
  "chart": [
@@ -2697,7 +2695,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 18
+   "count": 17
   },
   {
    "date": "2026-12-27",
@@ -2709,13 +2707,13 @@
   },
   {
    "date": "2026-12-29",
-   "count": 41
+   "count": 42
   }
  ],
  "top": [
   {
    "name": "آذربایجان غربی",
-   "count": 31
+   "count": 30
   },
   {
    "name": "آذربایجان شرقی",
@@ -2731,7 +2729,7 @@
   },
   {
    "name": "فارس",
-   "count": 17
+   "count": 18
   },
   {
    "name": "مرکزی",
