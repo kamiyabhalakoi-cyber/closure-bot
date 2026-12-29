@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:25:37.125257+03:30",
+ "updated": "2026-12-29T09:36:39.820683+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "high",
-    "reason": "آلودگی شدید هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 34,
+   "count": 33,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -167,8 +167,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -1131,255 +1131,149 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "high",
-   "reason": "آلودگی شدید هوا",
-   "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 0.3,
-   "pm25": 179
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.7,
-   "tmin": 2.8,
-   "pm25": 58
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.8,
-   "pm25": 33
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.7,
-   "tmin": 0.4,
-   "pm25": 9
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.7,
-   "pm25": 13
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.4,
-   "pm25": 69
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.0,
-   "pm25": 50
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 16.7,
-   "pm25": 39
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.1,
-   "pm25": 15
+   "reason": ""
   },
   "khorasan_razavi": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.2,
-   "pm25": 120
+   "risk": "low",
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.4,
-   "pm25": 23
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.0,
-   "pm25": 25
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.6,
-   "tmin": 14.2,
-   "pm25": 51
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.1,
-   "precip": 0.3,
-   "tmin": -0.2,
-   "pm25": 19
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.5,
-   "tmin": -0.9,
-   "pm25": 24
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.0,
-   "pm25": 17
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 4.5,
-   "pm25": 72
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.3,
-   "tmin": -0.3,
-   "pm25": 43
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.3,
-   "tmin": 2.5,
-   "pm25": 46
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.9,
-   "pm25": 17
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.3,
-   "pm25": 35
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.1,
-   "tmin": 0.4,
-   "pm25": 34
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 5.2,
-   "tmin": 2.9,
-   "pm25": 31
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 7.2,
-   "pm25": 38
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.8,
-   "pm25": 34
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 2.5,
-   "pm25": 26
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.9,
-   "pm25": 28
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.6,
-   "tmin": 1.8,
-   "pm25": 18
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 3.1,
-   "tmin": 16.7,
-   "pm25": 39
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.9,
-   "tmin": -0.7,
-   "pm25": 30
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.6,
-   "pm25": 38
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟",
+   "text": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟\n\nیک روانشناس با تشریح سازوکار ارتباط میان آموزش مجازی، اهمال‌کاری و اضطراب امتحان اظهار کرد: سازوکار اصلی در این زمینه ترکیب «ابهام، بی‌ساختاری و اجتناب» است که ",
+   "url": "https://www.isna.ir/news/1405100804282/%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B2-%D8%A7%D9%87%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D8%A7%D8%B5%D9%84%D9%87-%D8%A8%DA%AF%DB%8C%D8%B1%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-29T06:06:31+00:00"
+  },
   {
    "title": "آسیب‌های اجتماعی ناشی از تعطیلی‌های مکرر به جامعه دانش آموزی",
    "text": "آسیب‌های اجتماعی ناشی از تعطیلی‌های مکرر به جامعه دانش آموزی\n\nتعطیلی مراکز آموزشی خوزستان به دلایل مختلف طی سال‌های اخیر، موجب عقب‌ماندگی نظام آموزشی این استان از سایر استان‌های کشور شده است و توانمندسازی دوباره آن به تل",
@@ -2613,30 +2507,6 @@
     "markazi"
    ],
    "ts": "2026-12-27T18:36:17+00:00"
-  },
-  {
-   "title": "🔴 مدیرکل آموزش‌وپرورش خراسان رضوی: امتحانات نوبت اول مدارس استان از فردا به‌صورت حضوری آغاز می‌شود! \n\n اولین چنلی که خبر",
-   "text": "🔴 مدیرکل آموزش‌وپرورش خراسان رضوی: امتحانات نوبت اول مدارس استان از فردا به‌صورت حضوری آغاز می‌شود! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36583",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-27T18:25:50+00:00"
   }
  ],
  "chart": [
@@ -2746,7 +2616,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 60
+   "count": 59
   },
   {
    "date": "2026-12-27",
@@ -2758,17 +2628,17 @@
   },
   {
    "date": "2026-12-29",
-   "count": 2
+   "count": 3
   }
  ],
  "top": [
   {
-   "name": "آذربایجان شرقی",
+   "name": "آذربایجان غربی",
    "count": 34
   },
   {
-   "name": "آذربایجان غربی",
-   "count": 34
+   "name": "آذربایجان شرقی",
+   "count": 33
   },
   {
    "name": "البرز",
