@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:31:23.434742+03:30",
+ "updated": "2026-12-29T20:44:01.153271+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "high",
-    "reason": "آلودگی شدید هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 30,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -167,8 +167,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,255 +1131,153 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "high",
-   "reason": "آلودگی شدید هوا",
-   "snow": 0.0,
-   "precip": 3.5,
-   "tmin": 0.5,
-   "pm25": 209
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.0,
-   "tmin": 3.1,
-   "pm25": 69
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": -1.2,
-   "pm25": 35
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.6,
-   "tmin": 0.1,
-   "pm25": 10
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.2,
-   "pm25": 17
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.0,
-   "pm25": 80
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.5,
-   "tmin": 3.2,
-   "pm25": 55
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.6,
-   "tmin": 16.3,
-   "pm25": 34
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.2,
-   "pm25": 14
+   "reason": ""
   },
   "khorasan_razavi": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.2,
-   "pm25": 126
+   "risk": "low",
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.6,
-   "pm25": 24
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.9,
-   "pm25": 25
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.8,
-   "tmin": 13.6,
-   "pm25": 32
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.1,
-   "pm25": 24
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.2,
-   "tmin": -0.8,
-   "pm25": 22
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.4,
-   "tmin": 1.2,
-   "pm25": 18
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.9,
-   "tmin": 4.7,
-   "pm25": 82
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 3.1,
-   "tmin": 0.1,
-   "pm25": 48
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.9,
-   "tmin": 2.2,
-   "pm25": 46
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.0,
-   "pm25": 25
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.9,
-   "pm25": 33
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 0.2,
-   "pm25": 40
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.5,
-   "tmin": 3.6,
-   "pm25": 49
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.5,
-   "pm25": 37
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.8,
-   "pm25": 35
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.9,
-   "tmin": 3.7,
-   "pm25": 23
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 4.1,
-   "pm25": 28
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.9,
-   "tmin": 1.8,
-   "pm25": 14
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 2.9,
-   "tmin": 16.0,
-   "pm25": 45
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 1.1,
-   "precip": 4.5,
-   "tmin": -0.6,
-   "pm25": 31
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.8,
-   "pm25": 46
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "🔴 آذربایجان غربی | تا دقایقی دیگر اطلاعیه‌ای درمورد تعطیلی مدارس آذربایجان غربی منتشر خواهد شد.\n \n اولین چنلی که خبر تعط",
+   "text": "🔴 آذربایجان غربی | تا دقایقی دیگر اطلاعیه‌ای درمورد تعطیلی مدارس آذربایجان غربی منتشر خواهد شد.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36686",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-29T17:10:56+00:00"
+  },
   {
    "title": "🔴 شبکه استانی فارس در خبر ساعت 20 : «امتحانات فردا حضوریه.»\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madr",
    "text": "🔴 شبکه استانی فارس در خبر ساعت 20 : «امتحانات فردا حضوریه.»\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2555,37 +2453,6 @@
     "west_azarbaijan"
    ],
    "ts": "2026-12-28T19:56:17+00:00"
-  },
-  {
-   "title": "مدارس برخی شهرستان‌های آذربایجان‌غربی سه‌شنبه غیرحضوری شد",
-   "text": "مدارس برخی شهرستان‌های آذربایجان‌غربی سه‌شنبه غیرحضوری شد\n\nارومیه - ایرنا - ستاد مدیریت بحران استانداری آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: فعالیت آموزشی کودکستان‌ها، مراکز پیش‌دبستانی و مدارس برخی شهرستان‌های استان ",
-   "url": "https://www.irna.ir/news/86361994/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B3%D9%87-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "سه‌شنبه",
-    "۸ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ارومیه"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2026-12-28T19:40:19+00:00"
   }
  ],
  "chart": [
@@ -2695,7 +2562,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 17
+   "count": 16
   },
   {
    "date": "2026-12-27",
@@ -2707,13 +2574,13 @@
   },
   {
    "date": "2026-12-29",
-   "count": 42
+   "count": 43
   }
  ],
  "top": [
   {
    "name": "آذربایجان غربی",
-   "count": 30
+   "count": 31
   },
   {
    "name": "آذربایجان شرقی",
@@ -2733,7 +2600,7 @@
   },
   {
    "name": "مرکزی",
-   "count": 14
+   "count": 13
   },
   {
    "name": "لرستان",
