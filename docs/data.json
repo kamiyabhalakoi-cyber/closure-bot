@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:55:29.609245+03:30",
+ "updated": "2026-12-29T21:06:29.796501+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 21,
+   "count": 23,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "آلودگی شدید هوا"
    }
   },
   {
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 27,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -167,8 +167,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1131,131 +1131,393 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "high",
+   "reason": "آلودگی شدید هوا",
+   "snow": 0.0,
+   "precip": 3.5,
+   "tmin": 0.5,
+   "pm25": 209
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.0,
+   "tmin": 3.1,
+   "pm25": 69
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": -1.2,
+   "pm25": 35
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.6,
+   "tmin": 0.1,
+   "pm25": 10
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.2,
+   "pm25": 17
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.0,
+   "pm25": 80
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.5,
+   "tmin": 3.2,
+   "pm25": 55
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.6,
+   "tmin": 16.3,
+   "pm25": 34
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.2,
+   "pm25": 14
   },
   "khorasan_razavi": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.2,
+   "pm25": 126
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.6,
+   "pm25": 24
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.9,
+   "pm25": 25
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.8,
+   "tmin": 13.6,
+   "pm25": 32
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.1,
+   "pm25": 24
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.2,
+   "tmin": -0.8,
+   "pm25": 22
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.4,
+   "tmin": 1.2,
+   "pm25": 18
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.9,
+   "tmin": 4.7,
+   "pm25": 82
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.1,
+   "tmin": 0.1,
+   "pm25": 48
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.9,
+   "tmin": 2.2,
+   "pm25": 46
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.0,
+   "pm25": 25
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.9,
+   "pm25": 33
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.0,
+   "tmin": 0.2,
+   "pm25": 40
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.5,
+   "tmin": 3.6,
+   "pm25": 49
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.5,
+   "pm25": 37
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.8,
+   "pm25": 35
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.9,
+   "tmin": 3.7,
+   "pm25": 23
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 4.1,
+   "pm25": 28
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.9,
+   "tmin": 1.8,
+   "pm25": 14
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.9,
+   "tmin": 16.0,
+   "pm25": 45
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 1.1,
+   "precip": 4.5,
+   "tmin": -0.6,
+   "pm25": 31
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.8,
+   "pm25": 46
   }
  },
  "news": [
+  {
+   "title": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد",
+   "text": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد\n\nکارگروه هماهنگی شرایط اضطرار آلودگی هوای استان تهران، تعطیلی مهدکودک‌ها و پیش‌دبستانی‌ها و فعالیت غیرحضوری مدارس ابتدایی را برای روز چهارشنبه در تمامی شهرستان‌های استان «به",
+   "url": "https://www.yjc.ir/fa/news/9163706/مدارس-ابتدایی-استان-تهران-چهارشنبه-غیرحضوری-شد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "فیروزکوه"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:36:21+00:00"
+  },
+  {
+   "title": "🔴 کلیه مدارس آذربایجان غربی فردا بصورت حضوری دایر هستند. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs |",
+   "text": "🔴 کلیه مدارس آذربایجان غربی فردا بصورت حضوری دایر هستند. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36690",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-29T17:35:48+00:00"
+  },
+  {
+   "title": "🔴 کلیه مدارس آذربایجان غربی فردا بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 کلیه مدارس آذربایجان غربی فردا بصورت حضوری دایر هستند. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59524",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2026-12-29T17:34:45+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی تهران چهارشنبه غیرحضوری شد/ اجرای طرح زوج و فرد از درب منازل",
+   "text": "مدارس ابتدایی تهران چهارشنبه غیرحضوری شد/ اجرای طرح زوج و فرد از درب منازل\n\nبراساس تصویب کارگروه هماهنگی شرایط اضطرار آلودگی هوای استان تهران ، فردا چهارشنبه، مهدکودک‌ها و مراکز پیش‌دبستانی تعطیل خواهند بود و مدارس ابتدا",
+   "url": "https://fararu.com/fa/news/1027690/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%B2%D9%88%D8%AC-%D9%88-%D9%81%D8%B1%D8%AF-%D8%A7%D8%B2-%D8%AF%D8%B1%D8%A8-%D9%85%D9%86%D8%A7%D8%B2%D9%84",
+   "source": "فرارو",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:34:17+00:00"
+  },
+  {
+   "title": "خبر فوری درباره تعطیلی مدارس تهران برای فردا چهارشنبه",
+   "text": "خبر فوری درباره تعطیلی مدارس تهران برای فردا چهارشنبه\n\nکارگروه هماهنگی شرایط اضطرار آلودگی هوای استان تهران، تعطیلی مهدکودک‌ها و پیش‌دبستانی‌ها و فعالیت غیرحضوری مدارس ابتدایی را برای روز چهارشنبه در تمامی شهرستان‌های اس",
+   "url": "https://www.hamshahrionline.ir/news/1099080/%D8%AE%D8%A8%D8%B1-%D9%81%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "فیروزکوه"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-29T17:28:39+00:00"
+  },
   {
    "title": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد / اجرای زوج و فرد از درب منازل در پایتخت",
    "text": "مدارس ابتدایی استان تهران چهارشنبه غیرحضوری شد / اجرای زوج و فرد از درب منازل در پایتخت\n\nکارگروه هماهنگی شرایط اضطرار آلودگی هوای استان تهران، تعطیلی مهدکودک‌ها و پیش‌دبستانی‌ها و فعالیت غیرحضوری مدارس ابتدایی را برای رو",
@@ -2332,121 +2594,6 @@
     "tehran"
    ],
    "ts": "2026-12-29T06:46:34+00:00"
-  },
-  {
-   "title": "ادارات این استان نهم دی ماه دورکار شدند",
-   "text": "ادارات این استان نهم دی ماه دورکار شدند\n\nمعاون استاندار فارس از دورکاری تمام کارکنان دستگاه‌های اجرایی استان در روز چهارشنبه نهم دی ماه خبر داد .",
-   "url": "https://fararu.com/fa/news/1027488/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D8%A7%D8%B1%D8%B3-%D9%81%D8%B1%D8%AF%D8%A7-%D9%86%D9%87%D9%85-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-29T06:38:56+00:00"
-  },
-  {
-   "title": "🔴 #فوری | تمامی مدارس استان فارس فردا غیرحضوری شد/آزمون‌ها حضوری است! \n\n 🔹 فعالیت تمامی مدارس سراسر استان فارس نیز در رو",
-   "text": "🔴 #فوری | تمامی مدارس استان فارس فردا غیرحضوری شد/آزمون‌ها حضوری است! \n\n 🔹 فعالیت تمامی مدارس سراسر استان فارس نیز در روز چهارشنبه ۹ دیماه ۱۴۰۵ به صورت غیرحضوری خواهد بود و صرفا در این روز آزمون های دانش آموزان دوره متوس",
-   "url": "https://t.me/Akhbare_madrs/36651",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "middle"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "چهارشنبه"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "فارس",
-    "لرستان"
-   ],
-   "province_keys": [
-    "fars",
-    "lorestan"
-   ],
-   "ts": "2026-12-29T06:30:53+00:00"
-  },
-  {
-   "title": "🔴 احتمال تعطیلی مدارس و مراکز آموزشی به‌دلیل ناترازی گاز\n \n 🔹 هاشم اورعی، استاد دانشگاه صنعتی شریف: با ورود به روزهای سر",
-   "text": "🔴 احتمال تعطیلی مدارس و مراکز آموزشی به‌دلیل ناترازی گاز\n \n 🔹 هاشم اورعی، استاد دانشگاه صنعتی شریف: با ورود به روزهای سردتر زمستان، فشار بر شبکه گاز افزایش یافته و احتمال اعمال محدودیت‌های بیشتر در بخش‌های مختلف، از جمله",
-   "url": "https://t.me/Akhbare_madrs/36650",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-29T06:17:56+00:00"
-  },
-  {
-   "title": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟",
-   "text": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟\n\nیک روانشناس با تشریح سازوکار ارتباط میان آموزش مجازی، اهمال‌کاری و اضطراب امتحان اظهار کرد: سازوکار اصلی در این زمینه ترکیب «ابهام، بی‌ساختاری و اجتناب» است که ",
-   "url": "https://www.isna.ir/news/1405100804282/%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B2-%D8%A7%D9%87%D9%85%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%81%D8%A7%D8%B5%D9%84%D9%87-%D8%A8%DA%AF%DB%8C%D8%B1%D9%86%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-29T06:06:31+00:00"
-  },
-  {
-   "title": "آسیب‌های اجتماعی ناشی از تعطیلی‌های مکرر به جامعه دانش آموزی",
-   "text": "آسیب‌های اجتماعی ناشی از تعطیلی‌های مکرر به جامعه دانش آموزی\n\nتعطیلی مراکز آموزشی خوزستان به دلایل مختلف طی سال‌های اخیر، موجب عقب‌ماندگی نظام آموزشی این استان از سایر استان‌های کشور شده است و توانمندسازی دوباره آن به تل",
-   "url": "https://www.yjc.ir/fa/news/9163348/آسیب‌های-اجتماعی-ناشی-از-تعطیلی‌های-مکرر-به-جامعه-دانش-آموزی",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خوزستان"
-   ],
-   "province_keys": [
-    "khuzestan"
-   ],
-   "ts": "2026-12-29T05:00:24+00:00"
   }
  ],
  "chart": [
@@ -2556,7 +2703,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 12
+   "count": 7
   },
   {
    "date": "2026-12-27",
@@ -2568,13 +2715,13 @@
   },
   {
    "date": "2026-12-29",
-   "count": 47
+   "count": 50
   }
  ],
  "top": [
   {
    "name": "آذربایجان غربی",
-   "count": 27
+   "count": 29
   },
   {
    "name": "آذربایجان شرقی",
@@ -2582,15 +2729,15 @@
   },
   {
    "name": "تهران",
-   "count": 21
+   "count": 23
   },
   {
    "name": "فارس",
-   "count": 18
+   "count": 17
   },
   {
    "name": "البرز",
-   "count": 17
+   "count": 16
   },
   {
    "name": "لرستان",
@@ -2598,11 +2745,11 @@
   },
   {
    "name": "مرکزی",
-   "count": 11
+   "count": 10
   },
   {
    "name": "اصفهان",
-   "count": 7
+   "count": 6
   }
  ],
  "stats": {
