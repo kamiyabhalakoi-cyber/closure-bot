@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:36:39.820683+03:30",
+ "updated": "2026-12-29T09:50:41.674752+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -14,8 +14,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "high",
+    "reason": "آلودگی شدید هوا"
    }
   },
   {
@@ -108,10 +108,10 @@
    "name": "ایلام",
    "x": 1,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -167,8 +167,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "آلودگی هوا"
    }
   },
   {
@@ -1131,131 +1131,273 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "low",
-   "reason": ""
+   "risk": "high",
+   "reason": "آلودگی شدید هوا",
+   "snow": 0.0,
+   "precip": 0.4,
+   "tmin": 0.3,
+   "pm25": 179
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.7,
+   "tmin": 2.8,
+   "pm25": 58
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.8,
+   "pm25": 33
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.7,
+   "tmin": 0.4,
+   "pm25": 9
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.7,
+   "pm25": 13
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.4,
+   "pm25": 69
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.0,
+   "pm25": 50
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 16.7,
+   "pm25": 39
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.1,
+   "pm25": 15
   },
   "khorasan_razavi": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "آلودگی هوا",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.2,
+   "pm25": 120
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 23
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.0,
+   "pm25": 25
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.6,
+   "tmin": 14.2,
+   "pm25": 51
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.1,
+   "precip": 0.3,
+   "tmin": -0.2,
+   "pm25": 19
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.5,
+   "tmin": -0.9,
+   "pm25": 24
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.0,
+   "pm25": 17
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.0,
+   "tmin": 4.5,
+   "pm25": 72
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.3,
+   "tmin": -0.3,
+   "pm25": 43
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.3,
+   "tmin": 2.5,
+   "pm25": 46
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.9,
+   "pm25": 17
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 2.3,
+   "pm25": 35
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.1,
+   "tmin": 0.4,
+   "pm25": 34
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 5.2,
+   "tmin": 2.9,
+   "pm25": 31
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 7.2,
+   "pm25": 38
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.8,
+   "pm25": 34
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.4,
+   "tmin": 2.5,
+   "pm25": 26
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 4.9,
+   "pm25": 28
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.6,
+   "tmin": 1.8,
+   "pm25": 18
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.1,
+   "tmin": 16.7,
+   "pm25": 39
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.9,
+   "tmin": -0.7,
+   "pm25": 30
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.6,
+   "pm25": 38
   }
  },
  "news": [
+  {
+   "title": "🔴 احتمال تعطیلی مدارس و مراکز آموزشی به‌دلیل ناترازی گاز\n \n 🔹 هاشم اورعی، استاد دانشگاه صنعتی شریف: با ورود به روزهای سر",
+   "text": "🔴 احتمال تعطیلی مدارس و مراکز آموزشی به‌دلیل ناترازی گاز\n \n 🔹 هاشم اورعی، استاد دانشگاه صنعتی شریف: با ورود به روزهای سردتر زمستان، فشار بر شبکه گاز افزایش یافته و احتمال اعمال محدودیت‌های بیشتر در بخش‌های مختلف، از جمله",
+   "url": "https://t.me/Akhbare_madrs/36650",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-29T06:17:56+00:00"
+  },
   {
    "title": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟",
    "text": "چگونه دانشجویان در آموزش مجازی از اهمال‌کاری فاصله بگیرند؟\n\nیک روانشناس با تشریح سازوکار ارتباط میان آموزش مجازی، اهمال‌کاری و اضطراب امتحان اظهار کرد: سازوکار اصلی در این زمینه ترکیب «ابهام، بی‌ساختاری و اجتناب» است که ",
@@ -2477,36 +2619,6 @@
     "markazi"
    ],
    "ts": "2026-12-27T18:41:48+00:00"
-  },
-  {
-   "title": "فعالیت مدارس ابتدایی اراک و چند روستا فردا غیرحصوری شد",
-   "text": "فعالیت مدارس ابتدایی اراک و چند روستا فردا غیرحصوری شد\n\nدر پی ماندگاری آلودگی هوا؛ مدارس ابتدایی شهر اراک و چند روستا فردا دوشنبه غیرحضوری شدند.",
-   "url": "https://www.isna.ir/news/1405100603305/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B1%D8%A7%DA%A9-%D9%88-%DA%86%D9%86%D8%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B5%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-27T18:36:17+00:00"
   }
  ],
  "chart": [
@@ -2616,7 +2728,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 59
+   "count": 58
   },
   {
    "date": "2026-12-27",
@@ -2628,7 +2740,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 3
+   "count": 4
   }
  ],
  "top": [
@@ -2666,7 +2778,7 @@
   }
  ],
  "stats": {
-  "closed": 22,
+  "closed": 21,
   "warning": 1,
   "total_news": 200
  }
