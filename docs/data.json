@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:21:25.252211+03:30",
+ "updated": "2026-12-29T03:32:33.456564+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1135,7 +1135,7 @@
    "reason": "آلودگی شدید هوا",
    "snow": 0.0,
    "precip": 1.1,
-   "tmin": -0.3,
+   "tmin": -0.2,
    "pm25": 179
   },
   "alborz": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.6,
+   "tmin": 0.2,
    "pm25": 13
   },
   "isfahan": {
@@ -1191,7 +1191,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.4,
-   "tmin": 16.7,
+   "tmin": 16.3,
    "pm25": 39
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.0,
+   "tmin": -0.0,
    "pm25": 15
   },
   "khorasan_razavi": {
@@ -1207,7 +1207,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.1,
+   "tmin": -0.2,
    "pm25": 120
   },
   "khorasan_south": {
@@ -1215,7 +1215,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.1,
+   "tmin": 0.4,
    "pm25": 23
   },
   "khorasan_north": {
@@ -1230,16 +1230,16 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.5,
-   "tmin": 13.6,
+   "precip": 0.4,
+   "tmin": 13.7,
    "pm25": 51
   },
   "zanjan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.2,
-   "precip": 0.7,
-   "tmin": 0.6,
+   "snow": 0.1,
+   "precip": 0.5,
+   "tmin": 0.0,
    "pm25": 19
   },
   "semnan": {
@@ -1254,8 +1254,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 4.3,
+   "precip": 0.0,
+   "tmin": 4.5,
    "pm25": 17
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.4,
-   "tmin": 4.5,
+   "tmin": 4.4,
    "pm25": 72
   },
   "qazvin": {
@@ -1271,15 +1271,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.2,
+   "tmin": -0.4,
    "pm25": 43
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 5.0,
-   "tmin": 2.7,
+   "precip": 4.4,
+   "tmin": 2.2,
    "pm25": 46
   },
   "kurdistan": {
@@ -1287,7 +1287,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.8,
+   "tmin": 0.5,
    "pm25": 17
   },
   "kerman": {
@@ -1295,15 +1295,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.8,
+   "tmin": 1.9,
    "pm25": 35
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.4,
-   "tmin": -0.0,
+   "precip": 0.2,
+   "tmin": -0.1,
    "pm25": 34
   },
   "kohgiluyeh": {
@@ -1311,7 +1311,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 4.1,
-   "tmin": 2.7,
+   "tmin": 2.5,
    "pm25": 31
   },
   "golestan": {
@@ -1327,15 +1327,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.3,
+   "tmin": 5.8,
    "pm25": 34
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.4,
-   "tmin": 4.1,
+   "precip": 1.4,
+   "tmin": 3.9,
    "pm25": 26
   },
   "mazandaran": {
@@ -1350,7 +1350,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.3,
+   "precip": 0.8,
    "tmin": 1.5,
    "pm25": 18
   },
@@ -1367,7 +1367,7 @@
    "reason": "",
    "snow": 0.1,
    "precip": 0.3,
-   "tmin": -1.3,
+   "tmin": -1.1,
    "pm25": 30
   },
   "yazd": {
@@ -1375,7 +1375,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.0,
+   "tmin": 2.1,
    "pm25": 38
   }
  },
