@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:28:24.125896+03:30",
+ "updated": "2026-12-30T12:39:19.623936+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "warning",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "warning",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,66 @@
   }
  },
  "news": [
+  {
+   "title": "غیرحضوری شدن مدارس کارون در پی آبگرفتگی معابر در نوبت بعدازظهر",
+   "text": "غیرحضوری شدن مدارس کارون در پی آبگرفتگی معابر در نوبت بعدازظهر\n\nمدیر روابط عمومی آموزش و پرورش خوزستان از غیرحضوری شدن فعالیت مدارس شهرستان کارون در نوبت بعد از ظهر امروز چهارشنبه خبر داد.",
+   "url": "https://www.isna.ir/news/1405100905435/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%A7%D8%B1%D9%88%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%A2%D8%A8%DA%AF%D8%B1%D9%81%D8%AA%DA%AF%DB%8C-%D9%85%D8%B9%D8%A7%D8%A8%D8%B1-%D8%AF%D8%B1-%D9%86%D9%88%D8%A8%D8%AA-%D8%A8%D8%B9%D8%AF%D8%A7%D8%B2%D8%B8%D9%87%D8%B1",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کارون"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-30T09:07:23+00:00"
+  },
+  {
+   "title": "⭕️ صدور مجوز «ماندگار» برای سه مدرسه تاریخی کشور! \n\nمعاون دبیرکل شورای عالی آموزش و پرورش:\n 🔹 مدرسه امیرکبیر خوی (آذربای",
+   "text": "⭕️ صدور مجوز «ماندگار» برای سه مدرسه تاریخی کشور! \n\nمعاون دبیرکل شورای عالی آموزش و پرورش:\n 🔹 مدرسه امیرکبیر خوی (آذربایجان‌غربی)، هنرستان صنعتی شهید بهشتی ناحیه۳ مشهد (خراسان ‌رضوی) و دبستان ناصرخسرو ندوشن (یزد) به عنوا",
+   "url": "https://t.me/Akhbare_madrs/36707",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "high"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خوی",
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی",
+    "آذربایجان غربی",
+    "یزد"
+   ],
+   "province_keys": [
+    "khorasan_razavi",
+    "west_azarbaijan",
+    "yazd"
+   ],
+   "ts": "2026-12-30T08:59:04+00:00"
+  },
   {
    "title": "غیرحضوری شدن مدارس کارون در پی آبگرفتگی معابر",
    "text": "غیرحضوری شدن مدارس کارون در پی آبگرفتگی معابر\n\nمدیر روابط عمومی آموزش و پرورش خوزستان از غیرحضوری شدن فعالیت مدارس شهرستان کارون در نوبت بعد از ظهر امروز چهارشنبه خبر داد.",
@@ -2558,42 +2618,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-29T10:10:36+00:00"
-  },
-  {
-   "title": "❌ امتحانات لغوشده دی‌ماه دانش‌آموزان در بهمن «حضوری» برگزار شود \n\nسخنگوی وزارت آموزش و پرورش:\n 🔹️ چنانچه مدارس به هر دلی",
-   "text": "❌ امتحانات لغوشده دی‌ماه دانش‌آموزان در بهمن «حضوری» برگزار شود \n\nسخنگوی وزارت آموزش و پرورش:\n 🔹️ چنانچه مدارس به هر دلیلی در دی‌ماه تعطیل شوند، می‌توانند بخشی از امتحانات را به صورت «حضوری» در بهمن ماه برگزار کنند.\n\n 🔗 ",
-   "url": "https://t.me/moallemannews/59500",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-29T10:05:17+00:00"
-  },
-  {
-   "title": "تکلیف امتحانات لغوشده دی‌ماه دانش‌آموزان مشخص شد",
-   "text": "تکلیف امتحانات لغوشده دی‌ماه دانش‌آموزان مشخص شد\n\nسخنگوی وزارت آموزش و پرورش تاکید کرد که چنانچه مدارس به هر دلیلی در دی‌ماه تعطیل شوند، می‌توانند بخشی از امتحانات را به صورت «حضوری» در بهمن ماه برگزار کنند.",
-   "url": "https://www.hamshahrionline.ir/news/1098931/%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D8%BA%D9%88%D8%B4%D8%AF%D9%87-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D9%85%D8%B4%D8%AE%D8%B5-%D8%B4%D8%AF",
-   "source": "همشهری · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-29T10:00:05+00:00"
   }
  ],
  "chart": [
@@ -2703,7 +2727,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 69
+   "count": 68
   },
   {
    "date": "2026-12-28",
@@ -2715,7 +2739,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 15
+   "count": 17
   }
  ],
  "top": [
@@ -2725,7 +2749,7 @@
   },
   {
    "name": "آذربایجان غربی",
-   "count": 28
+   "count": 29
   },
   {
    "name": "آذربایجان شرقی",
@@ -2749,7 +2773,7 @@
   },
   {
    "name": "خوزستان",
-   "count": 7
+   "count": 8
   }
  ],
  "stats": {
