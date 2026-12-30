@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:11:19.798454+03:30",
+ "updated": "2026-12-30T11:22:41.926579+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 31,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -261,10 +261,10 @@
    "name": "سیستان و بلوچستان",
    "x": 7,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,80 @@
   }
  },
  "news": [
+  {
+   "title": "⭕️ استعدادهای دانش‌آموزان را با یکدیگر مقایسه نکنیم \n\n 👤 حکیم‌زاده، معاون آموزش ابتدایی وزارت آموزش‌وپرورش:\nهمان‌طور که ",
+   "text": "⭕️ استعدادهای دانش‌آموزان را با یکدیگر مقایسه نکنیم \n\n 👤 حکیم‌زاده، معاون آموزش ابتدایی وزارت آموزش‌وپرورش:\nهمان‌طور که بزرگسالان از مقایسه شدن با دیگران رضایت ندارند، کودکان نیز نباید در چنین موقعیتی قرار بگیرند. ملاک ا",
+   "url": "https://t.me/Akhbare_madrs/36703",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-30T07:50:58+00:00"
+  },
+  {
+   "title": "مدارس نوبت عصر شهرستان کارون غیرحضوری شد",
+   "text": "مدارس نوبت عصر شهرستان کارون غیرحضوری شد\n\nکارون - فرماندار شهرستان کارون گفت: به دلیل بارش باران، تمامی مدارس نوبت بعدازظهر این شهرستان امروز چهارشنبه نهم دی‌ماه به صورت غیرحضوری دایر می‌شود.",
+   "url": "https://www.mehrnews.com/news/7058448/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%86%D9%88%D8%A8%D8%AA-%D8%B9%D8%B5%D8%B1-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%D9%88%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "چهارشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کارون"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2026-12-30T07:45:23+00:00"
+  },
+  {
+   "title": "آیا مدارس پردیس دوباره غیرحضوری می‌شوند؟",
+   "text": "آیا مدارس پردیس دوباره غیرحضوری می‌شوند؟\n\nپردیس- ایرنا- رئیس آموزش و پرورش پردیس با توجه به برخی گلایه شهروندان از حضوری شدن کلاس های درس با وجود آلودگی هوا و سردی مدارس گفت: در صورت رسیدن آلودگی به بیش از حد مجاز یا برو",
+   "url": "https://www.irna.ir/news/86363398/%D8%A2%DB%8C%D8%A7-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%BE%D8%B1%D8%AF%DB%8C%D8%B3-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "پردیس"
+   ],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2026-12-30T07:42:41+00:00"
+  },
   {
    "title": "❌ فعالیت آموزشی مدارس کارون در نوبت بعدازظهر نیز امروز چهارشنبه ۹ دی‌ماه غیرحضوری اعلام شد. \n\n 🔗 @MoallemanNews",
    "text": "❌ فعالیت آموزشی مدارس کارون در نوبت بعدازظهر نیز امروز چهارشنبه ۹ دی‌ماه غیرحضوری اعلام شد. \n\n 🔗 @MoallemanNews",
@@ -2510,78 +2584,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-29T09:39:53+00:00"
-  },
-  {
-   "title": "معاون برنامه‌ریزی ورامین: نگذاریم بروکراسی اداری چراغ کارخانه‌ها را خاموش کند",
-   "text": "معاون برنامه‌ریزی ورامین: نگذاریم بروکراسی اداری چراغ کارخانه‌ها را خاموش کند\n\nمعاون برنامه‌ریزی و توسعه فرمانداری ویژه ورامین با تأکید بر اینکه «بروکراسی اداری نباید چراغ کارخانه‌ها را خاموش کند»، خواستار ورود جدی مدیرا",
-   "url": "https://www.isna.ir/news/1405100804574/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%DB%8C%D8%B2%DB%8C-%D9%88%D8%B1%D8%A7%D9%85%DB%8C%D9%86-%D9%86%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%D9%85-%D8%A8%D8%B1%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C-%DA%86%D8%B1%D8%A7%D8%BA-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ورامین"
-   ],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-29T09:36:44+00:00"
-  },
-  {
-   "title": "کارکنان دستگاه‌های اجرایی فارس چهارشنبه دورکار هستند",
-   "text": "کارکنان دستگاه‌های اجرایی فارس چهارشنبه دورکار هستند\n\nمعاونت توسعه مدیریت و منابع استانداری فارس اعلام کرد: بر اساس مصوبه کارگروه مدیریت مصرف انرژی استان، فعالیت کارکنان دستگاه‌های اجرایی فارس در روز چهارشنبه ۹ دی‌ماه ۱۴",
-   "url": "https://www.isna.ir/news/1405100804564/%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "چهارشنبه",
-    "۹ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2026-12-29T09:31:25+00:00"
-  },
-  {
-   "title": "تعطیلی استخرهای تربت‌حیدریه به دلیل محدودیت تأمین انرژی",
-   "text": "تعطیلی استخرهای تربت‌حیدریه به دلیل محدودیت تأمین انرژی\n\nسرپرست هیأت شنا خراسان رضوی، گفت: بر اساس تصمیم دولت و با هدف صرفه‌جویی در مصرف سوخت و انرژی، قرار شد موتورخانه برخی مجموعه‌ها و ادارات روشن نشود که امکان بهره‌مند",
-   "url": "https://www.isna.ir/news/1405100804536/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DB%8C%D8%AA-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%A7%D9%86%D8%B1%DA%98%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-29T09:10:36+00:00"
   }
  ],
  "chart": [
@@ -2691,7 +2693,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 74
+   "count": 72
   },
   {
    "date": "2026-12-28",
@@ -2703,13 +2705,13 @@
   },
   {
    "date": "2026-12-30",
-   "count": 9
+   "count": 12
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 31
+   "count": 32
   },
   {
    "name": "آذربایجان غربی",
@@ -2741,7 +2743,7 @@
   }
  ],
  "stats": {
-  "closed": 26,
+  "closed": 25,
   "warning": 1,
   "total_news": 200
  }
