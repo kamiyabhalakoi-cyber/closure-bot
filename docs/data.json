@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:40:48.953418+03:30",
+ "updated": "2026-12-30T14:51:56.439079+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,10 +24,10 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -415,10 +415,10 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "none"
    },
    "weather": {
@@ -1380,6 +1380,24 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 سخنگوی آموزش‌وپرورش: کلاس درس محل جذب فالوور برای معلم‌بلاگرها نیست!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Ak",
+   "text": "🔴 سخنگوی آموزش‌وپرورش: کلاس درس محل جذب فالوور برای معلم‌بلاگرها نیست!\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36711",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-30T11:15:32+00:00"
+  },
   {
    "title": "بعضی مدارس بدلیل سرمای هوا از اولیا درخواست قرض بخاری و وسایل گرمایشی کردن برای این دو ماه 😐 \n\n اولین چنلی که خبر تعطیلی",
    "text": "بعضی مدارس بدلیل سرمای هوا از اولیا درخواست قرض بخاری و وسایل گرمایشی کردن برای این دو ماه 😐 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2602,24 +2620,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-29T10:59:07+00:00"
-  },
-  {
-   "title": "نظر مردم درباره مجوز تعطیلی مدارس با شاخص آلودگی ۲۰۰! + ویدئو",
-   "text": "نظر مردم درباره مجوز تعطیلی مدارس با شاخص آلودگی ۲۰۰! + ویدئو\n\nبرنامه کامنت‌خوانی تلویزیون همشهری در این قسمت به نظر مردم درباره مجوز تعطیلی مدارس با شاخص آلودگی ۲۰۰ پرداخته که در ادامه مشاهده می‌کنید.",
-   "url": "https://www.hamshahrionline.ir/news/1098954/%D9%86%D8%B8%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%A7-%D8%B4%D8%A7%D8%AE%D8%B5-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%DB%B2%DB%B0%DB%B0-%D9%88%DB%8C%D8%AF%D8%A6%D9%88",
-   "source": "همشهری",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-29T10:46:01+00:00"
   }
  ],
  "chart": [
@@ -2729,7 +2729,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 66
+   "count": 65
   },
   {
    "date": "2026-12-28",
@@ -2741,7 +2741,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 20
+   "count": 21
   }
  ],
  "top": [
@@ -2763,11 +2763,11 @@
   },
   {
    "name": "البرز",
-   "count": 16
+   "count": 15
   },
   {
    "name": "لرستان",
-   "count": 11
+   "count": 10
   },
   {
    "name": "مرکزی",
