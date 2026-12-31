@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:40:38.794577+03:30",
+ "updated": "2026-12-31T03:53:55.632727+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -1134,7 +1134,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.1,
+   "precip": 1.0,
    "tmin": 0.1,
    "pm25": 96
   },
@@ -1157,16 +1157,16 @@
   "west_azarbaijan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
+   "snow": 0.1,
+   "precip": 0.2,
    "tmin": -1.1,
    "pm25": 11
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 1.0,
-   "precip": 1.4,
+   "snow": 0.4,
+   "precip": 0.6,
    "tmin": -6.2,
    "pm25": 5
   },
@@ -1190,8 +1190,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.6,
-   "tmin": 15.5,
+   "precip": 2.7,
+   "tmin": 15.7,
    "pm25": 30
   },
   "chaharmahal": {
@@ -1199,7 +1199,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.7,
+   "tmin": -3.8,
    "pm25": 9
   },
   "khorasan_razavi": {
@@ -1214,7 +1214,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 6.0,
+   "precip": 6.2,
    "tmin": 3.7,
    "pm25": 20
   },
@@ -1222,7 +1222,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
+   "precip": 0.2,
    "tmin": 1.0,
    "pm25": 26
   },
@@ -1237,8 +1237,8 @@
   "zanjan": {
    "risk": "low",
    "reason": "",
-   "snow": 1.0,
-   "precip": 1.4,
+   "snow": 0.2,
+   "precip": 0.3,
    "tmin": -3.0,
    "pm25": 4
   },
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.1,
+   "tmin": -0.0,
    "pm25": 4
   },
   "sistan": {
@@ -1255,14 +1255,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 5.0,
-   "tmin": 8.9,
+   "tmin": 7.2,
    "pm25": 12
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 2.1,
+   "precip": 3.2,
    "tmin": 2.7,
    "pm25": 30
   },
@@ -1270,7 +1270,7 @@
    "risk": "low",
    "reason": "",
    "snow": 1.3,
-   "precip": 2.1,
+   "precip": 2.4,
    "tmin": -1.2,
    "pm25": 13
   },
@@ -1294,7 +1294,7 @@
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 10.9,
+   "precip": 11.1,
    "tmin": 2.9,
    "pm25": 37
   },
@@ -1318,7 +1318,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.5,
+   "precip": 1.7,
    "tmin": 6.7,
    "pm25": 8
   },
@@ -1326,7 +1326,7 @@
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 12.4,
+   "precip": 13.9,
    "tmin": 5.7,
    "pm25": 4
   },
@@ -1342,7 +1342,7 @@
    "risk": "medium",
    "reason": "بارش باران",
    "snow": 0.0,
-   "precip": 12.0,
+   "precip": 10.4,
    "tmin": 7.1,
    "pm25": 3
   },
@@ -1365,8 +1365,8 @@
   "hamedan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.4,
-   "precip": 0.7,
+   "snow": 0.2,
+   "precip": 0.3,
    "tmin": -1.3,
    "pm25": 14
   },
