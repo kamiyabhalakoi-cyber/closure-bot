@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:19:34.688412+03:30",
+ "updated": "2027-01-01T00:30:17.478799+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -286,8 +286,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش برف"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -337,8 +337,8 @@
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -405,8 +405,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "high",
-    "reason": "بارش شدید باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -439,8 +439,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "high",
-    "reason": "بارش شدید باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -473,8 +473,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "high",
-    "reason": "بارش شدید باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -1135,251 +1135,269 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 101
+   "tmin": -0.9,
+   "pm25": 108
   },
   "alborz": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 37
+   "tmin": -1.9,
+   "pm25": 68
   },
   "east_azarbaijan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.6,
-   "precip": 0.8,
-   "tmin": -0.9,
-   "pm25": 30
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.2,
+   "pm25": 38
   },
   "west_azarbaijan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.2,
-   "precip": 0.3,
-   "tmin": -0.8,
-   "pm25": 13
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 18
   },
   "ardabil": {
    "risk": "low",
    "reason": "",
-   "snow": 1.7,
-   "precip": 2.4,
-   "tmin": -4.0,
-   "pm25": 2
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.6,
+   "pm25": 22
   },
   "isfahan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.5,
-   "pm25": 73
+   "tmin": -1.8,
+   "pm25": 76
   },
   "ilam": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.4,
-   "pm25": 45
+   "tmin": 0.6,
+   "pm25": 37
   },
   "bushehr": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.7,
-   "tmin": 15.1,
-   "pm25": 30
+   "precip": 0.0,
+   "tmin": 12.9,
+   "pm25": 39
   },
   "chaharmahal": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.9,
-   "pm25": 8
+   "tmin": -5.5,
+   "pm25": 18
   },
   "khorasan_razavi": {
    "risk": "low",
    "reason": "",
-   "snow": 0.0,
-   "precip": 5.5,
-   "tmin": 0.5,
-   "pm25": 70
+   "snow": 1.2,
+   "precip": 4.3,
+   "tmin": 0.3,
+   "pm25": 24
   },
   "khorasan_south": {
-   "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 6.1,
-   "tmin": 5.4,
-   "pm25": 20
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 0.9,
+   "precip": 11.4,
+   "tmin": 0.9,
+   "pm25": 16
   },
   "khorasan_north": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.7,
-   "pm25": 34
+   "precip": 0.6,
+   "tmin": 1.0,
+   "pm25": 4
   },
   "khuzestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 9.5,
-   "pm25": 78
+   "tmin": 6.7,
+   "pm25": 71
   },
   "zanjan": {
    "risk": "low",
    "reason": "",
-   "snow": 1.3,
-   "precip": 1.8,
+   "snow": 0.0,
+   "precip": 0.0,
    "tmin": -3.1,
-   "pm25": 4
+   "pm25": 33
   },
   "semnan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.6,
-   "pm25": 4
+   "tmin": 0.2,
+   "pm25": 16
   },
   "sistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 6.2,
-   "tmin": 7.3,
-   "pm25": 14
+   "precip": 0.4,
+   "tmin": 4.3,
+   "pm25": 4
   },
   "fars": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.1,
-   "tmin": 2.5,
-   "pm25": 30
+   "precip": 0.0,
+   "tmin": 0.0,
+   "pm25": 66
   },
   "qazvin": {
-   "risk": "medium",
-   "reason": "بارش برف",
-   "snow": 2.1,
-   "precip": 4.7,
-   "tmin": -1.0,
-   "pm25": 17
+   "risk": "low",
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 60
   },
   "qom": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.4,
-   "tmin": 2.3,
-   "pm25": 32
+   "precip": 0.0,
+   "tmin": 2.4,
+   "pm25": 35
   },
   "kurdistan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.8,
-   "pm25": 13
+   "tmin": -3.5,
+   "pm25": 22
   },
   "kerman": {
-   "risk": "medium",
-   "reason": "بارش باران",
-   "snow": 0.0,
-   "precip": 13.5,
-   "tmin": 2.9,
-   "pm25": 14
+   "risk": "low",
+   "reason": "",
+   "snow": 0.9,
+   "precip": 4.1,
+   "tmin": 0.2,
+   "pm25": 4
   },
   "kermanshah": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 26
+   "tmin": -3.0,
+   "pm25": 24
   },
   "kohgiluyeh": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
-   "pm25": 9
+   "tmin": -1.3,
+   "pm25": 8
   },
   "golestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
-   "tmin": 6.9,
-   "pm25": 23
+   "precip": 1.8,
+   "tmin": 4.2,
+   "pm25": 14
   },
   "gilan": {
-   "risk": "high",
-   "reason": "بارش شدید باران",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
-   "precip": 16.9,
-   "tmin": 5.8,
-   "pm25": 8
+   "precip": 0.0,
+   "tmin": 3.2,
+   "pm25": 26
   },
   "lorestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.6,
+   "tmin": -0.3,
    "pm25": 27
   },
   "mazandaran": {
-   "risk": "high",
-   "reason": "بارش شدید باران",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
-   "precip": 21.0,
-   "tmin": 7.6,
-   "pm25": 6
+   "precip": 1.5,
+   "tmin": 2.3,
+   "pm25": 10
   },
   "markazi": {
    "risk": "low",
    "reason": "",
-   "snow": 0.8,
-   "precip": 1.1,
-   "tmin": -0.6,
-   "pm25": 17
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.9,
+   "pm25": 27
   },
   "hormozgan": {
-   "risk": "high",
-   "reason": "بارش شدید باران",
+   "risk": "low",
+   "reason": "",
    "snow": 0.0,
-   "precip": 33.4,
-   "tmin": 14.8,
+   "precip": 0.0,
+   "tmin": 12.4,
    "pm25": 34
   },
   "hamedan": {
    "risk": "low",
    "reason": "",
-   "snow": 0.1,
-   "precip": 0.6,
-   "tmin": -1.7,
-   "pm25": 12
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.5,
+   "pm25": 21
   },
   "yazd": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 4.2,
-   "pm25": 28
+   "precip": 0.4,
+   "tmin": 2.3,
+   "pm25": 20
   }
  },
  "news": [
+  {
+   "title": "تعویق مرحله نهایی هجدهمین المپیادعلمی دانشجویان علوم پزشکی به بهار۱۴۰۶",
+   "text": "تعویق مرحله نهایی هجدهمین المپیادعلمی دانشجویان علوم پزشکی به بهار۱۴۰۶\n\nمرحله دوم گروهی هجدهمین المپیاد علمی دانشجویان علوم پزشکی کشور با توجه به تغییر زمان‌بندی امتحانات پایان نیمسال دانشگاه‌ها و شرایط پیش‌آمده به بهار ",
+   "url": "https://www.mehrnews.com/news/7060030/%D8%AA%D8%B9%D9%88%DB%8C%D9%82-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%87%D8%AC%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%D8%A7%D8%AF%D8%B9%D9%84%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%B9%D9%84%D9%88%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%A8%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2026-12-31T20:57:55+00:00"
+  },
   {
    "title": "🔴 ادارات و مراکز آموزشی شهر کرمان، ۱۳ دی تعطیل است\n\nاداره کل روابط عمومی استانداری کرمان:\n 🔹 همزمان با هفتمین سالگرد شها",
    "text": "🔴 ادارات و مراکز آموزشی شهر کرمان، ۱۳ دی تعطیل است\n\nاداره کل روابط عمومی استانداری کرمان:\n 🔹 همزمان با هفتمین سالگرد شهادت سپهبد شهید حاج‌قاسم سلیمانی، ادارات و مراکز آموزشی شهر کرمان روز یکشنبه ۱۳ دی‌ماه تعطیل خواهند بو",
@@ -2466,30 +2484,6 @@
     "lorestan"
    ],
    "ts": "2026-12-30T05:39:14+00:00"
-  },
-  {
-   "title": "آموزش مجازی چگونه موانع تحصیل دانشجویان مادر و متأهل را کاهش می‌دهد؟",
-   "text": "آموزش مجازی چگونه موانع تحصیل دانشجویان مادر و متأهل را کاهش می‌دهد؟\n\nمسئول هسته پژوهشی زن و خانواده دانشگاه فردوسی مشهد گفت: آموزش مجازی با ایجاد انعطاف‌پذیری زمانی و مکانی، می‌تواند فرصت ادامه تحصیل را برای دانشجویان م",
-   "url": "https://www.isna.ir/news/1405100905112/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%AA%D8%AD%D8%B5%DB%8C%D9%84-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%85%D8%A7%D8%AF%D8%B1-%D9%88-%D9%85%D8%AA%D8%A3%D9%87%D9%84-%D8%B1%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2026-12-30T05:25:43+00:00"
   }
  ],
  "chart": [
@@ -2591,7 +2585,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 37
+   "count": 36
   },
   {
    "date": "2026-12-28",
@@ -2607,7 +2601,7 @@
   },
   {
    "date": "2026-12-31",
-   "count": 21
+   "count": 22
   },
   {
    "date": "2027-01-01",
@@ -2632,12 +2626,12 @@
    "count": 16
   },
   {
-   "name": "البرز",
+   "name": "مرکزی",
    "count": 11
   },
   {
-   "name": "مرکزی",
-   "count": 11
+   "name": "البرز",
+   "count": 10
   },
   {
    "name": "لرستان",
