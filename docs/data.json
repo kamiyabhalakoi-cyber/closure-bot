@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:42:18.233067+03:30",
+ "updated": "2027-01-01T17:52:56.082431+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 31,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 12,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,86 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 خبرگزاری فارس : مدارس تهران شنبه غیرحضوری می‌شوند؟ \n\n 🔹 با توجه به کاهش دمای هوا، تداوم بارش‌ها و شرایط مدیریت مصرف گا",
+   "text": "🔴 خبرگزاری فارس : مدارس تهران شنبه غیرحضوری می‌شوند؟ \n\n 🔹 با توجه به کاهش دمای هوا، تداوم بارش‌ها و شرایط مدیریت مصرف گاز، احتمال غیرحضوری شدن مدارس استان تهران در روز شنبه مطرح است؛ موضوعی که تصمیم‌گیری درباره آن به برر",
+   "url": "https://t.me/Akhbare_madrs/36790",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دماوند",
+    "فیروزکوه"
+   ],
+   "provinces": [
+    "فارس",
+    "تهران"
+   ],
+   "province_keys": [
+    "fars",
+    "tehran"
+   ],
+   "ts": "2027-01-01T14:21:13+00:00"
+  },
+  {
+   "title": "🔴 طبق اطلاعیه استانداری #آذربایجان_شرقی ، در مناطق مستعد بارش برف و برودت، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اط",
+   "text": "🔴 طبق اطلاعیه استانداری #آذربایجان_شرقی ، در مناطق مستعد بارش برف و برودت، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اطلاعیه تعطیلی را صادر کند \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59607",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-01T14:15:56+00:00"
+  },
+  {
+   "title": "🔴 #فوری | مدارس ابتدایی شهرستان ابهر شنبه ۱۲ دی‌ماه غیرحضوری شد \n\n 🔹 فعالیت آموزشی تمامی مدارس ابتدایی شهرستان ابهر در ن",
+   "text": "🔴 #فوری | مدارس ابتدایی شهرستان ابهر شنبه ۱۲ دی‌ماه غیرحضوری شد \n\n 🔹 فعالیت آموزشی تمامی مدارس ابتدایی شهرستان ابهر در نوبت صبح و بعدازظهر روز شنبه به‌صورت غیرحضوری و در بستر فضای مجازی برگزار خواهد شد.\n\n 🔹 همچنین امتحان",
+   "url": "https://t.me/Akhbare_madrs/36787",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ابهر",
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "زنجان"
+   ],
+   "province_keys": [
+    "lorestan",
+    "zanjan"
+   ],
+   "ts": "2027-01-01T14:14:52+00:00"
+  },
   {
    "title": "🔴 در مناطق مستعد بارش برف و برودت آذربایجان شرقی، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اطلاعیه لازم را صادر کند! \n",
    "text": "🔴 در مناطق مستعد بارش برف و برودت آذربایجان شرقی، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اطلاعیه لازم را صادر کند! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2571,77 +2651,6 @@
     "tehran"
    ],
    "ts": "2026-12-31T09:35:09+00:00"
-  },
-  {
-   "title": "اعزام ۳۶۰ کاروان دانشجویی به مشهد، قم و عتبات در سال جاری",
-   "text": "اعزام ۳۶۰ کاروان دانشجویی به مشهد، قم و عتبات در سال جاری\n\nرئیس ستاد عمره و عتبات دانشگاهیان از اعزام حدود ۱۸۰ کاروان دانشجویی به مشهد مقدس، ۶۰ کاروان به قم و ۱۲۰ کاروان به عتبات عالیات در سال جاری خبر داد و گفت: با وجود",
-   "url": "https://www.isna.ir/news/1405101006056/%D8%A7%D8%B9%D8%B2%D8%A7%D9%85-%DB%B3%DB%B6%DB%B0-%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%DB%8C-%D8%A8%D9%87-%D9%85%D8%B4%D9%87%D8%AF-%D9%82%D9%85-%D9%88-%D8%B9%D8%AA%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%D8%AC%D8%A7%D8%B1%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مشهد"
-   ],
-   "provinces": [
-    "خراسان رضوی",
-    "قم"
-   ],
-   "province_keys": [
-    "khorasan_razavi",
-    "qom"
-   ],
-   "ts": "2026-12-31T08:38:12+00:00"
-  },
-  {
-   "title": "فوری کاظمی، وزیر آموزش‌وپرورش: ما نیاز به پوست‌اندازی آموزش‌وپرورش در همه‌ی بخش‌ها داریم.\n\n اولین چنلی که خبر تعطیلی رو ",
-   "text": "فوری کاظمی، وزیر آموزش‌وپرورش: ما نیاز به پوست‌اندازی آموزش‌وپرورش در همه‌ی بخش‌ها داریم.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36734",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T08:33:33+00:00"
-  },
-  {
-   "title": "🔴 موج شدید سرما در راه ایران؛ احتمال تعطیلی مجدد مدارس از شنبه قوت گرفت \n\n 🔹 طبق پیش‌بینی‌های هواشناسی، به‌جز سیستان و ب",
-   "text": "🔴 موج شدید سرما در راه ایران؛ احتمال تعطیلی مجدد مدارس از شنبه قوت گرفت \n\n 🔹 طبق پیش‌بینی‌های هواشناسی، به‌جز سیستان و بلوچستان، سایر نقاط کشور شاهد بارش باران و در ارتفاعات بارش برف خواهند بود.\n\n 🔹 با پیش‌بینی افت ۸ تا ",
-   "url": "https://t.me/Akhbare_madrs/36731",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "سیستان",
-    "بلوچستان"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2026-12-31T08:23:24+00:00"
   }
  ],
  "chart": [
@@ -2743,7 +2752,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 6
+   "count": 3
   },
   {
    "date": "2026-12-28",
@@ -2763,29 +2772,29 @@
   },
   {
    "date": "2027-01-01",
-   "count": 32
+   "count": 35
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 31
+   "count": 32
   },
   {
    "name": "آذربایجان غربی",
-   "count": 19
+   "count": 18
   },
   {
    "name": "فارس",
-   "count": 17
+   "count": 18
   },
   {
    "name": "لرستان",
-   "count": 16
+   "count": 17
   },
   {
    "name": "زنجان",
-   "count": 12
+   "count": 13
   },
   {
    "name": "اردبیل",
