@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:47:19.732568+03:30",
+ "updated": "2027-01-01T23:58:32.385552+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 25,
+   "count": 26,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,254 +1132,163 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.1,
-   "tmin": -0.1,
-   "pm25": 99
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.7,
-   "pm25": 56
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.8,
-   "pm25": 39
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 17
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.0,
-   "pm25": 24
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.3,
-   "pm25": 82
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.2,
-   "pm25": 38
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 12.9,
-   "pm25": 43
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -6.0,
-   "pm25": 18
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.2,
-   "precip": 4.4,
-   "tmin": 0.7,
-   "pm25": 28
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 1.3,
-   "precip": 7.6,
-   "tmin": 1.2,
-   "pm25": 20
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.5,
-   "tmin": 0.1,
-   "pm25": 5
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 6.2,
-   "pm25": 70
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -8.3,
-   "pm25": 28
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.2,
-   "pm25": 10
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.1,
-   "pm25": 7
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.3,
-   "pm25": 57
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.1,
-   "pm25": 54
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.0,
-   "pm25": 36
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.6,
-   "pm25": 22
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 1.2,
-   "precip": 3.2,
-   "tmin": 0.5,
-   "pm25": 19
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.1,
-   "pm25": 24
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.9,
-   "pm25": 12
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 4.6,
-   "pm25": 13
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 2.2,
-   "pm25": 24
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.0,
-   "pm25": 29
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.8,
-   "tmin": 3.2,
-   "pm25": 10
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.8,
-   "pm25": 26
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 13.8,
-   "pm25": 35
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.1,
-   "pm25": 21
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 2.8,
-   "pm25": 16
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "مدارس طارم و کوهین فردا غیرحضوری است",
+   "text": "مدارس طارم و کوهین فردا غیرحضوری است\n\nمدیرکل مدیریت بحران استان قزوین اعلام کرد: با توجه به بارش برف، یخبندان و  برودت هوا، فعالیت مدارس ابتدایی شیفت صبح، پیش دبستانی و مهدهای کودک در بخش کوهین و بخش طارم در روز شنبه ۱۲ ",
+   "url": "https://www.isna.ir/news/1405101106844/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B7%D8%A7%D8%B1%D9%85-%D9%88-%DA%A9%D9%88%D9%87%DB%8C%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "طارم"
+   ],
+   "provinces": [
+    "قزوین",
+    "زنجان"
+   ],
+   "province_keys": [
+    "qazvin",
+    "zanjan"
+   ],
+   "ts": "2027-01-01T20:20:19+00:00"
+  },
   {
    "title": "آموزش در برخی مدارس کوهستانی گیلان فردا غیرحضوری شد",
    "text": "آموزش در برخی مدارس کوهستانی گیلان فردا غیرحضوری شد\n\nرشت- آموزش و پرورش گیلان از غیرحضوری شدن فعالیت آموزشی مدارس عشایری تالش، مقطع ابتدایی عمارلو و دیلمان در روز شنبه ۱۲ دی‌ماه به دلیل بارش برف، یخبندان و برودت هوا خبر ",
@@ -2735,30 +2644,6 @@
     "khorasan_south"
    ],
    "ts": "2027-01-01T14:43:41+00:00"
-  },
-  {
-   "title": "🔴 #تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 ",
-   "text": "🔴 #تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36795",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2027-01-01T14:42:37+00:00"
   }
  ],
  "chart": [
@@ -2868,7 +2753,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 53
+   "count": 52
   },
   {
    "date": "2026-12-30",
@@ -2880,7 +2765,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 84
+   "count": 85
   }
  ],
  "top": [
@@ -2890,11 +2775,11 @@
   },
   {
    "name": "زنجان",
-   "count": 25
+   "count": 26
   },
   {
    "name": "فارس",
-   "count": 18
+   "count": 17
   },
   {
    "name": "لرستان",
