@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:03:38.135656+03:30",
+ "updated": "2027-01-01T18:14:18.923624+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 34,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,166 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس شهرستان‌های ابهر و سلطانیه مجازی شد",
+   "text": "مدارس شهرستان‌های ابهر و سلطانیه مجازی شد\n\nزنجان - ایرنا - فعالیت آموزشی مدارس ابتدایی شهرستان ابهر و تمامی مقاطع تحصیلی سلطانیه فردا شنبه (۱۲ دی‌) به دلیل برودت هوا و تداوم بارش برف به‌صورت غیرحضوری برگزار می‌شود.",
+   "url": "https://www.irna.ir/news/86365332/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%A8%D9%87%D8%B1-%D9%88-%D8%B3%D9%84%D8%B7%D8%A7%D9%86%DB%8C%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ابهر",
+    "سلطانیه"
+   ],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-01T14:44:14+00:00"
+  },
+  {
+   "title": "🔴 #فووووری | نحوه فعالیت مدارس خراسان جنوبی در روز شنبه ۱۲ دی‌ماه اعلام شد 🔹 غیرحضوری شدن مدارس ابتدایی و پیش‌دبستانی: ش",
+   "text": "🔴 #فووووری | نحوه فعالیت مدارس خراسان جنوبی در روز شنبه ۱۲ دی‌ماه اعلام شد 🔹 غیرحضوری شدن مدارس ابتدایی و پیش‌دبستانی: شهرستان‌های درمیان، سربیشه، قائنات و زیرکوه 🔹 تغییر ساعت آغاز فعالیت مدارس: * خوسف، سرایان، بشرویه، ط",
+   "url": "https://t.me/Akhbare_madrs/36781",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بیرجند",
+    "طبس",
+    "سربیشه",
+    "درمیان"
+   ],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2027-01-01T14:43:41+00:00"
+  },
+  {
+   "title": "🔴 #تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 ",
+   "text": "🔴 #تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36795",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2027-01-01T14:42:37+00:00"
+  },
+  {
+   "title": "🔴 # تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "text": "🔴 # تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59610",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان جنوبی"
+   ],
+   "province_keys": [
+    "khorasan_south"
+   ],
+   "ts": "2027-01-01T14:41:34+00:00"
+  },
+  {
+   "title": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری د",
+   "text": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری دایر خواهند بود.\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59609",
+   "source": "کانال moallemannews",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-01T14:38:16+00:00"
+  },
+  {
+   "title": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری د",
+   "text": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری دایر خواهند بود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36794",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-01T14:34:08+00:00"
+  },
   {
    "title": "🔴 وضعیت تعطیلی مدارس تهران در روز شنبه \n \n 🔹 تاکنون جلسه‌ای برای تصمیم‌گیری درباره نحوه فعالیت مدارس در روز شنبه برگزار ",
    "text": "🔴 وضعیت تعطیلی مدارس تهران در روز شنبه \n \n 🔹 تاکنون جلسه‌ای برای تصمیم‌گیری درباره نحوه فعالیت مدارس در روز شنبه برگزار نشده و درصورت تدوام شرایط جوی احتمال برگزاری جلسه برای غیرحضوری‌شدن مدارس وجود دارد.\n 🔹 وضعیت شهرستا",
@@ -2536,128 +2696,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-31T17:27:52+00:00"
-  },
-  {
-   "title": "وقتی می‌خوای برای امتحان آماده بشی 📚 \n\n 🟢 من سه روز قبل امتحان: \n این دفعه می‌خوام با آمادگی کامل برم سر جلسه! 💯 \n 🟡 من ",
-   "text": "وقتی می‌خوای برای امتحان آماده بشی 📚 \n\n 🟢 من سه روز قبل امتحان: \n این دفعه می‌خوام با آمادگی کامل برم سر جلسه! 💯 \n 🟡 من دو روز قبل: \n هنوز وقت دارم، آروم باشیم. \n 🟠 من یک روز قبل: \n امروز دیگه جدی شروع می‌کنم! \n 🔴 من شب ",
-   "url": "https://t.me/Akhbare_madrs/36748",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T16:42:25+00:00"
-  },
-  {
-   "title": "🔴 به عمق فاجعه قبولی سهمیه ای ها پی ببرید \n\n ۶۱ درصد ظرفیت تخصص دندانپزشکی شهید بهشتی به پذیرفته‌شدگان سهمیه‌ای اختصاص ی",
-   "text": "🔴 به عمق فاجعه قبولی سهمیه ای ها پی ببرید \n\n ۶۱ درصد ظرفیت تخصص دندانپزشکی شهید بهشتی به پذیرفته‌شدگان سهمیه‌ای اختصاص یافته است! \n\n 🔹 از مجموع ۲۸ پذیرفته‌شده تخصص دندانپزشکی دانشگاه علوم پزشکی شهید بهشتی در سال ۱۴۰۵، ۱۷",
-   "url": "https://t.me/Akhbare_madrs/36746",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-31T15:08:56+00:00"
-  },
-  {
-   "title": "⭕️ فرهادی، سخنگوی آموزش‌وپرورش: سامانه‌های گرمایشی مدارس باید روشن و فعال باشند و آموزش‌وپرورش حضور دانش‌آموزان در کلاس‌",
-   "text": "⭕️ فرهادی، سخنگوی آموزش‌وپرورش: سامانه‌های گرمایشی مدارس باید روشن و فعال باشند و آموزش‌وپرورش حضور دانش‌آموزان در کلاس‌های سرد و فاقد سیستم گرمایشی را تأیید نمی‌کند. ممکن است سامانه گرمایشی یک مدرسه به دلیل نقص فنی از ک",
-   "url": "https://t.me/Akhbare_madrs/36741",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T11:28:50+00:00"
-  },
-  {
-   "title": "🔴 روشن بودن سامانه‌های گرمایشی مدارس در زمان آموزش حضوری الزامی است ؛ تعطیلی مدارس در صورت خرابی سیستم گرمایشی \n\n 🔹 علی ",
-   "text": "🔴 روشن بودن سامانه‌های گرمایشی مدارس در زمان آموزش حضوری الزامی است ؛ تعطیلی مدارس در صورت خرابی سیستم گرمایشی \n\n 🔹 علی فرهادی سخنگوی وزارت آموزش‌ و پرورش : تمامی مدارس موظف‌اند هنگام برگزاری کلاس‌های حضوری، سیستم گرمایش",
-   "url": "https://t.me/Akhbare_madrs/36738",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T10:21:42+00:00"
-  },
-  {
-   "title": "امروز بعد جلسه امتحان یکی از دانش آموزا برگه تقلبشو گذاشته و رفته و حالا واکنش کادر مدرسه:\n\n اولین چنلی که خبر تعطیلی رو",
-   "text": "امروز بعد جلسه امتحان یکی از دانش آموزا برگه تقلبشو گذاشته و رفته و حالا واکنش کادر مدرسه:\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36736",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T09:57:43+00:00"
-  },
-  {
-   "title": "🔴 در جریان پایش مصرف گاز مراکز آموزشی در استان مرکزی، گاز ۱۴۵ مدرسه و سه دانشگاه قطع شد.! \n\n اولین چنلی که خبر تعطیلی رو",
-   "text": "🔴 در جریان پایش مصرف گاز مراکز آموزشی در استان مرکزی، گاز ۱۴۵ مدرسه و سه دانشگاه قطع شد.! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36735",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2026-12-31T09:51:56+00:00"
   }
  ],
  "chart": [
@@ -2759,11 +2797,11 @@
   },
   {
    "date": "2026-12-27",
-   "count": 2
+   "count": 0
   },
   {
    "date": "2026-12-28",
-   "count": 32
+   "count": 28
   },
   {
    "date": "2026-12-29",
@@ -2779,17 +2817,13 @@
   },
   {
    "date": "2027-01-01",
-   "count": 36
+   "count": 40
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
-  },
-  {
-   "name": "فارس",
-   "count": 19
+   "count": 34
   },
   {
    "name": "آذربایجان غربی",
@@ -2800,16 +2834,20 @@
    "count": 17
   },
   {
+   "name": "فارس",
+   "count": 17
+  },
+  {
    "name": "زنجان",
-   "count": 13
+   "count": 14
   },
   {
    "name": "اردبیل",
    "count": 11
   },
   {
-   "name": "آذربایجان شرقی",
-   "count": 10
+   "name": "خراسان جنوبی",
+   "count": 11
   },
   {
    "name": "کرمان",
