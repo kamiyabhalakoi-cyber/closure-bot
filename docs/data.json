@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:38:19.279669+03:30",
+ "updated": "2027-01-01T09:48:52.683559+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1135,7 +1135,7 @@
    "reason": "آلودگی هوا",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.5,
+   "tmin": -0.1,
    "pm25": 102
   },
   "alborz": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.4,
+   "tmin": -2.5,
    "pm25": 39
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.1,
+   "tmin": -2.0,
    "pm25": 17
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.6,
+   "tmin": -6.3,
    "pm25": 23
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -1.3,
    "pm25": 82
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.5,
+   "tmin": 0.3,
    "pm25": 36
   },
   "bushehr": {
@@ -1199,22 +1199,22 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.1,
+   "tmin": -5.2,
    "pm25": 20
   },
   "khorasan_razavi": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.0,
-   "tmin": 1.9,
+   "precip": 2.8,
+   "tmin": 1.4,
    "pm25": 38
   },
   "khorasan_south": {
    "risk": "high",
    "reason": "بارش شدید برف",
-   "snow": 9.2,
-   "precip": 21.7,
+   "snow": 12.3,
+   "precip": 28.8,
    "tmin": -1.7,
    "pm25": 20
   },
@@ -1222,7 +1222,7 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.7,
+   "precip": 1.4,
    "tmin": 0.1,
    "pm25": 4
   },
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.5,
+   "tmin": 6.3,
    "pm25": 67
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -4.7,
+   "tmin": -4.4,
    "pm25": 35
   },
   "semnan": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.7,
+   "tmin": -2.8,
    "pm25": 56
   },
   "qom": {
@@ -1279,7 +1279,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.9,
+   "tmin": 1.8,
    "pm25": 32
   },
   "kurdistan": {
@@ -1293,9 +1293,9 @@
   "kerman": {
    "risk": "low",
    "reason": "",
-   "snow": 1.2,
-   "precip": 2.4,
-   "tmin": 0.6,
+   "snow": 1.0,
+   "precip": 3.6,
+   "tmin": 0.2,
    "pm25": 22
   },
   "kermanshah": {
@@ -1311,14 +1311,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.1,
+   "tmin": -1.0,
    "pm25": 17
   },
   "golestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.3,
+   "precip": 0.6,
    "tmin": 4.9,
    "pm25": 13
   },
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 2.0,
+   "tmin": 1.8,
    "pm25": 24
   },
   "lorestan": {
@@ -1335,14 +1335,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.3,
+   "tmin": 0.4,
    "pm25": 30
   },
   "mazandaran": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 4.1,
+   "precip": 2.9,
    "tmin": 3.6,
    "pm25": 10
   },
@@ -1351,7 +1351,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.3,
+   "tmin": -2.6,
    "pm25": 26
   },
   "hormozgan": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 13.3,
+   "tmin": 14.0,
    "pm25": 34
   },
   "hamedan": {
@@ -1367,19 +1367,41 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -3.0,
    "pm25": 20
   },
   "yazd": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.6,
+   "precip": 0.2,
    "tmin": 2.4,
    "pm25": 16
   }
  },
  "news": [
+  {
+   "title": "تعطیلی ادارات و مراکز آموزشی کرمان در سالروز شهادت حاج‌قاسم سلیمانی",
+   "text": "تعطیلی ادارات و مراکز آموزشی کرمان در سالروز شهادت حاج‌قاسم سلیمانی\n\nبنا به اعلام روابط عمومی استانداری، ادارات و مراکز آموزشی شهر کرمان در سالروز شهادت حاج‌قاسم سلیمانی تعطیل هستند.",
+   "url": "https://www.hamshahrionline.ir/news/1099582/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84%D8%B1%D9%88%D8%B2-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%AD%D8%A7%D8%AC-%D9%82%D8%A7%D8%B3%D9%85-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C",
+   "source": "همشهری",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2027-01-01T06:13:33+00:00"
+  },
   {
    "title": "🔴 مدارس و مراکز آموزشی و ادارات استان کرمان در سالروز شهادت حاج‌قاسم سلیمانی یکشنبه 13 دی‌ماه، تعطیل هستند ؛ روز شنبه 12",
    "text": "🔴 مدارس و مراکز آموزشی و ادارات استان کرمان در سالروز شهادت حاج‌قاسم سلیمانی یکشنبه 13 دی‌ماه، تعطیل هستند ؛ روز شنبه 12 دی‌ماه، فعالیت مدارس در مقطع ابتدایی شهر کرمان هم تعطیل خواهد بود.\n\nاولین چنلی که خبر تعطیلی رو میذ",
@@ -2466,32 +2488,6 @@
     "tehran"
    ],
    "ts": "2026-12-30T06:32:49+00:00"
-  },
-  {
-   "title": "🔴 ترم جدید دانشگاه تهران بدون فرجه و تعطیلی از ۱۹ بهمن آغاز می‌شود \n\n 🔹 بر اساس تقویم آموزشی به‌روزشده نیمسال اول سال تح",
-   "text": "🔴 ترم جدید دانشگاه تهران بدون فرجه و تعطیلی از ۱۹ بهمن آغاز می‌شود \n\n 🔹 بر اساس تقویم آموزشی به‌روزشده نیمسال اول سال تحصیلی دانشگاه تهران، امتحانات پایان‌ترم که پیش‌تر ۲۴ دی تا ۸ بهمن‌ماه تعیین شده بود، به ۳ تا ۱۷ بهمن‌",
-   "url": "https://t.me/Akhbare_madrs/36701",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۹ بهمن",
-    "۲۴ دی",
-    "۸ بهمن"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2026-12-30T05:52:10+00:00"
   }
  ],
  "chart": [
@@ -2593,7 +2589,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 34
+   "count": 33
   },
   {
    "date": "2026-12-28",
@@ -2613,7 +2609,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 2
+   "count": 3
   }
  ],
  "top": [
@@ -2638,15 +2634,15 @@
    "count": 11
   },
   {
+   "name": "کرمان",
+   "count": 10
+  },
+  {
    "name": "لرستان",
    "count": 10
   },
   {
    "name": "البرز",
-   "count": 9
-  },
-  {
-   "name": "کرمان",
    "count": 9
   }
  ],
