@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:00:33.034833+03:30",
+ "updated": "2027-01-01T21:06:24.277553+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 14,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,130 +1132,284 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.8,
+   "tmin": -0.8,
+   "pm25": 99
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 56
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 39
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 17
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.0,
+   "pm25": 24
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.3,
+   "pm25": 82
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 38
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 12.7,
+   "pm25": 43
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.9,
+   "pm25": 18
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.2,
+   "precip": 3.1,
+   "tmin": 0.7,
+   "pm25": 28
   },
   "khorasan_south": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 1.2,
+   "precip": 12.8,
+   "tmin": 1.0,
+   "pm25": 20
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.8,
+   "tmin": 0.2,
+   "pm25": 5
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.0,
+   "pm25": 70
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -7.4,
+   "pm25": 28
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 10
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.6,
+   "pm25": 7
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.2,
+   "pm25": 57
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.3,
+   "pm25": 54
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.9,
+   "pm25": 36
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.1,
+   "pm25": 22
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.4,
+   "precip": 1.8,
+   "tmin": 0.6,
+   "pm25": 19
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 24
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 12
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.0,
+   "tmin": 4.9,
+   "pm25": 13
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.8,
+   "pm25": 24
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.1,
+   "pm25": 29
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.4,
+   "tmin": 3.7,
+   "pm25": 10
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.7,
+   "pm25": 26
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 14.0,
+   "pm25": 35
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 21
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.2,
+   "tmin": 1.9,
+   "pm25": 16
   }
  },
  "news": [
+  {
+   "title": "🔴 مدارس ابتدایی اردکان و میبد یزد شنبه غیرحضوری شد \n\n 🔹 فعالیت آموزشی مدارس ابتدایی شهرستان‌های اردکان و میبد استان یزد،",
+   "text": "🔴 مدارس ابتدایی اردکان و میبد یزد شنبه غیرحضوری شد \n\n 🔹 فعالیت آموزشی مدارس ابتدایی شهرستان‌های اردکان و میبد استان یزد، شنبه ۱۲ دی‌ماه به‌صورت غیرحضوری برگزار می‌شود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
+   "url": "https://t.me/Akhbare_madrs/36821",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اردکان",
+    "میبد"
+   ],
+   "provinces": [
+    "یزد"
+   ],
+   "province_keys": [
+    "yazd"
+   ],
+   "ts": "2027-01-01T17:31:36+00:00"
+  },
   {
    "title": "🔴 #فوری فارس | تمامی مدارس منطقه ارژن  در استان فارس روز شنبه ۱۲ دیماه ۱۴۰۵ با یک ساعت تاخیر در نوبت صبح فعالیت خود را آ",
    "text": "🔴 #فوری فارس | تمامی مدارس منطقه ارژن  در استان فارس روز شنبه ۱۲ دیماه ۱۴۰۵ با یک ساعت تاخیر در نوبت صبح فعالیت خود را آغاز خواهند کرد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2603,28 +2757,6 @@
     "zanjan"
    ],
    "ts": "2027-01-01T12:44:59+00:00"
-  },
-  {
-   "title": "🔴 زنجان | تصمیم‌گیری درباره تعطیلی مدارس منطقه‌ای شد \n\n 🔹 مدیرکل مدیریت بحران استانداری زنجان: تصمیم‌گیری درباره تعطیلی ",
-   "text": "🔴 زنجان | تصمیم‌گیری درباره تعطیلی مدارس منطقه‌ای شد \n\n 🔹 مدیرکل مدیریت بحران استانداری زنجان: تصمیم‌گیری درباره تعطیلی یا نحوه فعالیت مدارس به فرمانداران شهرستان‌ها واگذار شده است تا با هماهنگی رؤسای مناطق آموزش‌وپرورش ",
-   "url": "https://t.me/Akhbare_madrs/36778",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "زنجان"
-   ],
-   "province_keys": [
-    "zanjan"
-   ],
-   "ts": "2027-01-01T12:02:45+00:00"
   }
  ],
  "chart": [
@@ -2730,7 +2862,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 9
+   "count": 8
   },
   {
    "date": "2026-12-29",
@@ -2746,7 +2878,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 68
+   "count": 69
   }
  ],
  "top": [
@@ -2768,7 +2900,7 @@
   },
   {
    "name": "آذربایجان غربی",
-   "count": 14
+   "count": 13
   },
   {
    "name": "خراسان جنوبی",
