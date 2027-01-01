@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:11:17.464933+03:30",
+ "updated": "2027-01-02T02:21:53.374373+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,26 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 احتمالا بزودی خبر مجازی شدن مدارس کل کشور برای فردا میاد ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_mad",
+   "text": "🔴 احتمالا بزودی خبر مجازی شدن مدارس کل کشور برای فردا میاد ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36850",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "rumor",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-01T22:42:49+00:00"
+  },
   {
    "title": "کاظمی : حالا فکر میکنم خیلی هم به صلاح نیست مدارس حضوری باشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_ma",
    "text": "کاظمی : حالا فکر میکنم خیلی هم به صلاح نیست مدارس حضوری باشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2716,30 +2736,6 @@
     "zanjan"
    ],
    "ts": "2027-01-01T14:55:24+00:00"
-  },
-  {
-   "title": "🔴 تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59610",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2027-01-01T14:52:05+00:00"
   }
  ],
  "chart": [
@@ -2845,7 +2841,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 51
+   "count": 50
   },
   {
    "date": "2026-12-30",
@@ -2857,7 +2853,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 87
+   "count": 88
   },
   {
    "date": "2027-01-02",
@@ -2874,11 +2870,11 @@
    "count": 26
   },
   {
-   "name": "فارس",
-   "count": 16
+   "name": "لرستان",
+   "count": 15
   },
   {
-   "name": "لرستان",
+   "name": "فارس",
    "count": 15
   },
   {
