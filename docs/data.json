@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:31:15.536803+03:30",
+ "updated": "2027-01-01T17:42:18.233067+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -313,7 +313,7 @@
    "x": 1,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,92 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 در مناطق مستعد بارش برف و برودت آذربایجان شرقی، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اطلاعیه لازم را صادر کند! \n",
+   "text": "🔴 در مناطق مستعد بارش برف و برودت آذربایجان شرقی، آموزش و پرورش هر منطقه می‌تواند بطور مستقل اطلاعیه لازم را صادر کند! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36786",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2027-01-01T14:11:41+00:00"
+  },
+  {
+   "title": "🔴 مدارس ابتدایی شهرستان ابهر استان زنجان در روز شنبه ۱۲ دی‌ماه غیرحضوری شد، امتحانات مطابق برنامه برگزار خواهد شد!\n \n او",
+   "text": "🔴 مدارس ابتدایی شهرستان ابهر استان زنجان در روز شنبه ۱۲ دی‌ماه غیرحضوری شد، امتحانات مطابق برنامه برگزار خواهد شد!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36785",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ابهر"
+   ],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-01T14:09:34+00:00"
+  },
+  {
+   "title": "فعالیت مدارس چهار شهرستان خراسان جنوبی در روز شنبه غیرحضوری شد",
+   "text": "فعالیت مدارس چهار شهرستان خراسان جنوبی در روز شنبه غیرحضوری شد\n\nبیرجند - ایرنا - مدیرکل آموزش و پرورش خراسان جنوبی گفت: فعالیت آموزشی دوره ابتدایی و پیش‌دبستانی در چهار شهرستان این استان شامل درمیان، سربیشه، قائنات و زیر",
+   "url": "https://www.irna.ir/news/86365318/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%86%D9%87%D8%A7%D8%B1-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "pre",
+    "elem"
+   ],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "بیرجند",
+    "سربیشه",
+    "درمیان",
+    "زیرکوه"
+   ],
+   "provinces": [
+    "خراسان جنوبی",
+    "لرستان"
+   ],
+   "province_keys": [
+    "khorasan_south",
+    "lorestan"
+   ],
+   "ts": "2027-01-01T14:06:30+00:00"
+  },
   {
    "title": "فعالیت غیرحضوری مدارس ابتدایی چهار شهرستان خراسان جنوبی در روز شنبه",
    "text": "فعالیت غیرحضوری مدارس ابتدایی چهار شهرستان خراسان جنوبی در روز شنبه\n\nبیرجند- آموزش و پرورش خراسان جنوبی از غیرحضوری شدن فعالیت مدارس دوره ابتدایی و پیش‌دبستانی چهار شهرستان استان و تغییر ساعت آغاز فعالیت مدارس در برخی من",
@@ -2556,60 +2642,6 @@
     "sistan"
    ],
    "ts": "2026-12-31T08:23:24+00:00"
-  },
-  {
-   "title": "معاون آموزشی وزیر علوم خطاب به دانشجویان: درس‌هایتان را خوب بخوانید که امتحانات حضوریه ! \n\n اولین چنلی که خبر تعطیلی رو ",
-   "text": "معاون آموزشی وزیر علوم خطاب به دانشجویان: درس‌هایتان را خوب بخوانید که امتحانات حضوریه ! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36730",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T07:14:49+00:00"
-  },
-  {
-   "title": "برگزاری مجازی امتحانات پایان ترم در دانشگاه شهید بهشتی کلید خورد",
-   "text": "برگزاری مجازی امتحانات پایان ترم در دانشگاه شهید بهشتی کلید خورد\n\nآزمون‌های پایان‌ترم دروس عمومی و عملی تخصصی دانشکده علوم ورزشی و تندرستی دانشگاه شهید بهشتی، به‌صورت مجازی برگزار می‌شود.",
-   "url": "https://www.mehrnews.com/news/7058948/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AA%D8%B1%D9%85-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A8%D9%87%D8%B4%D8%AA%DB%8C-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AE%D9%88%D8%B1%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T07:14:07+00:00"
-  },
-  {
-   "title": "🔴 پیشنهاد جرم‌انگاری ممانعت والدین از تحصیل فرزندان \n\nدر شورای عالی آموزش و پرورش، ارائه لایحه‌ای برای جرم‌انگاری خوددار",
-   "text": "🔴 پیشنهاد جرم‌انگاری ممانعت والدین از تحصیل فرزندان \n\nدر شورای عالی آموزش و پرورش، ارائه لایحه‌ای برای جرم‌انگاری خودداری والدین از فرستادن فرزندشان به مدرسه پیشنهاد شده است.\nدر صورت جرم‌انگاری، امکان اعلام جرم و ورود دس",
-   "url": "https://t.me/Akhbare_madrs/36727",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T06:47:52+00:00"
   }
  ],
  "chart": [
@@ -2711,7 +2743,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 9
+   "count": 6
   },
   {
    "date": "2026-12-28",
@@ -2731,7 +2763,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 29
+   "count": 32
   }
  ],
  "top": [
@@ -2749,23 +2781,23 @@
   },
   {
    "name": "لرستان",
-   "count": 15
+   "count": 16
+  },
+  {
+   "name": "زنجان",
+   "count": 12
   },
   {
    "name": "اردبیل",
    "count": 11
   },
   {
-   "name": "زنجان",
-   "count": 11
+   "name": "آذربایجان شرقی",
+   "count": 10
   },
   {
    "name": "کرمان",
    "count": 10
-  },
-  {
-   "name": "آذربایجان شرقی",
-   "count": 9
   }
  ],
  "stats": {
