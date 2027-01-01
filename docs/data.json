@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:24:50.398801+03:30",
+ "updated": "2027-01-01T18:35:56.739074+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 14,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,55 @@
   }
  },
  "news": [
+  {
+   "title": "مدارس شهرستان‌های  سلطانیه و ابهر غیرحضوری شد",
+   "text": "مدارس شهرستان‌های  سلطانیه و ابهر غیرحضوری شد\n\nزنجان- دلیل برودت هوا، تداوم بارش برف و با تصمیم مدیریت بحران شهرستان سلطانیه فعالیت حضوری تمامی مدارس شهرستان غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7060640/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%D9%84%D8%B7%D8%A7%D9%86%DB%8C%D9%87-%D9%88-%D8%A7%D8%A8%D9%87%D8%B1-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ابهر",
+    "سلطانیه"
+   ],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-01T15:01:13+00:00"
+  },
+  {
+   "title": "مدارس شهرستان سلطانیه زنجان غیرحضوری شد",
+   "text": "مدارس شهرستان سلطانیه زنجان غیرحضوری شد\n\nزنجان- دلیل برودت هوا، تداوم بارش برف و با تصمیم مدیریت بحران شهرستان سلطانیه فعالیت حضوری تمامی مدارس شهرستان غیرحضوری شد.",
+   "url": "https://www.mehrnews.com/news/7060640/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%84%D8%B7%D8%A7%D9%86%DB%8C%D9%87-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "سلطانیه"
+   ],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-01T14:55:24+00:00"
+  },
   {
    "title": "🔴 تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
    "text": "🔴 تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
@@ -2660,48 +2709,6 @@
     "kerman"
    ],
    "ts": "2026-12-31T19:46:21+00:00"
-  },
-  {
-   "title": "🔴 سخنگوی آموزش‌و‌پرورش: مدارس از ۱۲ دی‌ماه حضوری است \n\n 🔹   از روز شنبه، ۱۲ دی‌ماه، کلاس‌های درس در سراسر کشور به‌صورت ح",
-   "text": "🔴 سخنگوی آموزش‌و‌پرورش: مدارس از ۱۲ دی‌ماه حضوری است \n\n 🔹   از روز شنبه، ۱۲ دی‌ماه، کلاس‌های درس در سراسر کشور به‌صورت حضوری برگزار خواهد شد.\n 🔹 در صورت نامساعد بودن شرایط جوی و ضرورت غیرحضوری شدن آموزش، تصمیم‌گیری صرفاً",
-   "url": "https://t.me/moallemannews/59591",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T19:27:52+00:00"
-  },
-  {
-   "title": "🔴 #فوری فرهادی ، سخنگوی آموزش‌و‌پرورش: مدارس از ۱۲ دی‌ماه حضوری است \n\n 🔹   از روز شنبه، ۱۲ دی‌ماه، کلاس‌های درس در سراسر",
-   "text": "🔴 #فوری فرهادی ، سخنگوی آموزش‌و‌پرورش: مدارس از ۱۲ دی‌ماه حضوری است \n\n 🔹   از روز شنبه، ۱۲ دی‌ماه، کلاس‌های درس در سراسر کشور به‌صورت حضوری برگزار خواهد شد.\n 🔹 در صورت نامساعد بودن شرایط جوی و ضرورت غیرحضوری شدن آموزش، ت",
-   "url": "https://t.me/Akhbare_madrs/36755",
-   "source": "کانال Akhbare_madrs · کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2026-12-31T19:24:33+00:00"
   }
  ],
  "chart": [
@@ -2807,7 +2814,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 27
+   "count": 26
   },
   {
    "date": "2026-12-29",
@@ -2823,7 +2830,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 41
+   "count": 43
   }
  ],
  "top": [
@@ -2836,16 +2843,16 @@
    "count": 18
   },
   {
-   "name": "لرستان",
-   "count": 17
-  },
-  {
    "name": "فارس",
    "count": 17
   },
   {
    "name": "زنجان",
-   "count": 14
+   "count": 16
+  },
+  {
+   "name": "لرستان",
+   "count": 16
   },
   {
    "name": "خراسان جنوبی",
@@ -2856,8 +2863,8 @@
    "count": 11
   },
   {
-   "name": "کرمان",
-   "count": 10
+   "name": "آذربایجان شرقی",
+   "count": 9
   }
  ],
  "stats": {
