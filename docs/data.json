@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:25:27.893914+03:30",
+ "updated": "2027-01-01T23:36:37.421416+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 33,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -23,10 +23,10 @@
    "name": "البرز",
    "x": 4,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -108,10 +108,10 @@
    "name": "ایلام",
    "x": 1,
    "y": 3,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -126,9 +126,9 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -143,7 +143,7 @@
    "x": 3,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,9 +296,9 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "closed",
     "edari": "none"
    },
@@ -312,10 +312,10 @@
    "name": "کردستان",
    "x": 1,
    "y": 1,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,10 +346,10 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -364,7 +364,7 @@
    "x": 4,
    "y": 3,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 17,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -431,10 +431,10 @@
    "name": "مازندران",
    "x": 5,
    "y": 0,
-   "status": "closed",
-   "count": 2,
+   "status": "warning",
+   "count": 1,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "warning",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -482,10 +482,10 @@
    "name": "همدان",
    "x": 2,
    "y": 2,
-   "status": "closed",
-   "count": 1,
+   "status": "none",
+   "count": 0,
    "layers": {
-    "madrasa": "closed",
+    "madrasa": "none",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 18,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,62 @@
   }
  },
  "news": [
+  {
+   "title": "آموزش در برخی مدارس کوهستانی گیلان فردا غیرحضوری شد",
+   "text": "آموزش در برخی مدارس کوهستانی گیلان فردا غیرحضوری شد\n\nرشت- آموزش و پرورش گیلان از غیرحضوری شدن فعالیت آموزشی مدارس عشایری تالش، مقطع ابتدایی عمارلو و دیلمان در روز شنبه ۱۲ دی‌ماه به دلیل بارش برف، یخبندان و برودت هوا خبر ",
+   "url": "https://www.mehrnews.com/news/7060844/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "رشت",
+    "تالش"
+   ],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2027-01-01T20:04:15+00:00"
+  },
+  {
+   "title": "آموزش برخی مدارس گیلان در ۱۲ دی غیرحضوری شد/ لغو امتحانات منطقه عمارلو",
+   "text": "آموزش برخی مدارس گیلان در ۱۲ دی غیرحضوری شد/ لغو امتحانات منطقه عمارلو\n\nاداره‌کل آموزش و پرورش استان گیلان از غیرحضوری شدن فعالیت آموزشی برخی مدارس مناطق کوهستانی و عشایری استان در روز شنبه ۱۲ دی‌ماه به دلیل بارش برف، یخ",
+   "url": "https://www.isna.ir/news/1405101106835/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D8%B1-%DB%B1%DB%B2-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D9%84%D8%BA%D9%88-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%86%D8%B7%D9%82%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گیلان"
+   ],
+   "province_keys": [
+    "gilan"
+   ],
+   "ts": "2027-01-01T20:00:40+00:00"
+  },
   {
    "title": "تعطیلی تمام کودکستان‌های استان یزد؛ مدارس ابتدایی غیرحضوری شد",
    "text": "تعطیلی تمام کودکستان‌های استان یزد؛ مدارس ابتدایی غیرحضوری شد\n\nیزد- یزد- مدیرکل مدیریت بحران استان یزد از تعطیلی تمامی کودکستان‌های استان و غیرحضوری شدن فعالیت مدارس ابتدایی در روز شنبه ۱۲ دی‌ماه به دلیل یخبندان و با هدف",
@@ -2703,54 +2759,6 @@
     "khorasan_south"
    ],
    "ts": "2027-01-01T14:42:37+00:00"
-  },
-  {
-   "title": "🔴 # تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 # تکمیلی | تمامی مدارس شهرستان قائنات خراسان جنوبی در روز شنبه غیرحضوری شد! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59610",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2027-01-01T14:41:34+00:00"
-  },
-  {
-   "title": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری د",
-   "text": "🔴 مدارس تهران فردا حضوری خواهد بود ! \n\n 🔹 فردا طرح زوج‌وفرد در تهران اجرا نمی‌شود ؛ مدارس تهران نیز فردا به‌صورت حضوری دایر خواهند بود.\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59609",
-   "source": "کانال moallemannews",
-   "kind": "open",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-01T14:38:16+00:00"
   }
  ],
  "chart": [
@@ -2860,7 +2868,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 55
+   "count": 53
   },
   {
    "date": "2026-12-30",
@@ -2872,25 +2880,25 @@
   },
   {
    "date": "2027-01-01",
-   "count": 82
+   "count": 84
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 33
+   "count": 31
   },
   {
    "name": "زنجان",
-   "count": 26
+   "count": 25
   },
   {
    "name": "فارس",
-   "count": 19
+   "count": 18
   },
   {
    "name": "لرستان",
-   "count": 17
+   "count": 16
   },
   {
    "name": "یزد",
@@ -2901,17 +2909,17 @@
    "count": 12
   },
   {
-   "name": "کرمان",
-   "count": 12
+   "name": "اردبیل",
+   "count": 11
   },
   {
-   "name": "اردبیل",
+   "name": "کرمان",
    "count": 11
   }
  ],
  "stats": {
-  "closed": 30,
-  "warning": 0,
+  "closed": 24,
+  "warning": 1,
   "total_news": 200
  }
 }
