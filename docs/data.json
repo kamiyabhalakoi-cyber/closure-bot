@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:15:03.048204+03:30",
+ "updated": "2027-01-01T20:26:08.406468+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "low",
-    "reason": ""
+    "risk": "medium",
+    "reason": "بارش باران"
    }
   },
   {
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 19,
+   "count": 20,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1132,130 +1132,305 @@
  "weather": {
   "tehran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.8,
+   "tmin": -0.8,
+   "pm25": 0
   },
   "alborz": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 0
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 0
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.5,
+   "pm25": 0
   },
   "ardabil": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -6.0,
+   "pm25": 0
   },
   "isfahan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.3,
+   "pm25": 0
   },
   "ilam": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.4,
+   "pm25": 0
   },
   "bushehr": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 12.7,
+   "pm25": 0
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -5.9,
+   "pm25": 0
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.2,
+   "precip": 3.1,
+   "tmin": 0.7,
+   "pm25": 0
   },
   "khorasan_south": {
-   "risk": "low",
-   "reason": ""
+   "risk": "medium",
+   "reason": "بارش باران",
+   "snow": 1.2,
+   "precip": 12.8,
+   "tmin": 1.0,
+   "pm25": 0
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.8,
+   "tmin": 0.2,
+   "pm25": 0
   },
   "khuzestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 6.0,
+   "pm25": 0
   },
   "zanjan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -7.4,
+   "pm25": 0
   },
   "semnan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 0
   },
   "sistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 3.6,
+   "pm25": 0
   },
   "fars": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 0.2,
+   "pm25": 0
   },
   "qazvin": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.3,
+   "pm25": 0
   },
   "qom": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.9,
+   "pm25": 0
   },
   "kurdistan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -3.1,
+   "pm25": 0
   },
   "kerman": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.4,
+   "precip": 1.8,
+   "tmin": 0.6,
+   "pm25": 0
   },
   "kermanshah": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 0
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.7,
+   "pm25": 0
   },
   "golestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.0,
+   "tmin": 4.9,
+   "pm25": 0
   },
   "gilan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 1.8,
+   "pm25": 0
   },
   "lorestan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -0.1,
+   "pm25": 0
   },
   "mazandaran": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 1.4,
+   "tmin": 3.7,
+   "pm25": 0
   },
   "markazi": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -1.7,
+   "pm25": 0
   },
   "hormozgan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": 14.0,
+   "pm25": 0
   },
   "hamedan": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 0.0,
+   "tmin": -2.8,
+   "pm25": 0
   },
   "yazd": {
    "risk": "low",
-   "reason": ""
+   "reason": "",
+   "snow": 0.0,
+   "precip": 3.2,
+   "tmin": 1.9,
+   "pm25": 0
   }
  },
  "news": [
+  {
+   "title": "🔴 کلیه مدارس استان مازندران فردا به صورت حضوری دایر است! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs |",
+   "text": "🔴 کلیه مدارس استان مازندران فردا به صورت حضوری دایر است! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36813",
+   "source": "کانال Akhbare_madrs",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2027-01-01T16:54:06+00:00"
+  },
+  {
+   "title": "🔴 فوری فارس| آغاز فعالیت مدارس اقلید و صدرا با یک ساعت تأخیر \n\n 🔹 تمامی مدارس شهرستان اقلید و شهر صدرا، شنبه ۱۲ دی‌ماه ب",
+   "text": "🔴 فوری فارس| آغاز فعالیت مدارس اقلید و صدرا با یک ساعت تأخیر \n\n 🔹 تمامی مدارس شهرستان اقلید و شهر صدرا، شنبه ۱۲ دی‌ماه با یک ساعت تأخیر آغاز به کار می‌کنند.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | ",
+   "url": "https://t.me/Akhbare_madrs/36811",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اقلید"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2027-01-01T16:54:05+00:00"
+  },
   {
    "title": "اینقدر به کاظمی خندیدید که داره نقطه به نقطه فقطم ابتدایی تعطیل میکنه یا تهش یه ساعت تاخیر میزنه 😐 \n\n اولین چنلی که خبر ",
    "text": "اینقدر به کاظمی خندیدید که داره نقطه به نقطه فقطم ابتدایی تعطیل میکنه یا تهش یه ساعت تاخیر میزنه 😐 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2562,54 +2737,6 @@
     "ardabil"
    ],
    "ts": "2027-01-01T10:50:38+00:00"
-  },
-  {
-   "title": "تعطیلی مدارس این استان فردا شنبه ۱۲ دی",
-   "text": "تعطیلی مدارس این استان فردا شنبه ۱۲ دی\n\nآموزش و پرورش استان اردبیل فعالیت‌های آموزشی روز شنبه (۱۲ دی) در نواحی و مناطق استان را به دلیل بارش برف و برودت هوا غیرحضوری کرد.",
-   "url": "https://fararu.com/fa/news/1028269/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B2-%D8%AF%DB%8C",
-   "source": "فرارو · باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اردبیل"
-   ],
-   "province_keys": [
-    "ardabil"
-   ],
-   "ts": "2027-01-01T10:45:40+00:00"
-  },
-  {
-   "title": "🔴 اطلاعیه آموزش و پرورش اردبیل در خصوص برگزاری امتحانات \n\n ◀️ در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شر",
-   "text": "🔴 اطلاعیه آموزش و پرورش اردبیل در خصوص برگزاری امتحانات \n\n ◀️ در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شرایط جوی و یا سایر عوامل، مدارس تعطیل اعلام شوند، آزمون درس یا دروس مربوطه لغو شده و پس از پایان امتح",
-   "url": "https://t.me/moallemannews/59601",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "اردبیل"
-   ],
-   "province_keys": [
-    "ardabil"
-   ],
-   "ts": "2027-01-01T10:29:11+00:00"
   }
  ],
  "chart": [
@@ -2715,7 +2842,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 15
+   "count": 13
   },
   {
    "date": "2026-12-29",
@@ -2731,7 +2858,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 63
+   "count": 64
   }
  ],
  "top": [
@@ -2745,11 +2872,11 @@
   },
   {
    "name": "فارس",
-   "count": 19
+   "count": 20
   },
   {
    "name": "آذربایجان غربی",
-   "count": 18
+   "count": 17
   },
   {
    "name": "لرستان",
