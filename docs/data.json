@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:21:16.677673+03:30",
+ "updated": "2027-01-01T22:32:14.395754+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -184,8 +184,8 @@
     "edari": "none"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "بارش باران"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1134,8 +1134,8 @@
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 0.8,
-   "tmin": -0.8,
+   "precip": 2.3,
+   "tmin": 0.5,
    "pm25": 99
   },
   "alborz": {
@@ -1143,7 +1143,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -0.3,
    "pm25": 56
   },
   "east_azarbaijan": {
@@ -1151,7 +1151,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.5,
+   "tmin": -3.0,
    "pm25": 39
   },
   "west_azarbaijan": {
@@ -1159,7 +1159,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.5,
+   "tmin": -2.3,
    "pm25": 17
   },
   "ardabil": {
@@ -1167,7 +1167,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -6.0,
+   "tmin": -6.3,
    "pm25": 24
   },
   "isfahan": {
@@ -1175,7 +1175,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -1.3,
+   "tmin": -1.2,
    "pm25": 82
   },
   "ilam": {
@@ -1183,7 +1183,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.4,
+   "tmin": 0.3,
    "pm25": 38
   },
   "bushehr": {
@@ -1199,23 +1199,23 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -5.9,
+   "tmin": -6.0,
    "pm25": 18
   },
   "khorasan_razavi": {
    "risk": "low",
    "reason": "",
-   "snow": 0.2,
-   "precip": 3.1,
-   "tmin": 0.7,
+   "snow": 0.4,
+   "precip": 3.6,
+   "tmin": 0.4,
    "pm25": 28
   },
   "khorasan_south": {
-   "risk": "medium",
-   "reason": "بارش باران",
-   "snow": 1.2,
-   "precip": 12.8,
-   "tmin": 1.0,
+   "risk": "low",
+   "reason": "",
+   "snow": 0.0,
+   "precip": 2.8,
+   "tmin": 1.4,
    "pm25": 20
   },
   "khorasan_north": {
@@ -1223,7 +1223,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.8,
-   "tmin": 0.2,
+   "tmin": -0.9,
    "pm25": 5
   },
   "khuzestan": {
@@ -1231,7 +1231,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 6.0,
+   "tmin": 6.2,
    "pm25": 70
   },
   "zanjan": {
@@ -1239,7 +1239,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -7.4,
+   "tmin": -8.3,
    "pm25": 28
   },
   "semnan": {
@@ -1247,7 +1247,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -1.6,
    "pm25": 10
   },
   "sistan": {
@@ -1255,7 +1255,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 3.6,
+   "tmin": 3.0,
    "pm25": 7
   },
   "fars": {
@@ -1263,7 +1263,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 0.2,
+   "tmin": 0.5,
    "pm25": 57
   },
   "qazvin": {
@@ -1271,7 +1271,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.3,
+   "tmin": -3.0,
    "pm25": 54
   },
   "qom": {
@@ -1287,14 +1287,14 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -3.1,
+   "tmin": -2.6,
    "pm25": 22
   },
   "kerman": {
    "risk": "low",
    "reason": "",
-   "snow": 0.4,
-   "precip": 1.8,
+   "snow": 1.0,
+   "precip": 4.3,
    "tmin": 0.6,
    "pm25": 19
   },
@@ -1303,7 +1303,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.8,
+   "tmin": -3.0,
    "pm25": 24
   },
   "kohgiluyeh": {
@@ -1311,15 +1311,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.7,
+   "tmin": -0.8,
    "pm25": 12
   },
   "golestan": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.0,
-   "tmin": 4.9,
+   "precip": 0.2,
+   "tmin": 4.7,
    "pm25": 13
   },
   "gilan": {
@@ -1327,7 +1327,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 1.8,
+   "tmin": 2.1,
    "pm25": 24
   },
   "lorestan": {
@@ -1335,15 +1335,15 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -0.1,
+   "tmin": 0.1,
    "pm25": 29
   },
   "mazandaran": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 1.4,
-   "tmin": 3.7,
+   "precip": 0.2,
+   "tmin": 3.3,
    "pm25": 10
   },
   "markazi": {
@@ -1359,7 +1359,7 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": 14.0,
+   "tmin": 13.2,
    "pm25": 35
   },
   "hamedan": {
@@ -1367,19 +1367,43 @@
    "reason": "",
    "snow": 0.0,
    "precip": 0.0,
-   "tmin": -2.8,
+   "tmin": -3.2,
    "pm25": 21
   },
   "yazd": {
    "risk": "low",
    "reason": "",
    "snow": 0.0,
-   "precip": 3.2,
-   "tmin": 1.9,
+   "precip": 1.4,
+   "tmin": 2.8,
    "pm25": 16
   }
  },
  "news": [
+  {
+   "title": "🔴 فعالیت مدارس پاریز و بلورد استان کرمان ، فردا غیرحضوری خواهد بود!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
+   "text": "🔴 فعالیت مدارس پاریز و بلورد استان کرمان ، فردا غیرحضوری خواهد بود!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36827",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2027-01-01T18:52:01+00:00"
+  },
   {
    "title": "مطالبه خانواده‌های خاش برای غیرحضوری‌ شدن مدارس در اوج بارندگی و سرما",
    "text": "مطالبه خانواده‌های خاش برای غیرحضوری‌ شدن مدارس در اوج بارندگی و سرما\n\nزاهدان - ایرنا - همزمان با بارندگی و کاهش دما در خاش شماری از خانواده‌ها با اشاره به دشواری تردد دانش‌آموزان و نگرانی از گرمایش کلاس‌ها خواستار تعطیل",
@@ -2706,35 +2730,6 @@
     "east_azarbaijan"
    ],
    "ts": "2027-01-01T14:11:41+00:00"
-  },
-  {
-   "title": "🔴 مدارس ابتدایی شهرستان ابهر استان زنجان در روز شنبه ۱۲ دی‌ماه غیرحضوری شد، امتحانات مطابق برنامه برگزار خواهد شد!\n \n او",
-   "text": "🔴 مدارس ابتدایی شهرستان ابهر استان زنجان در روز شنبه ۱۲ دی‌ماه غیرحضوری شد، امتحانات مطابق برنامه برگزار خواهد شد!\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36785",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ابهر"
-   ],
-   "provinces": [
-    "زنجان"
-   ],
-   "province_keys": [
-    "zanjan"
-   ],
-   "ts": "2027-01-01T14:09:34+00:00"
   }
  ],
  "chart": [
@@ -2840,7 +2835,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 1
+   "count": 0
   },
   {
    "date": "2026-12-29",
@@ -2856,7 +2851,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 76
+   "count": 77
   }
  ],
  "top": [
@@ -2881,11 +2876,11 @@
    "count": 12
   },
   {
-   "name": "اردبیل",
-   "count": 11
+   "name": "کرمان",
+   "count": 12
   },
   {
-   "name": "کرمان",
+   "name": "اردبیل",
    "count": 11
   },
   {
