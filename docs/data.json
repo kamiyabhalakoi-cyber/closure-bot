@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:58:38.226906+03:30",
+ "updated": "2027-01-01T14:09:33.815923+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 32,
+   "count": 31,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -75,7 +75,7 @@
    "x": 3,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,7 +296,7 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 10,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -483,7 +483,7 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,28 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 اطلاعیه آموزش و پرورش اردبیل در خصوص برگزاری امتحانات \n\n ◀️ در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شر",
+   "text": "🔴 اطلاعیه آموزش و پرورش اردبیل در خصوص برگزاری امتحانات \n\n ◀️ در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شرایط جوی و یا سایر عوامل، مدارس تعطیل اعلام شوند، آزمون درس یا دروس مربوطه لغو شده و پس از پایان امتح",
+   "url": "https://t.me/moallemannews/59601",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اردبیل"
+   ],
+   "province_keys": [
+    "ardabil"
+   ],
+   "ts": "2027-01-01T10:29:11+00:00"
+  },
   {
    "title": "🔴 آموزش و پرورش استان اردبیل : در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شرایط جوی و یا سایر عوامل، مدارس ",
    "text": "🔴 آموزش و پرورش استان اردبیل : در صورتی که در جریان برگزاری امتحانات نوبت اول، به دلیل شرایط جوی و یا سایر عوامل، مدارس تعطیل اعلام شوند، آزمون درس یا دروس مربوطه لغو شده و پس از پایان امتحانات نوبت اول، در اولین روز آمو",
@@ -2493,30 +2515,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2026-12-30T10:19:17+00:00"
-  },
-  {
-   "title": "استاندار: زیرساخت‌های آموزش مجازی در خراسان جنوبی تقویت شود",
-   "text": "استاندار: زیرساخت‌های آموزش مجازی در خراسان جنوبی تقویت شود\n\nبیرجند-ایرنا- استاندار خراسان جنوبی با تأکید بر ضرورت تقویت زیرساخت‌های آموزش مجازی گفت: پایداری برق و اینترنت و آمادگی سامانه شاد باید به‌گونه‌ای باشد که دانش",
-   "url": "https://www.irna.ir/news/86363504/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B4%D9%88%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "بیرجند"
-   ],
-   "provinces": [
-    "خراسان جنوبی"
-   ],
-   "province_keys": [
-    "khorasan_south"
-   ],
-   "ts": "2026-12-30T09:49:27+00:00"
   }
  ],
  "chart": [
@@ -2618,7 +2616,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 22
+   "count": 21
   },
   {
    "date": "2026-12-28",
@@ -2638,17 +2636,17 @@
   },
   {
    "date": "2027-01-01",
-   "count": 16
+   "count": 17
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 32
+   "count": 31
   },
   {
    "name": "آذربایجان غربی",
-   "count": 26
+   "count": 25
   },
   {
    "name": "فارس",
@@ -2659,16 +2657,16 @@
    "count": 14
   },
   {
-   "name": "آذربایجان شرقی",
-   "count": 10
-  },
-  {
    "name": "کرمان",
    "count": 10
   },
   {
+   "name": "آذربایجان شرقی",
+   "count": 9
+  },
+  {
    "name": "مرکزی",
-   "count": 10
+   "count": 9
   },
   {
    "name": "خوزستان",
