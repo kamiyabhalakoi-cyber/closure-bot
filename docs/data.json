@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:34:56.983627+03:30",
+ "updated": "2027-01-02T21:45:56.535042+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 25,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -432,7 +432,7 @@
    "x": 5,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,114 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | غیرحضوری شدن فعالیت مدارس خراسان رضوی تا پایان هفته\n \nمدیرکل آموزش و پرورش خراسان رضوی:\n 🔹 فعالیت آموزشی تمامی",
+   "text": "🔴 #فوری | غیرحضوری شدن فعالیت مدارس خراسان رضوی تا پایان هفته\n \nمدیرکل آموزش و پرورش خراسان رضوی:\n 🔹 فعالیت آموزشی تمامی مدارس خراسان رضوی تا پایان هفته جاری به صورت غیرحضوری دنبال خواهد شد/ امتحانات دانش آموزان متوسطه ب",
+   "url": "https://t.me/Akhbare_madrs/36940",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2027-01-02T18:15:19+00:00"
+  },
+  {
+   "title": "مدارس مازندران روز یکشنبه ۱۳ دی غیرحضوری شد",
+   "text": "مدارس مازندران روز یکشنبه ۱۳ دی غیرحضوری شد\n\nساری - ایرنا - استاندار مازندران از غیرحضوری شدن فعالیت مدارس استان و لغو امتحانات دانش‌آموزان در روز یکشنبه ۱۳ دی‌، به دلیل درخواست‌های متعدد خانواده‌ها خبر داد.",
+   "url": "https://www.irna.ir/news/86366927/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B3-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ساری"
+   ],
+   "provinces": [
+    "مازندران"
+   ],
+   "province_keys": [
+    "mazandaran"
+   ],
+   "ts": "2027-01-02T18:07:43+00:00"
+  },
+  {
+   "title": "دورکاری دستگاه‌های اجرایی خراسان رضوی در روز یکشنبه تمدید شد",
+   "text": "دورکاری دستگاه‌های اجرایی خراسان رضوی در روز یکشنبه تمدید شد\n\nمشهد- ایرنا - فعالیت ادارات و دستگاه‌های اجرایی خراسان رضوی بر اساس مصوبه ستاد شرایط اضطرار استان در روز یکشنبه ۱۳ دی‌ماه بصورت دورکاری خواهد بود و ارائه حداق",
+   "url": "https://www.irna.ir/news/86366742/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2027-01-02T18:07:42+00:00"
+  },
+  {
+   "title": "🔴 فعالیت مدارس استان اصفهان تا پایان هفته غیرحضوری شد/ امتحانات مدارس لغو شد \n\n 🔹 آموزش مدارس در سراسر استان اصفهان در ت",
+   "text": "🔴 فعالیت مدارس استان اصفهان تا پایان هفته غیرحضوری شد/ امتحانات مدارس لغو شد \n\n 🔹 آموزش مدارس در سراسر استان اصفهان در تمامی پایه‌ها و مقاطع تحصیلی (ابتدایی، متوسطه اول و متوسطه دوم) از روز یکشنبه ۱۳ دی‌ماه تا پایان هفته",
+   "url": "https://t.me/moallemannews/59720",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle",
+    "high"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2027-01-02T18:06:40+00:00"
+  },
   {
    "title": "ادارات و بانک‌های استان مرکزی فردا ۱۳ دی‌ماه‌ با نیمی از ظرفیت فعالیت می‌کنند",
    "text": "ادارات و بانک‌های استان مرکزی فردا ۱۳ دی‌ماه‌ با نیمی از ظرفیت فعالیت می‌کنند\n\nاراک ـ ایرنا ـ معاون توسعه مدیریت و منابع استانداری مرکزی گفت: ادارات و بانک‌های این استان فردا (یکشنبه) ۱۳ دی‌ماه با ۵۰ درصد ظرفیت فعالیت می",
@@ -2517,102 +2625,6 @@
     "alborz"
    ],
    "ts": "2027-01-02T14:47:23+00:00"
-  },
-  {
-   "title": "🔴 استان گلستان هم فقط گفته مدارس ابتدایی تعطیل و امتحانات لغو، حرفی از تعطیلی بقیه مدارس نزده 😐 \n 🔗 @MoallemanNews",
-   "text": "🔴 استان گلستان هم فقط گفته مدارس ابتدایی تعطیل و امتحانات لغو، حرفی از تعطیلی بقیه مدارس نزده 😐 \n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59708",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2027-01-02T14:37:36+00:00"
-  },
-  {
-   "title": "🔴 فعالیت‌های آموزشی و اجرایی مدارس استان سمنان از روز یکشنبه ۱۳ دی تا سه‌شنبه ۱۵ دی‌ماه غیرحضوری و تمامی امتحانات در این",
-   "text": "🔴 فعالیت‌های آموزشی و اجرایی مدارس استان سمنان از روز یکشنبه ۱۳ دی تا سه‌شنبه ۱۵ دی‌ماه غیرحضوری و تمامی امتحانات در این بازه لغو شد. \n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59707",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "سه‌شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "سمنان"
-   ],
-   "province_keys": [
-    "semnan"
-   ],
-   "ts": "2027-01-02T14:34:30+00:00"
-  },
-  {
-   "title": "جلسات دفاع از پایان‌نامه‌ها در دانشگاه شهید بهشتی مجازی شد",
-   "text": "جلسات دفاع از پایان‌نامه‌ها در دانشگاه شهید بهشتی مجازی شد\n\nدانشگاه شهید بهشتی با انتشار اطلاعیه‌ای اعلام کرد که تمامی جلسات دفاع و ارزیابی در مقاطع تحصیلات تکمیلی این دانشگاه، تا اطلاع ثانوی به صورت مجازی برگزار خواهد ش",
-   "url": "https://www.isna.ir/news/1405101207673/%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D8%B2-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A8%D9%87%D8%B4%D8%AA%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T14:33:48+00:00"
-  },
-  {
-   "title": "ادارات، مدارس و بانک‌های مازندران یکشنبه ۱۳ دی دایر و امتحانات مدارس حضوری است",
-   "text": "ادارات، مدارس و بانک‌های مازندران یکشنبه ۱۳ دی دایر و امتحانات مدارس حضوری است\n\nساری - ایرنا - معاون توسعه مدیریت و منابع استانداری مازندران از فعالیت عادی ادارات، مدارس و بانک‌های استان برای روز یکشنبه ۱۳ دی خبر داد و گ",
-   "url": "https://www.irna.ir/news/86366591/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B3-%D8%AF%DB%8C-%D8%AF%D8%A7%DB%8C%D8%B1-%D9%88-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "ساری"
-   ],
-   "provinces": [
-    "مازندران"
-   ],
-   "province_keys": [
-    "mazandaran"
-   ],
-   "ts": "2027-01-02T14:30:27+00:00"
   }
  ],
  "chart": [
@@ -2740,7 +2752,7 @@
  "top": [
   {
    "name": "تهران",
-   "count": 25
+   "count": 22
   },
   {
    "name": "لرستان",
@@ -2751,12 +2763,12 @@
    "count": 11
   },
   {
-   "name": "اصفهان",
-   "count": 8
+   "name": "خراسان رضوی",
+   "count": 10
   },
   {
-   "name": "خراسان رضوی",
-   "count": 8
+   "name": "اصفهان",
+   "count": 9
   },
   {
    "name": "خوزستان",
