@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:56:29.946613+03:30",
+ "updated": "2027-01-02T20:07:21.822911+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,15 +7,15 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 26,
+   "count": 25,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
-    "risk": "medium",
-    "reason": "آلودگی هوا"
+    "risk": "low",
+    "reason": ""
    }
   },
   {
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 21,
+   "count": 22,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1131,255 +1131,157 @@
  "verifications": [],
  "weather": {
   "tehran": {
-   "risk": "medium",
-   "reason": "آلودگی هوا",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.2,
-   "pm25": 134
+   "risk": "low",
+   "reason": ""
   },
   "alborz": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.5,
-   "pm25": 62
+   "reason": ""
   },
   "east_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -3.4,
-   "pm25": 39
+   "reason": ""
   },
   "west_azarbaijan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.9,
-   "pm25": 22
+   "reason": ""
   },
   "ardabil": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -0.2,
-   "pm25": 23
+   "reason": ""
   },
   "isfahan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.7,
-   "pm25": 86
+   "reason": ""
   },
   "ilam": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.8,
-   "pm25": 41
+   "reason": ""
   },
   "bushehr": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 11.0,
-   "pm25": 44
+   "reason": ""
   },
   "chaharmahal": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -4.8,
-   "pm25": 16
+   "reason": ""
   },
   "khorasan_razavi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.1,
-   "tmin": 0.3,
-   "pm25": 91
+   "reason": ""
   },
   "khorasan_south": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.4,
-   "pm25": 12
+   "reason": ""
   },
   "khorasan_north": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.6,
-   "pm25": 9
+   "reason": ""
   },
   "khuzestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 7.1,
-   "pm25": 59
+   "reason": ""
   },
   "zanjan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -5.3,
-   "pm25": 27
+   "reason": ""
   },
   "semnan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.7,
-   "pm25": 12
+   "reason": ""
   },
   "sistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 1.3,
-   "pm25": 11
+   "reason": ""
   },
   "fars": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.2,
-   "pm25": 73
+   "reason": ""
   },
   "qazvin": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.6,
-   "pm25": 47
+   "reason": ""
   },
   "qom": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.0,
-   "pm25": 34
+   "reason": ""
   },
   "kurdistan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.0,
-   "pm25": 26
+   "reason": ""
   },
   "kerman": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.5,
-   "pm25": 37
+   "reason": ""
   },
   "kermanshah": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -2.4,
-   "pm25": 27
+   "reason": ""
   },
   "kohgiluyeh": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.6,
-   "pm25": 27
+   "reason": ""
   },
   "golestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.4,
-   "pm25": 19
+   "reason": ""
   },
   "gilan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 3.3,
-   "pm25": 26
+   "reason": ""
   },
   "lorestan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.1,
-   "pm25": 34
+   "reason": ""
   },
   "mazandaran": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.3,
-   "pm25": 12
+   "reason": ""
   },
   "markazi": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.5,
-   "pm25": 30
+   "reason": ""
   },
   "hormozgan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 11.1,
-   "pm25": 32
+   "reason": ""
   },
   "hamedan": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": -1.1,
-   "pm25": 25
+   "reason": ""
   },
   "yazd": {
    "risk": "low",
-   "reason": "",
-   "snow": 0.0,
-   "precip": 0.0,
-   "tmin": 0.9,
-   "pm25": 19
+   "reason": ""
   }
  },
  "news": [
+  {
+   "title": "معاون استاندار: فعالیت ادارات و بانک‌های لرستان از ۱۳ دی‌ به روال عادی بازمی‌گردد",
+   "text": "معاون استاندار: فعالیت ادارات و بانک‌های لرستان از ۱۳ دی‌ به روال عادی بازمی‌گردد\n\nمعاون توسعه مدیریت و منابع استانداری لرستان گفت: فعالیت دستگاه‌های اجرایی و بانک‌های استان  از یکشنبه ۱۳ دی‌ به روال عادی باز می‌گردد.",
+   "url": "https://www.isna.ir/news/1405101207751/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%DB%B1%DB%B3-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%D9%84-%D8%B9%D8%A7%D8%AF%DB%8C",
+   "source": "ایسنا",
+   "kind": "open",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2027-01-02T16:32:49+00:00"
+  },
   {
    "title": "فعالیت ادارات و بانک‌های لرستان از فردا ۱۳ دی‌ماه به روال عادی بازمی‌گردد",
    "text": "فعالیت ادارات و بانک‌های لرستان از فردا ۱۳ دی‌ماه به روال عادی بازمی‌گردد\n\nمعاون توسعه مدیریت و منابع استانداری لرستان گفت: فعالیت دستگاه‌های اجرایی و بانک‌های استان  از فردا، یکشنبه ۱۳ دی‌ماه ۱۴۰۵ به روال عادی باز می‌گر",
@@ -2627,39 +2529,6 @@
     "lorestan"
    ],
    "ts": "2027-01-02T14:08:43+00:00"
-  },
-  {
-   "title": "🔴 مدارس استان اردبیل روز یکشنبه ۱۳ دی‌ماه غیرحضوری شد | لغو تمامی امتحانات در این روز \n\n 🔹 اداره‌کل آموزش‌وپرورش استان ا",
-   "text": "🔴 مدارس استان اردبیل روز یکشنبه ۱۳ دی‌ماه غیرحضوری شد | لغو تمامی امتحانات در این روز \n\n 🔹 اداره‌کل آموزش‌وپرورش استان اردبیل اعلام کرد در روز یکشنبه ۱۳ دی‌ماه، فعالیت تمامی مدارس در همه مقاطع تحصیلی، (کودکستان، ابتدایی،",
-   "url": "https://t.me/Akhbare_madrs/36924",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "اردبیل",
-    "لرستان"
-   ],
-   "province_keys": [
-    "ardabil",
-    "lorestan"
-   ],
-   "ts": "2027-01-02T14:06:35+00:00"
   }
  ],
  "chart": [
@@ -2777,7 +2646,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 5
+   "count": 4
   },
   {
    "date": "2027-01-02",
@@ -2787,11 +2656,11 @@
  "top": [
   {
    "name": "تهران",
-   "count": 26
+   "count": 25
   },
   {
    "name": "لرستان",
-   "count": 21
+   "count": 22
   },
   {
    "name": "البرز",
