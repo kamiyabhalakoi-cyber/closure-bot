@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:10:00.812664+03:30",
+ "updated": "2027-01-02T19:20:43.123067+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -58,7 +58,7 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,86 @@
   }
  },
  "news": [
+  {
+   "title": "غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌غربی تا اطلاع ثانوی/ ادارات یکشنبه دورکار هستند",
+   "text": "غیرحضوری شدن مدارس و دانشگاه‌های آذربایجان‌غربی تا اطلاع ثانوی/ ادارات یکشنبه دورکار هستند\n\nارومیه - ایرنا - معاونت توسعه مدیریت و منابع استانداری آذربایجان‌غربی در اطلاعیه‌ای از غیرحضوری شدن فعالیت تمامی مدارس و دانشگاه",
+   "url": "https://www.irna.ir/news/86366740/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2027-01-02T15:47:52+00:00"
+  },
+  {
+   "title": "فعالیت ادارات لرستان به حالت عادی بازگشت/ تداوم آموزش غیرحضوری",
+   "text": "فعالیت ادارات لرستان به حالت عادی بازگشت/ تداوم آموزش غیرحضوری\n\nخرم‌آباد - ایرنا - معاون توسعه مدیریت و منابع استانداری لرستان گفت: فعالیت ادارات و بانک‌های استان از فردا یکشنبه ۱۳ دی‌ماه به روال عادی بازمی‌گردد ولی فعال",
+   "url": "https://www.irna.ir/news/86366776/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D8%B9%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "خرم‌آباد"
+   ],
+   "provinces": [
+    "لرستان"
+   ],
+   "province_keys": [
+    "lorestan"
+   ],
+   "ts": "2027-01-02T15:47:51+00:00"
+  },
+  {
+   "title": "مدارس خوزستان تا پایان هفته جاری مجازی شد",
+   "text": "مدارس خوزستان تا پایان هفته جاری مجازی شد\n\nاهواز - ایرنا - فعالیت مدارس خوزستان طبق اعلام استانداری تا پایان هفته جاری غیرحضوری شد.",
+   "url": "https://www.irna.ir/news/86366762/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2027-01-02T15:41:54+00:00"
+  },
   {
    "title": "فعالیت مدارس استان بوشهر تا آخر هفته جاری غیر حضوری است",
    "text": "فعالیت مدارس استان بوشهر تا آخر هفته جاری غیر حضوری است\n\nبوشهر-ایرنا- سخنگوی آموزش و پرورش استان بوشهر گفت: فعالیت تمامی مقاطع تحصیلی این استان تا پایان هفته جاری غیر حضوری است.",
@@ -2604,75 +2684,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-02T13:25:49+00:00"
-  },
-  {
-   "title": "⏺ دانشگاه صنعتی امیرکبیر تا اطلاع ثانوی غیرحضوری شد؛ تعطیلی خوابگاه‌ها از ۱۵ دی \n\n 🔹 دانشگاه صنعتی امیرکبیر با صدور اطلا",
-   "text": "⏺ دانشگاه صنعتی امیرکبیر تا اطلاع ثانوی غیرحضوری شد؛ تعطیلی خوابگاه‌ها از ۱۵ دی \n\n 🔹 دانشگاه صنعتی امیرکبیر با صدور اطلاعیه‌ای، جزئیات نحوه ادامه فعالیت‌های آموزشی، پژوهشی و اداری این دانشگاه را در شرایط جنگی کشور اعلام ",
-   "url": "https://t.me/moallemannews/59697",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۵ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T13:25:47+00:00"
-  },
-  {
-   "title": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت ح",
-   "text": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت حفظ آرامش اجتماعی و رفع نگرانی خانواده ها از فردا ۱۳ دی‌ماه تا پایان هفته مدارس ابتدایی استان به صورت",
-   "url": "https://t.me/Akhbare_madrs/36912",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2027-01-02T13:24:45+00:00"
-  },
-  {
-   "title": "🔴 کلیه کلاس‌های دانشگاه آزاد در سراسر کشور تا پایان ترم جاری به صورت غیرحضوری (مجازی) می‌باشد.\n\nتغییری در تقویم امتحانات",
-   "text": "🔴 کلیه کلاس‌های دانشگاه آزاد در سراسر کشور تا پایان ترم جاری به صورت غیرحضوری (مجازی) می‌باشد.\n\nتغییری در تقویم امتحانات ایجاد نشده است و همچنان از ۲۶ دی به بعد آغاز می‌شود!\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59695",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "daneshgah",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۲۶ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T13:24:43+00:00"
   }
  ],
  "chart": [
@@ -2790,11 +2801,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 22
+   "count": 19
   },
   {
    "date": "2027-01-02",
-   "count": 168
+   "count": 170
   }
  ],
  "top": [
@@ -2804,7 +2815,7 @@
   },
   {
    "name": "لرستان",
-   "count": 16
+   "count": 17
   },
   {
    "name": "البرز",
@@ -2823,12 +2834,12 @@
    "count": 8
   },
   {
-   "name": "زنجان",
+   "name": "آذربایجان غربی",
    "count": 7
   },
   {
-   "name": "آذربایجان شرقی",
-   "count": 6
+   "name": "خوزستان",
+   "count": 7
   }
  ],
  "stats": {
