@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:57:24.563548+03:30",
+ "updated": "2027-01-02T07:08:45.762167+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 27,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -41,11 +41,11 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -92,11 +92,11 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 27,
+   "count": 28,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 11,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,7 +449,7 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,263 @@
   }
  },
  "news": [
+  {
+   "title": "ادارات خوزستان امروز دورکار شدند",
+   "text": "ادارات خوزستان امروز دورکار شدند\n\nاهواز - ایرنا - تمامی ادارات، سازمان‌ها، نهادهای دولتی و دستگاه‌های اجرایی مستقر در سراسر استان امروز شنبه ۱۲ دی ماه به‌صورت دورکاری فعالیت خواهند کرد.",
+   "url": "https://www.irna.ir/news/86365638/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2027-01-02T03:35:06+00:00"
+  },
+  {
+   "title": "استاندار اصفهان: ادارات تعطیل نیستند/کارمندان دورکار نمی‌شوند",
+   "text": "استاندار اصفهان: ادارات تعطیل نیستند/کارمندان دورکار نمی‌شوند\n\nاستاندار اصفهان گفت: نحوه فعالیت دستگاه‌های اجرایی تغییر نکرده و کارمندان در محل کارشان حاضر می‌شوند.",
+   "url": "https://www.isna.ir/news/1405101206931/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%86%DB%8C%D8%B3%D8%AA-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2027-01-02T03:34:31+00:00"
+  },
+  {
+   "title": "فعالیت ادارات استان مرکزی با ۵۰ درصد ظرفیت/دورکاری کامل ادارات خمین",
+   "text": "فعالیت ادارات استان مرکزی با ۵۰ درصد ظرفیت/دورکاری کامل ادارات خمین\n\nاستانداری استان مرکزی از دورکاری کامل ادارات خمین و \nفعالیت ادارات استان با ۵۰ درصد ظرفیت خبر داد.",
+   "url": "https://www.isna.ir/news/1405101206934/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%A7-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%DA%A9%D8%A7%D9%85%D9%84-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی",
+    "خمین"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2027-01-02T03:34:29+00:00"
+  },
+  {
+   "title": "غیرحضوری شدن مدارس و دورکاری ادارات آذربایجان شرقی",
+   "text": "غیرحضوری شدن مدارس و دورکاری ادارات آذربایجان شرقی\n\nتبریز - ایرنا - معاونت توسعه مدیریت و منابع انسانی استانداری آذربایجان شرقی در پی حمله دشمن آمریکایی ـ صهیونی، با صدور اطلاعیه ای نحوه فعالیت مدارس و ادارات برای امروز ",
+   "url": "https://www.irna.ir/news/86365640/%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%DB%8C",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2027-01-02T03:31:35+00:00"
+  },
+  {
+   "title": "ادارات آذربایجان‌شرقی شنبه دورکار شدند؛ فعالیت بانک‌ها با ۵۰درصد ظرفیت",
+   "text": "ادارات آذربایجان‌شرقی شنبه دورکار شدند؛ فعالیت بانک‌ها با ۵۰درصد ظرفیت\n\nتبریز- معاونت توسعه مدیریت و منابع انسانی استانداری آذربایجان شرقی با صدور اطلاعیه‌ای از دورکاری ادارات استان در روز شنبه ۱۲ دی‌ماه و فعالیت بانک‌ها",
+   "url": "https://www.mehrnews.com/news/7061022/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%DB%8C-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%A8%D8%A7-%DB%B5%DB%B0%D8%AF%D8%B1%D8%B5%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "تبریز"
+   ],
+   "provinces": [
+    "آذربایجان شرقی"
+   ],
+   "province_keys": [
+    "east_azarbaijan"
+   ],
+   "ts": "2027-01-02T03:31:30+00:00"
+  },
+  {
+   "title": "دورکاری ادارات و دستگاه‌های اجرایی استان در روز شنبه ۱۲ دیماه",
+   "text": "دورکاری ادارات و دستگاه‌های اجرایی استان در روز شنبه ۱۲ دیماه\n\nاستاندار کرمان از دورکاری ادارات و دستگاه‌های اجرایی در استان خبر داد.",
+   "url": "https://www.yjc.ir/fa/news/9164771/دورکاری-ادارات-و-دستگاه‌های-اجرایی-استان-در-روز-شنبه-۱۲-دیماه",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمان"
+   ],
+   "province_keys": [
+    "kerman"
+   ],
+   "ts": "2027-01-02T03:31:25+00:00"
+  },
+  {
+   "title": "ادارات استان فارس شنبه ۱۲ دی دورکار شدند",
+   "text": "ادارات استان فارس شنبه ۱۲ دی دورکار شدند\n\nشیراز- استانداری فارس از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها در روز شنبه ۱۲ دی‌ماه ۱۴۰۵ خبر داد.",
+   "url": "https://www.mehrnews.com/news/7061011/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B2-%D8%AF%DB%8C-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "شیراز"
+   ],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2027-01-02T03:28:41+00:00"
+  },
+  {
+   "title": "فعالیت ۵۰ درصد حضوری دستگاه‌های اجرایی استان زنجان از روز شنبه ۱۲ دی",
+   "text": "فعالیت ۵۰ درصد حضوری دستگاه‌های اجرایی استان زنجان از روز شنبه ۱۲ دی\n\nزنجان-نحوه فعالیت کارکنان دستگاه‌های اجرایی در استان زنجان از روز شنبه مورخ ۱۴۰۵/۱۰/۱۲ تا اطلاع ثانوی به‌صورت ۵۰ درصد حضوری و مابقی به‌صورت دورکاری خو",
+   "url": "https://www.mehrnews.com/news/7061015/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87",
+   "source": "مهر",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-02T03:28:40+00:00"
+  },
+  {
+   "title": "تمامی ادارات خوزستان امروز شنبه دورکار شدند",
+   "text": "تمامی ادارات خوزستان امروز شنبه دورکار شدند\n\nاهواز - استانداری خوزستان اعلام کرد: تمامی ادارات، سازمان‌ها و دستگاه‌های اجرایی مستقر در سراسر استان در روز شنبه ۱۲ دی‌ماه به‌صورت دورکاری فعالیت خواهند کرد.",
+   "url": "https://www.mehrnews.com/news/7061018/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "مهر · ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "اهواز"
+   ],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2027-01-02T03:28:38+00:00"
+  },
+  {
+   "title": "استاندار اصفهان: ادارات تعطیل نیستند/ کارمندان دورکار نمی‌شوند",
+   "text": "استاندار اصفهان: ادارات تعطیل نیستند/ کارمندان دورکار نمی‌شوند\n\nاستاندار اصفهان گفت: نحوه فعالیت دستگاه‌های اجرایی تغییر نکرده و کارمندان باید در محل کارشان حاضر شوند.",
+   "url": "https://www.isna.ir/news/1405101206931/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%86%DB%8C%D8%B3%D8%AA-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2027-01-02T03:28:35+00:00"
+  },
   {
    "title": "ادارات خوزستان امروز دورکار شدند",
    "text": "ادارات خوزستان امروز دورکار شدند\n\nبا اعلام استانداری خوزستان، ادارات استان امروز شنبه دورکار شدند.",
@@ -2350,213 +2607,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-02T00:00:02+00:00"
-  },
-  {
-   "title": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه ه",
-   "text": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه همه بچه ها بفرستین تو چنل هامون جوین بدن اعلام نتایج و کارنامه ها و اخبار کنکورو تعطیلی مدارس و وضعیت",
-   "url": "https://t.me/moallemannews/59663",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "هامون"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2027-01-01T23:46:19+00:00"
-  },
-  {
-   "title": "آموزش‌وپرورش: مدارس سراسر کشور فردا غیرحضوری و امتحانات لغو خواهد بود",
-   "text": "آموزش‌وپرورش: مدارس سراسر کشور فردا غیرحضوری و امتحانات لغو خواهد بود\n\nوزارت آموزش‌وپرورش در اطلاعیه‌ای اعلام کرد: مدارس سراسر کشور فردا غیرحضوری و امتحانات لغو خواهد بود.",
-   "url": "https://www.yjc.ir/fa/news/9164724/آموزش‌وپرورش-مدارس-سراسر-کشور-فردا-غیرحضوری-و-امتحانات-لغو-خواهد-بود",
-   "source": "باشگاه خبرنگاران جوان",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:40:49+00:00"
-  },
-  {
-   "title": "فردا مدارس سراسر کشور غیرحضوری شد/ لغو تمامی آزمون‌های شنبه",
-   "text": "فردا مدارس سراسر کشور غیرحضوری شد/ لغو تمامی آزمون‌های شنبه\n\nوزارت آموزش‌وپرورش درباره نحوه فعالیت مدارس و برگزاری امتحانات فردا شنبه اطلاعیه‌ای صادر کرد.",
-   "url": "https://www.isna.ir/news/1405101206868/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:38:02+00:00"
-  },
-  {
-   "title": "مدارس غیر حضوری و امتحانات لغو شد",
-   "text": "مدارس غیر حضوری و امتحانات لغو شد\n\nشنبه 12 دی ماه مدارس غیر حضوری  شد.",
-   "url": "https://fararu.com/fa/news/1028370/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%BA%DB%8C%D8%B1-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D9%88-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D8%BA%D9%88-%D8%B4%D8%AF",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:35:38+00:00"
-  },
-  {
-   "title": "وزارت آموزش‌وپرورش: فعالیت آموزشی تمامی مدارس سراسر کشور در روز شنبه به صورت مجازی است",
-   "text": "وزارت آموزش‌وپرورش: فعالیت آموزشی تمامی مدارس سراسر کشور در روز شنبه به صورت مجازی است\n\nتهران- ایرنا- وزارت آموزش‌وپرورش با صدور اطلاعیه‌ای اعلام کرد که روز شنبه، ۱۲ دی‌ماه، فعالیت آموزشی تمامی مدارس سراسر کشور در همه مق",
-   "url": "https://www.irna.ir/news/86365511/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-01T23:35:00+00:00"
-  },
-  {
-   "title": "فردا مدارس غیرحضوری شد/ لغو تمامی آزمون‌های شنبه",
-   "text": "فردا مدارس غیرحضوری شد/ لغو تمامی آزمون‌های شنبه\n\nوزارت آموزش‌وپرورش درباره نحوه فعالیت مدارس و برگزاری امتحانات فردا شنبه اطلاعیه‌ای صادر کرد.",
-   "url": "https://www.isna.ir/news/1405101206868/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "فردا",
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:34:52+00:00"
-  },
-  {
-   "title": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد\n 🔗 @MoallemanNews",
-   "text": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59661",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:31:59+00:00"
-  },
-  {
-   "title": "🔴 #فوری | اطلاعیه مهم وزارت آموزش‌وپرورش درباره نحوه فعالیت مدارس و برگزاری امتحانات \n\n 🔹 روز شنبه، ۱۲ دی‌ماه، فعالیت آم",
-   "text": "🔴 #فوری | اطلاعیه مهم وزارت آموزش‌وپرورش درباره نحوه فعالیت مدارس و برگزاری امتحانات \n\n 🔹 روز شنبه، ۱۲ دی‌ماه، فعالیت آموزشی تمامی مدارس سراسر کشور در همه مقاطع تحصیلی و در هر دو نوبت صبح و عصر، به‌صورت غیرحضوری خواهد بو",
-   "url": "https://t.me/Akhbare_madrs/36863",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۲ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:28:51+00:00"
-  },
-  {
-   "title": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد",
-   "text": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد",
-   "url": "https://t.me/moallemannews/59661",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:27:48+00:00"
-  },
-  {
-   "title": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 ",
-   "text": "🔴 #فوری خبرگزاری مهر : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36862",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:26:45+00:00"
   }
  ],
  "chart": [
@@ -2666,7 +2716,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 25
+   "count": 15
   },
   {
    "date": "2026-12-31",
@@ -2678,17 +2728,17 @@
   },
   {
    "date": "2027-01-02",
-   "count": 40
+   "count": 50
   }
  ],
  "top": [
   {
-   "name": "تهران",
-   "count": 27
+   "name": "زنجان",
+   "count": 28
   },
   {
-   "name": "زنجان",
-   "count": 27
+   "name": "تهران",
+   "count": 24
   },
   {
    "name": "لرستان",
@@ -2699,16 +2749,16 @@
    "count": 15
   },
   {
+   "name": "کرمان",
+   "count": 12
+  },
+  {
    "name": "اردبیل",
    "count": 11
   },
   {
-   "name": "کرمان",
-   "count": 11
-  },
-  {
    "name": "فارس",
-   "count": 10
+   "count": 11
   },
   {
    "name": "خراسان جنوبی",
