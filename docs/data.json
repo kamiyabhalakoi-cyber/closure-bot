@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:01:39.230653+03:30",
+ "updated": "2027-01-02T04:12:54.339940+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -482,12 +482,12 @@
    "name": "همدان",
    "x": 2,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
     "madrasa": "none",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,54 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه ه",
+   "text": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه همه بچه ها بفرستین تو چنل هامون جوین بدن اعلام نتایج و کارنامه ها و اخبار کنکورو تعطیلی مدارس و وضعیت",
+   "url": "https://t.me/moallemannews/59663",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "هامون"
+   ],
+   "provinces": [
+    "سیستان و بلوچستان"
+   ],
+   "province_keys": [
+    "sistan"
+   ],
+   "ts": "2027-01-02T00:38:05+00:00"
+  },
+  {
+   "title": "ادارات و بانک های همدان روز شنبه فعال هستند، فعالیت کارکنان به شکل ۵۰ درصد دورکاری",
+   "text": "ادارات و بانک های همدان روز شنبه فعال هستند، فعالیت کارکنان به شکل ۵۰ درصد دورکاری\n\nهمدان-ایرنا- معاون سیاسی امنیتی استاندار همدان از فعال بودن ادارات و بانک های استان در روز شنبه خبر داد و گفت: کارکنان دستگاه های اجرایی",
+   "url": "https://www.irna.ir/news/86365534/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D9%81%D8%B9%D8%A7%D9%84-%D9%87%D8%B3%D8%AA%D9%86%D8%AF-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D9%87",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2027-01-02T00:32:24+00:00"
+  },
   {
    "title": "مدارس سراسر کشور شنبه غیرحضوری شد؛ تمام امتحانات ۱۲ دی لغو شد",
    "text": "مدارس سراسر کشور شنبه غیرحضوری شد؛ تمام امتحانات ۱۲ دی لغو شد\n\nآموزش و پرورش اعلام کرد مدارس سراسر کشور امروز غیرحضوری است.",
@@ -2548,54 +2596,6 @@
     "fars"
    ],
    "ts": "2027-01-01T16:54:05+00:00"
-  },
-  {
-   "title": "اینقدر به کاظمی خندیدید که داره نقطه به نقطه فقطم ابتدایی تعطیل میکنه یا تهش یه ساعت تاخیر میزنه 😐 \n\n اولین چنلی که خبر ",
-   "text": "اینقدر به کاظمی خندیدید که داره نقطه به نقطه فقطم ابتدایی تعطیل میکنه یا تهش یه ساعت تاخیر میزنه 😐 \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36810",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T16:40:58+00:00"
-  },
-  {
-   "title": "🔴 مدارس ابتدایی شهرستان اردکان یزد در روز شنبه غیرحضوری خواهد بود! \n\n 🔗 @MoallemanNews",
-   "text": "🔴 مدارس ابتدایی شهرستان اردکان یزد در روز شنبه غیرحضوری خواهد بود! \n\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59624",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اردکان"
-   ],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2027-01-01T16:39:54+00:00"
   }
  ],
  "chart": [
@@ -2701,7 +2701,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 31
+   "count": 29
   },
   {
    "date": "2026-12-30",
@@ -2717,7 +2717,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 3
+   "count": 5
   }
  ],
  "top": [
@@ -2755,7 +2755,7 @@
   }
  ],
  "stats": {
-  "closed": 24,
+  "closed": 25,
   "warning": 1,
   "total_news": 200
  }
