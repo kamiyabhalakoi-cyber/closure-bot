@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:56:51.005527+03:30",
+ "updated": "2027-01-02T09:08:11.584718+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,10 +58,10 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 3,
+   "count": 4,
    "layers": {
     "madrasa": "none",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
@@ -160,10 +160,10 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "closed"
    },
    "weather": {
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -279,7 +279,7 @@
    "x": 3,
    "y": 1,
    "status": "closed",
-   "count": 4,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,10 +296,10 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 3,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "closed",
+    "daneshgah": "none",
     "edari": "closed"
    },
    "weather": {
@@ -483,9 +483,9 @@
    "x": 2,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "closed"
    },
@@ -1380,6 +1380,148 @@
   }
  },
  "news": [
+  {
+   "title": "اطلاعیه تعطیلی خوابگاه‌های دانشگاه ارومیه",
+   "text": "اطلاعیه تعطیلی خوابگاه‌های دانشگاه ارومیه\n\nبدنبال آغاز جنگ تحمیلی چهارم توسط دشمن متجاوزگر در اطلاعیه صادره از دانشگاه ارومیه تا برقراری شرایط عادی، خوابگاه‌های دانشجویی تعطیل است.",
+   "url": "https://www.isna.ir/news/1405101207007/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A7%D8%A8%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B1%D9%88%D9%85%DB%8C%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2027-01-02T05:38:03+00:00"
+  },
+  {
+   "title": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد",
+   "text": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد\n\nاستاندار قزوین از دورکاری دستگاه‌های اجرایی در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها شنبه ۱۲دی‌ماه خبر داد و جزئیات تداوم خدمات و نحوه فعالیت بان",
+   "url": "https://www.isna.ir/news/1405101207001/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D8%A7-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2027-01-02T05:34:04+00:00"
+  },
+  {
+   "title": "بانک‌های تهران به صورت کشیک فعال هستند",
+   "text": "بانک‌های تهران به صورت کشیک فعال هستند\n\nدرپی تجاوز آمریکا و اسرائیل به خاک کشورمان، ادارات و مدارس کشور دورکار اعلام شدند و با هماهنگی استانداری تهران، فعالیت بانک‌های دولتی و نیمه‌دولتی در استان تهران امروز (شنبه ۱۲ دی‌",
+   "url": "https://www.isna.ir/news/1405101207004/%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%DA%A9%D8%B4%DB%8C%DA%A9-%D9%81%D8%B9%D8%A7%D9%84-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T05:33:55+00:00"
+  },
+  {
+   "title": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد",
+   "text": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد\n\nقزوین - ایرنا - استاندارقزوین ازدورکاری دستگاه‌های اجرایی در این استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها خبر داد و جزییات تداوم خدمات و نحوه فعالیت",
+   "url": "https://www.irna.ir/news/86365736/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D8%A7-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "قزوین"
+   ],
+   "province_keys": [
+    "qazvin"
+   ],
+   "ts": "2027-01-02T05:28:45+00:00"
+  },
+  {
+   "title": "مدارس و مراکز آموزشی همدان غیرحضوری شد",
+   "text": "مدارس و مراکز آموزشی همدان غیرحضوری شد\n\nروابط عمومی استانداری همدان شنبه ۱۲ دی طی اطلاعیه‌ای نحوه فعالیت مدارس و مراکز آموزشی، کارکنان دستگاه‌های اجرایی استان همدان را  تا اطلاع ثانوی اعلام کرد.",
+   "url": "https://www.isna.ir/news/1405101206988/%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "همدان"
+   ],
+   "province_keys": [
+    "hamedan"
+   ],
+   "ts": "2027-01-02T05:28:09+00:00"
+  },
+  {
+   "title": "فعالیت بورس‌ها امروز برقرار است",
+   "text": "فعالیت بورس‌ها امروز برقرار است\n\nسازمان بورس و اوراق بهادار اعلام کرد: بر اساس اعلام قبلی در خصوص شرایط تعطیلی بازار در وضعیت جنگی، با توجه به فعالیت شعب کشیک بانک‌ها، فعالیت بورس‌ها امروز طبق روال همیشگی برقرار است.",
+   "url": "https://www.isna.ir/news/1405101207000/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-02T05:28:07+00:00"
+  },
   {
    "title": "تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی",
    "text": "تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی\n\nفرمانداری پیرانشهر در اطلاعیه ای از تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی، خبر داد.",
@@ -2509,140 +2651,6 @@
     "lorestan"
    ],
    "ts": "2027-01-02T02:02:05+00:00"
-  },
-  {
-   "title": "دورکاری ادارات و دستگاه‌های اجرایی استان تهران تا اطلاع ثانوی",
-   "text": "دورکاری ادارات و دستگاه‌های اجرایی استان تهران تا اطلاع ثانوی\n\nاستاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد",
-   "url": "https://fararu.com/fa/news/1028394/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C",
-   "source": "فرارو · ایرنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-02T01:56:57+00:00"
-  },
-  {
-   "title": "استاندار تهران از دورکاری ادارات تهران از روز شنبه خبر داد",
-   "text": "استاندار تهران از دورکاری ادارات تهران از روز شنبه خبر داد\n\nتهران- استاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد.",
-   "url": "https://www.mehrnews.com/news/7060960/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-02T01:56:13+00:00"
-  },
-  {
-   "title": "فعالیت ادارات لرستان دورکار شد",
-   "text": "فعالیت ادارات لرستان دورکار شد\n\nخرم‌آباد- معاون توسعه مدیریت و منابع استانداری لرستان از دورکار بودن فعالیت ادارات و دستگاه‌های اجرایی این استان خبر داد.",
-   "url": "https://www.mehrnews.com/news/7060971/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF",
-   "source": "مهر · ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "خرم‌آباد"
-   ],
-   "provinces": [
-    "لرستان"
-   ],
-   "province_keys": [
-    "lorestan"
-   ],
-   "ts": "2027-01-02T01:56:12+00:00"
-  },
-  {
-   "title": "دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تهران تا اطلاع ثانوی",
-   "text": "دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تهران تا اطلاع ثانوی\n\nاستاندار تهران از دورکاری ادارات، وزارتخانه‌ها، سازمان‌ها و دستگاه‌های اجرایی مستقر در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها از شنبه",
-   "url": "https://www.yjc.ir/fa/news/9164739/دورکاری-ادارات-و-دستگاه‌های-اجرایی-مستقر-در-استان-تهران-تا-اطلاع-ثانوی",
-   "source": "باشگاه خبرنگاران جوان · ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-02T01:56:06+00:00"
-  },
-  {
-   "title": "🔴 #فوری تکمیلی | سخنگوی وزارت آموزش و پرورش از غیرحضوری شدن فعالیت مدارس سراسر کشور در روز شنبه ۱۲ دی‌ماه خبر داد ! \n\n 🔹",
-   "text": "🔴 #فوری تکمیلی | سخنگوی وزارت آموزش و پرورش از غیرحضوری شدن فعالیت مدارس سراسر کشور در روز شنبه ۱۲ دی‌ماه خبر داد ! \n\n 🔹️ علی فرهادی  سخنگوی وزارت آموزش و پرورش تصریح کرد : با اشاره به شرایط فعلی کشور و در پی تجاوز رژیم ",
-   "url": "https://t.me/Akhbare_madrs/36888",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T01:41:21+00:00"
-  },
-  {
-   "title": "اطلاعیه زمان بندی برگزاری کلاس‌های غیرحضوری در شاد",
-   "text": "اطلاعیه زمان بندی برگزاری کلاس‌های غیرحضوری در شاد\n\nکمیته اجرایی و پشتیبانی شاد اطلاعیه زمان بندی برگزاری کلاس‌های غیرحضوری در شاد را اعلام کرد.",
-   "url": "https://www.isna.ir/news/1405101206896/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A7%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "other",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T01:39:49+00:00"
   }
  ],
  "chart": [
@@ -2756,7 +2764,7 @@
   },
   {
    "date": "2026-12-31",
-   "count": 21
+   "count": 15
   },
   {
    "date": "2027-01-01",
@@ -2764,7 +2772,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 66
+   "count": 72
   }
  ],
  "top": [
@@ -2774,7 +2782,7 @@
   },
   {
    "name": "تهران",
-   "count": 23
+   "count": 24
   },
   {
    "name": "لرستان",
