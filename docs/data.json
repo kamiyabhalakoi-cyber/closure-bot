@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:26:13.778967+03:30",
+ "updated": "2027-01-02T18:36:47.635773+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,7 +24,7 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 10,
+   "count": 11,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 18,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 8,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -517,7 +517,7 @@
    "x": 5,
    "y": 3,
    "status": "closed",
-   "count": 7,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,82 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 تمامی مدارس زنجان تا پایان هفته غیرحضوری شد؛ امتحانات لغو شد \n\n 🔹 طبق اعلام استانداری زنجان، فعالیت آموزشی تمامی مدارس",
+   "text": "🔴 تمامی مدارس زنجان تا پایان هفته غیرحضوری شد؛ امتحانات لغو شد \n\n 🔹 طبق اعلام استانداری زنجان، فعالیت آموزشی تمامی مدارس استان از یکشنبه ۱۳ دی‌ماه تا پایان هفته به‌صورت مجازی در بستر شاد برگزار می‌شود.\n 🔹 تمامی امتحانات ",
+   "url": "https://t.me/moallemannews/59710",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "middle"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-02T15:04:02+00:00"
+  },
+  {
+   "title": "مدارس البرز تا پایان هفته غیرحضوری است",
+   "text": "مدارس البرز تا پایان هفته غیرحضوری است\n\nمدیرکل آموزش و پرورش استان البرز گفت: با توجه به شرایط فعلی کشور، مدارس تا پایان هفته غیرحضوری خواهد شد.",
+   "url": "https://www.isna.ir/news/1405101207689/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2027-01-02T15:02:35+00:00"
+  },
+  {
+   "title": "🔴 مدارس استان فارس از فردا یکشنبه ۱۳ دی آموزش مجازی در پلتفرم های مختلف آغاز میشود و از دبیران خواستیم نیمه دوم کتاب را ",
+   "text": "🔴 مدارس استان فارس از فردا یکشنبه ۱۳ دی آموزش مجازی در پلتفرم های مختلف آغاز میشود و از دبیران خواستیم نیمه دوم کتاب را تدریس کنند و آزمون ها تا اطلاع ثانوی لغو می‌گردد. \n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59709",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "فارس"
+   ],
+   "province_keys": [
+    "fars"
+   ],
+   "ts": "2027-01-02T14:56:43+00:00"
+  },
   {
    "title": "🔴 فوریفعالیت کلیه مدارس استان فارس از فردا یکشنبه ۱۳ دی آموزش مجازی آغاز میشود و از دبیران خواستیم نیمه دوم کتاب را تدری",
    "text": "🔴 فوریفعالیت کلیه مدارس استان فارس از فردا یکشنبه ۱۳ دی آموزش مجازی آغاز میشود و از دبیران خواستیم نیمه دوم کتاب را تدریس کنند و آزمون ها تا اطلاع ثانوی لغو می‌گردد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbar",
@@ -2617,85 +2693,6 @@
     "golestan"
    ],
    "ts": "2027-01-02T13:13:56+00:00"
-  },
-  {
-   "title": "فعالیت مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری خواهد بود",
-   "text": "فعالیت مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری خواهد بود\n\nفعالیت مدارس و مراکز آموزشی، ورزشی و فرهنگی استان مرکزی تا اطلاع ثانوی به‌صورت غیرحضوری خواهد بود.",
-   "url": "https://www.isna.ir/news/1405101207559/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2027-01-02T12:42:22+00:00"
-  },
-  {
-   "title": "فعالیت مراکز آموزشی و مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری شد",
-   "text": "فعالیت مراکز آموزشی و مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری شد\n\nاراک - ایرنا - اداره‌کل آموزش و پرورش استان مرکزی با صدور اطلاعیه‌ای اعلام کرد: فعالیت تمامی مدارس و مراکز آموزشی، فرهنگی و ورزشی وابسته به این اداره‌کل",
-   "url": "https://www.irna.ir/news/86366474/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "استان مرکزی",
-    "اراک"
-   ],
-   "provinces": [
-    "مرکزی"
-   ],
-   "province_keys": [
-    "markazi"
-   ],
-   "ts": "2027-01-02T12:37:29+00:00"
-  },
-  {
-   "title": "🔴 آموزش مدارس یزد در روزهای ۱۳ و ۱۴  دی‌ماه ۱۴۰۵ غیرحضوری خواهد بود | امتحانات این دو روز هم لغو شد! \n  \n معاون استاندار",
-   "text": "🔴 آموزش مدارس یزد در روزهای ۱۳ و ۱۴  دی‌ماه ۱۴۰۵ غیرحضوری خواهد بود | امتحانات این دو روز هم لغو شد! \n  \n معاون استاندار یزد:\n 🔹 آموزش مدارس استان یزد در تمام مقاطع روزهای یکشنبه و دوشنبه، ۱۳ و ۱۴ دی‌ماه ۱۴۰۵، به‌صورت غی",
-   "url": "https://t.me/Akhbare_madrs/36911",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "لرستان",
-    "یزد"
-   ],
-   "province_keys": [
-    "lorestan",
-    "yazd"
-   ],
-   "ts": "2027-01-02T12:27:29+00:00"
   }
  ],
  "chart": [
@@ -2813,11 +2810,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 35
+   "count": 32
   },
   {
    "date": "2027-01-02",
-   "count": 155
+   "count": 158
   }
  ],
  "top": [
@@ -2827,11 +2824,11 @@
   },
   {
    "name": "لرستان",
-   "count": 18
+   "count": 17
   },
   {
    "name": "البرز",
-   "count": 10
+   "count": 11
   },
   {
    "name": "گیلان",
@@ -2846,12 +2843,12 @@
    "count": 8
   },
   {
-   "name": "یزد",
+   "name": "فارس",
    "count": 8
   },
   {
-   "name": "فارس",
-   "count": 7
+   "name": "آذربایجان شرقی",
+   "count": 6
   }
  ],
  "stats": {
