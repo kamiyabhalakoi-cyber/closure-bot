@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:48:01.036452+03:30",
+ "updated": "2027-01-02T18:58:42.212808+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -126,7 +126,7 @@
    "x": 3,
    "y": 4,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -347,7 +347,7 @@
    "x": 1,
    "y": 2,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 6,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,76 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 بوشهر | مدارس بوشهر تا پایان هفته غیرحضوری شد؛ تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفت",
+   "text": "🔴 بوشهر | مدارس بوشهر تا پایان هفته غیرحضوری شد؛ تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفته به‌صورت غیرحضوری خواهد بود.\n\n 🔹 تمامی امتحانات مدارس استان نیز تا اطلاع ثانوی لغو شد. \n 🔗 @Moallem",
+   "url": "https://t.me/moallemannews/59712",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "بوشهر"
+   ],
+   "province_keys": [
+    "bushehr"
+   ],
+   "ts": "2027-01-02T15:28:02+00:00"
+  },
+  {
+   "title": "بازار ارز تجاری فردا فعال است/ ساعات معاملات تغییر کرد",
+   "text": "بازار ارز تجاری فردا فعال است/ ساعات معاملات تغییر کرد\n\nسخنگوی مرکز مبادله ایران اعلام کرد: بازار ارز تجاری در روز یکشنبه (۱۳ دی ماه ۱۴۰۵) دایر است.",
+   "url": "https://www.isna.ir/news/1405101207705/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B1%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D9%81%D8%B9%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%DA%A9%D8%B1%D8%AF",
+   "source": "ایسنا",
+   "kind": "open",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "یکشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-02T15:24:39+00:00"
+  },
+  {
+   "title": "ادارات استان کرمانشاه در روزهای یکشنبه و دوشنبه ۵۰ درصد دورکار شدند/ مدارس غیرحضوری",
+   "text": "ادارات استان کرمانشاه در روزهای یکشنبه و دوشنبه ۵۰ درصد دورکار شدند/ مدارس غیرحضوری\n\nکرمانشاه-ایرنا- معاون توسعه مدیریت و منابع استاندار کرمانشاه از اجرای دورکاری ۵۰ درصدی کارکنان دستگاه‌های اجرایی استان در روزهای یکشنبه",
+   "url": "https://www.irna.ir/news/86366728/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D9%88-%D8%AF%D9%88%D8%B4%D9%86%D8%A8%D9%87-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2027-01-02T15:20:26+00:00"
+  },
   {
    "title": "🔴 فوری فعالیت کلیه مدارس استان کرمانشاه فردا و پس فردا غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
    "text": "🔴 فوری فعالیت کلیه مدارس استان کرمانشاه فردا و پس فردا غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
@@ -2612,85 +2682,6 @@
     "lorestan"
    ],
    "ts": "2027-01-02T13:19:21+00:00"
-  },
-  {
-   "title": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت ح",
-   "text": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت حفظ آرامش اجتماعی و رفع نگرانی خانواده ها از فردا ۱۳ دی‌ماه تا پایان هفته مدارس ابتدایی استان به صورت",
-   "url": "https://t.me/moallemannews/59693",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2027-01-02T13:19:20+00:00"
-  },
-  {
-   "title": "🔴 #فوری | آموزش در کویت غیرحضوری شد؛ امتحانات تا ۱۶ دی به تعویق افتاد \n\n 🔹 وزارت آموزش کویت اعلام کرد تمامی فعالیت‌های آ",
-   "text": "🔴 #فوری | آموزش در کویت غیرحضوری شد؛ امتحانات تا ۱۶ دی به تعویق افتاد \n\n 🔹 وزارت آموزش کویت اعلام کرد تمامی فعالیت‌های آموزشی به‌صورت غیرحضوری و از راه دور دنبال خواهد شد.\n\n 🔹 همچنین امتحانات تا ۶ ژانویه (۱۶ دی‌ماه) به ت",
-   "url": "https://t.me/Akhbare_madrs/36913",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۶ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T13:17:07+00:00"
-  },
-  {
-   "title": "🔴 کلیه مدارس استان گیلان در دوره متوسطه از برگزاری امتحانات نوبت اول به صورت حضوری و غیر حضوری از روز شنبه(۱۲ دی ماه)  ل",
-   "text": "🔴 کلیه مدارس استان گیلان در دوره متوسطه از برگزاری امتحانات نوبت اول به صورت حضوری و غیر حضوری از روز شنبه(۱۲ دی ماه)  لغایت روز دوشنبه (۱۴ دی ماه) خودداری نمایند",
-   "url": "https://t.me/moallemannews/59694",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "دوشنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "دوره"
-   ],
-   "provinces": [
-    "گیلان",
-    "لرستان"
-   ],
-   "province_keys": [
-    "gilan",
-    "lorestan"
-   ],
-   "ts": "2027-01-02T13:16:03+00:00"
   }
  ],
  "chart": [
@@ -2808,11 +2799,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 29
+   "count": 27
   },
   {
    "date": "2027-01-02",
-   "count": 161
+   "count": 163
   }
  ],
  "top": [
