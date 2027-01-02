@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:35:53.207067+03:30",
+ "updated": "2027-01-02T06:46:36.235612+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 27,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 8,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 2,
+   "count": 1,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -449,11 +449,11 @@
    "x": 3,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,60 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت ادارات استان مرکزی امروز با ۵۰ درصد ظرفیت انجام می‌شود",
+   "text": "فعالیت ادارات استان مرکزی امروز با ۵۰ درصد ظرفیت انجام می‌شود\n\nاراک - ایرنا - بر اساس اعلام استانداری مرکزی، فعالیت دستگاه‌های اجرایی این استان امروز شنبه ۱۲ دی‌ماه با ۵۰ درصد ظرفیت نیروی انسانی ( با اولویت دورکاری بانوا",
+   "url": "https://www.irna.ir/news/86365580/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A8%D8%A7-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "استان مرکزی",
+    "اراک"
+   ],
+   "provinces": [
+    "مرکزی"
+   ],
+   "province_keys": [
+    "markazi"
+   ],
+   "ts": "2027-01-02T03:07:37+00:00"
+  },
+  {
+   "title": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ دی ماه",
+   "text": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ دی ماه\n\nفعالیت تمامی ادارات استان خراسان رضوی در روز شنبه ۱۲ دی ماه تعطیل شد.",
+   "url": "https://www.isna.ir/news/1405101206922/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%DB%B1%DB%B2-%D8%B1%DB%8C-%D9%85%D8%A7%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2027-01-02T03:07:01+00:00"
+  },
   {
    "title": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ ری ماه",
    "text": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ ری ماه\n\nفعالیت تمامی ادارات استان خراسان رضوی در روز شنبه ۱۲ دی ماه تعطیل شد.",
@@ -2494,48 +2548,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-01T23:11:13+00:00"
-  },
-  {
-   "title": "آموزش دانش‌آموزان برخی مدارس کوهستانی و  عشایری گیلان غیرحضوری شد",
-   "text": "آموزش دانش‌آموزان برخی مدارس کوهستانی و  عشایری گیلان غیرحضوری شد\n\nرشت - ایرنا- مدیرکل آموزش و پرورش گیلان گفت: بارش برف، برودت هوا، یخبندان و مسدود بودن برخی مسیرهای مواصلاتی موجب تعطیلی برخی واحدهای آموزشی عشایری و کوه",
-   "url": "https://www.irna.ir/news/86365444/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%88-%D8%B9%D8%B4%D8%A7%DB%8C%D8%B1%DB%8C-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "رشت"
-   ],
-   "provinces": [
-    "گیلان"
-   ],
-   "province_keys": [
-    "gilan"
-   ],
-   "ts": "2027-01-01T23:10:19+00:00"
-  },
-  {
-   "title": "🔴 #فوری | صداسیما : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد! \n\n هیچ آزمونی حتی آنلاین هم فعلا برگزار نخواهد شد",
-   "text": "🔴 #فوری | صداسیما : امتحانات مدارس و دانشگاه‌ها تا اطلاع ثانوی لغو شد! \n\n هیچ آزمونی حتی آنلاین هم فعلا برگزار نخواهد شد!! \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36858",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:10:10+00:00"
   }
  ],
  "chart": [
@@ -2641,11 +2653,11 @@
   },
   {
    "date": "2026-12-29",
-   "count": 1
+   "count": 0
   },
   {
    "date": "2026-12-30",
-   "count": 28
+   "count": 27
   },
   {
    "date": "2026-12-31",
@@ -2657,13 +2669,13 @@
   },
   {
    "date": "2027-01-02",
-   "count": 36
+   "count": 38
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 28
+   "count": 27
   },
   {
    "name": "زنجان",
@@ -2690,7 +2702,7 @@
    "count": 10
   },
   {
-   "name": "خراسان جنوبی",
+   "name": "خراسان رضوی",
    "count": 9
   }
  ],
