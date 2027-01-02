@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:08:16.812758+03:30",
+ "updated": "2027-01-02T11:19:27.035735+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,10 +7,10 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 23,
+   "count": 24,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 13,
+   "count": 12,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,10 +415,10 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
-    "daneshgah": "none",
+    "daneshgah": "closed",
     "edari": "closed"
    },
    "weather": {
@@ -1380,6 +1380,32 @@
   }
  },
  "news": [
+  {
+   "title": "تعطیلی تمامی دوره‌های کارآموزی دانشجویان در پی حملات مجدد به کشور",
+   "text": "تعطیلی تمامی دوره‌های کارآموزی دانشجویان در پی حملات مجدد به کشور\n\nدر پی آغاز حملات مجدد به کشور و با توجه به شرایط جنگی، تمامی دوره‌های کارآموزی دانشجویان دانشکده‌های دانشگاه علوم پزشکی تهران تعطیل شد.",
+   "url": "https://www.isna.ir/news/1405101207155/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D9%88%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D9%88%D8%B2%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%AC%D8%AF%D8%AF-%D8%A8%D9%87",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "daneshgah",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "لرستان",
+    "تهران"
+   ],
+   "province_keys": [
+    "lorestan",
+    "tehran"
+   ],
+   "ts": "2027-01-02T07:39:49+00:00"
+  },
   {
    "title": "🔴 دانشگاه‌های صنعتی اصفهان و شیراز هدف حمله قرار گرفتند \n\n 🔹 در پی حملات منتسب به آمریکا و اسرائیل، یکی از پژوهشکده‌های ",
    "text": "🔴 دانشگاه‌های صنعتی اصفهان و شیراز هدف حمله قرار گرفتند \n\n 🔹 در پی حملات منتسب به آمریکا و اسرائیل، یکی از پژوهشکده‌های دانشگاه صنعتی اصفهان و یک سوله تحقیقاتی دانشگاه شیراز هدف قرار گرفتند.\n\n اولین چنلی که خبر تعطیلی رو",
@@ -2596,31 +2622,6 @@
     "khorasan_razavi"
    ],
    "ts": "2027-01-02T03:07:01+00:00"
-  },
-  {
-   "title": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ ری ماه",
-   "text": "تعطیلی فعالیت ادارات خراسان رضوی در ۱۲ ری ماه\n\nفعالیت تمامی ادارات استان خراسان رضوی در روز شنبه ۱۲ دی ماه تعطیل شد.",
-   "url": "https://www.isna.ir/news/1405101206922/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AF%D8%B1-%DB%B1%DB%B2-%D8%B1%DB%8C-%D9%85%D8%A7%D9%87",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "خراسان رضوی"
-   ],
-   "province_keys": [
-    "khorasan_razavi"
-   ],
-   "ts": "2027-01-02T02:56:15+00:00"
   }
  ],
  "chart": [
@@ -2734,7 +2735,7 @@
   },
   {
    "date": "2026-12-31",
-   "count": 4
+   "count": 3
   },
   {
    "date": "2027-01-01",
@@ -2742,7 +2743,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 82
+   "count": 83
   }
  ],
  "top": [
@@ -2752,23 +2753,23 @@
   },
   {
    "name": "تهران",
-   "count": 23
+   "count": 24
   },
   {
    "name": "لرستان",
-   "count": 15
+   "count": 16
   },
   {
    "name": "یزد",
    "count": 14
   },
   {
-   "name": "کرمان",
+   "name": "فارس",
    "count": 13
   },
   {
-   "name": "فارس",
-   "count": 13
+   "name": "کرمان",
+   "count": 12
   },
   {
    "name": "اردبیل",
