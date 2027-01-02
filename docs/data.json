@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:46:36.235612+03:30",
+ "updated": "2027-01-02T06:57:24.563548+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,11 +211,11 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 7,
+   "count": 9,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 16,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,55 @@
   }
  },
  "news": [
+  {
+   "title": "ادارات خوزستان امروز دورکار شدند",
+   "text": "ادارات خوزستان امروز دورکار شدند\n\nبا اعلام استانداری خوزستان، ادارات استان امروز شنبه دورکار شدند.",
+   "url": "https://www.isna.ir/news/1405101206928/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2027-01-02T03:23:09+00:00"
+  },
+  {
+   "title": "ادارات خوزستان امروز دورکار شدند",
+   "text": "ادارات خوزستان امروز دورکار شدند\n\nبا اعلام استانداری خوزستان، ادارات استان امروز دورکار شدند.",
+   "url": "https://www.isna.ir/news/1405101206928/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "خوزستان"
+   ],
+   "province_keys": [
+    "khuzestan"
+   ],
+   "ts": "2027-01-02T03:17:37+00:00"
+  },
   {
    "title": "فعالیت ادارات استان مرکزی امروز با ۵۰ درصد ظرفیت انجام می‌شود",
    "text": "فعالیت ادارات استان مرکزی امروز با ۵۰ درصد ظرفیت انجام می‌شود\n\nاراک - ایرنا - بر اساس اعلام استانداری مرکزی، فعالیت دستگاه‌های اجرایی این استان امروز شنبه ۱۲ دی‌ماه با ۵۰ درصد ظرفیت نیروی انسانی ( با اولویت دورکاری بانوا",
@@ -2508,46 +2557,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-01T23:26:45+00:00"
-  },
-  {
-   "title": "🔴 خبر تعطیلی مدارس و لغو امتحانات رسمیه پانشین فردا برین مدرسه تمامی مدارس کشور تعطیل و امتحانات لغو شد اولین چنلی که خب",
-   "text": "🔴 خبر تعطیلی مدارس و لغو امتحانات رسمیه پانشین فردا برین مدرسه تمامی مدارس کشور تعطیل و امتحانات لغو شد اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36857",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:11:15+00:00"
-  },
-  {
-   "title": "🔴 خبر تعطیلی مدارس و لغو امتحانات رسمیه پانشین فردا برین مدرسه\n\nتمامی مدارس کشور تعطیل و امتحانات لغو شد\n 🔗 @MoallemanNe",
-   "text": "🔴 خبر تعطیلی مدارس و لغو امتحانات رسمیه پانشین فردا برین مدرسه\n\nتمامی مدارس کشور تعطیل و امتحانات لغو شد\n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59656",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "فردا"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T23:11:13+00:00"
   }
  ],
  "chart": [
@@ -2657,7 +2666,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 27
+   "count": 25
   },
   {
    "date": "2026-12-31",
@@ -2669,7 +2678,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 38
+   "count": 40
   }
  ],
  "top": [
@@ -2683,7 +2692,7 @@
   },
   {
    "name": "لرستان",
-   "count": 16
+   "count": 15
   },
   {
    "name": "یزد",
@@ -2702,7 +2711,7 @@
    "count": 10
   },
   {
-   "name": "خراسان رضوی",
+   "name": "خراسان جنوبی",
    "count": 9
   }
  ],
