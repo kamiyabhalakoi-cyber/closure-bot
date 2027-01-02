@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:29:50.379669+03:30",
+ "updated": "2027-01-02T07:40:47.983174+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -24,11 +24,11 @@
    "x": 4,
    "y": 1,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 8,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,12 +346,12 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "none",
-   "count": 0,
+   "status": "warning",
+   "count": 1,
    "layers": {
     "madrasa": "none",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "warning"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,79 @@
   }
  },
  "news": [
+  {
+   "title": "فعالیت ادارات زنجان به صورت ۵۰ درصد حضوری شد",
+   "text": "فعالیت ادارات زنجان به صورت ۵۰ درصد حضوری شد\n\nزنجان -ایرنا- استانداری زنجان اعلام کرد: فعالیت کارکنان دستگاه‌های اجرایی در استان از روز شنبه ۱۲ دی‌ماه تا اطلاع ثانوی به‌صورت ۵۰ درصد حضوری است و مابقی به‌صورت دورکاری خواه",
+   "url": "https://www.irna.ir/news/86365649/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-02T04:01:36+00:00"
+  },
+  {
+   "title": "فعالیت ادارات استان کرمانشاه امروز شنبه بدون تغییر ادامه دارد",
+   "text": "فعالیت ادارات استان کرمانشاه امروز شنبه بدون تغییر ادامه دارد\n\nکرمانشاه- ایرنا- مدیرکل مدیریت بحران استانداری کرمانشاه اعلام کرد: فعالیت تمامی ادارات و دستگاه‌های اجرایی استان در روز شنبه ۱۲ دی‌ماه به روال عادی برقرار اس",
+   "url": "https://www.irna.ir/news/86365656/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1%D8%AF",
+   "source": "ایرنا",
+   "kind": "open",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2027-01-02T04:01:35+00:00"
+  },
+  {
+   "title": "ادارات البرز دورکار شدند",
+   "text": "ادارات البرز دورکار شدند\n\nاستانداری البرز از دورکاری ادارات استان تا اطلاع بعدی خبر داد.",
+   "url": "https://www.isna.ir/news/1405101206944/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "البرز"
+   ],
+   "province_keys": [
+    "alborz"
+   ],
+   "ts": "2027-01-02T04:00:58+00:00"
+  },
   {
    "title": "ادارات کرمان روز شنبه دورکار و آموزش در این استان‌ غیرحضوری است‌",
    "text": "ادارات کرمان روز شنبه دورکار و آموزش در این استان‌ غیرحضوری است‌\n\nکرمان - ایرنا - استاندار کرمان با اشاره به دورکاری ادارات و دستگاه‌های اجرایی استان در روز شنبه ۱۲ دی‌ماه، از غیرحضوری شدن فعالیت آموزشی مدارس و دانشگاه‌ه",
@@ -2549,73 +2622,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-02T01:00:39+00:00"
-  },
-  {
-   "title": "ادارات کل و مناطق آموزش و پرورش سراسر کشور روز شنبه دورکار هستند",
-   "text": "ادارات کل و مناطق آموزش و پرورش سراسر کشور روز شنبه دورکار هستند\n\nتهران- ایرنا- سخنگوی وزارت آموزش و پرورش از دورکاری ادارات کل و ادارات مناطق آموزش و پرورش در سراسر کشور در روز شنبه (۱۲ دی) خبر داد.",
-   "url": "https://www.irna.ir/news/86365545/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%DA%A9%D9%84-%D9%88-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88-%D9%BE%D8%B1%D9%88%D8%B1%D8%B4-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B1%D9%88%D8%B2-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-02T00:57:16+00:00"
-  },
-  {
-   "title": "🔴 #اطلاع_رسانی | آخرین وضعیت دانشگاه \n\n 🔸 ️با اعلام شبکهٔ خبر مدارس و دانشگاه‌های سراسر کشور به دلیل حملات خارجی تا اطلا",
-   "text": "🔴 #اطلاع_رسانی | آخرین وضعیت دانشگاه \n\n 🔸 ️با اعلام شبکهٔ خبر مدارس و دانشگاه‌های سراسر کشور به دلیل حملات خارجی تا اطلاع ثانوی تعطیل اعلام شدند.\n\n 🔸 در صورت تداوم شرایط جنگی در هفته‌های آینده احتمالاً باید شاهد برگزاری ",
-   "url": "https://t.me/Akhbare_madrs/36875",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "rumor",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T00:54:19+00:00"
-  },
-  {
-   "title": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه ه",
-   "text": "🔴 درخواست زیاد داشتیم بچه ها چنل رو تو پیامرسانهای داخلی بزنین اینجا باشین برا اونایی که دسترسی به نت ندارن و ....واسه همه بچه ها بفرستین تو چنل هامون جوین بدن اعلام نتایج و کارنامه ها و اخبار کنکورو تعطیلی مدارس و وضعیت",
-   "url": "https://t.me/moallemannews/59663",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "هامون"
-   ],
-   "provinces": [
-    "سیستان و بلوچستان"
-   ],
-   "province_keys": [
-    "sistan"
-   ],
-   "ts": "2027-01-02T00:38:05+00:00"
   }
  ],
  "chart": [
@@ -2725,7 +2731,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 11
+   "count": 8
   },
   {
    "date": "2026-12-31",
@@ -2737,13 +2743,13 @@
   },
   {
    "date": "2027-01-02",
-   "count": 54
+   "count": 56
   }
  ],
  "top": [
   {
    "name": "زنجان",
-   "count": 28
+   "count": 29
   },
   {
    "name": "تهران",
@@ -2770,13 +2776,13 @@
    "count": 11
   },
   {
-   "name": "خراسان جنوبی",
-   "count": 9
+   "name": "خراسان رضوی",
+   "count": 8
   }
  ],
  "stats": {
   "closed": 25,
-  "warning": 1,
+  "warning": 2,
   "total_news": 200
  }
 }
