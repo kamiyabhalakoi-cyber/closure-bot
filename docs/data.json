@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:52:26.836528+03:30",
+ "updated": "2027-01-02T06:03:39.632327+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,7 +7,7 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 30,
+   "count": 29,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -23,10 +23,10 @@
    "name": "البرز",
    "x": 4,
    "y": 1,
-   "status": "none",
-   "count": 0,
+   "status": "closed",
+   "count": 1,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
     "edari": "none"
    },
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 2,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -58,11 +58,11 @@
    "x": 1,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "low",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -211,7 +211,7 @@
    "x": 2,
    "y": 4,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -245,7 +245,7 @@
    "x": 6,
    "y": 1,
    "status": "closed",
-   "count": 5,
+   "count": 4,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -296,9 +296,9 @@
    "x": 4,
    "y": 2,
    "status": "closed",
-   "count": 1,
+   "count": 2,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "closed",
     "edari": "none"
    },
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 4,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 15,
+   "count": 16,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -500,7 +500,7 @@
    "x": 6,
    "y": 2,
    "status": "closed",
-   "count": 14,
+   "count": 15,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -1380,6 +1380,104 @@
   }
  },
  "news": [
+  {
+   "title": "تمامی کارکنان ادارات آذربایجان‌غربی شنبه دورکار شدند",
+   "text": "تمامی کارکنان ادارات آذربایجان‌غربی شنبه دورکار شدند\n\nارومیه - ایرنا - ستاد مدیریت بحران آذربایجان‌غربی در اطلاعیه‌ای اعلام کرد: تمامی کارکنان دستگاه‌های اجرایی و ادارات استان امروز شنبه ۱۲ دی‌ماه به‌صورت دورکاری فعالیت ",
+   "url": "https://www.irna.ir/news/86365549/%D8%AA%D9%85%D8%A7%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C-%D8%B4%D9%86%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "confirmed",
+   "levels": [],
+   "effect": [
+    "امروز",
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "ارومیه"
+   ],
+   "provinces": [
+    "آذربایجان غربی"
+   ],
+   "province_keys": [
+    "west_azarbaijan"
+   ],
+   "ts": "2027-01-02T02:29:57+00:00"
+  },
+  {
+   "title": "🔴 آنچه تا کنون گذشت: \n +خبرگزاری تسنیم: ساعتی پیش، دکتر سعید جلیلی به همراه همسر و فرزندشان در حمله دشمن آمریکایی-صهیونی",
+   "text": "🔴 آنچه تا کنون گذشت: \n +خبرگزاری تسنیم: ساعتی پیش، دکتر سعید جلیلی به همراه همسر و فرزندشان در حمله دشمن آمریکایی-صهیونی به شهادت رسیده‌اند.\n +در حال حاضر فقط ۸ درصد مردم ایران به اینترنت دسترسی دارن! \n +ساعات حضور دانش‌",
+   "url": "https://t.me/Akhbare_madrs/36894",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "elem",
+    "middle",
+    "high"
+   ],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "کرج",
+    "تبریز",
+    "مشهد",
+    "اهواز"
+   ],
+   "provinces": [
+    "البرز",
+    "آذربایجان شرقی",
+    "گیلان",
+    "اصفهان",
+    "خراسان رضوی",
+    "خوزستان",
+    "لرستان",
+    "قم",
+    "تهران",
+    "یزد"
+   ],
+   "province_keys": [
+    "alborz",
+    "east_azarbaijan",
+    "gilan",
+    "isfahan",
+    "khorasan_razavi",
+    "khuzestan",
+    "lorestan",
+    "qom",
+    "tehran",
+    "yazd"
+   ],
+   "ts": "2027-01-02T02:24:33+00:00"
+  },
+  {
+   "title": "اطلاعیه زمانبندی برگزاری کلاس‌های غیرحضوری در شاد",
+   "text": "اطلاعیه زمانبندی برگزاری کلاس‌های غیرحضوری در شاد\n\nکمیته اجرایی و پشتیبانی شاد در خصوص زمان بندی برگزاری کلاس های مجازی در بستر این سامانه در روز شنبه(۱۲ دی) اطلاعیه ای صادر کرد.",
+   "url": "https://www.yjc.ir/fa/news/9164754/اطلاعیه-زمانبندی-برگزاری-کلاس‌های-غیرحضوری-در-شاد",
+   "source": "باشگاه خبرنگاران جوان",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-02T02:23:32+00:00"
+  },
   {
    "title": "ادارات لرستان دورکار شدند",
    "text": "ادارات لرستان دورکار شدند\n\nمعاون توسعه و منابع استاندار لرستان از دورکار بودن فعالیت ادارات و دستگاه‌های اجرایی استان خبر داد.",
@@ -2410,75 +2508,6 @@
    "provinces": [],
    "province_keys": [],
    "ts": "2027-01-01T22:42:49+00:00"
-  },
-  {
-   "title": "کاظمی : حالا فکر میکنم خیلی هم به صلاح نیست مدارس حضوری باشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_ma",
-   "text": "کاظمی : حالا فکر میکنم خیلی هم به صلاح نیست مدارس حضوری باشه. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36844",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T22:31:36+00:00"
-  },
-  {
-   "title": "✅ نگران غیرحضوری شدن مدرسه ای؟ 🙈 \n 📝 میدونم استرس امتحانات و داری فکر میکنی عقب افتادی 😰 \n 👈 الان دقیقا آخرین فرصت جبران",
-   "text": "✅ نگران غیرحضوری شدن مدرسه ای؟ 🙈 \n 📝 میدونم استرس امتحانات و داری فکر میکنی عقب افتادی 😰 \n 👈 الان دقیقا آخرین فرصت جبرانه 👉 \n کد و بزن شروع کن دیگه بدو 😡 🥲 \n\n*500*100110120#",
-   "url": "https://t.me/Akhbare_madrs/36833",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-01T20:30:10+00:00"
-  },
-  {
-   "title": "مدارس طارم و کوهین فردا غیرحضوری است",
-   "text": "مدارس طارم و کوهین فردا غیرحضوری است\n\nمدیرکل مدیریت بحران استان قزوین اعلام کرد: با توجه به بارش برف، یخبندان و  برودت هوا، فعالیت مدارس ابتدایی شیفت صبح، پیش دبستانی و مهدهای کودک در بخش کوهین و بخش طارم در روز شنبه ۱۲ ",
-   "url": "https://www.isna.ir/news/1405101106844/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B7%D8%A7%D8%B1%D9%85-%D9%88-%DA%A9%D9%88%D9%87%DB%8C%D9%86-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "طارم"
-   ],
-   "provinces": [
-    "قزوین",
-    "زنجان"
-   ],
-   "province_keys": [
-    "qazvin",
-    "zanjan"
-   ],
-   "ts": "2027-01-01T20:20:19+00:00"
   }
  ],
  "chart": [
@@ -2584,7 +2613,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 9
+   "count": 6
   },
   {
    "date": "2026-12-30",
@@ -2600,13 +2629,13 @@
   },
   {
    "date": "2027-01-02",
-   "count": 28
+   "count": 31
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 30
+   "count": 29
   },
   {
    "name": "زنجان",
@@ -2614,11 +2643,11 @@
   },
   {
    "name": "لرستان",
-   "count": 15
+   "count": 16
   },
   {
    "name": "یزد",
-   "count": 14
+   "count": 15
   },
   {
    "name": "اردبیل",
@@ -2638,7 +2667,7 @@
   }
  ],
  "stats": {
-  "closed": 24,
+  "closed": 25,
   "warning": 1,
   "total_news": 200
  }
