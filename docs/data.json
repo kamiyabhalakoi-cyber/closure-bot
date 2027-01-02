@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:36:47.635773+03:30",
+ "updated": "2027-01-02T18:48:01.036452+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 6,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -262,7 +262,7 @@
    "x": 7,
    "y": 3,
    "status": "closed",
-   "count": 4,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -330,7 +330,7 @@
    "x": 6,
    "y": 3,
    "status": "closed",
-   "count": 5,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -346,12 +346,12 @@
    "name": "کرمانشاه",
    "x": 1,
    "y": 2,
-   "status": "warning",
-   "count": 2,
+   "status": "closed",
+   "count": 4,
    "layers": {
-    "madrasa": "none",
+    "madrasa": "closed",
     "daneshgah": "none",
-    "edari": "warning"
+    "edari": "none"
    },
    "weather": {
     "risk": "low",
@@ -1380,6 +1380,80 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 فوری فعالیت کلیه مدارس استان کرمانشاه فردا و پس فردا غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhb",
+   "text": "🔴 فوری فعالیت کلیه مدارس استان کرمانشاه فردا و پس فردا غیرحضوری شد. \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
+   "url": "https://t.me/Akhbare_madrs/36932",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "پس‌فردا",
+    "فردا"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2027-01-02T15:10:07+00:00"
+  },
+  {
+   "title": "🔴 فوری مدارس استان زنجان تا پایان هفته جاری غیرحضوری شدهمچنین کلیه آزمون‌های داخلی مدارس متوسطه اول و دوم در ایام مذکور ",
+   "text": "🔴 فوری مدارس استان زنجان تا پایان هفته جاری غیرحضوری شدهمچنین کلیه آزمون‌های داخلی مدارس متوسطه اول و دوم در ایام مذکور لغو و به زمان دیگری موکول می‌شود.\n \n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخ",
+   "url": "https://t.me/Akhbare_madrs/36931",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [
+    "middle"
+   ],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "زنجان"
+   ],
+   "province_keys": [
+    "zanjan"
+   ],
+   "ts": "2027-01-02T15:08:50+00:00"
+  },
+  {
+   "title": "🔴 مدارس کرمانشاه ۱۳ دی و ۱۴دی ماه غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "text": "🔴 مدارس کرمانشاه ۱۳ دی و ۱۴دی ماه غیرحضوری شد. \n\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59711",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۳ دی",
+    "۱۴ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "کرمانشاه"
+   ],
+   "province_keys": [
+    "kermanshah"
+   ],
+   "ts": "2027-01-02T15:07:42+00:00"
+  },
   {
    "title": "🔴 تمامی مدارس زنجان تا پایان هفته غیرحضوری شد؛ امتحانات لغو شد \n\n 🔹 طبق اعلام استانداری زنجان، فعالیت آموزشی تمامی مدارس",
    "text": "🔴 تمامی مدارس زنجان تا پایان هفته غیرحضوری شد؛ امتحانات لغو شد \n\n 🔹 طبق اعلام استانداری زنجان، فعالیت آموزشی تمامی مدارس استان از یکشنبه ۱۳ دی‌ماه تا پایان هفته به‌صورت مجازی در بستر شاد برگزار می‌شود.\n 🔹 تمامی امتحانات ",
@@ -2617,82 +2691,6 @@
     "lorestan"
    ],
    "ts": "2027-01-02T13:16:03+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی گلستان تا پایان هفته غیرحضوری شد",
-   "text": "مدارس ابتدایی گلستان تا پایان هفته غیرحضوری شد\n\nمعاون توسعه مدیریت و منابع استانداری گلستان از غیرحضوری شدن فعالیت مدارس ابتدایی استان از روز یکشنبه ۱۳ دی‌ماه تا پایان هفته خبر داد و گفت: امتحانات داخلی دانش‌آموزان مقاطع",
-   "url": "https://www.isna.ir/news/1405101207581/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "شنبه",
-    "یکشنبه",
-    "۱۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2027-01-02T13:14:40+00:00"
-  },
-  {
-   "title": "ممنوعیت پذیرش حضوری در فضاهای ورزشی دانش‌آموزی",
-   "text": "ممنوعیت پذیرش حضوری در فضاهای ورزشی دانش‌آموزی\n\nمعاون تربیت‌بدنی و سلامت وزارت آموزش‌وپرورش با تأکید بر ضرورت صیانت از سلامت جسمی و روانی دانش‌آموزان در شرایط جنگی، خواستار اجرای جدی برنامه «خانه پویا»، استمرار آموزش مجا",
-   "url": "https://www.isna.ir/news/1405101207591/%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B6%D8%A7%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%DB%8C",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T13:14:38+00:00"
-  },
-  {
-   "title": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت ح",
-   "text": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت حفظ آرامش اجتماعی و رفع نگرانی خانواده ها از فردا ۱۳ دی‌ماه تا پایان هفته مدارس ابتدایی استان به صورت",
-   "url": "https://t.me/moallemannews/59693",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [
-    "elem",
-    "middle"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "دوشنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "گلستان"
-   ],
-   "province_keys": [
-    "golestan"
-   ],
-   "ts": "2027-01-02T13:13:56+00:00"
   }
  ],
  "chart": [
@@ -2810,11 +2808,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 32
+   "count": 29
   },
   {
    "date": "2027-01-02",
-   "count": 158
+   "count": 161
   }
  ],
  "top": [
@@ -2847,13 +2845,13 @@
    "count": 8
   },
   {
-   "name": "آذربایجان شرقی",
-   "count": 6
+   "name": "زنجان",
+   "count": 7
   }
  ],
  "stats": {
-  "closed": 30,
-  "warning": 1,
+  "closed": 31,
+  "warning": 0,
   "total_news": 200
  }
 }
