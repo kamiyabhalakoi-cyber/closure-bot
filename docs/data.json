@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:44:57.296637+03:30",
+ "updated": "2027-01-02T04:56:15.410843+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,11 +7,11 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 28,
+   "count": 32,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
-    "edari": "none"
+    "edari": "closed"
    },
    "weather": {
     "risk": "medium",
@@ -1381,6 +1381,125 @@
  },
  "news": [
   {
+   "title": "🔴 #فوری | معتمدیان (استاندار تهران): مدارس و دانشگاه‌های استان تهران تا اطلاع ثانوی غیرحضوری شد.\n 🔗 @MoallemanNews",
+   "text": "🔴 #فوری | معتمدیان (استاندار تهران): مدارس و دانشگاه‌های استان تهران تا اطلاع ثانوی غیرحضوری شد.\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59682",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T01:25:37+00:00"
+  },
+  {
+   "title": "اطلاعیه زمانبندی برگزاری کلاس‌های غیرحضوری در شاد",
+   "text": "اطلاعیه زمانبندی برگزاری کلاس‌های غیرحضوری در شاد\n\nتهران- ایرنا- کمیته اجرایی و پشتیبانی شاد در خصوص زمان بندی برگزاری کلاس های مجازی در بستر این سامانه در روز شنبه(۱۲ دی) اطلاعیه ای صادر کرد.",
+   "url": "https://www.irna.ir/news/86365564/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-%D8%B2%D9%85%D8%A7%D9%86%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%DA%A9%D9%84%D8%A7%D8%B3-%D9%87%D8%A7%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A7%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "other",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T01:24:53+00:00"
+  },
+  {
+   "title": "ادارات و دستگاه‌های اجرایی مستقر در استان تهران تا اطلاع ثانوی دورکار شدند",
+   "text": "ادارات و دستگاه‌های اجرایی مستقر در استان تهران تا اطلاع ثانوی دورکار شدند\n\nاستاندار تهران از دورکاری ادارات، وزارتخانه‌ها، سازمان‌ها و دستگاه‌های اجرایی مستقر در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها از ",
+   "url": "https://www.isna.ir/news/1405101206890/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D9%85%D8%B3%D8%AA%D9%82%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T01:24:17+00:00"
+  },
+  {
+   "title": "🔴 استاندار تهران از دورکاری ادارات، در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها از شنبه ۱۲ دی‌ماه ۱۴۰۵ تا ا",
+   "text": "🔴 استاندار تهران از دورکاری ادارات، در استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها از شنبه ۱۲ دی‌ماه ۱۴۰۵ تا اطلاع ثانوی خبر داد! \n\n 🔹 آموزش در تمامی مدارس استان تهران، در همه مقاطع تحصیلی و هر دو نوبت صبح و عص",
+   "url": "https://t.me/Akhbare_madrs/36880",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T01:22:29+00:00"
+  },
+  {
+   "title": "🔴 فوری | استاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد./مهر\n 🔗 @MoallemanNe",
+   "text": "🔴 فوری | استاندار تهران از دورکاری ادارات و دستگاه‌های اجرایی مستقر در استان تا اطلاع ثانوی خبر داد./مهر\n 🔗 @MoallemanNews",
+   "url": "https://t.me/moallemannews/59679",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "edari",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "تهران"
+   ],
+   "province_keys": [
+    "tehran"
+   ],
+   "ts": "2027-01-02T01:18:33+00:00"
+  },
+  {
    "title": "مدارس کشور شنبه ۱۲ دی غیرحضوری و امتحانات لغو شد",
    "text": "مدارس کشور شنبه ۱۲ دی غیرحضوری و امتحانات لغو شد\n\nتهران- ایرنا- سخنگوی وزارت آموزش و پرورش از غیرحضوری شدن فعالیت مدارس سراسر کشور در روز شنبه ۱۲ دی‌ماه خبر داد.",
    "url": "https://www.irna.ir/news/86365533/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B2-%D8%AF%DB%8C-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D8%BA%D9%88-%D8%B4%D8%AF",
@@ -2437,146 +2556,6 @@
     "yazd"
    ],
    "ts": "2027-01-01T18:12:09+00:00"
-  },
-  {
-   "title": "🔴 تمامی مدارس دهستان های تنگ چنار، ارنان و میانکوه شهرستان مهریز یزد در روز شنبه غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی",
-   "text": "🔴 تمامی مدارس دهستان های تنگ چنار، ارنان و میانکوه شهرستان مهریز یزد در روز شنبه غیرحضوری شد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36822",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "مهریز"
-   ],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2027-01-01T18:12:08+00:00"
-  },
-  {
-   "title": "مدارس ابتدایی میبد فردا غیرحضوری شد",
-   "text": "مدارس ابتدایی میبد فردا غیرحضوری شد\n\nیزد- به‌دنبال بارندگی شدید، فعالیت تمامی مراکز پیش‌دبستانی و مدارس ابتدایی شهرستان میبد فردا شنبه ۱۲ دی‌ماه به‌صورت غیرحضوری خواهد بود.",
-   "url": "https://www.mehrnews.com/news/7060755/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%DB%8C%D8%A8%D8%AF-%D9%81%D8%B1%D8%AF%D8%A7-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
-   "source": "مهر",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "pre",
-    "elem"
-   ],
-   "effect": [
-    "فردا",
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "میبد"
-   ],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2027-01-01T18:09:08+00:00"
-  },
-  {
-   "title": "🔴 مدارس ابتدایی اردکان و میبد یزد شنبه غیرحضوری شد \n\n 🔹 فعالیت آموزشی مدارس ابتدایی شهرستان‌های اردکان و میبد استان یزد،",
-   "text": "🔴 مدارس ابتدایی اردکان و میبد یزد شنبه غیرحضوری شد \n\n 🔹 فعالیت آموزشی مدارس ابتدایی شهرستان‌های اردکان و میبد استان یزد، شنبه ۱۲ دی‌ماه به‌صورت غیرحضوری برگزار می‌شود.\n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhba",
-   "url": "https://t.me/Akhbare_madrs/36821",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "اردکان",
-    "میبد"
-   ],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2027-01-01T17:31:36+00:00"
-  },
-  {
-   "title": "🔴 #فوری فارس | تمامی مدارس منطقه ارژن  در استان فارس روز شنبه ۱۲ دیماه ۱۴۰۵ با یک ساعت تاخیر در نوبت صبح فعالیت خود را آ",
-   "text": "🔴 #فوری فارس | تمامی مدارس منطقه ارژن  در استان فارس روز شنبه ۱۲ دیماه ۱۴۰۵ با یک ساعت تاخیر در نوبت صبح فعالیت خود را آغاز خواهند کرد \n\n اولین چنلی که خبر تعطیلی رو میذاره ❤️ 👇 \n 🚀 @Akhbare_madrs | اخبارمدارس",
-   "url": "https://t.me/Akhbare_madrs/36820",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": true,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "فارس"
-   ],
-   "province_keys": [
-    "fars"
-   ],
-   "ts": "2027-01-01T17:25:45+00:00"
-  },
-  {
-   "title": "🔴 مدارس ابتدایی شهرستان میبد یزد در روز شنبه غیرحضوری خواهد بود! \n 🔗 @MoallemanNews",
-   "text": "🔴 مدارس ابتدایی شهرستان میبد یزد در روز شنبه غیرحضوری خواهد بود! \n 🔗 @MoallemanNews",
-   "url": "https://t.me/moallemannews/59629",
-   "source": "کانال moallemannews",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [
-    "elem"
-   ],
-   "effect": [
-    "شنبه"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "میبد"
-   ],
-   "provinces": [
-    "یزد"
-   ],
-   "province_keys": [
-    "yazd"
-   ],
-   "ts": "2027-01-01T17:22:33+00:00"
   }
  ],
  "chart": [
@@ -2682,7 +2661,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 25
+   "count": 21
   },
   {
    "date": "2026-12-30",
@@ -2698,13 +2677,13 @@
   },
   {
    "date": "2027-01-02",
-   "count": 9
+   "count": 14
   }
  ],
  "top": [
   {
    "name": "تهران",
-   "count": 28
+   "count": 32
   },
   {
    "name": "زنجان",
