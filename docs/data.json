@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:37:52.102459+03:30",
+ "updated": "2027-01-02T16:48:44.510111+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -41,7 +41,7 @@
    "x": 2,
    "y": 0,
    "status": "closed",
-   "count": 8,
+   "count": 7,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -177,7 +177,7 @@
    "x": 7,
    "y": 2,
    "status": "closed",
-   "count": 7,
+   "count": 5,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -228,7 +228,7 @@
    "x": 2,
    "y": 1,
    "status": "closed",
-   "count": 19,
+   "count": 17,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -381,7 +381,7 @@
    "x": 6,
    "y": 0,
    "status": "closed",
-   "count": 1,
+   "count": 3,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -398,7 +398,7 @@
    "x": 4,
    "y": 0,
    "status": "closed",
-   "count": 5,
+   "count": 6,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -415,7 +415,7 @@
    "x": 2,
    "y": 3,
    "status": "closed",
-   "count": 12,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1380,6 +1380,132 @@
   }
  },
  "news": [
+  {
+   "title": "🔴 #فوری | آموزش در کویت غیرحضوری شد؛ امتحانات تا ۱۶ دی به تعویق افتاد \n\n 🔹 وزارت آموزش کویت اعلام کرد تمامی فعالیت‌های آ",
+   "text": "🔴 #فوری | آموزش در کویت غیرحضوری شد؛ امتحانات تا ۱۶ دی به تعویق افتاد \n\n 🔹 وزارت آموزش کویت اعلام کرد تمامی فعالیت‌های آموزشی به‌صورت غیرحضوری و از راه دور دنبال خواهد شد.\n\n 🔹 همچنین امتحانات تا ۶ ژانویه (۱۶ دی‌ماه) به ت",
+   "url": "https://t.me/Akhbare_madrs/36913",
+   "source": "کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "۱۶ دی"
+   ],
+   "urgent": true,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-02T13:17:07+00:00"
+  },
+  {
+   "title": "🔴 کلیه مدارس استان گیلان در دوره متوسطه از برگزاری امتحانات نوبت اول به صورت حضوری و غیر حضوری از روز شنبه(۱۲ دی ماه)  ل",
+   "text": "🔴 کلیه مدارس استان گیلان در دوره متوسطه از برگزاری امتحانات نوبت اول به صورت حضوری و غیر حضوری از روز شنبه(۱۲ دی ماه)  لغایت روز دوشنبه (۱۴ دی ماه) خودداری نمایند",
+   "url": "https://t.me/moallemannews/59694",
+   "source": "کانال moallemannews",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [
+    "شنبه",
+    "دوشنبه",
+    "۱۲ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "دوره"
+   ],
+   "provinces": [
+    "گیلان",
+    "لرستان"
+   ],
+   "province_keys": [
+    "gilan",
+    "lorestan"
+   ],
+   "ts": "2027-01-02T13:16:03+00:00"
+  },
+  {
+   "title": "مدارس ابتدایی گلستان تا پایان هفته غیرحضوری شد",
+   "text": "مدارس ابتدایی گلستان تا پایان هفته غیرحضوری شد\n\nمعاون توسعه مدیریت و منابع استانداری گلستان از غیرحضوری شدن فعالیت مدارس ابتدایی استان از روز یکشنبه ۱۳ دی‌ماه تا پایان هفته خبر داد و گفت: امتحانات داخلی دانش‌آموزان مقاطع",
+   "url": "https://www.isna.ir/news/1405101207581/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "شنبه",
+    "یکشنبه",
+    "۱۳ دی"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گلستان"
+   ],
+   "province_keys": [
+    "golestan"
+   ],
+   "ts": "2027-01-02T13:14:40+00:00"
+  },
+  {
+   "title": "ممنوعیت پذیرش حضوری در فضاهای ورزشی دانش‌آموزی",
+   "text": "ممنوعیت پذیرش حضوری در فضاهای ورزشی دانش‌آموزی\n\nمعاون تربیت‌بدنی و سلامت وزارت آموزش‌وپرورش با تأکید بر ضرورت صیانت از سلامت جسمی و روانی دانش‌آموزان در شرایط جنگی، خواستار اجرای جدی برنامه «خانه پویا»، استمرار آموزش مجا",
+   "url": "https://www.isna.ir/news/1405101207591/%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B6%D8%A7%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%DB%8C",
+   "source": "ایسنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [],
+   "province_keys": [],
+   "ts": "2027-01-02T13:14:38+00:00"
+  },
+  {
+   "title": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت ح",
+   "text": "🔴 مدارس گلستان تا پایان هفته غیرحضوری شد | امتحانات مدارس هم لغو شد! \n\n 🔹 به گزارش روابط عمومی استانداری گلستان در جهت حفظ آرامش اجتماعی و رفع نگرانی خانواده ها از فردا ۱۳ دی‌ماه تا پایان هفته مدارس ابتدایی استان به صورت",
+   "url": "https://t.me/moallemannews/59693",
+   "source": "کانال moallemannews · کانال Akhbare_madrs",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "confirmed",
+   "levels": [
+    "elem",
+    "middle"
+   ],
+   "effect": [
+    "فردا",
+    "شنبه",
+    "دوشنبه"
+   ],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "گلستان"
+   ],
+   "province_keys": [
+    "golestan"
+   ],
+   "ts": "2027-01-02T13:13:56+00:00"
+  },
   {
    "title": "فعالیت مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری خواهد بود",
    "text": "فعالیت مدارس استان مرکزی تا اطلاع ثانوی غیرحضوری خواهد بود\n\nفعالیت مدارس و مراکز آموزشی، ورزشی و فرهنگی استان مرکزی تا اطلاع ثانوی به‌صورت غیرحضوری خواهد بود.",
@@ -2421,125 +2547,6 @@
     "qazvin"
    ],
    "ts": "2027-01-02T05:34:04+00:00"
-  },
-  {
-   "title": "بانک‌های تهران به صورت کشیک فعال هستند",
-   "text": "بانک‌های تهران به صورت کشیک فعال هستند\n\nدرپی تجاوز آمریکا و اسرائیل به خاک کشورمان، ادارات و مدارس کشور دورکار اعلام شدند و با هماهنگی استانداری تهران، فعالیت بانک‌های دولتی و نیمه‌دولتی در استان تهران امروز (شنبه ۱۲ دی‌",
-   "url": "https://www.isna.ir/news/1405101207004/%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%DA%A9%D8%B4%DB%8C%DA%A9-%D9%81%D8%B9%D8%A7%D9%84-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "امروز",
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "تهران"
-   ],
-   "province_keys": [
-    "tehran"
-   ],
-   "ts": "2027-01-02T05:33:55+00:00"
-  },
-  {
-   "title": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد",
-   "text": "دورکاری ادارات و دستگاه‌های اجرایی قزوین با ظرفیت ۵۰ درصد\n\nقزوین - ایرنا - استاندارقزوین ازدورکاری دستگاه‌های اجرایی در این استان و غیرحضوری‌شدن فعالیت آموزشی مدارس و دانشگاه‌ها خبر داد و جزییات تداوم خدمات و نحوه فعالیت",
-   "url": "https://www.irna.ir/news/86365736/%D8%AF%D9%88%D8%B1%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D8%A7-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA%DB%B5%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF",
-   "source": "ایرنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "قزوین"
-   ],
-   "province_keys": [
-    "qazvin"
-   ],
-   "ts": "2027-01-02T05:28:45+00:00"
-  },
-  {
-   "title": "مدارس و مراکز آموزشی همدان غیرحضوری شد",
-   "text": "مدارس و مراکز آموزشی همدان غیرحضوری شد\n\nروابط عمومی استانداری همدان شنبه ۱۲ دی طی اطلاعیه‌ای نحوه فعالیت مدارس و مراکز آموزشی، کارکنان دستگاه‌های اجرایی استان همدان را  تا اطلاع ثانوی اعلام کرد.",
-   "url": "https://www.isna.ir/news/1405101206988/%D9%86%D8%AD%D9%88%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "confirmed",
-   "levels": [],
-   "effect": [
-    "شنبه",
-    "۱۲ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "همدان"
-   ],
-   "province_keys": [
-    "hamedan"
-   ],
-   "ts": "2027-01-02T05:28:09+00:00"
-  },
-  {
-   "title": "فعالیت بورس‌ها امروز برقرار است",
-   "text": "فعالیت بورس‌ها امروز برقرار است\n\nسازمان بورس و اوراق بهادار اعلام کرد: بر اساس اعلام قبلی در خصوص شرایط تعطیلی بازار در وضعیت جنگی، با توجه به فعالیت شعب کشیک بانک‌ها، فعالیت بورس‌ها امروز طبق روال همیشگی برقرار است.",
-   "url": "https://www.isna.ir/news/1405101207000/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%A8%D9%88%D8%B1%D8%B3-%D9%87%D8%A7-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
-   "source": "ایسنا",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "امروز"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [],
-   "province_keys": [],
-   "ts": "2027-01-02T05:28:07+00:00"
-  },
-  {
-   "title": "تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی",
-   "text": "تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی\n\nفرمانداری پیرانشهر در اطلاعیه ای از تعطیلی تردد مرزنشینان از مرز تمرچین در ۱۲ و ۱۳ دی، خبر داد.",
-   "url": "https://fararu.com/fa/news/1028438/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%DB%8C-%D8%AA%D8%B1%D8%AF%D8%AF-%D9%85%D8%B1%D8%B2%D9%86%D8%B4%DB%8C%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%B1%D8%B2-%D8%AA%D9%85%D8%B1%DA%86%DB%8C%D9%86-%D8%AF%D8%B1-%DB%B1%DB%B2-%D9%88-%DB%B1%DB%B3-%D8%AF%DB%8C",
-   "source": "فرارو",
-   "kind": "closure",
-   "category": "edari",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [
-    "۱۳ دی"
-   ],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [
-    "پیرانشهر"
-   ],
-   "provinces": [
-    "آذربایجان غربی"
-   ],
-   "province_keys": [
-    "west_azarbaijan"
-   ],
-   "ts": "2027-01-02T05:18:35+00:00"
   }
  ],
  "chart": [
@@ -2657,11 +2664,11 @@
   },
   {
    "date": "2027-01-01",
-   "count": 78
+   "count": 73
   },
   {
    "date": "2027-01-02",
-   "count": 111
+   "count": 116
   }
  ],
  "top": [
@@ -2671,7 +2678,7 @@
   },
   {
    "name": "زنجان",
-   "count": 19
+   "count": 17
   },
   {
    "name": "یزد",
@@ -2683,18 +2690,18 @@
   },
   {
    "name": "لرستان",
-   "count": 12
-  },
-  {
-   "name": "آذربایجان شرقی",
-   "count": 8
+   "count": 10
   },
   {
    "name": "خراسان رضوی",
    "count": 8
   },
   {
-   "name": "خراسان جنوبی",
+   "name": "آذربایجان شرقی",
+   "count": 7
+  },
+  {
+   "name": "کرمان",
    "count": 7
   }
  ],
