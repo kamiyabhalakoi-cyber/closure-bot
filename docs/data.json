@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:39:32.277744+03:30",
+ "updated": "2027-01-02T22:50:25.618239+03:30",
  "provinces": [
   {
    "key": "tehran",
@@ -7,11 +7,11 @@
    "x": 5,
    "y": 1,
    "status": "closed",
-   "count": 15,
+   "count": 13,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
-    "edari": "closed"
+    "edari": "none"
    },
    "weather": {
     "risk": "medium",
@@ -92,7 +92,7 @@
    "x": 5,
    "y": 2,
    "status": "closed",
-   "count": 9,
+   "count": 10,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "none",
@@ -160,7 +160,7 @@
    "x": 7,
    "y": 1,
    "status": "closed",
-   "count": 13,
+   "count": 14,
    "layers": {
     "madrasa": "closed",
     "daneshgah": "closed",
@@ -1381,6 +1381,52 @@
  },
  "news": [
   {
+   "title": "فعالیت مدارس اصفهان تا پایان هفته غیرحضوری است",
+   "text": "فعالیت مدارس اصفهان تا پایان هفته غیرحضوری است\n\nاصفهان - ایرنا - با توجه به شرایط جنگی، فعالیت همه مدارس استان اصفهان تا پایان هفته غیرحضوری و امتحانات مدارس نیز لغو شد.",
+   "url": "https://www.irna.ir/news/86366976/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [],
+   "provinces": [
+    "اصفهان"
+   ],
+   "province_keys": [
+    "isfahan"
+   ],
+   "ts": "2027-01-02T19:17:23+00:00"
+  },
+  {
+   "title": "فعالیت مدارس خراسان رضوی تا پایان هفته غیرحضوری شد",
+   "text": "فعالیت مدارس خراسان رضوی تا پایان هفته غیرحضوری شد\n\nمشهد - ایرنا - مدیرکل آموزش و پرورش خراسان رضوی گفت: فعالیت آموزشی تمامی مدارس استان تا پایان هفته جاری به صورت غیرحضوری دنبال خواهد شد و امتحانات دانش آموزان متوسطه به",
+   "url": "https://www.irna.ir/news/86366980/%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%87%D9%81%D8%AA%D9%87-%D8%BA%DB%8C%D8%B1%D8%AD%D8%B6%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF",
+   "source": "ایرنا",
+   "kind": "closure",
+   "category": "madrasa",
+   "reliability": "unverified",
+   "levels": [],
+   "effect": [],
+   "urgent": false,
+   "votes_ok": 0,
+   "votes_no": 0,
+   "cities": [
+    "مشهد"
+   ],
+   "provinces": [
+    "خراسان رضوی"
+   ],
+   "province_keys": [
+    "khorasan_razavi"
+   ],
+   "ts": "2027-01-02T19:17:21+00:00"
+  },
+  {
    "title": "لغو امتحانات مدارس استان مرکزی در روزهای ۱۳ و ۱۴ دی",
    "text": "لغو امتحانات مدارس استان مرکزی در روزهای ۱۳ و ۱۴ دی\n\nتمامی امتحانات مدارس استان مرکزی در روزهای یکشنبه و دوشنبه هفته جاری لغو شد.",
    "url": "https://www.isna.ir/news/1405101207848/%D9%84%D8%BA%D9%88-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DB%B1%DB%B3-%D9%88-%DB%B1%DB%B4-%D8%AF%DB%8C",
@@ -2588,50 +2634,6 @@
     "khuzestan"
    ],
    "ts": "2027-01-02T15:30:33+00:00"
-  },
-  {
-   "title": "🔴 مدارس بوشهر تا پایان هفته غیرحضوری شد | تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفته به‌صو",
-   "text": "🔴 مدارس بوشهر تا پایان هفته غیرحضوری شد | تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفته به‌صورت غیرحضوری خواهد بود.\n 🔹 تمامی امتحانات مدارس استان نیز تا اطلاع ثانوی لغو شد! \n\n اولین چنلی که خبر",
-   "url": "https://t.me/Akhbare_madrs/36933",
-   "source": "کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2027-01-02T15:29:30+00:00"
-  },
-  {
-   "title": "🔴 بوشهر | مدارس بوشهر تا پایان هفته غیرحضوری شد؛ تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفت",
-   "text": "🔴 بوشهر | مدارس بوشهر تا پایان هفته غیرحضوری شد؛ تمامی امتحانات لغو شد \n\n 🔹 فعالیت آموزشی مدارس استان بوشهر تا پایان هفته به‌صورت غیرحضوری خواهد بود.\n\n 🔹 تمامی امتحانات مدارس استان نیز تا اطلاع ثانوی لغو شد. \n 🔗 @Moallem",
-   "url": "https://t.me/moallemannews/59712",
-   "source": "کانال moallemannews · کانال Akhbare_madrs",
-   "kind": "closure",
-   "category": "madrasa",
-   "reliability": "unverified",
-   "levels": [],
-   "effect": [],
-   "urgent": false,
-   "votes_ok": 0,
-   "votes_no": 0,
-   "cities": [],
-   "provinces": [
-    "بوشهر"
-   ],
-   "province_keys": [
-    "bushehr"
-   ],
-   "ts": "2027-01-02T15:28:02+00:00"
   }
  ],
  "chart": [
@@ -2762,11 +2764,11 @@
    "count": 21
   },
   {
-   "name": "تهران",
-   "count": 15
+   "name": "خراسان رضوی",
+   "count": 14
   },
   {
-   "name": "خراسان رضوی",
+   "name": "تهران",
    "count": 13
   },
   {
@@ -2774,12 +2776,12 @@
    "count": 11
   },
   {
-   "name": "مرکزی",
+   "name": "اصفهان",
    "count": 10
   },
   {
-   "name": "اصفهان",
-   "count": 9
+   "name": "مرکزی",
+   "count": 10
   },
   {
    "name": "فارس",
